@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FTSE 100 Ratio Analyser (reference tool) &middot; AI and Automation in Accounting</title>
+<meta name="description" content="A self-contained FTSE 100 ratio and valuation analyser with checked FY2025 figures, built as the reference answer for Practical 2. Paste your own AI-built dataset to compare.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Spectral:wght@400;600&display=swap">
+<style>
+  :root{--paper:#14304C;--card:#1A3A5A;--deep:#102840;--ink:#F0EDE4;--soft:#9FB4C4;--rule:#2E4C68;--accent:#63BFA8;--warn:#E8C170;--bad:#E08A7A;--display:"Libre Caslon Display",Georgia,serif;--body:Spectral,Georgia,serif;--num:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+  a{color:var(--accent)}
+  main{max-width:1280px;margin:0 auto;padding:24px 18px 60px}
+  .back{font-size:.92rem;margin:0 0 14px}
+  .eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+  h1{font-family:var(--display);font-weight:400;font-size:2rem;line-height:1.15;margin:0 0 8px}
+  h2{font-family:var(--display);font-weight:400;font-size:1.35rem;margin:28px 0 8px}
+  .lede{color:var(--soft);max-width:860px;margin:0 0 16px}
+  .note{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:14px 0;color:var(--soft);font-size:.93rem;max-width:900px}
+  .bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin:16px 0}
+  .bar label{display:flex;gap:6px;align-items:center;font-size:.9rem;color:var(--soft)}
+  input,select,textarea,button{font:inherit;color:var(--ink);background:var(--deep);border:1px solid var(--rule);border-radius:5px;padding:6px 9px}
+  input[type=number]{width:92px;font-family:var(--num)}
+  button{cursor:pointer;background:var(--card)}
+  button:hover{border-color:var(--accent);color:var(--accent)}
+  button.primary{background:var(--accent);color:var(--paper);border-color:var(--accent);font-weight:600}
+  button.primary:hover{color:var(--paper);filter:brightness(1.08)}
+  button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .tabs{display:flex;gap:6px;border-bottom:1px solid var(--rule);margin:22px 0 0}
+  .tab{border:1px solid transparent;border-bottom:0;border-radius:6px 6px 0 0;background:none;color:var(--soft);padding:8px 14px}
+  .tab[aria-selected=true]{background:var(--card);border-color:var(--rule);color:var(--accent)}
+  .panel{background:var(--card);border:1px solid var(--rule);border-top:0;border-radius:0 0 8px 8px;padding:16px}
+  .wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--deep)}
+  table{border-collapse:collapse;width:100%;font-family:var(--num);font-size:.84rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right}
+  th{background:#163552;color:var(--soft);font-weight:600;position:sticky;top:0;cursor:pointer;user-select:none}
+  th:hover{color:var(--ink)}
+  .l{text-align:left}
+  tbody tr{cursor:pointer}
+  tbody tr:hover td{background:rgba(99,191,168,.07)}
+  tr.sel td{background:rgba(99,191,168,.15)}
+  .tk{color:var(--accent);font-weight:700}
+  .na{color:#7F95A8;font-style:italic}
+  .wv{color:var(--warn)}
+  .wv::after{content:" \26A0";font-size:.8em}
+  .bad{color:var(--bad)}
+  .ok{color:var(--accent)}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}
+  .kpi{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}
+  .kpi b{display:block;font-family:var(--num);font-size:1.35rem;margin-top:2px}
+  .kpi span{font-size:.8rem;color:var(--soft)}
+  .detail{margin-top:16px;display:none}
+  .detail.open{display:block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .box{background:var(--deep);border:1px solid var(--rule);border-radius:6px;padding:12px}
+  .box h3{font-family:var(--display);font-weight:400;font-size:1.05rem;color:var(--accent);margin:0 0 6px}
+  .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--rule);padding:3px 0;font-size:.86rem}
+  .row span:last-child{font-family:var(--num);text-align:right}
+  .flags{margin:8px 0 0;padding-left:18px;font-size:.88rem}
+  .flags li{margin:3px 0}
+  .src{font-size:.82rem;color:var(--soft);word-break:break-word;margin-top:10px}
+  textarea{width:100%;min-height:180px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+  .msg{margin:10px 0;font-size:.92rem}
+  .pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:.78rem;font-family:var(--num)}
+  .p-ok{background:rgba(99,191,168,.18);color:var(--accent)}
+  .p-bad{background:rgba(224,138,122,.18);color:var(--bad)}
+  .p-warn{background:rgba(232,193,112,.16);color:var(--warn)}
+  .p-na{background:rgba(159,180,196,.14);color:var(--soft)}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em}
+  footer{margin-top:30px;color:var(--soft);font-size:.85rem;border-top:1px solid var(--rule);padding-top:12px}
+  @media (max-width:640px){h1{font-size:1.6rem}}
+</style>
+</head>
+<body>
+<main>
+  <p class="back"><a href="../#practical-2">&larr; Back to Practical 2</a></p>
+  <p class="eyebrow">AI and Automation in Accounting &middot; Practical 2 reference tool</p>
+  <h1>FTSE 100 Ratio &amp; Valuation Analyser</h1>
+  <p class="lede">This is the tool your prompt should produce. It analyses ten of the largest FTSE 100 companies using their statutory FY2025 accounts and closing share prices on <b id="priceDateLbl"></b>. Every figure was checked against the company&rsquo;s results announcement. Where a figure could not be checked it is left blank, never estimated, and the tool tells you why each ratio is missing.</p>
+  <div class="note">Click any row for the inputs, sources and warnings behind it. A <span class="wv">yellow</span> value can be calculated but should be read with care; <span class="na">N/A</span> means the ratio is missing or meaningless, and the row detail says which. Use the <b>Compare</b> tab to check the dataset your AI built against these figures.</div>
+
+  <div class="bar" role="group" aria-label="Exchange rates">
+    <b style="font-weight:600">Exchange rates</b>
+    <label>&pound;1 = $ <input type="number" id="fxUSD" step="0.0001"></label>
+    <label>&pound;1 = &euro; <input type="number" id="fxEUR" step="0.0001"></label>
+    <span id="fxNote" style="font-size:.85rem;color:var(--soft)"></span>
+    <button type="button" id="fxReset">Reset to dataset rates</button>
+  </div>
+
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-tab="screen" id="tab-screen">Screener</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="compare" id="tab-compare">Compare your AI&rsquo;s data</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="method" id="tab-method">Formulas &amp; rules</button>
+  </div>
+
+  <section class="panel" id="panel-screen" role="tabpanel" aria-labelledby="tab-screen">
+    <div class="btns">
+      <select id="group" aria-label="Ratio group">
+        <option value="ALL">All ratios</option>
+        <option value="VAL">Valuation</option>
+        <option value="PROF">Profitability</option>
+        <option value="LIQ">Liquidity &amp; leverage</option>
+        <option value="EFF">Efficiency &amp; cash flow</option>
+      </select>
+      <button type="button" id="csv">Export CSV</button>
+    </div>
+    <div class="wrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+    <section class="detail" id="detail" aria-live="polite"></section>
+  </section>
+
+  <section class="panel" id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" hidden>
+    <p style="margin-top:0">Copy the <code>const FTSE_DATA = [ ... ];</code> block from the HTML file your AI made (open the file in a text editor, or ask the AI to show the code) and paste it below. The tool matches companies by ticker and checks each figure against the checked dataset.</p>
+    <textarea id="paste" spellcheck="false" placeholder="const FTSE_DATA = [ { ticker: &quot;SHEL&quot;, ... } ];"></textarea>
+    <div class="btns">
+      <button type="button" class="primary" id="doCompare">Compare</button>
+      <button type="button" id="loadGemini">Load an example made by Gemini</button>
+      <button type="button" id="clearPaste">Clear</button>
+    </div>
+    <div class="msg" id="cmpMsg"></div>
+    <div id="cmpOut"></div>
+  </section>
+
+  <section class="panel" id="panel-method" role="tabpanel" aria-labelledby="tab-method" hidden>
+    <div id="method"></div>
+  </section>
+
+  <footer>
+    Built by Claude (Anthropic) for teaching at Aston Business School. Figures were taken from each company&rsquo;s FY2025 results announcement, or from press reports of it where noted in the row detail, and share prices are closing prices on the date shown. This is a teaching tool, not investment advice: check any figure against the source before you rely on it.
+  </footer>
+</main>
+
+<script>
+// ============================================================================
+// DATASET
+// Units: statement figures in MILLIONS of the reporting currency.
+// sharePricePence in GBX (pence). eps and dps in MAJOR units of the reporting
+// currency (dollars, euros or pounds; never pence). sharesM in millions.
+// null = not checked. A figure is only entered if it was read in the source.
+// netIncome and eps are statutory figures attributable to ordinary shareholders.
+// totalEquity is equity attributable to shareholders (excludes minorities).
+// ============================================================================
+const DATA_AS_OF = "2026-11-30";
+const PRICE_DATE = "2026-11-27";
+const FX = { USD: 1.3099, EUR: 1.1973, date: "2026-11-27", source: "Yahoo Finance closing rates, 27 November 2026" };
+
+const FTSE_DATA = [
+  { ticker:"SHEL", name:"Shell plc", sector:"Energy", reportingCurrency:"USD", periodEnd:"2025-12-31", sharePricePence:3643.0,
+    sharesM:5718.6, sharesBasis:"shares in issue at 31 Dec 2025",
+    revenue:266886, grossProfit:null, operatingProfit:null, depAmort:25299, adjustedEbitda:56135,
+    netIncome:17838, eps:3.03, dps:1.446,
+    totalAssets:370351, currentAssets:107173, inventory:22216, receivables:44597, cash:30216,
+    currentLiabilities:82415, payables:57770, totalDebt:75643, reportedNetDebt:null, totalEquity:174392,
+    interestExpense:4671, operatingCashFlow:42863, capex:18947,
+    notes:["Shell's income statement has no operating profit line, so operating margin, ROCE and interest cover are left blank.","EBITDA is Shell's own Adjusted EBITDA (a non-IFRS measure)."],
+    source:"Shell plc 4th Quarter 2025 and Full Year Unaudited Results, 5 Feb 2026 (copy of the RNS at seekingalpha.com/pr/20388957; original at londonstockexchange.com)" },
+
+  { ticker:"AZN", name:"AstraZeneca plc", sector:"Healthcare", reportingCurrency:"USD", periodEnd:"2025-12-31", sharePricePence:13964.0,
+    sharesM:1550, sharesBasis:"basic weighted average 2025",
+    revenue:58739, grossProfit:48106, operatingProfit:13743, depAmort:5733, adjustedEbitda:null,
+    netIncome:10225, eps:6.60, dps:3.20,
+    totalAssets:114074, currentAssets:28723, inventory:6557, receivables:15177, cash:5711,
+    currentLiabilities:30617, payables:25280, totalDebt:29622, reportedNetDebt:null, totalEquity:48667,
+    interestExpense:1694, operatingCashFlow:14575, capex:5905,
+    notes:["Depreciation figure includes impairment, so EBITDA is EBIT plus depreciation, amortisation and impairment.","Debt includes lease liabilities. Capex includes purchases of intangibles (licences and milestones), which is large for a pharma company."],
+    source:"AstraZeneca results: FY and Q4 2025, 10 Feb 2026, condensed consolidated statements (mb.cision.com/Main/309/4305078/3925737.pdf)" },
+
+  { ticker:"HSBA", name:"HSBC Holdings plc", sector:"Banks", reportingCurrency:"USD", periodEnd:"2025-12-31", sharePricePence:1268.8, isBank:true,
+    sharesM:null, sharesBasis:null,
+    revenue:68270, grossProfit:null, operatingProfit:null, depAmort:null, adjustedEbitda:null,
+    netIncome:21100, eps:1.20, epsBasis:"diluted", dps:0.75,
+    totalAssets:null, currentAssets:null, inventory:null, receivables:null, cash:null,
+    currentLiabilities:null, payables:null, totalDebt:null, reportedNetDebt:null, totalEquity:198230,
+    interestExpense:null, operatingCashFlow:null, capex:null,
+    notes:["A bank: revenue is net operating income before credit losses. Margins, EBITDA, EV, liquidity and leverage ratios are not meaningful for a bank and are deliberately left blank.","EPS is the reported diluted figure ($1.20); the basic figure was not checked. Profit attributable to shareholders is stated as $21.1bn.","Reported profit before tax was $29.9bn, after $4.9bn of notable items."],
+    source:"HSBC Holdings plc 2025 results, 25 Feb 2026 (hsbc.com results quick read; revenue, diluted EPS and equity as reported by AJ Bell; attributable profit as reported by TBS News)" },
+
+  { ticker:"ULVR", name:"Unilever plc", sector:"Consumer Staples", reportingCurrency:"EUR", periodEnd:"2025-12-31", sharePricePence:5040.0,
+    sharesM:2184.0, sharesBasis:"basic weighted average 2025",
+    revenue:50503, grossProfit:null, operatingProfit:9037, depAmort:1310, adjustedEbitda:null,
+    netIncome:5682, eps:2.60, epsBasis:"continuing operations", dps:null,
+    totalAssets:70471, currentAssets:17066, inventory:4043, receivables:7346, cash:3941,
+    currentLiabilities:21662, payables:16939, totalDebt:28278, reportedNetDebt:23076, totalEquity:15530,
+    interestExpense:1024, operatingCashFlow:8052, capex:1591,
+    notes:["Ice Cream was demerged in December 2025. Net income and EPS are for continuing operations (€5,682m, €2.60); including Ice Cream they were €9,469m and €4.33.","The full-year dividend per share was not stated in the announcement, so dividend yield is blank.","Payables are 'trade payables and other current liabilities'."],
+    source:"Unilever 2025 Full Year Results, 12 Feb 2026 (unilever.com/files/ir-q4-2025-full-announcement.pdf)" },
+
+  { ticker:"RR", name:"Rolls-Royce Holdings plc", sector:"Industrials", reportingCurrency:"GBP", periodEnd:"2025-12-31", sharePricePence:1310.0,
+    sharesM:null, sharesBasis:null,
+    revenue:21207, grossProfit:null, operatingProfit:4468, depAmort:null, adjustedEbitda:null,
+    netIncome:null, eps:0.6941, dps:0.095,
+    totalAssets:null, currentAssets:null, inventory:null, receivables:null, cash:null,
+    currentLiabilities:null, payables:null, totalDebt:null, reportedNetDebt:null, totalEquity:null,
+    interestExpense:null, operatingCashFlow:4565, capex:null,
+    notes:["Headline statutory figures only: the balance sheet was not checked, so balance-sheet ratios and market cap are blank.","Statutory profit before tax was £6,935m, well above underlying operating profit of £3.5bn."],
+    source:"Rolls-Royce Holdings plc 2025 Full Year Results, 26 Feb 2026 (rolls-royce.com press release, statutory column)" },
+
+  { ticker:"BATS", name:"British American Tobacco plc", sector:"Consumer Staples", reportingCurrency:"GBP", periodEnd:"2025-12-31", sharePricePence:4599.0,
+    sharesM:null, sharesBasis:null,
+    revenue:25610, grossProfit:null, operatingProfit:9997, depAmort:null, adjustedEbitda:null,
+    netIncome:7764, eps:3.510, dps:2.4504,
+    totalAssets:null, currentAssets:null, inventory:null, receivables:null, cash:null,
+    currentLiabilities:null, payables:null, totalDebt:null, reportedNetDebt:null, totalEquity:null,
+    interestExpense:null, operatingCashFlow:6342, capex:null,
+    notes:["Headline statutory figures only. 2025 profit from operations rose 265%, mainly because of a movement in the Canadian settlement provision, so the operating margin is unusually high.","Net income and basic EPS (351.0p) as reported by RTTNews and AJ Bell; diluted EPS was 349.1p."],
+    source:"BAT Preliminary results for the year ended 31 December 2025, 12 Feb 2026 (RNS; figures cross-checked with AJ Bell and RTTNews reports)" },
+
+  { ticker:"BP", name:"BP plc", sector:"Energy", reportingCurrency:"USD", periodEnd:"2025-12-31", sharePricePence:551.6,
+    sharesM:15377.2, sharesBasis:"shares in issue at 31 Dec 2025",
+    revenue:189335, grossProfit:null, operatingProfit:12642, depAmort:17822, adjustedEbitda:null,
+    netIncome:55, eps:0.0035, dps:0.3264,
+    totalAssets:278526, currentAssets:95439, inventory:22499, receivables:26014, cash:36556,
+    currentLiabilities:78987, payables:56843, totalDebt:57958, reportedNetDebt:22182, totalEquity:53052,
+    interestExpense:5106, operatingCashFlow:24493, capex:14533,
+    notes:["Statutory profit attributable to BP shareholders was only $55m (basic EPS 0.35 cents), after about $6bn of impairments and losses on disposals. BP's headline 'underlying RC profit' of $7.5bn is a non-IFRS measure.","Operating profit is 'profit before interest and taxation'. Current assets and liabilities exclude held-for-sale amounts."],
+    source:"BP p.l.c. Group results, fourth quarter and full year 2025, 10 Feb 2026 (rns-pdf.londonstockexchange.com/rns/3210S_1-2026-2-9.pdf)" },
+
+  { ticker:"RIO", name:"Rio Tinto plc", sector:"Basic Materials", reportingCurrency:"USD", periodEnd:"2025-12-31", sharePricePence:5800.0,
+    sharesM:null, sharesBasis:null,
+    revenue:57638, grossProfit:null, operatingProfit:null, depAmort:null, adjustedEbitda:25363,
+    netIncome:10000, eps:null, dps:4.02,
+    totalAssets:null, currentAssets:null, inventory:null, receivables:null, cash:null,
+    currentLiabilities:null, payables:null, totalDebt:null, reportedNetDebt:14362, totalEquity:null,
+    interestExpense:null, operatingCashFlow:16832, capex:12335,
+    notes:["Profit attributable to owners is stated as $10.0bn (rounded). Statutory basic EPS was not checked; underlying EPS was 669.2 cents, so P/E is blank rather than mixing bases.","EBITDA is Rio Tinto's underlying EBITDA (non-IFRS). Net debt is the company's own figure.","Rio Tinto is dual-listed: the London price applies to Rio Tinto plc shares."],
+    source:"Rio Tinto 2025 full year results, 19 Feb 2026 (Business Wire release and LSE RNS 5769T)" },
+
+  { ticker:"GSK", name:"GSK plc", sector:"Healthcare", reportingCurrency:"GBP", periodEnd:"2025-12-31", sharePricePence:1942.5,
+    sharesM:null, sharesBasis:null,
+    revenue:32667, grossProfit:23650, operatingProfit:7932, depAmort:null, adjustedEbitda:null,
+    netIncome:null, eps:1.411, dps:0.66,
+    totalAssets:null, currentAssets:null, inventory:null, receivables:null, cash:null,
+    currentLiabilities:null, payables:null, totalDebt:null, reportedNetDebt:null, totalEquity:null,
+    interestExpense:701, operatingCashFlow:null, capex:null,
+    notes:["Headline 'Total' (IFRS) figures only. Total EPS was 141.1p; GSK's headline Core EPS of 172.0p is non-IFRS.","Total operating profit more than doubled, helped by lower legal charges."],
+    source:"GSK full-year and fourth quarter 2025 results, 4 Feb 2026 (RNS via investegate.co.uk; income statement via SEC Form 6-K)" },
+
+  { ticker:"GLEN", name:"Glencore plc", sector:"Basic Materials", reportingCurrency:"USD", periodEnd:"2025-12-31", sharePricePence:465.85,
+    sharesM:null, sharesBasis:null,
+    revenue:247535, grossProfit:null, operatingProfit:null, depAmort:null, adjustedEbitda:13511,
+    netIncome:363, eps:0.03, dps:null,
+    totalAssets:142199, currentAssets:null, inventory:null, receivables:null, cash:null,
+    currentLiabilities:null, payables:null, totalDebt:null, reportedNetDebt:null, totalEquity:null,
+    interestExpense:null, operatingCashFlow:null, capex:null,
+    notes:["Net income attributable to equity holders was $363m ($0.03 a share); before 'significant items' it was $2.3bn. Basic EPS is rounded to two decimals in the release, so the P/E is approximate.","EBITDA is Glencore's Adjusted EBITDA (non-IFRS). Revenue is huge relative to profit because Glencore is a commodity trader."],
+    source:"Glencore Preliminary Results 2025, 18 Feb 2026 (glencore.com)" }
+];
+
+// Gemini's dataset, built from a similar prompt in November 2026, kept for the Compare tab.
+const GEMINI_EXAMPLE = `const FTSE_DATA = [
+ {ticker:"HSBA",reportingCurrency:"USD",sharePricePence:1268.80,sharesOutstanding:17148,revenue:68300,grossProfit:null,operatingProfit:29900,ebitda:null,netIncome:23100,eps:1.32,dividendPerShare:0.75,totalAssets:3214371,currentAssets:null,inventory:null,receivables:null,cash:null,currentLiabilities:null,payables:null,totalDebt:null,totalEquity:192500,interestExpense:null,operatingCashFlow:null,capex:null},
+ {ticker:"SHEL",reportingCurrency:"USD",sharePricePence:3927.50,sharesOutstanding:5689.89,revenue:266890,grossProfit:null,operatingProfit:28940,ebitda:53410,netIncome:17838,eps:3.03,dividendPerShare:1.446,totalAssets:370350,currentAssets:107173,inventory:22216,receivables:40275,cash:29630,currentLiabilities:82415,payables:33365,totalDebt:75643,totalEquity:174392,interestExpense:4210,operatingCashFlow:42863,capex:16812},
+ {ticker:"AZN",reportingCurrency:"USD",sharePricePence:13964.00,sharesOutstanding:1551,revenue:58739,grossProfit:47044,operatingProfit:13745,ebitda:19850,netIncome:10260,eps:6.61,dividendPerShare:3.20,totalAssets:114074,currentAssets:31820,inventory:6890,receivables:13450,cash:7936,currentLiabilities:31510,payables:23572,totalDebt:31410,totalEquity:48667,interestExpense:1380,operatingCashFlow:14570,capex:2770},
+ {ticker:"ULVR",reportingCurrency:"EUR",sharePricePence:5040.00,sharesOutstanding:2165,revenue:50500,grossProfit:23685,operatingProfit:9000,ebitda:10850,netIncome:6200,eps:2.84,dividendPerShare:1.81,totalAssets:74200,currentAssets:19400,inventory:5120,receivables:6340,cash:5890,currentLiabilities:22100,payables:14800,totalDebt:27400,totalEquity:21300,interestExpense:790,operatingCashFlow:7650,capex:1750},
+ {ticker:"RR.",reportingCurrency:"GBP",sharePricePence:1242.40,sharesOutstanding:8288,revenue:21207,grossProfit:5340,operatingProfit:4468,ebitda:5320,netIncome:5753,eps:0.6941,dividendPerShare:0.095,totalAssets:34890,currentAssets:16920,inventory:5410,receivables:4680,cash:6120,currentLiabilities:15840,payables:6920,totalDebt:4225,totalEquity:5140,interestExpense:310,operatingCashFlow:4565,capex:1295},
+ {ticker:"BATS",reportingCurrency:"GBP",sharePricePence:4506.00,sharesOutstanding:2160,revenue:25610,grossProfit:21150,operatingProfit:9997,ebitda:12480,netIncome:7677,eps:3.491,dividendPerShare:2.4504,totalAssets:118400,currentAssets:14200,inventory:5380,receivables:3690,cash:4510,currentLiabilities:15600,payables:5120,totalDebt:39580,totalEquity:52900,interestExpense:1819,operatingCashFlow:6342,capex:650},
+ {ticker:"BP.",reportingCurrency:"USD",sharePricePence:612.70,sharesOutstanding:15450,revenue:189400,grossProfit:null,operatingProfit:16420,ebitda:33800,netIncome:7450,eps:0.48,dividendPerShare:0.32,totalAssets:278900,currentAssets:79400,inventory:21800,receivables:26900,cash:26400,currentLiabilities:68200,payables:31500,totalDebt:54900,totalEquity:82400,interestExpense:3640,operatingCashFlow:24500,capex:14200},
+ {ticker:"RIO",reportingCurrency:"USD",sharePricePence:5800.00,sharesOutstanding:1624,revenue:53660,grossProfit:19420,operatingProfit:15680,ebitda:23310,netIncome:11550,eps:7.11,dividendPerShare:4.02,totalAssets:107480,currentAssets:23850,inventory:6410,receivables:3890,cash:8740,currentLiabilities:13420,payables:7650,totalDebt:14120,totalEquity:58940,interestExpense:890,operatingCashFlow:15590,capex:9630},
+ {ticker:"GSK",reportingCurrency:"GBP",sharePricePence:1923.50,sharesOutstanding:4008,revenue:32670,grossProfit:23810,operatingProfit:6840,ebitda:9420,netIncome:4290,eps:1.07,dividendPerShare:0.64,totalAssets:61850,currentAssets:18420,inventory:5640,receivables:7120,cash:3890,currentLiabilities:19840,payables:11250,totalDebt:18940,totalEquity:14620,interestExpense:785,operatingCashFlow:7890,capex:1420},
+ {ticker:"GLEN",reportingCurrency:"USD",sharePricePence:465.85,sharesOutstanding:12150,revenue:230940,grossProfit:10850,operatingProfit:6920,ebitda:14360,netIncome:3180,eps:0.26,dividendPerShare:0.13,totalAssets:131400,currentAssets:56200,inventory:29400,receivables:18600,cash:2450,currentLiabilities:48900,payables:27800,totalDebt:33600,totalEquity:41200,interestExpense:2140,operatingCashFlow:10450,capex:6720}
+];`;
+
+// ============================================================================
+// CALCULATION ENGINE
+// Every ratio is calculated here, from the dataset only. Each result is
+//   { v: number or null, why: reason if null, warn: caution if usable }
+// so the table can show WHY a figure is missing rather than a silent 0.
+// ============================================================================
+function analyse(c, fx) {
+  const out = {};
+  const has = (...xs) => xs.every(x => x !== null && x !== undefined && Number.isFinite(x));
+  const put = (k, v, warn) => { out[k] = { v, why: null, warn: warn || null }; };
+  const na = (k, why) => { out[k] = { v: null, why, warn: null }; };
+  const div = (k, num, den, missing) => {
+    if (!has(num, den)) return na(k, missing || "an input is not in the dataset");
+    if (den === 0) return na(k, "denominator is zero");
+    put(k, num / den);
+  };
+  const bank = !!c.isBank;
+  const BANK = "not meaningful for a bank";
+
+  // --- Currency: price is in pence; per-share figures are in the reporting currency.
+  // Rate = units of reporting currency per £1. Unknown currency => stop, don't assume 1.
+  const rate = c.reportingCurrency === "GBP" ? 1 : fx[c.reportingCurrency];
+  const fxOK = Number.isFinite(rate) && rate > 0;
+  const priceGBP = has(c.sharePricePence) ? c.sharePricePence / 100 : null;         // pence -> pounds
+  const price = fxOK && priceGBP !== null ? priceGBP * rate : null;                  // pounds -> reporting currency
+  const fxWhy = "no exchange rate for " + c.reportingCurrency;
+
+  // --- Size and enterprise value (reporting currency, millions)
+  const mcap = price !== null && has(c.sharesM) ? price * c.sharesM : null;
+  out.mcapGBP = mcap !== null ? { v: priceGBP * c.sharesM, why: null } : { v: null, why: !fxOK ? fxWhy : "share count not checked" };
+  let netDebt = null, ndWarn = null;
+  if (has(c.totalDebt, c.cash)) netDebt = c.totalDebt - c.cash;                    // net debt = borrowings (incl. leases) - cash
+  else if (has(c.reportedNetDebt)) { netDebt = c.reportedNetDebt; ndWarn = "uses the company's own net debt figure"; }
+  const ev = mcap !== null && netDebt !== null ? mcap + netDebt : null;
+
+  // --- EBITDA: prefer EBIT + depreciation & amortisation; fall back to the company's adjusted figure, flagged.
+  let ebitda = null, ebitdaWarn = null;
+  if (has(c.operatingProfit, c.depAmort)) ebitda = c.operatingProfit + c.depAmort;
+  else if (has(c.adjustedEbitda)) { ebitda = c.adjustedEbitda; ebitdaWarn = "company-adjusted EBITDA (non-IFRS)"; }
+
+  const eq = c.totalEquity;
+  const eqBad = has(eq) && eq <= 0;
+
+  // ---------------------------------------------------------------- VALUATION
+  if (!fxOK) na("pe", fxWhy);
+  else if (!has(c.eps)) na("pe", "statutory EPS not checked");
+  else if (c.eps <= 0) na("pe", "loss-making: P/E not meaningful");
+  else {
+    const pe = price / c.eps;                                                        // P/E = price / EPS, same currency
+    if (pe > 100) put("pe", pe, "earnings close to zero, so P/E is not meaningful");
+    else put("pe", pe, c.epsBasis ? "EPS basis: " + c.epsBasis : null);
+  }
+  if (bank) na("evEbitda", BANK);
+  else if (ev === null) na("evEbitda", mcap === null ? out.mcapGBP.why : "net debt not checked");
+  else if (ebitda === null) na("evEbitda", "EBITDA not available");
+  else if (ebitda <= 0) na("evEbitda", "negative EBITDA");
+  else put("evEbitda", ev / ebitda, [ebitdaWarn, ndWarn].filter(Boolean).join("; ") || null);   // EV / EBITDA
+  if (mcap === null) na("pb", out.mcapGBP.why);
+  else if (!has(eq)) na("pb", "equity not checked");
+  else if (eqBad) na("pb", "negative equity");
+  else put("pb", mcap / eq);                                                         // P/B = market cap / equity
+  if (!fxOK) na("divYield", fxWhy);
+  else if (!has(c.dps)) na("divYield", "dividend per share not checked");
+  else put("divYield", c.dps / price);                                               // dividend yield = DPS / price
+  const fcf = has(c.operatingCashFlow, c.capex) ? c.operatingCashFlow - c.capex : null;  // FCF = OCF - capex
+  if (mcap === null) na("fcfYield", out.mcapGBP.why);
+  else if (fcf === null) na("fcfYield", "operating cash flow or capex not checked");
+  else put("fcfYield", fcf / mcap);
+
+  // ------------------------------------------------------------ PROFITABILITY
+  if (bank) { na("grossMargin", BANK); na("opMargin", BANK); }
+  else {
+    div("grossMargin", c.grossProfit, c.revenue, "gross profit not reported or not checked");
+    div("opMargin", c.operatingProfit, c.revenue, "no statutory operating profit line");
+  }
+  div("netMargin", c.netIncome, c.revenue, "net income not checked");
+  if (bank && out.netMargin.v !== null) out.netMargin.warn = "bank revenue is net operating income";
+  if (eqBad) na("roe", "negative equity: ROE not meaningful");
+  else {
+    div("roe", c.netIncome, eq, "net income or equity not checked");                 // ROE = net income / equity
+    if (out.roe.v !== null && out.roe.v > 0.5) out.roe.warn = "small equity base inflates ROE";
+  }
+  div("roa", c.netIncome, c.totalAssets, "net income or total assets not checked");
+  if (bank) na("roce", BANK);
+  else if (!has(c.operatingProfit)) na("roce", "no statutory operating profit line");
+  else div("roce", c.operatingProfit, has(c.totalAssets, c.currentLiabilities) ? c.totalAssets - c.currentLiabilities : null, "balance sheet not checked"); // ROCE = EBIT / (TA - CL)
+
+  // ------------------------------------------------------ LIQUIDITY & LEVERAGE
+  if (bank) ["current","quick","de","ndEbitda","intCover"].forEach(k => na(k, BANK));
+  else {
+    div("current", c.currentAssets, c.currentLiabilities, "balance sheet not checked");
+    div("quick", has(c.currentAssets, c.inventory) ? c.currentAssets - c.inventory : null, c.currentLiabilities, "balance sheet not checked"); // (CA - inventory) / CL
+    if (eqBad) na("de", "negative equity: gearing not meaningful");
+    else div("de", c.totalDebt, eq, "debt or equity not checked");
+    if (netDebt === null) na("ndEbitda", "net debt not checked");
+    else if (ebitda === null || ebitda <= 0) na("ndEbitda", "EBITDA not available");
+    else put("ndEbitda", netDebt / ebitda, [ebitdaWarn, ndWarn].filter(Boolean).join("; ") || null);
+    if (!has(c.operatingProfit)) na("intCover", "no statutory operating profit line");
+    else div("intCover", c.operatingProfit, c.interestExpense, "interest expense not checked");  // EBIT / interest
+  }
+
+  // ------------------------------------------------- EFFICIENCY & CASH FLOW
+  const cogs = has(c.revenue, c.grossProfit) ? c.revenue - c.grossProfit : null;   // cost of sales
+  if (bank) ["assetTurn","recDays","invDays","payDays"].forEach(k => na(k, BANK));
+  else {
+    div("assetTurn", c.revenue, c.totalAssets, "total assets not checked");
+    if (has(c.receivables, c.revenue)) put("recDays", c.receivables / c.revenue * 365);
+    else na("recDays", "receivables not checked");
+    if (!has(c.inventory)) na("invDays", "inventory not checked");
+    else if (cogs === null) na("invDays", "no gross profit, so no cost of sales");
+    else put("invDays", c.inventory / cogs * 365);
+    if (!has(c.payables)) na("payDays", "payables not checked");
+    else if (cogs === null) na("payDays", "no gross profit, so no cost of sales");
+    else put("payDays", c.payables / cogs * 365);
+  }
+  if (fcf === null) na("fcfMargin", "operating cash flow or capex not checked"); else div("fcfMargin", fcf, c.revenue);
+  if (!has(c.operatingCashFlow)) na("ocfNi", "operating cash flow not checked");
+  else if (!has(c.netIncome)) na("ocfNi", "net income not checked");
+  else if (c.netIncome <= 0) na("ocfNi", "net income is not positive");
+  else { div("ocfNi", c.operatingCashFlow, c.netIncome); if (out.ocfNi.v > 10) out.ocfNi.warn = "net income is tiny, so the ratio is extreme"; }
+
+  // Data coverage: how many of the 22 statement inputs were checked
+  const inputs = ["sharesM","revenue","grossProfit","operatingProfit","depAmort","netIncome","eps","dps","totalAssets","currentAssets","inventory","receivables","cash","currentLiabilities","payables","totalDebt","totalEquity","interestExpense","operatingCashFlow","capex","sharePricePence","reportedNetDebt"];
+  const checked = ["sharesM","revenue","grossProfit","operatingProfit","depAmort","netIncome","eps","dps","totalAssets","currentAssets","inventory","receivables","cash","currentLiabilities","payables","totalDebt","totalEquity","interestExpense","operatingCashFlow","capex"].filter(k => has(c[k])).length;
+  return { c, fxOK, rate, price, priceGBP, mcap, netDebt, ev, ebitda, ebitdaWarn, fcf, m: out, coverage: checked, coverageOf: 20, inputs };
+}
+
+// ============================================================================
+// DISPLAY
+// ============================================================================
+const COLS = [
+  { k:"ticker", t:"Ticker", g:"CORE", l:true },
+  { k:"name", t:"Company", g:"CORE", l:true },
+  { k:"sector", t:"Sector", g:"CORE", l:true },
+  { k:"ccy", t:"Ccy", g:"CORE", l:true },
+  { k:"price", t:"Price (p)", g:"CORE" },
+  { k:"mcapGBP", t:"Mkt cap (£bn)", g:"VAL", f:"bn" },
+  { k:"pe", t:"P/E", g:"VAL", f:"x1" },
+  { k:"evEbitda", t:"EV/EBITDA", g:"VAL", f:"x1" },
+  { k:"pb", t:"P/B", g:"VAL", f:"x2" },
+  { k:"divYield", t:"Div yield", g:"VAL", f:"p2" },
+  { k:"fcfYield", t:"FCF yield", g:"VAL", f:"p1" },
+  { k:"grossMargin", t:"Gross mgn", g:"PROF", f:"p1" },
+  { k:"opMargin", t:"Op mgn", g:"PROF", f:"p1" },
+  { k:"netMargin", t:"Net mgn", g:"PROF", f:"p1" },
+  { k:"roe", t:"ROE", g:"PROF", f:"p1" },
+  { k:"roa", t:"ROA", g:"PROF", f:"p1" },
+  { k:"roce", t:"ROCE", g:"PROF", f:"p1" },
+  { k:"current", t:"Current", g:"LIQ", f:"x2" },
+  { k:"quick", t:"Quick", g:"LIQ", f:"x2" },
+  { k:"de", t:"Debt/Eq", g:"LIQ", f:"x2" },
+  { k:"ndEbitda", t:"ND/EBITDA", g:"LIQ", f:"x2" },
+  { k:"intCover", t:"Int cover", g:"LIQ", f:"x1" },
+  { k:"assetTurn", t:"Asset turn", g:"EFF", f:"x2" },
+  { k:"recDays", t:"Rec days", g:"EFF", f:"d" },
+  { k:"invDays", t:"Inv days", g:"EFF", f:"d" },
+  { k:"payDays", t:"Pay days", g:"EFF", f:"d" },
+  { k:"fcfMargin", t:"FCF mgn", g:"EFF", f:"p1" },
+  { k:"ocfNi", t:"OCF/NI", g:"EFF", f:"x2" },
+  { k:"coverage", t:"Inputs checked", g:"CORE" }
+];
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+function fmt(v, f) {
+  if (v === null || !Number.isFinite(v)) return null;
+  switch (f) {
+    case "bn": return (v / 1000).toFixed(1);
+    case "x1": return v.toFixed(1) + "x";
+    case "x2": return v.toFixed(2) + "x";
+    case "p1": return (v * 100).toFixed(1) + "%";
+    case "p2": return (v * 100).toFixed(2) + "%";
+    case "d":  return Math.round(v) + "";
+    default:   return v.toLocaleString("en-GB");
+  }
+}
+const fmtM = v => v === null || v === undefined ? '<span class="na">not checked</span>' : Number(v).toLocaleString("en-GB", { maximumFractionDigits: 4 });
+
+let rows = [], sortK = "mcapGBP", sortAsc = false, selected = null;
+function getFX() {
+  return { USD: parseFloat(document.getElementById("fxUSD").value), EUR: parseFloat(document.getElementById("fxEUR").value) };
+}
+function sortVal(r, k) {
+  if (k === "ticker" || k === "name" || k === "sector") return r.c[k];
+  if (k === "ccy") return r.c.reportingCurrency;
+  if (k === "price") return r.c.sharePricePence;
+  if (k === "coverage") return r.coverage;
+  return r.m[k] ? r.m[k].v : null;
+}
+function cell(r, col) {
+  const k = col.k;
+  if (k === "ticker") return `<td class="l tk">${esc(r.c.ticker)}</td>`;
+  if (k === "name") return `<td class="l">${esc(r.c.name)}</td>`;
+  if (k === "sector") return `<td class="l">${esc(r.c.sector)}</td>`;
+  if (k === "ccy") return `<td class="l">${esc(r.c.reportingCurrency)}</td>`;
+  if (k === "price") return `<td>${r.c.sharePricePence.toLocaleString("en-GB", { minimumFractionDigits: 1 })}</td>`;
+  if (k === "coverage") return `<td>${r.coverage} / ${r.coverageOf}</td>`;
+  const m = r.m[k];
+  const s = fmt(m.v, col.f);
+  if (s === null) return `<td><span class="na" title="${esc(m.why || "")}">N/A</span></td>`;
+  return m.warn ? `<td><span class="wv" title="${esc(m.warn)}">${s}</span></td>` : `<td>${s}</td>`;
+}
+function render() {
+  const fx = getFX();
+  rows = FTSE_DATA.map(c => analyse(c, fx));
+  const g = document.getElementById("group").value;
+  const cols = COLS.filter(c => g === "ALL" || c.g === "CORE" || c.g === g);
+  const sorted = rows.slice().sort((a, b) => {
+    const va = sortVal(a, sortK), vb = sortVal(b, sortK);
+    if (va === null && vb === null) return 0; if (va === null) return 1; if (vb === null) return -1;
+    if (typeof va === "string") return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+    return sortAsc ? va - vb : vb - va;
+  });
+  const t = document.getElementById("tbl");
+  t.tHead.innerHTML = "<tr>" + cols.map(c => `<th class="${c.l ? "l" : ""}" data-k="${c.k}" scope="col" aria-sort="${sortK === c.k ? (sortAsc ? "ascending" : "descending") : "none"}">${esc(c.t)}${sortK === c.k ? (sortAsc ? " ▲" : " ▼") : ""}</th>`).join("") + "</tr>";
+  t.tBodies[0].innerHTML = sorted.map(r => `<tr data-t="${esc(r.c.ticker)}" tabindex="0" class="${r.c.ticker === selected ? "sel" : ""}">${cols.map(c => cell(r, c)).join("")}</tr>`).join("");
+  t.tHead.querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; if (sortK === k) sortAsc = !sortAsc; else { sortK = k; sortAsc = false; } render(); });
+  t.tBodies[0].querySelectorAll("tr").forEach(tr => {
+    tr.onclick = () => showDetail(tr.dataset.t);
+    tr.onkeydown = e => { if (e.key === "Enter") showDetail(tr.dataset.t); };
+  });
+  renderKpis(fx);
+  if (selected) showDetail(selected, true);
+}
+function median(a) { const v = a.filter(Number.isFinite).sort((x, y) => x - y); if (!v.length) return null; const m = Math.floor(v.length / 2); return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; }
+function renderKpis(fx) {
+  const pes = rows.map(r => r.m.pe.warn && r.m.pe.warn.startsWith("earnings close") ? null : r.m.pe.v);
+  const ys = rows.map(r => r.m.divYield.v);
+  const bad = Object.entries(fx).filter(([, v]) => !(v > 0)).map(([k]) => k);
+  document.getElementById("kpis").innerHTML = `
+    <div class="kpi"><span>Companies</span><b>${rows.length} of 100</b><span>The ten largest by value, so not the whole index</span></div>
+    <div class="kpi"><span>Median P/E</span><b>${fmt(median(pes), "x1") || "N/A"}</b><span>${pes.filter(Number.isFinite).length} companies with a meaningful P/E</span></div>
+    <div class="kpi"><span>Median dividend yield</span><b>${fmt(median(ys), "p2") || "N/A"}</b><span>${ys.filter(Number.isFinite).length} companies with a checked dividend</span></div>
+    <div class="kpi"><span>Prices</span><b>${PRICE_DATE}</b><span>Accounts: years to 31 Dec 2025</span></div>
+    ${bad.length ? `<div class="kpi" style="border-color:var(--bad)"><span class="bad">Warning</span><b class="bad">No ${bad.join(", ")} rate</b><span>Valuation ratios for those companies are blank</span></div>` : ""}`;
+}
+function showDetail(tk, quiet) {
+  selected = tk;
+  const r = rows.find(x => x.c.ticker === tk); if (!r) return;
+  if (!quiet) document.querySelectorAll("#tbl tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.t === tk));
+  const c = r.c, cur = c.reportingCurrency;
+  const row = (a, b) => `<div class="row"><span>${a}</span><span>${b}</span></div>`;
+  const flags = [];
+  COLS.forEach(col => { const m = r.m[col.k]; if (!m) return; if (m.v === null) flags.push(`<b>${esc(col.t)}</b>: N/A, ${esc(m.why)}`); else if (m.warn) flags.push(`<b>${esc(col.t)}</b>: ${esc(m.warn)}`); });
+  const d = document.getElementById("detail");
+  d.className = "detail open";
+  d.innerHTML = `
+    <h2 style="margin-top:6px">${esc(c.name)} (${esc(c.ticker)})</h2>
+    <p style="margin:0 0 10px;color:var(--soft);font-size:.9rem">${esc(c.sector)} &middot; reports in ${cur} &middot; year to ${c.periodEnd} &middot; price ${c.sharePricePence}p on ${PRICE_DATE}${r.fxOK && cur !== "GBP" ? ` = ${cur} ${r.price.toFixed(2)} at ${r.rate}` : ""}</p>
+    <div class="grid">
+      <div class="box"><h3>Inputs (${cur} m)</h3>
+        ${row("Revenue", fmtM(c.revenue))}${row("Gross profit", fmtM(c.grossProfit))}${row("Operating profit (EBIT)", fmtM(c.operatingProfit))}
+        ${row("Depreciation &amp; amortisation", fmtM(c.depAmort))}${row("Company-adjusted EBITDA", fmtM(c.adjustedEbitda))}
+        ${row("Net income (to shareholders)", fmtM(c.netIncome))}${row(`EPS (${cur})${c.epsBasis ? ", " + esc(c.epsBasis) : ""}`, fmtM(c.eps))}${row(`Dividend per share (${cur})`, fmtM(c.dps))}
+        ${row("Shares (m)" + (c.sharesBasis ? `, ${esc(c.sharesBasis)}` : ""), fmtM(c.sharesM))}
+      </div>
+      <div class="box"><h3>Balance sheet &amp; cash (${cur} m)</h3>
+        ${row("Total assets", fmtM(c.totalAssets))}${row("Current assets", fmtM(c.currentAssets))}${row("Inventory", fmtM(c.inventory))}${row("Receivables", fmtM(c.receivables))}${row("Cash", fmtM(c.cash))}
+        ${row("Current liabilities", fmtM(c.currentLiabilities))}${row("Payables", fmtM(c.payables))}${row("Total debt", fmtM(c.totalDebt))}${row("Shareholders' equity", fmtM(c.totalEquity))}
+        ${row("Interest expense", fmtM(c.interestExpense))}${row("Operating cash flow", fmtM(c.operatingCashFlow))}${row("Capex", fmtM(c.capex))}
+      </div>
+      <div class="box"><h3>Derived (${cur} m)</h3>
+        ${row("Market cap (£m)", r.m.mcapGBP.v !== null ? Math.round(r.m.mcapGBP.v).toLocaleString("en-GB") : '<span class="na">' + esc(r.m.mcapGBP.why) + "</span>")}
+        ${row(`Market cap (${cur}m)`, r.mcap !== null ? Math.round(r.mcap).toLocaleString("en-GB") : '<span class="na">N/A</span>')}
+        ${row("Net debt", r.netDebt !== null ? Math.round(r.netDebt).toLocaleString("en-GB") : '<span class="na">N/A</span>')}
+        ${row("Enterprise value", r.ev !== null ? Math.round(r.ev).toLocaleString("en-GB") : '<span class="na">N/A</span>')}
+        ${row("EBITDA used", r.ebitda !== null ? Math.round(r.ebitda).toLocaleString("en-GB") + (r.ebitdaWarn ? " (adjusted)" : " (EBIT + D&amp;A)") : '<span class="na">N/A</span>')}
+        ${row("Free cash flow", r.fcf !== null ? Math.round(r.fcf).toLocaleString("en-GB") : '<span class="na">N/A</span>')}
+      </div>
+      <div class="box"><h3>Read before using</h3>
+        <ul class="flags">${c.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
+      </div>
+    </div>
+    <div class="box" style="margin-top:14px"><h3>Why ratios are missing or flagged</h3><ul class="flags">${flags.map(f => `<li>${f}</li>`).join("") || "<li>No warnings.</li>"}</ul></div>
+    <p class="src"><b>Source:</b> ${esc(c.source)}. <b>Share price:</b> London close, ${PRICE_DATE}. <b>Exchange rate:</b> ${esc(FX.source)} unless you changed it above.</p>`;
+}
+function exportCSV() {
+  const fx = getFX();
+  const cols = COLS;
+  const lines = [cols.map(c => c.t).join(",")];
+  FTSE_DATA.map(c => analyse(c, fx)).forEach(r => {
+    lines.push(cols.map(col => {
+      const v = col.k === "ticker" || col.k === "name" || col.k === "sector" ? r.c[col.k] : col.k === "ccy" ? r.c.reportingCurrency : col.k === "price" ? r.c.sharePricePence : col.k === "coverage" ? r.coverage : r.m[col.k].v;
+      if (v === null || v === undefined) return "";
+      return typeof v === "string" ? `"${v.replace(/"/g, '""')}"` : (Number.isFinite(v) ? +v.toFixed(4) : "");
+    }).join(","));
+  });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
+  a.download = `ftse100-ratios-${PRICE_DATE}.csv`; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ============================================================================
+// COMPARE: check a dataset an AI produced against the checked figures
+// ============================================================================
+const FIELD_MAP = [
+  // [label, reference key, accepted names in the AI's data]
+  ["Share price (p)", "sharePricePence", ["sharePricePence","sharePrice","price","pricePence"]],
+  ["Shares (m)", "sharesM", ["sharesOutstanding","sharesM","shares"]],
+  ["Revenue", "revenue", ["revenue","turnover","sales"]],
+  ["Gross profit", "grossProfit", ["grossProfit"]],
+  ["Operating profit", "operatingProfit", ["operatingProfit","ebit"]],
+  ["Net income", "netIncome", ["netIncome","profitAttributable","netProfit"]],
+  ["EPS", "eps", ["eps","basicEps","earningsPerShare"]],
+  ["Dividend per share", "dps", ["dividendPerShare","dps","dividend"]],
+  ["Total assets", "totalAssets", ["totalAssets"]],
+  ["Current assets", "currentAssets", ["currentAssets"]],
+  ["Cash", "cash", ["cash","cashAndEquivalents"]],
+  ["Current liabilities", "currentLiabilities", ["currentLiabilities"]],
+  ["Total debt", "totalDebt", ["totalDebt","debt","borrowings"]],
+  ["Equity", "totalEquity", ["totalEquity","equity","shareholdersEquity"]],
+  ["Operating cash flow", "operatingCashFlow", ["operatingCashFlow","ocf","cashFromOperations"]],
+  ["Capex", "capex", ["capex","capitalExpenditure"]]
+];
+const normTicker = t => String(t || "").toUpperCase().replace(/\.L$/, "").replace(/[^A-Z0-9]/g, "");
+function parsePasted(text) {
+  let s = text.trim();
+  const a = s.indexOf("["), b = s.lastIndexOf("]");
+  if (a < 0 || b < a) throw new Error("Couldn't find a [ ... ] array in what you pasted.");
+  s = s.slice(a, b + 1)
+    .replace(/\/\*[\s\S]*?\*\//g, "")                       // block comments
+    .replace(/(^|[^:"'])\/\/[^\n]*/g, "$1")                 // line comments (not inside URLs)
+    .replace(/([{,]\s*)([A-Za-z_$][\w$]*)\s*:/g, '$1"$2":') // quote bare keys
+    .replace(/'([^'\\]*)'/g, (m, x) => JSON.stringify(x))   // single-quoted strings
+    .replace(/,\s*([}\]])/g, "$1")                          // trailing commas
+    .replace(/\bundefined\b/g, "null");
+  const data = JSON.parse(s);
+  if (!Array.isArray(data)) throw new Error("The pasted data is not an array.");
+  return data;
+}
+function pick(obj, names) { for (const n of names) if (obj[n] !== undefined) return obj[n]; return undefined; }
+function judge(theirs, ref) {
+  if (theirs === undefined) return { cls: "p-na", t: "field missing" };
+  if (theirs === null && ref === null) return { cls: "p-na", t: "both blank" };
+  if (ref === null) return { cls: "p-na", t: "not checked here" };
+  if (theirs === null) return { cls: "p-warn", t: "left blank" };
+  const x = Number(theirs);
+  if (!Number.isFinite(x)) return { cls: "p-bad", t: "not a number" };
+  if (ref === 0) return x === 0 ? { cls: "p-ok", t: "matches" } : { cls: "p-bad", t: "differs" };
+  const ratio = x / ref, diff = ratio - 1;
+  if (Math.abs(diff) <= 0.02) return { cls: "p-ok", t: "matches" };
+  const near = (k) => Math.abs(ratio / k - 1) < 0.05;
+  if (near(100) || near(0.01)) return { cls: "p-bad", t: "out by 100x: pence vs pounds?" };
+  if (near(1000) || near(0.001)) return { cls: "p-bad", t: "out by 1,000x: units?" };
+  if (Math.sign(x) !== Math.sign(ref)) return { cls: "p-bad", t: "wrong sign" };
+  return { cls: "p-bad", t: (diff > 0 ? "+" : "") + (diff * 100).toFixed(0) + "%" };
+}
+function compare() {
+  const msg = document.getElementById("cmpMsg"), out = document.getElementById("cmpOut");
+  let data;
+  try { data = parsePasted(document.getElementById("paste").value); }
+  catch (e) { msg.innerHTML = `<span class="bad">${esc(e.message)}</span> Paste only the <code>FTSE_DATA</code> array, from <code>[</code> to <code>]</code>.`; out.innerHTML = ""; return; }
+  const ref = Object.fromEntries(FTSE_DATA.map(c => [normTicker(c.ticker), c]));
+  let ok = 0, bad = 0, blank = 0, unmatched = [];
+  const blocks = data.map(o => {
+    const key = normTicker(o.ticker);
+    const r = ref[key];
+    if (!r) { unmatched.push(o.ticker || o.name || "?"); return ""; }
+    const lines = FIELD_MAP.map(([label, rk, names]) => {
+      const theirs = pick(o, names), mine = r[rk] === undefined ? null : r[rk];
+      const j = judge(theirs, mine);
+      if (j.cls === "p-ok") ok++; else if (j.cls === "p-bad") bad++; else if (j.cls === "p-warn") blank++;
+      return `<tr><td class="l">${label}</td><td>${theirs === undefined ? "–" : theirs === null ? "null" : esc(theirs)}</td><td>${mine === null ? '<span class="na">–</span>' : mine.toLocaleString("en-GB", { maximumFractionDigits: 4 })}</td><td class="l"><span class="pill ${j.cls}">${esc(j.t)}</span></td></tr>`;
+    }).join("");
+    // P/E on each dataset, to show what the differences do to an answer
+    const cur = pick(o, ["reportingCurrency","currency"]) || r.reportingCurrency;
+    const fx = getFX(); const rate = cur === "GBP" ? 1 : fx[cur];
+    const tp = pick(o, ["sharePricePence","sharePrice","price"]), te = pick(o, ["eps","basicEps"]);
+    const peT = Number.isFinite(rate) && tp > 0 && te > 0 ? (tp / 100 * rate) / te : null;
+    const rr = analyse(r, fx);
+    const peR = rr.m.pe.v;
+    return `<h3 style="font-family:var(--display);font-weight:400;margin:18px 0 6px">${esc(r.name)} (${esc(r.ticker)})</h3>
+      <p style="margin:0 0 6px;font-size:.88rem;color:var(--soft)">P/E from your data: <b>${peT ? peT.toFixed(1) + "x" : "N/A"}</b> &middot; from the checked data: <b>${peR ? peR.toFixed(1) + "x" : "N/A (" + esc(rr.m.pe.why) + ")"}</b>${cur !== r.reportingCurrency ? ` &middot; <span class="bad">your currency (${esc(cur)}) differs from ${r.reportingCurrency}</span>` : ""}</p>
+      <div class="wrap"><table><thead><tr><th class="l">Figure</th><th>Your AI</th><th>Checked</th><th class="l">Result</th></tr></thead><tbody>${lines}</tbody></table></div>`;
+  }).join("");
+  msg.innerHTML = `Compared <b>${data.length - unmatched.length}</b> companies: <span class="pill p-ok">${ok} match</span> <span class="pill p-bad">${bad} differ</span> <span class="pill p-warn">${blank} left blank</span>${unmatched.length ? `<br><span style="color:var(--soft)">Not in the checked dataset, so not compared: ${unmatched.map(esc).join(", ")}</span>` : ""}<br><span style="color:var(--soft);font-size:.86rem">"Matches" means within 2%. A difference is not always your AI's mistake: check the source, the period and the basis (statutory or adjusted) before you decide which figure is right.</span>`;
+  out.innerHTML = blocks;
+}
+
+// ============================================================================
+// METHOD TAB
+// ============================================================================
+document.getElementById("method").innerHTML = `
+  <h2 style="margin-top:0">Formulas</h2>
+  <div class="wrap"><table><thead><tr><th class="l">Ratio</th><th class="l">Formula</th></tr></thead><tbody>
+  ${[["Price in reporting currency","price (p) ÷ 100 × exchange rate (£1 = x)"],["Market cap","price × shares"],["Enterprise value","market cap + total debt − cash"],["EBITDA","operating profit + depreciation & amortisation; otherwise the company's adjusted EBITDA, flagged"],["P/E","price ÷ basic EPS, both in the reporting currency"],["EV/EBITDA","EV ÷ EBITDA"],["P/B","market cap ÷ shareholders' equity"],["Dividend yield","dividend per share ÷ price"],["FCF yield","(operating cash flow − capex) ÷ market cap"],["Gross / operating / net margin","gross profit, operating profit or net income ÷ revenue"],["ROE","net income ÷ shareholders' equity"],["ROA","net income ÷ total assets"],["ROCE","operating profit ÷ (total assets − current liabilities)"],["Current ratio","current assets ÷ current liabilities"],["Quick ratio","(current assets − inventory) ÷ current liabilities"],["Debt/equity","total debt ÷ shareholders' equity"],["Net debt/EBITDA","(total debt − cash) ÷ EBITDA"],["Interest cover","operating profit ÷ interest expense"],["Asset turnover","revenue ÷ total assets"],["Receivable days","receivables ÷ revenue × 365"],["Inventory / payable days","inventory or payables ÷ cost of sales × 365, where cost of sales = revenue − gross profit"],["FCF margin","free cash flow ÷ revenue"],["OCF / net income","operating cash flow ÷ net income"]].map(([a, b]) => `<tr><td class="l">${a}</td><td class="l" style="white-space:normal">${b}</td></tr>`).join("")}
+  </tbody></table></div>
+  <h2>Rules the tool follows</h2>
+  <ul class="flags" style="font-size:.95rem">
+    <li><b>Never estimate.</b> If a figure was not read in the source it is blank, and every ratio that needs it says why it is missing.</li>
+    <li><b>Statutory, not adjusted.</b> Net income and EPS are the IFRS figures attributable to shareholders. Where only a company's adjusted figure exists (some EBITDA figures), it is used and flagged in yellow.</li>
+    <li><b>Same currency, same units.</b> Share prices are in pence; per-share figures are in dollars, euros or pounds. The price is converted before any per-share ratio. A company with no exchange rate gets no valuation ratios, rather than a silent rate of 1.</li>
+    <li><b>Banks are different.</b> Margins, EBITDA, EV, liquidity, leverage and working-capital ratios are left blank for HSBC because they don't mean the same thing for a bank.</li>
+    <li><b>Meaningless ratios are flagged.</b> Negative equity blanks ROE, gearing and P/B; a P/E over 100x is flagged as earnings near zero; an ROE over 50% is flagged as a small equity base.</li>
+    <li><b>Dates are shown.</b> Accounts are for years to 31 December 2025; prices and exchange rates are closing figures on ${PRICE_DATE}. Share counts are the year-end or average figures stated in the accounts, not today's.</li>
+    <li><b>Ten is not a hundred.</b> The tool covers ten companies, so it shows no index or sector averages.</li>
+  </ul>`;
+
+// ============================================================================
+// START
+// ============================================================================
+document.getElementById("priceDateLbl").textContent = "27 November 2026";
+function resetFX() {
+  document.getElementById("fxUSD").value = FX.USD; document.getElementById("fxEUR").value = FX.EUR;
+  document.getElementById("fxNote").textContent = "Closing rates on " + FX.date;
+  render();
+}
+["fxUSD", "fxEUR"].forEach(id => document.getElementById(id).addEventListener("input", () => { document.getElementById("fxNote").textContent = "Your rates"; render(); }));
+document.getElementById("fxReset").onclick = resetFX;
+document.getElementById("group").onchange = render;
+document.getElementById("csv").onclick = exportCSV;
+document.getElementById("doCompare").onclick = compare;
+document.getElementById("loadGemini").onclick = () => { document.getElementById("paste").value = GEMINI_EXAMPLE; compare(); };
+document.getElementById("clearPaste").onclick = () => { document.getElementById("paste").value = ""; document.getElementById("cmpMsg").innerHTML = ""; document.getElementById("cmpOut").innerHTML = ""; };
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false"));
+  ["screen", "compare", "method"].forEach(p => document.getElementById("panel-" + p).hidden = p !== b.dataset.tab);
+});
+resetFX();
+</script>
+</body>
+</html>
