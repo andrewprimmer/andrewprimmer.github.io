@@ -185,7 +185,7 @@ Explain each step of the code in a short comment.</pre>
       <p class="lesson-case">A self-contained HTML tool &middot; 50 minutes</p>
       <p>This time the AI does two jobs: it finds real figures for FTSE 100 companies, and it writes a web page that analyses them. The page has no live data feed. The AI gathers the figures once and writes them into the file, so the tool works offline and every number can be checked. In Practical 1 we planted the errors. Here, any errors are the AI&rsquo;s own.</p>
       <p><a class="quiz-link" href="files/ftse100_analyser.html">Open the reference tool</a></p>
-      <p style="margin-top:12px">This is what your tool should look like. Claude built it, and every figure in it was checked against the company&rsquo;s FY2025 results announcement. Where a figure couldn&rsquo;t be checked it is left blank, and the tool says why each ratio is missing. Its <b>Compare</b> tab checks the data your AI gathered against these figures.</p>
+      <p style="margin-top:12px">This is what your tool should look like. Claude built it from each company&rsquo;s FY2025 results announcement, filling gaps from S&amp;P Global data and marking every figure with its source. Where a figure isn&rsquo;t available it is left blank, and the tool says why each ratio is missing. Its <b>Compare</b> tab checks the data your AI gathered against these figures.</p>
 
       <h3 class="sub-heading">Step 1. Hand calculation (10 minutes)</h3>
       <p>Most of the FTSE 100 by value reports in US dollars or euros, but the shares trade in pence. A valuation ratio is only right if price and earnings are in the same currency and the same units. Before touching the AI, calculate these for <b>Shell plc</b> from its FY2025 results and the closing price on 27 November 2026:</p>
@@ -261,7 +261,7 @@ CHECKS: flag, don't guess
           <li><b>GSK, HSBC and Unilever: the wrong EPS.</b> GSK&rsquo;s Total EPS was 141.1p, not 107p. HSBC&rsquo;s reported diluted EPS was $1.20, not $1.32. Unilever&rsquo;s &euro;2.84 is neither its continuing (&euro;2.60) nor its total (&euro;4.33) basic EPS.</li>
           <li><b>Shell: the wrong price.</b> Gemini used 3,927.5p; Shell closed at 3,643p on 27 November 2026. That overstates its market cap by about &pound;15bn.</li>
           <li><b>Stale exchange rates.</b> Gemini assumed &pound;1 = $1.27 and &euro;1.17, with no date. The closing rates were $1.3099 and &euro;1.1973, which moves the P/E of every dollar or euro reporter by 2 to 3%.</li>
-          <li><b>Balance sheets that look right but aren&rsquo;t.</b> AstraZeneca&rsquo;s current assets, cash and inventory, and Unilever&rsquo;s total assets, cash and equity, all differ from the published balance sheets.</li>
+          <li><b>Balance sheets that look right but aren&rsquo;t.</b> AstraZeneca&rsquo;s current assets, cash and inventory, and Unilever&rsquo;s total assets, cash and equity, all differ from the published balance sheets. Gemini put Rolls-Royce&rsquo;s equity at &pound;5,140m; it was about &pound;2,700m, which changes ROE from 112% to over 200%.</li>
         </ul>
         <p>Gemini also got a lot right: AstraZeneca&rsquo;s revenue, most of Shell&rsquo;s figures, and Rolls-Royce&rsquo;s headline results all match. That is the danger. The correct figures make the wrong ones believable, so nothing can be used until it has been checked.</p>
         <p>Gemini&rsquo;s tool also had flaws in its logic: it treated any unknown currency as pounds without a warning, didn&rsquo;t flag ratios that are meaningless for banks or for small or negative equity, and showed &ldquo;sector averages&rdquo; that were really one company. The <b>Formulas &amp; rules</b> tab of the reference tool shows how each is handled.</p>
@@ -297,7 +297,7 @@ CHECKS: flag, don't guess
       <ul class="downloads">
         <li><a href="tutor/answer_key.xlsx" download>Answer key (.xlsx)</a><span>28 KB &middot; Practical 1 ratios with the traps flagged, as live formulas</span></li>
         <li><a href="tutor/practical1_ratio_analyser.ipynb" download>Practical 1 worked notebook (.ipynb)</a><span>6 KB &middot; open in Colab with File &rsaquo; Upload notebook</span></li>
-        <li><a href="files/ftse100_analyser.html">Practical 2 reference tool (.html)</a><span>Built by Claude with checked figures and sources. Includes Gemini&rsquo;s November 2026 dataset for the Step 4 audit; answers are in the Step 4 dropdown</span></li>
+        <li><a href="files/ftse100_analyser.html">Practical 2 reference tool (.html)</a><span>Built by Claude with sourced figures. Includes Gemini&rsquo;s November 2026 dataset for the Step 4 audit; answers are in the Step 4 dropdown</span></li>
       </ul>
     </section>
 
