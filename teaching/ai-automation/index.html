@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI and Automation in Accounting &middot; Andrew Primmer</title>
-<meta name="description" content="A three-hour practical session on using AI to build accounting analysis tools: a ratio analyser and an aged debtor review in Google Colab, with datasets, prompts, slides and an exit quiz.">
+<meta name="description" content="A three-hour practical session on using AI to build accounting analysis tools: a ratio analyser in Google Colab and a FTSE 100 analysis tool in HTML, with datasets, prompts, slides and an exit quiz.">
 <link rel="stylesheet" href="../../assets/style.css">
 <style>
   .lesson-index{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--ink)}
@@ -73,17 +73,17 @@
     <header class="page-header">
       <div class="page-eyebrow"><a href="../">Teaching</a> &middot; AI and Automation</div>
       <h1 class="page-title">AI and Automation in Accounting</h1>
-      <p class="page-lede">A three-hour practical session. You use AI to write two accounting tools, a ratio analyser and an aged debtor review, and then prove that they are right. You write the spec, the AI writes the code, and you own the numbers.</p>
+      <p class="page-lede">A three-hour practical session. You use AI to write two accounting tools, a ratio analyser and a FTSE 100 analysis tool, and then prove that they are right. You write the spec, the AI writes the code, and you own the numbers.</p>
     </header>
 
     <section class="page-section">
-      <p>No coding experience is needed. The AI writes Python, you run it in Google Colab in your browser, and your accounting knowledge does the rest: deciding what the tool should calculate, and catching it when it is wrong. Both datasets have errors planted in them on purpose.</p>
-      <div class="callout">Every company, customer and figure here is fictional. Never paste real client or employer data into a free AI tool.</div>
+      <p>No coding experience is needed. In Practical 1 the AI writes Python and you run it in Google Colab. In Practical 2 the AI writes a web page that you open in your browser. Either way, your accounting knowledge does the rest: deciding what the tool should calculate, and catching it when it is wrong. The Practical 1 dataset has errors planted in it on purpose; in Practical 2 the AI gathers the data itself, so any errors are real ones.</p>
+      <div class="callout">The Practical 1 companies are fictional. Practical 2 uses the published accounts of listed companies, which are public, but every figure an AI finds must be checked against its source. Never paste real client or employer data into a free AI tool.</div>
 
       <h2 class="section-heading">Downloads</h2>
       <ul class="downloads">
         <li><a href="files/ratios_data.csv" download>ratios_data.csv</a><span>1 KB &middot; Practical 1: three fictional companies over three years, in &pound;000</span></li>
-        <li><a href="files/sales_ledger.csv" download>sales_ledger.csv</a><span>11 KB &middot; Practical 2: 198 invoices for Kestrel Supplies Ltd, year end 31 March 2026</span></li>
+        <li><a href="files/ftse100_analyser_gemini.html">FTSE 100 analyser: the Gemini example</a><span>Opens in your browser &middot; Practical 2: what your tool should look like. Figures not checked</span></li>
         <li><a href="files/AI_Automation_Block1_Slides.pdf" download>Framing lecture slides (.pdf)</a><span>1.2 MB &middot; 12 slides: automation versus AI, the prompt frame and the live demo</span></li>
       </ul>
 
@@ -91,7 +91,7 @@
       <ol class="lesson-index">
         <li><a href="#before"><span class="li-num">0:00</span><span><span class="li-title">Framing lecture and setup</span><span class="li-case">Where AI and automation sit in accounting; the prompt frame</span></span></a></li>
         <li><a href="#practical-1"><span class="li-num">0:40</span><span><span class="li-title">Practical 1: build a ratio analyser</span><span class="li-case">ratios_data.csv &middot; 50 minutes in pairs</span></span></a></li>
-        <li><a href="#practical-2"><span class="li-num">1:45</span><span><span class="li-title">Practical 2: automate an aged debtor review</span><span class="li-case">sales_ledger.csv &middot; 50 minutes in pairs</span></span></a></li>
+        <li><a href="#practical-2"><span class="li-num">1:45</span><span><span class="li-title">Practical 2: build a FTSE 100 analyser</span><span class="li-case">A self-contained HTML tool &middot; 50 minutes in pairs</span></span></a></li>
         <li><a href="#controls"><span class="li-num">2:35</span><span><span class="li-title">Controls, ethics and the exit quiz</span><span class="li-case">Break each other&rsquo;s tools; who signs off?</span></span></a></li>
       </ol>
     </section>
@@ -101,7 +101,7 @@
       <ol>
         <li>Sign in to a Google account and open <a href="https://colab.research.google.com">Google Colab</a>. Click <b>New notebook</b>.</li>
         <li>Open <a href="https://gemini.google.com">Gemini</a> or <a href="https://claude.ai">Claude</a> in a second tab.</li>
-        <li>Download both CSV files above.</li>
+        <li>Download ratios_data.csv above.</li>
         <li>Work in pairs. One of you prompts, the other checks. Swap halfway through each practical.</li>
       </ol>
       <p>To run code in Colab, paste the AI&rsquo;s code into a cell and press Shift + Enter. To load a CSV, click the folder icon on the left and upload the file, or run <code>from google.colab import files; files.upload()</code>.</p>
@@ -181,58 +181,105 @@ Explain each step of the code in a short comment.</pre>
     </section>
 
     <section class="page-section micro" id="practical-2">
-      <h2 class="section-heading"><span class="lesson-num">Practical two</span>Automate an aged debtor review</h2>
-      <p class="lesson-case">sales_ledger.csv &middot; 50 minutes</p>
-      <p>Kestrel Supplies Ltd has a year end of 31 March 2026. Its sales ledger holds 198 rows (customer, invoice number, invoice date, amount, amount paid), and it is messy, as real ledgers are. Produce an aged debtor report, the loss allowance and the year-end journal, and show that they reconcile.</p>
+      <h2 class="section-heading"><span class="lesson-num">Practical two</span>Build a FTSE 100 analyser</h2>
+      <p class="lesson-case">A self-contained HTML tool &middot; 50 minutes</p>
+      <p>This time the AI does two jobs: it finds real figures for FTSE 100 companies, and it writes a web page that analyses them. The page has no live data feed. The AI gathers the figures once and writes them into the file, so the tool works offline and every number can be checked. That is the point: in Practical 1 we planted the errors; here, any errors are the AI&rsquo;s own.</p>
+      <p><a class="quiz-link" href="files/ftse100_analyser_gemini.html">Open the Gemini example tool</a></p>
+      <p style="margin-top:12px">This is what your tool should look like. Gemini built it from a shorter version of the prompt below. Its figures have not been checked, and you will audit it in Step 4.</p>
 
-      <h3 class="sub-heading">Step 1. Find the problems, but don&rsquo;t fix them yet (15 minutes)</h3>
-      <p>The judgement stays with you. Ask the AI only to look.</p>
-      <div class="prompt">
-        <div class="prompt-head"><span>Find-the-problems prompt</span><button type="button" class="copy" data-target="prompt-2">Copy prompt</button></div>
-        <pre class="gprompt" id="prompt-2">I have a CSV called sales_ledger.csv with columns customer, invoice_no, invoice_date, amount, amount_paid. Write Python for Google Colab that reads it and REPORTS any data quality problems, without changing anything. Check for: date formats, duplicate invoice numbers, credit notes, inconsistent customer names, and anything else unusual. Print the total outstanding (amount - amount_paid) at the start.</pre>
-      </div>
-      <p style="margin-top:16px">List each problem and decide how to treat it. Then prompt for the cleaning code, telling the AI your decisions and asking it to print the outstanding total after every step.</p>
-      <details class="answer">
-        <summary>Show the four planted problems</summary>
-        <ul>
-          <li><b>Mixed date formats:</b> 153 rows dd/mm/yyyy, 31 rows yyyy-mm-dd and 14 rows like &ldquo;4 Apr 2025&rdquo;. All are UK day-first. A tool that reads 03/04/2025 as 3 April is right; one that reads it as 4 March puts nine invoices in the future.</li>
-          <li><b>Duplicate invoice:</b> INV-1131 (Ashdown Builders, &pound;500.30) appears twice. Remove one.</li>
-          <li><b>Credit note sign:</b> CN-0007 (Fenwick Garages, &pound;1,200) is entered as a positive amount. It should be negative.</li>
-          <li><b>Customer spelled two ways:</b> &ldquo;Harrington and Cole Ltd&rdquo; and &ldquo;Harrington &amp; Cole Ltd&rdquo;. Standardise to one name.</li>
-        </ul>
-      </details>
-
-      <h3 class="sub-heading">Step 2. Age the balances (10 minutes)</h3>
-      <p>Prompt for a report that ages each outstanding balance at 31 March 2026 by days since invoice date: 0&ndash;30, 31&ndash;60, 61&ndash;90 and 90+ days, with totals by customer and by bucket.</p>
-
-      <h3 class="sub-heading">Step 3. Calculate the loss allowance (10 minutes)</h3>
-      <p>Use this provision matrix (IFRS 9 simplified approach). Apply each rate to its <b>bucket total</b>, not to the whole ledger. The rates are set for the exercise.</p>
+      <h3 class="sub-heading">Step 1. Hand calculation (10 minutes)</h3>
+      <p>Most of the FTSE 100 by value reports in US dollars or euros, but the shares trade in pence. A valuation ratio is only right if price and earnings are in the same currency and the same units. Before touching the AI, calculate these for <b>Shell plc</b>, using the figures in the Gemini example:</p>
       <table>
-        <thead><tr><th>Days outstanding</th><th>0&ndash;30</th><th>31&ndash;60</th><th>61&ndash;90</th><th>90+</th></tr></thead>
-        <tbody><tr><td>Expected loss rate</td><td>1%</td><td>3%</td><td>10%</td><td>40%</td></tr></tbody>
+        <thead><tr><th>Input</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>Share price</td><td>3,927.5p</td></tr>
+          <tr><td>Exchange rate</td><td>&pound;1 = $1.27</td></tr>
+          <tr><td>Shares in issue</td><td>5,689.89m</td></tr>
+          <tr><td>Basic EPS</td><td>$3.03</td></tr>
+          <tr><td>Dividend per share</td><td>$1.446</td></tr>
+          <tr><td>Total debt / cash</td><td>$75,643m / $29,630m</td></tr>
+          <tr><td>EBITDA</td><td>$53,410m</td></tr>
+        </tbody>
       </table>
-
-      <h3 class="sub-heading">Step 4. Draft the journal (10 minutes)</h3>
-      <p>The opening allowance for credit losses is <b>&pound;24,000</b>. Journal only the movement needed to reach your closing allowance. What would the entry be if the required allowance were lower than &pound;24,000?</p>
-
-      <h3 class="sub-heading">Step 5. Reconcile (5 minutes)</h3>
-      <p>The aged report total must equal the cleaned ledger&rsquo;s outstanding balance. Show this line before you call the task done.</p>
+      <p style="margin-top:14px">Work out: the share price in dollars; market capitalisation in &pound;bn; P/E; dividend yield; enterprise value in $m; EV/EBITDA.</p>
       <details class="answer">
-        <summary>Show the headline answer</summary>
-        <p>Cleaned outstanding balance &pound;151,368.57, which the aged report matches. By bucket: 0&ndash;30 days &pound;63,430.28; 31&ndash;60 &pound;3,938.38; 61&ndash;90 &pound;10,142.63; 90+ &pound;73,857.28. Closing allowance &pound;31,309.63.</p>
-        <p>Journal: Dr Impairment loss on trade receivables &pound;7,309.63, Cr Allowance for credit losses &pound;7,309.63. Had the allowance fallen, the entry would reverse: Dr Allowance, Cr Impairment loss.</p>
+        <summary>Check your hand calculation</summary>
+        <p>Price &pound;39.275 &times; 1.27 = $49.88 &middot; market cap &pound;39.275 &times; 5,689.89m = &pound;223.5bn &middot; P/E $49.88 / $3.03 = 16.5x &middot; dividend yield $1.446 / $49.88 = 2.90% &middot; EV = $283,807m + ($75,643m &minus; $29,630m) = $329,820m &middot; EV/EBITDA 6.2x.</p>
+        <p>The two classic mistakes: dividing pence by dollars gives a P/E of 1,296x (obviously wrong), and forgetting the exchange rate gives 13.0x (plausible, and therefore dangerous).</p>
       </details>
-      <p><b class="label">Stuck?</b> The same prompts work in Gemini in Google Sheets or Claude for Excel: ask for formulas instead of Python. See also the aged debtor exercise in <a href="../halden-motors/#exercise-7">Management Accounting with Claude for Excel</a>.</p>
+
+      <h3 class="sub-heading">Step 2. Prompt and build (15 minutes)</h3>
+      <p>Copy this prompt into Gemini (with <b>Canvas</b> switched on, so you can preview the page) or Claude. It asks for ten companies so it finishes in class. If your AI shows code rather than a preview, paste it into a plain text file, save it as <code>ftse.html</code> and double-click to open it in your browser.</p>
+      <div class="prompt">
+        <div class="prompt-head"><span>Starter prompt</span><button type="button" class="copy" data-target="prompt-2">Copy prompt</button></div>
+        <pre class="gprompt" id="prompt-2">I am an accounting student. Build a single, self-contained HTML file that analyses the financial ratios and valuation of FTSE 100 companies. It must NOT call any API or fetch any data while it runs. Gather the data now and embed it at the top of the script as a JavaScript array, const FTSE_DATA = [...], with a DATA_AS_OF date.
+
+DATA
+1. Use Google Search to find the ten largest FTSE 100 constituents by market capitalisation today. For each, find its latest full-year annual report and a recent share price.
+2. One object per company, with these fields:
+ticker, name, sector, reportingCurrency, periodEnd, priceDate, sharePricePence, sharesOutstanding, revenue, grossProfit, operatingProfit, ebitda, netIncome, eps, dividendPerShare, totalAssets, currentAssets, inventory, receivables, cash, currentLiabilities, payables, totalDebt, totalEquity, interestExpense, operatingCashFlow, capex, source
+3. Units: statement figures in millions of the company's reporting currency (many report in USD or EUR). Share price in pence. Shares in millions. EPS and dividend per share in major units of the reporting currency (dollars, euros or pounds, never pence).
+4. EPS is statutory basic EPS, not adjusted or underlying.
+5. Use real published figures only. Never estimate or invent a number. If you cannot find a figure, set it to null. The source must name the specific document (report title, and page or URL), not a home page.
+6. Tell me which companies you could not complete.
+
+CALCULATIONS
+Put every formula in one clearly commented JavaScript function so I can check it.
+- Price in £ = sharePricePence / 100
+- Price in reporting currency = price in £ x the GBP exchange rate (1 if GBP)
+- Market cap = price x sharesOutstanding
+- Enterprise value (EV) = market cap + totalDebt - cash
+- Valuation: P/E = price / eps; EV/EBITDA; price/book = market cap / totalEquity; dividend yield = dividendPerShare / price; FCF yield = (operatingCashFlow - capex) / market cap
+- Profitability: gross, operating and net margin; ROE = netIncome / totalEquity; ROA = netIncome / totalAssets; ROCE = operatingProfit / (totalAssets - currentLiabilities)
+- Liquidity: current ratio; quick ratio = (currentAssets - inventory) / currentLiabilities
+- Leverage: debt/equity; net debt/EBITDA; interest cover = operatingProfit / interestExpense
+- Efficiency: asset turnover; receivable days = receivables / revenue x 365; inventory days and payable days on cost of sales (revenue - grossProfit) x 365
+- Cash flow: free cash flow; FCF margin; operating cash flow / net income
+
+FORMAT
+A sortable table with one row per company, a sector filter, and a detail panel showing the raw figures, source and period end when I click a row. Input boxes for the GBP/USD and GBP/EUR rates, with the date they apply to. A button to export the table as CSV.
+
+CHECKS: flag, don't guess
+- Show "N/A" with a reason, never 0, when a figure is null or a denominator is zero.
+- Flag ratios that are meaningless: negative equity (ROE, debt/equity, price/book), negative EPS (P/E), and banks and insurers (EBITDA, current ratio, gross margin).
+- Show a visible warning if a company's reporting currency has no exchange rate. Do not assume 1.
+- Add a data-quality column showing how many fields are null for each company.</pre>
+      </div>
+
+      <h3 class="sub-heading">Step 3. Verify the data (10 minutes)</h3>
+      <p>Arithmetic is the easy part. The hard question is whether the inputs are true. Pick <b>two</b> companies in your tool. For each, open the annual report the AI cites and check four figures: revenue, net income, basic EPS and shares in issue. Then check the share price and its date on the London Stock Exchange website.</p>
+      <p>Record each figure as <b>matches</b>, <b>wrong</b>, <b>different period or basis</b> (for example, adjusted rather than statutory EPS), or <b>cannot find</b>. Does the source the AI gave actually exist?</p>
+      <p>Finally, redo the Step 1 calculation for one dollar-reporting company in your own tool, by hand, and reconcile it to the tool.</p>
+
+      <h3 class="sub-heading">Step 4. Audit the Gemini example (10 minutes)</h3>
+      <p>Open the <a href="files/ftse100_analyser_gemini.html">Gemini example</a>. It looks professional, and its arithmetic is mostly right. Find at least <b>four</b> things that would mislead someone who trusted it. Look at what it includes, how it handles banks, how it treats currencies, and what happens with small or negative equity. Then check whether your own tool has the same problems, and re-prompt to fix them.</p>
+      <details class="answer">
+        <summary>Show the problems</summary>
+        <ul>
+          <li><b>Ten companies, not a hundred.</b> It is called a FTSE 100 analyser but holds only &ldquo;Batch 1&rdquo;. Most of its &ldquo;sector averages&rdquo; are a single company, so they are not averages at all.</li>
+          <li><b>Banks are not comparable.</b> For HSBC the &ldquo;operating profit&rdquo; is really profit before tax, and bank revenue is net operating income. Its operating margin sits in the same column as Shell&rsquo;s, as if they meant the same thing. EBITDA, current ratio and net debt mean little for a bank.</li>
+          <li><b>Unknown currencies are silently treated as pounds.</b> In the calculation function, any currency other than GBP, USD or EUR gets an exchange rate of 1, with no warning. The default rates (1.27 and 1.17) have no date or source either.</li>
+          <li><b>No guard on small or negative equity.</b> Price/book checks that equity is positive, but ROE and debt/equity do not. Rolls-Royce shows an ROE of 112% because its equity base is small relative to its profit. The arithmetic is right; the ratio means little. A negative equity figure would give a negative debt/equity, the same trap as Wrekin in Practical 1.</li>
+          <li><b>Mismatched dates.</b> Share prices are from November 2026, but the accounts and share counts are from December 2025. Share buybacks since then change the share count, so market cap and EV are off. The &ldquo;trailing&rdquo; EPS label is generous for figures eleven months old.</li>
+          <li><b>Sources you cannot check.</b> Some sources are home pages (for example bp.com), not documents. A figure you cannot trace to a page is a figure you cannot sign off.</li>
+        </ul>
+        <p>Not a problem: EPS agrees with net income divided by shares for every company. That is a useful internal check, but it only proves the figures are consistent with each other, not that they are true.</p>
+      </details>
+
+      <h3 class="sub-heading">Step 5. Extend (if you finish early)</h3>
+      <p>Ask the AI to continue with the next ten constituents, or to add a bar chart of EV/EBITDA by company, or a two-sentence commentary on each company&rsquo;s valuation compared with its sector.</p>
+      <p><b class="label">Discuss:</b> Your tool gathered over 250 figures in two minutes. How long would it take to check them all, and which ones would you check first?</p>
+      <p><b class="label">Want the aged debtor exercise?</b> It is in <a href="../halden-motors/#exercise-7">Management Accounting with Claude for Excel</a>.</p>
       <p class="back"><a href="#top">Back to the top</a></p>
     </section>
 
     <section class="page-section micro" id="controls">
       <h2 class="section-heading"><span class="lesson-num">Close</span>Controls, ethics and the exit quiz</h2>
-      <p><b>Red-team swap.</b> Swap notebooks with the pair next to you and try to break their tool: change a figure, add a blank row, enter a future date. Report one weakness you found.</p>
+      <p><b>Red-team swap.</b> Swap tools with the pair next to you and try to break them. In the notebook, change a figure or add a blank row. In the HTML tool, change an exchange rate or check one of its figures against the annual report. Report one weakness you found.</p>
       <p><b>Discuss, one question per table:</b></p>
       <ol>
         <li><b>Confidentiality.</b> Would you paste a client&rsquo;s real sales ledger into a free AI tool? What changes with an enterprise licence?</li>
-        <li><b>Accountability.</b> The tool overstated the allowance by &pound;40,000. Who signs off, and what evidence of review do you keep?</li>
+        <li><b>Accountability.</b> An investment memo quoted a P/E from your tool. It later turns out the AI divided a sterling price by dollar earnings. Who signs off, and what evidence of review do you keep?</li>
         <li><b>Skills.</b> If AI writes the code, what does a junior accountant still need to know?</li>
       </ol>
       <p>As a table, write a five-bullet &ldquo;AI use policy&rdquo; for a small finance team.</p>
@@ -247,14 +294,14 @@ Explain each step of the code in a short comment.</pre>
     <section class="page-section micro" id="tutors">
       <h2 class="section-heading"><span class="lesson-num">For tutors</span>Answer key and backup notebooks</h2>
       <ul class="downloads">
-        <li><a href="tutor/answer_key.xlsx" download>Answer key (.xlsx)</a><span>28 KB &middot; ratios with the traps flagged, the four data problems, the cleaned ledger, the aged report, the provision matrix and the journal, all as live formulas</span></li>
+        <li><a href="tutor/answer_key.xlsx" download>Answer key (.xlsx)</a><span>28 KB &middot; Practical 1 ratios with the traps flagged, as live formulas</span></li>
         <li><a href="tutor/practical1_ratio_analyser.ipynb" download>Practical 1 worked notebook (.ipynb)</a><span>6 KB &middot; open in Colab with File &rsaquo; Upload notebook</span></li>
-        <li><a href="tutor/practical2_aged_debtors.ipynb" download>Practical 2 worked notebook (.ipynb)</a><span>7 KB &middot; prints the outstanding total after every cleaning step</span></li>
+        <li><a href="files/ftse100_analyser_gemini.html">Practical 2 example tool (.html)</a><span>Built by Gemini. The target output, and the tool students audit in Step 4; answers are in the Step 4 dropdown</span></li>
       </ul>
     </section>
 
     <section class="page-section">
-      <p style="color:var(--muted);font-size:.95rem">Made for teaching AI and automation in accounting at Aston Business School. The provision rates and opening allowance are teaching assumptions. AI tools can make mistakes: check their work before you rely on it. Reuse freely with attribution; corrections welcome at <a href="mailto:a.primmer@aston.ac.uk">a.primmer@aston.ac.uk</a>.</p>
+      <p style="color:var(--muted);font-size:.95rem">Made for teaching AI and automation in accounting at Aston Business School. Figures in the Practical 2 example tool were gathered by AI and have not been checked. AI tools can make mistakes: check their work before you rely on it. Reuse freely with attribution; corrections welcome at <a href="mailto:a.primmer@aston.ac.uk">a.primmer@aston.ac.uk</a>.</p>
     </section>
 
   </div>
