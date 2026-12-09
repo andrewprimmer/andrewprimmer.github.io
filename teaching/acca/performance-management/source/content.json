@@ -1,0 +1,996 @@
+{
+ "1": {
+  "warmup": [
+   "Think of one decision you made this week, like what to buy or which route to take. What information did you use, where did it come from, and was it worth the effort of getting it?",
+   "Draws out planning, control and decisions, internal and external sources, and the idea that information has a cost and a value."
+  ],
+  "acts": [
+   [
+    "Classify these Arden reports as strategic, tactical or operational: (a) a five-year plan for a new factory, (b) monthly overtime by department, (c) the shift's output of tubs per press, (d) the annual review of entering the French market.",
+    "(a) Strategic. (b) Tactical. (c) Operational. (d) Strategic."
+   ],
+   [
+    "Arden wants to know which dealers are late paying and to see a group-wide sales dashboard. Which system does each need?",
+    "Late payers: a report from the transaction processing system or MIS (aged receivables). Dashboard: an executive information system, ideally fed by the ERP database."
+   ],
+   [
+    "Priya could buy a market research report on European dishwasher demand for $15,000. List two benefits and two limitations of this external information.",
+    "Benefits: wider market view; independent; covers competitors. Limitations: may be out of date; collected for other purposes; can't check accuracy; costly. Buy only if it is expected to change a decision worth more than $15,000."
+   ],
+   [
+    "Suggest one physical, one logical and one procedural control for Arden's dealer-order system.",
+    "Physical: locked, fire-protected server room or cloud provider. Logical: passwords, access rights, firewall, encryption of orders. Procedural: nightly backups, staff training, segregation of duties."
+   ],
+   [
+    "For Arden's smart-dishwasher sensor data, explain how each of the five Vs applies.",
+    "Volume: millions of readings. Velocity: every few seconds. Variety: temperatures, cycles, error codes. Value: predicts failures. Veracity: faulty sensors may give false readings."
+   ],
+   [
+    "Write one descriptive, one diagnostic, one predictive and one prescriptive question Priya could ask about falling sales of the Compact model.",
+    "Descriptive: how far did Compact sales fall, by region? Diagnostic: why: price, reviews, a competitor? Predictive: what will sales be next quarter? Prescriptive: what price or promotion should we choose?"
+   ]
+  ],
+  "case": [
+   "Warranty claims at Arden",
+   "Warranty claims on the Family model rose from 2% to 5% of units sold in three months. Arden's ERP system records every sale and every claim, and 40,000 Family dishwashers in customers' kitchens send sensor data back to Arden. The board wants a report next week, and Priya is considering buying a $20,000 analytics tool to analyse the sensor data.",
+   [
+    "Which kinds of analytics should Priya's report use, and in what order?",
+    "What are the main risks of relying on the sensor data?",
+    "What information should go to the board, and in what form?",
+    "How should Priya decide whether to buy the $20,000 tool?"
+   ],
+   "Descriptive first (claims by model, region, month), then diagnostic (link claims to batches or sensor error codes), then predictive (expected claims) and prescriptive (recall or not). Risks: veracity of sensors, privacy of customer data, cost and skills. Board: a short dashboard with drill-down, strategic summary not raw data. Tool: buy only if the expected value of better decisions exceeds $20,000."
+  ],
+  "exam": [
+   [
+    "Explain the difference between a management information system and an executive information system, and give one example of each for a manufacturing company.",
+    4,
+    "MIS: regular summary reports for middle managers from transaction data, e.g. monthly variance reports. EIS: top-level, flexible dashboard for senior executives with drill-down and external data, e.g. group KPIs dashboard. 2 marks each."
+   ],
+   [
+    "Describe the five Vs of big data and explain two risks a company faces when it uses big data in decision-making.",
+    7,
+    "One mark for each V described (volume, velocity, variety, value, veracity), up to 5. One mark each for two risks explained (e.g. poor veracity misleads decisions; security and privacy; cost; information overload)."
+   ]
+  ],
+  "outcomes": [
+   "Explain how information supports planning, control and decisions",
+   "Describe the main types of management information system",
+   "Compare internal and external sources of information",
+   "Identify controls over information",
+   "Describe big data and its five Vs",
+   "Distinguish descriptive, diagnostic, predictive and prescriptive analytics"
+  ],
+  "take": [
+   "Information supports planning, control and decisions",
+   "TPS feeds MIS feeds EIS; ERP joins them up",
+   "Information is worth having only if value exceeds cost",
+   "Physical, logical and procedural controls",
+   "Volume, velocity, variety, value, veracity",
+   "What happened, why, what next, what to do"
+  ]
+ },
+ "2": {
+  "warmup": [
+   "A restaurant splits its rent, kitchen staff and energy costs equally across every dish. A plate of chips and a twelve-hour slow-cooked beef dish get the same overhead. Is that fair? What would you use instead?",
+   "Introduces cost drivers: the beef uses far more oven time and chef attention. Sharing overheads by a single measure distorts costs."
+  ],
+  "acts": [
+   [
+    "Arden's overheads were 15% of total cost in 1995 and are 45% now. It has gone from two models to three, with the Pro made in batches of 30. Explain why its absorption costs may now be misleading.",
+    "Overheads are now large, so how they are spread matters. The Pro's small batches drive set-ups, orders and inspections that labour hours don't capture, so it is under-costed and the high-volume models over-costed."
+   ],
+   [
+    "Suggest a cost driver for each: (a) machine maintenance, (b) despatch of finished goods, (c) production scheduling, (d) customer credit checks.",
+    "(a) Machine hours. (b) Number of despatches. (c) Number of production runs. (d) Number of new customers or credit applications."
+   ],
+   [
+    "Using Arden's rates ($3,000 a set-up, $200 an order, $200 an inspection), cost the overhead for the Compact: 4,000 units, 60 set-ups, 500 orders, 350 inspections.",
+    "180,000 + 100,000 + 70,000 = $350,000; ÷ 4,000 = $87.50 a unit, against $40 under absorption costing. Check: 420,000 + 230,000 + 350,000 = $1,000,000, all the overhead."
+   ],
+   [
+    "The Pro sells for $900. Prime cost is $580. Compare the profit per unit under absorption costing ($60 overhead) and ABC ($210 overhead).",
+    "Absorption: 900 − 580 − 60 = $260. ABC: 900 − 580 − 210 = $110. The Pro is far less profitable than managers thought."
+   ],
+   [
+    "Arden's board asks whether to roll ABC out across the business. Give two reasons for and two against.",
+    "For: overheads large and products varied; better pricing and cost control. Against: cost and time to set up and maintain; judgement in drivers; some costs have no driver; benefit may be small for the two high-volume models."
+   ],
+   [
+    "A dealer, Midland Kitchens, buys $400,000 a year but places 600 small orders and makes 300 service calls. Explain how ABC could change Arden's view of this dealer.",
+    "ABC charges order-handling and service costs to the dealer. The many small orders and calls may make it unprofitable despite high sales, leading to minimum order sizes or charges."
+   ]
+  ],
+  "case": [
+   "Pricing the Pro",
+   "Arden prices on full cost plus 30%. Under absorption costing the Pro's full cost is $640 (prime cost $580 plus $60 overhead), so its price is $832. ABC shows its overhead is $210, a full cost of $790. A competitor sells a similar machine for $950. The sales director says the Pro 'sells itself' and wants to keep the price.",
+   [
+    "What price would cost plus 30% give under ABC?",
+    "Is the Pro profitable at $832?",
+    "What else could Arden do apart from raising the price?",
+    "What are the risks of acting on the ABC figures?"
+   ],
+   "ABC price 790 × 1.3 = $1,027. At $832 profit is 832 − 790 = $42 a unit, thin. Options: price between $832 and $950, cut set-ups through larger batches, standardise parts to cut orders. Risks: driver choice is judgement; competitor reaction; ABC costs are historical."
+  ],
+  "exam": [
+   [
+    "Explain why activity-based costing may give more accurate product costs than traditional absorption costing.",
+    4,
+    "Overheads are now a large proportion of cost; many are driven by activities (set-ups, orders) not volume; absorption spreads them on labour or machine hours, causing cross-subsidies; ABC charges overheads by the drivers each product uses. 1 mark per point."
+   ],
+   [
+    "A company has set-up costs of $240,000 (120 set-ups) and inspection costs of $90,000 (900 inspections). Product X uses 30 set-ups and 150 inspections for 5,000 units. Calculate the overhead cost per unit of X using ABC.",
+    4,
+    "Rates: $2,000 per set-up; $100 per inspection. X: 60,000 + 15,000 = $75,000; ÷ 5,000 = $15 per unit."
+   ]
+  ],
+  "outcomes": [
+   "Explain why absorption costing can mislead",
+   "Identify activities, cost pools and cost drivers",
+   "Calculate activity rates and product costs",
+   "Compare ABC and absorption costing results",
+   "Assess the benefits and limitations of ABC",
+   "Apply ABC to services and customers"
+  ],
+  "take": [
+   "One overhead rate causes cross-subsidies",
+   "Cost pools charged by their drivers",
+   "Rate = pool cost ÷ driver volume",
+   "Low-volume, complex products cost more",
+   "Worth it when overheads are large and varied",
+   "ABC costs services and customers too"
+  ]
+ },
+ "3": {
+  "warmup": [
+   "A new phone costs £900. Think about the manufacturer's costs before the first phone is sold, and after the last one. What costs are there that aren't in making each phone?",
+   "Draws out design, software, marketing, warranty and recycling: the whole life cycle, and the idea that the price is set by the market."
+  ],
+  "acts": [
+   [
+    "A competitor's smart dishwasher sells for $700. Arden thinks the Aura can match it, and needs a 30% margin on price. What is the target cost?",
+    "700 × 70% = $490."
+   ],
+   [
+    "The Aura's first design costs $560 against a target of $487.50. Suggest four ways to close the gap, and one risk of each.",
+    "Standard parts (less differentiation); cheaper materials (quality, returns); automation (investment, inflexibility); outsourcing (control, quality); drop features (lower appeal). Any four with risks."
+   ],
+   [
+    "Explain two reasons why target costing is harder for Arden's installation service than for the Aura dishwasher.",
+    "Intangible and variable: each installation differs, so cost per job is uncertain; simultaneity and perishability: engineer time can't be stored, so idle time is cost; labour-intensive so harder to engineer cost out."
+   ],
+   [
+    "List one cost at each stage of the Aura's life cycle.",
+    "Development: software design. Introduction: launch advertising. Growth: extra capacity. Maturity: production costs, price promotions. Decline: spare parts stock, recycling obligations."
+   ],
+   [
+    "Recalculate the Aura's life-cycle cost per unit if sales are 30,000 units over three years (fixed production $300,000 a year, other costs as in the video).",
+    "3,000,000 + 1,000,000 + 900,000 + 30,000 × 380 (11,400,000) + 200,000 = 16,500,000; ÷ 30,000 = $550."
+   ],
+   [
+    "The design team wants to save $2 a unit by using a cheaper pump that will raise warranty claims. How does life-cycle thinking help decide?",
+    "Compare the $2 saving × units with the extra warranty cost over the life (claims × cost per claim) and reputation. Life-cycle costing counts after-sales costs that a production cost view ignores."
+   ]
+  ],
+  "case": [
+   "Launching the Aura",
+   "Arden's Aura smart dishwasher is planned for a four-year life and 40,000 units, at $650. The first design costs $560 a unit to make against a target of $487.50. The board has also asked for a life-cycle view: research and design $3 million, launch marketing $1 million, fixed production $300,000 a year, variable cost $380 a unit and end-of-life costs $200,000. Priya notices that the $560 estimate uses $455 of variable cost per unit, not $380.",
+   [
+    "What is the target cost and the cost gap?",
+    "Why might the life-cycle cost ($515) and the production estimate ($560) differ?",
+    "What should Arden do if the gap can't be closed?",
+    "How do target costing and life-cycle costing support each other?"
+   ],
+   "Target $487.50, gap $72.50. The $515 uses variable cost of $380 (the value-engineered design); $560 is the first design. If variable cost stays at $455, life-cycle cost = (5,400,000 + 18,200,000) ÷ 40,000 = $590, under $650 but above target margin. Options: close gap, raise price, delay. Both focus on design stage and the whole life."
+  ],
+  "exam": [
+   [
+    "Explain the steps in deriving a target cost and closing a cost gap.",
+    5,
+    "Find market price (research, competitors); subtract required profit; gives target cost; estimate cost of design; gap = estimate − target; close it by value engineering, fewer parts, cheaper materials, process changes; review and repeat; don't launch if the gap can't close. 1 mark per step."
+   ],
+   [
+    "A product has development costs of $1.2 million, launch costs of $0.3 million, variable cost of $45 a unit and fixed production costs of $100,000 a year for 3 years. Sales over its life are 50,000 units. Calculate its life-cycle cost per unit.",
+    4,
+    "Fixed 300,000; variable 2,250,000; total 1,200,000 + 300,000 + 300,000 + 2,250,000 = 4,050,000; ÷ 50,000 = $81."
+   ]
+  ],
+  "outcomes": [
+   "Derive a target cost from a market price",
+   "Calculate and close a cost gap",
+   "Explain target costing in service industries",
+   "Describe the stages of the product life cycle",
+   "Calculate a life-cycle cost per unit",
+   "Explain why costs are committed at design"
+  ],
+  "take": [
+   "Target cost = target price − target profit",
+   "Close the gap by value engineering",
+   "Services are intangible, variable and perishable",
+   "Development, introduction, growth, maturity, decline",
+   "Total life-cycle cost ÷ total life units",
+   "Most cost is committed at the design stage"
+  ]
+ },
+ "4": {
+  "warmup": [
+   "At a busy café, orders are taken in seconds and food is plated quickly, but there is one coffee machine. Where does the queue form? What would you do first to serve more customers?",
+   "The coffee machine is the bottleneck: improving the till or kitchen does nothing. Keep the machine running, prep everything else around it, then add a second machine."
+  ],
+  "acts": [
+   [
+    "Arden's cutting can handle 60 sheets a shift, the press 40 and assembly 55. Explain what each of the five focusing steps would mean for Arden.",
+    "Identify: the press. Exploit: run it through breaks, no idle time, quality-check before it. Subordinate: cut and assemble at 40 a shift, not faster. Elevate: buy a second press or faster dies. Repeat: assembly at 55 becomes the next bottleneck."
+   ],
+   [
+    "The Compact sells for $420, uses $190 of materials and takes 0.25 hours on the press. Calculate its return per factory hour and its TPAR, with cost per factory hour of $1,100.",
+    "Throughput 230; ÷ 0.25 = $920 per hour; TPAR 920 ÷ 1,100 = 0.84."
+   ],
+   [
+    "The Pro's TPAR is 0.80. Calculate the selling price that would give it a TPAR of 1.0. (Materials $460, 0.5 press hours, cost per factory hour $1,100.)",
+    "Needed return 1,100 per hour × 0.5 = $550 throughput; price = 550 + 460 = $1,010."
+   ],
+   [
+    "Give one example of each kind of environmental cost for Arden: conventional, hidden, contingent and image.",
+    "Conventional: electricity, water bills. Hidden: environmental manager's salary in overheads. Contingent: clean-up of contaminated land. Image: protests or bad press about landfill."
+   ],
+   [
+    "Of 1,000 tonnes of steel costing $900 a tonne, 40 tonnes go to landfill. Processing costs $120 a tonne before scrapping and disposal $60 a tonne. What is the full flow cost of the landfill waste?",
+    "40 × (900 + 120 + 60) = 40 × 1,080 = $43,200, not just the 40 × 60 = $2,400 disposal fee."
+   ],
+   [
+    "Why might environmental ABC change Arden's view of the Pro?",
+    "The Pro drives half of effluent treatment ($180,000) and other environmental costs; under one overhead pool these were shared by labour hours, so the Pro was under-costed again. Charging it by driver may raise its price or prompt cleaner processes."
+   ]
+  ],
+  "case": [
+   "The press and the canal",
+   "Arden's tub press runs 4,800 hours a year and is the bottleneck. Total factory costs are $5,280,000. The Family has a TPAR of 1.23, the Compact 0.84 and the Pro 0.80. The press's cleaning process discharges water into the canal next to the factory through Arden's effluent plant, which costs $360,000 a year. A new die would cut the Pro's press time from 0.5 to 0.4 hours. The local council is consulting on stricter discharge limits.",
+   [
+    "What does a TPAR below 1 mean for the Compact and Pro?",
+    "What is the Pro's TPAR with the new die?",
+    "Which environmental costs are at risk from the council's plans?",
+    "How could Arden use EMA to plan for this?"
+   ],
+   "Below 1: return per bottleneck hour doesn't cover cost per factory hour; but dropping them may not help if factory costs are fixed and press hours are unused. New die: 440 ÷ 0.4 = 1,100 per hour; TPAR 1.0. At risk: conventional treatment cost rises; contingent fines; image costs with the community. EMA: input-output of water, flow cost of effluent, environmental ABC to charge the Pro, life-cycle view of treatment upgrade."
+  ],
+  "exam": [
+   [
+    "Explain the five focusing steps of the theory of constraints.",
+    5,
+    "Identify the bottleneck; exploit it (maximise its use, no idle time); subordinate other resources to it; elevate it (increase capacity); repeat (return to step 1 as the bottleneck moves). 1 mark each."
+   ],
+   [
+    "A product sells for $80, has materials of $30 and takes 0.1 hours on the bottleneck. Total factory costs are $2,000,000 and the bottleneck has 5,000 hours. Calculate the TPAR and explain its meaning.",
+    4,
+    "Throughput 50; return per hour 500; cost per hour 400; TPAR 1.25 (3 marks). Above 1: each bottleneck hour on this product earns more than the factory costs per hour (1 mark)."
+   ]
+  ],
+  "outcomes": [
+   "Apply the theory of constraints and its five steps",
+   "Calculate return per factory hour and the TPAR",
+   "Rank products and suggest ways to raise throughput",
+   "Classify environmental costs",
+   "Apply input-output analysis and flow cost accounting",
+   "Use environmental ABC and life-cycle costing"
+  ],
+  "take": [
+   "The bottleneck limits the whole system",
+   "TPAR = return ÷ cost per factory hour",
+   "Rank by return per bottleneck hour",
+   "Conventional, hidden, contingent, image",
+   "What goes in must come out",
+   "Charge environmental costs to their causes"
+  ]
+ },
+ "5": {
+  "warmup": [
+   "You bought a £60 concert ticket months ago. On the night it's pouring with rain and you feel unwell. Should the £60 affect your decision to go?",
+   "No: it's sunk. Only the future costs and benefits of going (travel, enjoyment, getting wetter) matter. Introduces relevant costs."
+  ],
+  "acts": [
+   [
+    "For the hotel order, classify each as relevant or irrelevant: (a) $8,000 design study last month; (b) depreciation of the press; (c) $4,000 to hire a polishing machine for the order; (d) a share of the factory rent; (e) extra delivery costs.",
+    "(a) Irrelevant, sunk. (b) Irrelevant, non-cash. (c) Relevant. (d) Irrelevant, committed and allocated. (e) Relevant."
+   ],
+   [
+    "Arden has 500 kg of a special sealant, bought for $3,000. It isn't used regularly. It could be sold for $900, or used on another job instead of buying sealant costing $1,400. The hotel order needs all 500 kg. What is the relevant cost?",
+    "$1,400, the higher of resale ($900) and value in another use ($1,400). The $3,000 is sunk."
+   ],
+   [
+    "The order needs 600 skilled hours. Skilled staff earn $22 an hour and are fully busy on the Family, which earns $30 of contribution per hour after labour. Temps cost $40 an hour. What is the relevant cost of the labour?",
+    "Diverting: 22 + 30 = $52 an hour; temps: $40. Use temps: 600 × 40 = $24,000."
+   ],
+   [
+    "Arden makes 10,000 pumps a year at a variable cost of $38. Buying at $44 would free the pump line to make 4,000 motor housings a year, each earning $18 of contribution, and save a $25,000 supervisor. Make or buy?",
+    "Buy cost: 10,000 × (44 − 38) = $60,000 extra. Savings: housings 72,000 + supervisor 25,000 = $97,000. Buy: $37,000 better off."
+   ],
+   [
+    "Joint costs of $400,000 produce products P and Q. P sells for $120,000 at split-off or $210,000 after processing costing $70,000. Q sells for $90,000 or $130,000 after processing costing $50,000. Which should be processed further?",
+    "P: +90,000 revenue − 70,000 cost = +$20,000, process. Q: +40,000 − 50,000 = −$10,000, sell at split-off. Joint costs irrelevant."
+   ],
+   [
+    "Give three qualitative factors Arden should consider before closing its after-sales division.",
+    "Effect on dishwasher sales and reputation if customers can't get repairs; redundancy costs and morale; loss of warranty data that drives design; any legal duty to provide spares and repairs."
+   ]
+  ],
+  "case": [
+   "The Lakeside Hotels order",
+   "Lakeside Hotels wants 300 Pro-style dishwashers for $260,000. Relevant data: stainless steel 12 tonnes (regular use; cost $2,800, replacement $3,100 a tonne); 300 old control panels (cost $24,000; resale $4,500; worth $7,500 adapted as spares); other new components $78,000; 600 skilled hours (wage $22; fully busy on the Family earning $30 an hour contribution; temps $40 an hour); variable overhead $15 per labour hour; a polishing machine hired for $4,000; a design study already done for $8,000; fixed overhead absorbed at $20 per labour hour.",
+   [
+    "What is the relevant cost of the order?",
+    "Should Arden accept at $260,000?",
+    "What is the minimum price Arden should accept?",
+    "What qualitative factors matter?"
+   ],
+   "Steel 37,200; panels 7,500; components 78,000; labour (temps) 24,000; variable overhead 9,000; machine hire 4,000; total $159,700. Design study and absorbed overhead irrelevant. Accept: $100,300 gain. Minimum price $159,700. Qualitative: future orders from Lakeside, effect on regular customers' prices, capacity, quality of temp work."
+  ],
+  "exam": [
+   [
+    "Explain what is meant by a relevant cost, and explain why sunk costs and committed costs are not relevant.",
+    4,
+    "Relevant: future, incremental cash flow arising as a direct consequence of the decision (2). Sunk: already incurred, cannot be changed (1). Committed: will be incurred whatever the decision (1)."
+   ],
+   [
+    "Material M is in stock (200 kg, bought for $6 a kg). It is not used regularly. It could be sold for $2.50 a kg or used on another job instead of material costing $3.20 a kg. A contract needs 300 kg. What is the relevant cost of M if the replacement price is $7 a kg?",
+    4,
+    "200 kg in stock at higher of 2.50 and 3.20 = $640; 100 kg must be bought at $7 = $700; total $1,340."
+   ]
+  ],
+  "outcomes": [
+   "Apply the rules for relevant costs",
+   "Calculate the relevant cost of materials",
+   "Calculate the relevant cost of labour and opportunity costs",
+   "Make make-or-buy and outsourcing decisions",
+   "Decide whether to process joint products further",
+   "Make shutdown decisions and weigh qualitative factors"
+  ],
+  "take": [
+   "Future, incremental cash flows only",
+   "Replacement cost, or the best alternative use",
+   "Spare labour costs nothing; scarce labour costs its wage plus lost contribution",
+   "Compare buy price with relevant cost of making",
+   "Process further if extra revenue > extra cost",
+   "Close if fixed costs saved > contribution lost"
+  ]
+ },
+ "6": {
+  "warmup": [
+   "A food truck pays $1,200 a week for its pitch and van, and makes $4 on every burrito after ingredients. How many burritos must it sell each week to cover its costs? How many to earn $800?",
+   "300 to break even; 500 for $800. Introduces contribution, break-even and target profit."
+  ],
+  "acts": [
+   [
+    "The Compact sells for $420 with variable cost $300. Its line has fixed costs of $360,000 and budgeted sales of 4,000. Find break-even units, the margin of safety in units and %, and budgeted profit.",
+    "Contribution 120; BEP 3,000; MoS 1,000 units = 25%; profit 1,000 × 120 = $120,000."
+   ],
+   [
+    "For the Family line (contribution $150, C/S 31.25%, fixed $1,800,000), find: (a) break-even revenue; (b) units for a profit of $1.2 million; (c) the price needed to break even at 10,000 units.",
+    "(a) $5,760,000. (b) 3,000,000 ÷ 150 = 20,000. (c) contribution needed 180 a unit, price 330 + 180 = $510."
+   ],
+   [
+    "Using Arden's 2 : 9 : 1 mix and fixed costs of $3,330,000, how many mixes give a profit of $555,000? How many of each model is that?",
+    "(3,330,000 + 555,000) ÷ 1,850 = 2,100 mixes: 4,200 Compact, 18,900 Family, 2,100 Pro."
+   ],
+   [
+    "Arden can win a big dealer contract that changes the mix to 4 : 9 : 1. Calculate the new weighted average C/S ratio and break-even revenue.",
+    "Contribution 480 + 1,350 + 260 = 2,090; revenue 1,680 + 4,320 + 900 = 6,900; C/S 30.29%; BE revenue 3,330,000 ÷ 0.30290 ≈ $10,994,000 (1,593 mixes)."
+   ],
+   [
+    "Sketch Arden's multi-product P/V chart from the points in video 6.5. Where would the constant-mix break-even revenue be? Where does the bowed line cross zero?",
+    "Constant-mix line from (0, −3,330) to (12,120, 370) crosses zero at 10,908. The bowed line crosses zero during the Compact segment: 10,440 + 110 ÷ 28.57% ≈ $10,825,000."
+   ],
+   [
+    "Give three reasons why Arden's actual break-even point may differ from the calculated one.",
+    "Discounts to large dealers lower price; bulk steel discounts lower variable cost; fixed costs step up at higher volumes; the mix changes; inventory builds up so production ≠ sales."
+   ]
+  ],
+  "case": [
+   "Planning next year's volume",
+   "Arden's budget is 2,000 mixes (4,000 Compact, 18,000 Family, 2,000 Pro), giving profit of $370,000 on fixed costs of $3,330,000. The sales director proposes a 5% price cut on the Family, expecting Family volume to rise 20%. The production manager warns that above 20,000 Family units a second shift is needed, adding $250,000 of fixed costs.",
+   [
+    "What is the margin of safety in the current budget?",
+    "What is the Family's new contribution and volume after the price cut?",
+    "What is the effect on profit, including the second shift?",
+    "What other factors should the board weigh?"
+   ],
+   "MoS: 2,000 − 1,800 = 200 mixes, 10%. New Family price 456, contribution 126; volume 21,600. Family contribution 2,721,600 v 2,700,000 (+21,600); second shift −250,000; profit falls by $228,400 to $141,600. Other factors: competitor reaction, capacity on the press (Lecture 4), whether the volume forecast is reliable, effect on mix and brand."
+  ],
+  "exam": [
+   [
+    "Explain three assumptions of CVP analysis and why each may not hold in practice.",
+    6,
+    "Constant price (discounts, competition); constant variable cost per unit (bulk discounts, learning, overtime); fixed costs constant (step costs); constant sales mix (demand changes); production = sales (inventory changes). 2 marks each for 3."
+   ],
+   [
+    "A company sells X and Y in the ratio 2 : 3. X: price $50, variable cost $30. Y: price $40, variable cost $28. Fixed costs are $264,000. Calculate break-even revenue.",
+    4,
+    "Contribution per mix 2 × 20 + 3 × 12 = 76; revenue per mix 100 + 120 = 220; break-even mixes 3,474 (264,000 ÷ 76 = 3,473.7); BE revenue 264,000 ÷ (76 ÷ 220) = $764,211."
+   ]
+  ],
+  "outcomes": [
+   "Calculate break-even point and margin of safety",
+   "Use the C/S ratio and calculate sales for a target profit",
+   "Calculate multi-product break-even with a constant mix",
+   "Explain the effect of changing the sales mix",
+   "Interpret break-even and multi-product P/V charts",
+   "Explain the limitations of CVP analysis"
+  ],
+  "take": [
+   "Break-even = fixed costs ÷ contribution per unit",
+   "Revenue: divide by the C/S ratio",
+   "Multi-product: use contribution per mix",
+   "Higher C/S mix lowers break-even",
+   "P/V chart: add products in C/S order",
+   "Linear, constant-mix assumptions limit CVP"
+  ]
+ },
+ "7": {
+  "warmup": [
+   "You have 3 hours tonight and two assignments: A is worth 20 marks and takes 2 hours; B is worth 12 marks and takes 1 hour. You can do part of each. How should you spend your time?",
+   "Marks per hour: A 10, B 12. Do B first (1 hour, 12 marks), then 2 hours on A (20 marks): 32 marks. Introduces ranking by return per unit of the scarce resource."
+  ],
+  "acts": [
+   [
+    "Next month the press has only 4,000 hours. Using contribution per press hour (Family $750, Pro $520, Compact $480) and demand of 18,000, 2,000 and 4,000, find the optimal plan and contribution.",
+    "Family 3,600 hours; 400 hours left: Pro 800 units (0.5 hours each). Compact none. Contribution 2,700,000 + 208,000 = $2,908,000."
+   ],
+   [
+    "Arden needs 1,200 machine hours more than it has. Using the table in video 7.2 (motors save 0.4 hours each, 2,000 a month made; pumps 0.1 hours, 10,000 made), what should it buy?",
+    "Motors first: 2,000 × 0.4 = 800 hours at $12 each = $24,000. Need 400 more: pumps 4,000 × 0.1 = 400 hours at $6 = $24,000. Total extra cost $48,000. Make all valves."
+   ],
+   [
+    "Formulate the linear programme if a new packing constraint applies: each Family takes 0.5 hours and each Pro 1 hour, with 1,000 hours available.",
+    "Maximise C = 150F + 260P subject to 0.2F + 0.5P ≤ 400; 2F + 3P ≤ 3,800; 0.5F + P ≤ 1,000; P ≤ 300; F, P ≥ 0."
+   ],
+   [
+    "Find where the packing line (0.5F + P = 1,000) meets each axis, and say whether it cuts into Arden's feasible region.",
+    "F = 2,000, P = 1,000. At (1,750, 100): 875 + 100 = 975 ≤ 1,000, and at (1,900, 0) 950 ≤ 1,000, so it doesn't cut the region; it is not binding."
+   ],
+   [
+    "Suppose Pro contribution rises to $400. Which corner is now optimal?",
+    "(1,900, 0) 285,000; (1,750, 100) 262,500 + 40,000 = 302,500; (1,250, 300) 187,500 + 120,000 = 307,500. New optimum (1,250, 300): press and Pro demand bind."
+   ],
+   [
+    "Overtime on the press costs $60 an hour above the normal rate. Should Arden pay for it? How many extra hours would be worth it?",
+    "Shadow price $175 > $60 premium, so yes, gain $115 an hour. It holds only until another constraint binds: P rises 5 per extra hour until P = 300 (40 more hours) or F falls; check validity range."
+   ]
+  ],
+  "case": [
+   "Planning next month's production",
+   "Arden plans its Family and Pro output for next month. Contribution: Family $150, Pro $260. Press hours: 0.2 and 0.5 per unit, 400 available. Assembly hours: 2 and 3, 3,800 available. Pro demand is 300. The production manager can get 20 extra press hours at an overtime premium of $90 an hour, and a temp agency can supply 100 assembly hours at $45 above the normal rate.",
+   [
+    "What is the optimal plan and contribution?",
+    "What are the shadow prices of press and assembly hours?",
+    "Should Arden accept the overtime or the temps?",
+    "What are the limitations of this analysis?"
+   ],
+   "Optimum F 1,750, P 100, $288,500. Shadow prices: press $175, assembly $57.50; Pro demand slack 200. Press overtime: 175 > 90, accept (gain 20 × 85 = $1,700). Temps: 57.50 > 45, accept (gain 100 × 12.50 = $1,250), provided the optimum stays at the same corner. Limitations: linear relationships, constant contribution, certainty, divisibility (fractional units), only two products, other constraints ignored."
+  ],
+  "exam": [
+   [
+    "Explain what is meant by a shadow price and how it can be used by management.",
+    4,
+    "Shadow price: increase in contribution from one extra unit of a binding scarce resource (2). Uses: maximum premium to pay above normal cost for extra units; prioritise which constraint to relieve; valid only over a range (2)."
+   ],
+   [
+    "X earns $30 and Y $40 contribution. Labour: 2X + 4Y ≤ 2,000 hours. Machine: 3X + 2Y ≤ 1,800 hours. Find the optimal plan and contribution.",
+    6,
+    "Corners: (0, 500) 20,000; (600, 0) 18,000; intersection: 2X + 4Y = 2,000 and 3X + 2Y = 1,800 → X = 400, Y = 300: 12,000 + 12,000 = $24,000. Optimum X 400, Y 300, $24,000."
+   ]
+  ],
+  "outcomes": [
+   "Identify a limiting factor and rank products",
+   "Decide which items to buy in when resources are scarce",
+   "Formulate a linear programming problem",
+   "Draw the graph and use the iso-contribution line",
+   "Solve for the optimal plan with simultaneous equations",
+   "Calculate and interpret shadow prices and slack"
+  ],
+  "take": [
+   "Rank by contribution per unit of scarce resource",
+   "Buy items with the lowest extra cost per hour saved",
+   "Variables, objective, constraints, non-negativity",
+   "Optimum is at a corner of the feasible region",
+   "Solve the binding constraints simultaneously",
+   "Shadow price: value of one more unit of a binding resource"
+  ]
+ },
+ "8": {
+  "warmup": [
+   "A cinema charges $14 on Saturday night, $7 on Tuesday afternoon and $5 for students. The film and seats are the same. Why does it do this, and why doesn't it charge everyone $14?",
+   "Different groups have different elasticities: Saturday demand is less price-sensitive; Tuesday and students are more sensitive. Separate markets, different prices: price discrimination and elasticity."
+  ],
+  "acts": [
+   [
+    "When Arden raised the Compact's price from $400 to $420 (+5%), weekly sales fell from 100 to 92 (−8%). Calculate PED. Was the rise a good idea for revenue?",
+    "PED = 8 ÷ 5 = 1.6, elastic. Revenue fell from $40,000 to $38,640, so not good for revenue (contribution: check costs)."
+   ],
+   [
+    "For the Pro: at $900 demand is 2,000 a year, and each $20 change in price changes demand by 50 units. Find the demand equation.",
+    "b = 20 ÷ 50 = 0.4; a = 900 + 0.4 × 2,000 = 1,700; P = 1,700 − 0.4Q."
+   ],
+   [
+    "Using P = 1,700 − 0.4Q and a variable cost of $640, find the Pro's profit-maximising quantity, price and contribution.",
+    "MR = 1,700 − 0.8Q = 640 → Q = 1,325; P = 1,700 − 530 = $1,170; contribution (1,170 − 640) × 1,325 = $702,250 v (900 − 640) × 2,000 = $520,000."
+   ],
+   [
+    "The Compact's full cost is $340 at 4,000 units, including $40 of fixed overhead. If volume falls to 3,200, what does full cost-plus 25% give? Why is that a problem?",
+    "Fixed overhead per unit 160,000 ÷ 3,200 = $50; full cost $350; price $437.50 (was $425). Falling volume pushes price up, which cuts volume further: the circular problem."
+   ],
+   [
+    "Recommend a pricing strategy for the Aura at launch and explain how it should change over the life cycle.",
+    "Skimming at launch (new smart features, early adopters, few rivals), e.g. $700; lower towards $640 in growth as rivals enter; competitive or promotional in maturity; clear-out prices in decline. Consider complementary pricing of detergent pods and app services."
+   ],
+   [
+    "Explain whether Arden could charge hotels more than households for the Pro. What could go wrong?",
+    "Possible: separate channels (commercial dealers v retail), different elasticity, different warranty terms. Risks: hotels buying through retail channels, resellers, reputation if discovered, competition law."
+   ]
+  ],
+  "case": [
+   "Pricing the Aura",
+   "Market research suggests that at $650 the Aura will sell 10,000 units a year, and each $10 change in price changes demand by 400 units. The variable cost is $380 and the Aura's fixed costs are $1.5 million a year. The marketing director wants to launch at $750 'because it's new'. The sales director wants $600 'to build volume'. Arden normally prices at full cost plus 30%.",
+   [
+    "What is the demand equation and the profit-maximising price?",
+    "What contribution would $750 and $600 give?",
+    "What price would full cost-plus 30% give at 10,000 units?",
+    "Which approach should Arden take, and why?"
+   ],
+   "P = 900 − 0.025Q; MR = 900 − 0.05Q = 380 → Q = 10,400, P = $640, contribution $2,704,000, profit $1,204,000. At $750: Q = 6,000, contribution 370 × 6,000 = $2,220,000. At $600: Q = 12,000, contribution 220 × 12,000 = $2,640,000. Full cost 380 + 150 = 530; × 1.3 = $689 (Q 8,440, contribution 309 × 8,440 = $2,607,960). Recommend near $640 if the demand estimate is reliable; skimming at $750 sacrifices about $484,000 a year unless early demand is less elastic; check the estimate."
+  ],
+  "exam": [
+   [
+    "Explain the conditions needed for price discrimination to be effective.",
+    4,
+    "Separate markets; different price elasticities in each; no resale between markets (no arbitrage); legal and acceptable to customers; cost of keeping markets separate less than the extra revenue. 1 mark each, max 4."
+   ],
+   [
+    "At a price of $40, demand is 5,000 units. For every $2 increase in price, demand falls by 200 units. Variable cost is $16 a unit. Calculate the profit-maximising price.",
+    4,
+    "b = 2 ÷ 200 = 0.01; a = 40 + 0.01 × 5,000 = 90; MR = 90 − 0.02Q = 16 → Q = 3,700; P = 90 − 37 = $53."
+   ]
+  ],
+  "outcomes": [
+   "Calculate and interpret price elasticity of demand",
+   "Derive the demand equation P = a − bQ",
+   "Find the profit-maximising price where MR = MC",
+   "Explain cost-plus pricing and its limitations",
+   "Recommend pricing strategies for new products",
+   "Explain price discrimination and relevant cost pricing"
+  ],
+  "take": [
+   "PED = % change in demand ÷ % change in price",
+   "P = a − bQ; b = ΔP ÷ ΔQ",
+   "MR = a − 2bQ; set MR = MC",
+   "Cost-plus is simple but ignores demand",
+   "Skimming high, penetration low",
+   "Separate markets, different elasticities"
+  ]
+ },
+ "9": {
+  "warmup": [
+   "You're offered a bet: toss a coin, heads you win $1,000, tails you lose $800. Would you take it? Would you take it a hundred times? What's the difference?",
+   "The expected value is 0.5 × 1,000 − 0.5 × 800 = $100, so a risk-neutral person takes it. Once, you could lose $800, and many people wouldn't risk that. A hundred times, you'd be very likely to come out ahead. Expected values suit repeated decisions; attitude to risk matters for one-off ones."
+  ],
+  "acts": [
+   [
+    "Arden is launching the Aura. Is demand a matter of risk or uncertainty? Suggest two ways to reduce it.",
+    "Uncertainty: the product is new with no sales history. Reduce it with market research (surveys, focus groups with kitchen retailers) or a test launch in one region before national roll-out."
+   ],
+   [
+    "Using the payoff table (Small 660/660/660; Medium 60/1,100/1,100; Large −740/300/1,340; p 0.3/0.5/0.2), calculate the EV of each line. Which is chosen by a risk-neutral manager?",
+    "Small 660; Medium 18 + 550 + 220 = 788; Large −222 + 150 + 268 = 196. Medium."
+   ],
+   [
+    "Build the regret table and apply minimax regret. Then state which line maximax and maximin would choose.",
+    "Regrets: Small 0/440/680; Medium 600/0/240; Large 1,400/800/0. Max regret 680/600/1,400: Medium. Maximax: Large (1,340). Maximin: Small (660)."
+   ],
+   [
+    "Add the option to expand the medium line for $500,000 if demand is high, giving an extra 4,000 units at $260. Draw the tree and find the new EV.",
+    "High: expand 1,100 − 500 + 1,040 = 1,640 v 1,100 → expand. EV = 0.3 × 60 + 0.5 × 1,100 + 0.2 × 1,640 = 896. Option worth 108."
+   ],
+   [
+    "Calculate the value of perfect information about Aura demand.",
+    "EV with PI = 0.3 × 660 + 0.5 × 1,100 + 0.2 × 1,340 = 1,016; less 788 = $228,000."
+   ],
+   [
+    "Aura revenue is $6,656,000, variable costs $3,952,000, fixed costs $1,500,000. Calculate the sensitivity of profit to each and say which matters most.",
+    "Profit 1,204,000. Price 18.1%; variable cost 30.5%; volume (contribution) 44.5%; fixed costs 80.3%. Price is most critical."
+   ]
+  ],
+  "case": [
+   "Choosing the Aura line",
+   "Arden must choose a small, medium or large Aura production line. Fixed costs are $0.9m, $1.5m and $2.3m a year, and capacities 6,000, 10,000 and 14,000 units. Contribution is $260 a unit. Demand could be 6,000 (p 0.3), 10,000 (p 0.5) or 14,000 (p 0.2). Tom Hale, the managing director, says 'we should go big: the Aura is the future'. Priya Shah is worried about the downside.",
+   [
+    "Prepare the payoff table and calculate expected values.",
+    "Which line would maximax, maximin and minimax regret choose?",
+    "What is the value of perfect information?",
+    "Advise Arden, with reference to Tom's and Priya's attitudes to risk."
+   ],
+   "Payoffs ($000): Small 660/660/660; Medium 60/1,100/1,100; Large −740/300/1,340. EVs 660, 788, 196 → Medium. Maximax Large; maximin Small; minimax regret Medium (max regrets 680, 600, 1,400). VPI 1,016 − 788 = $228,000. Advice: Medium by EV and regret; Tom's view is maximax (risk seeking), Priya's maximin (risk averse); Medium is a reasonable compromise; build in an expansion option (EV 896); test-market if research costs well under $228,000."
+  ],
+  "exam": [
+   [
+    "Explain the difference between risk and uncertainty, and describe two methods of reducing uncertainty.",
+    4,
+    "Risk: outcomes and probabilities can be estimated (1); uncertainty: they can't (1). Methods, 1 each: market research (desk or field), focus groups, test marketing, simulation, gathering more information."
+   ],
+   [
+    "A company's payoffs ($000) for two options are: Option A 200 (p 0.4) or 50 (p 0.6); Option B 120 (p 0.4) or 100 (p 0.6). Calculate the EV of each and the option chosen under maximin.",
+    4,
+    "EV A = 80 + 30 = 110; EV B = 48 + 60 = 108 (2). Maximin: worst A 50, worst B 100 → B (2)."
+   ]
+  ],
+  "outcomes": [
+   "Distinguish risk from uncertainty and explain research to reduce it",
+   "Calculate expected values from a payoff table",
+   "Apply the maximax, maximin and minimax regret rules",
+   "Draw and evaluate a decision tree",
+   "Calculate the value of perfect information",
+   "Apply sensitivity analysis and explain simulation"
+  ],
+  "take": [
+   "Risk has probabilities; uncertainty doesn't",
+   "EV = Σ px, a long-run average",
+   "Maximax best, maximin worst, regret opportunity loss",
+   "Trees: draw left to right, roll back right to left",
+   "VPI = EV with PI − EV without",
+   "Sensitivity = profit ÷ item total"
+  ]
+ },
+ "10": {
+  "warmup": [
+   "You're planning a family holiday budget. Do you start from what you spent last year, or from a blank sheet? What might each approach miss?",
+   "Starting from last year (incremental) is quick but repeats last year's waste and misses changes. A blank sheet (zero-based) makes you justify every item but takes longer. Most people mix the two, just like businesses."
+  ],
+  "acts": [
+   [
+    "Arden's sales manager has budgeted Pro sales at 1,800 units, though she privately expects 2,100. Explain what this is and why it happens.",
+    "Budgetary slack: understating revenue so the target is easy to beat, protecting her bonus and reputation. More likely when budgets are participative and rewards are tied to beating budget."
+   ],
+   [
+    "Using the Family line data, prepare the flexed budget at 1,500 units and compare it with actual results.",
+    "Flexed: revenue 675, VC 450, FC 180, profit 45 ($000). Actual: 682.5, 462, 185, 35.5. Revenue 7.5 F; VC 12 A; FC 5 A; total 9.5 A. Volume shortfall 300 × $150 = 45 A against the fixed budget."
+   ],
+   [
+    "Priya wants to use zero-based budgeting for marketing and rolling budgets for the Aura. Explain why each might suit.",
+    "Marketing is discretionary, so ZBB challenges every campaign and ranks decision packages. The Aura is new and uncertain, so a rolling budget keeps forecasts updated each quarter."
+   ],
+   [
+    "Maintenance cost was $58,000 at 2,400 units and $46,000 at 1,600 units. Estimate the cost at 2,200 units.",
+    "VC = 12,000 ÷ 800 = $15; FC = 22,000; at 2,200: 22,000 + 33,000 = $55,000."
+   ],
+   [
+    "Using trend = 4,200 + 50t and seasonal variations −300, +100, −200, +400 for Q1–Q4, forecast sales for quarters 13 and 14.",
+    "Q13 (a Q1): 4,200 + 650 − 300 = 4,550. Q14 (a Q2): 4,200 + 700 + 100 = 5,000."
+   ],
+   [
+    "On an 80% learning curve with 500 hours for the first batch, how long will batches 5 to 8 take in total?",
+    "Total for 8 batches 8 × 256 = 2,048; for 4 batches 4 × 320 = 1,280; batches 5–8 take 768 hours."
+   ]
+  ],
+  "case": [
+   "Budgeting for the Aura",
+   "Priya Shah is preparing the Aura's first budget. The first batch of 100 Auras took 500 assembly hours, and the team expects an 80% learning curve. Assembly maintenance cost was $58,000 in March (2,400 units across all models) and $46,000 in August (1,600 units). Family sales follow the trend 4,200 + 50t with seasonal variations −300, +100, −200 and +400. Tom Hale wants to keep the usual incremental annual budget.",
+   [
+    "Estimate maintenance cost at 2,000 units using the high-low method.",
+    "Forecast Family sales for quarter 12, a fourth quarter.",
+    "How many hours will batches 5 to 8 of the Aura take, and what is the average time per batch for 10 batches?",
+    "Should Arden replace its incremental annual budget for the Aura? Recommend an approach."
+   ],
+   "High-low: VC $15, FC $22,000, cost at 2,000 = $52,000. Q12: 4,800 + 400 = 5,200. Learning curve: batches 5–8 = 2,048 − 1,280 = 768 hours; 10 batches: 500 × 10^−0.3219 = 238.25 hours average, 2,382.5 in total. Recommend rolling quarterly budgets for the Aura (new, uncertain, learning curve changes labour time); ABB for overheads; incremental fine for stable costs; involve the team but guard against slack."
+  ],
+  "exam": [
+   [
+    "Explain three advantages and one disadvantage of zero-based budgeting.",
+    4,
+    "Advantages (1 each): challenges existing activities and removes waste; allocates resources to the most valuable activities; managers understand cost behaviour better; responds to changing conditions. Disadvantage: time-consuming and costly; needs skills; managers may resist; ranking packages can be subjective."
+   ],
+   [
+    "The first unit of a new product takes 200 hours. A 90% learning curve applies. Calculate the total time for the first 8 units.",
+    4,
+    "Doubling: 200, 180, 162, 145.8 average for 8 units (3 marks); total 8 × 145.8 = 1,166.4 hours (1 mark)."
+   ]
+  ],
+  "outcomes": [
+   "Explain the purposes of budgets and the behavioural effects of participation",
+   "Prepare a flexed budget and contrast incremental and zero-based budgeting",
+   "Explain rolling budgets, activity-based budgeting and beyond budgeting",
+   "Separate fixed and variable costs with the high-low method",
+   "Forecast with a trend and seasonal variations",
+   "Calculate learning curve effects"
+  ],
+  "take": [
+   "Budgets plan, coordinate, motivate and control",
+   "Flex the budget before you compare",
+   "Rolling budgets keep a 12-month view",
+   "High-low: change in cost ÷ change in activity",
+   "Forecast = trend + seasonal variation",
+   "Doubling output cuts the average time to the learning rate"
+  ]
+ },
+ "11": {
+  "warmup": [
+   "A café's flat white uses 18g of coffee and 200ml of milk. One barista uses 20g of coffee and 180ml of milk. The drinks taste stronger, and customers love them. Is that good or bad for the café?",
+   "Coffee costs far more than milk, so the barista's mix is more expensive: an adverse mix variance. But if customers buy more, sales and contribution may rise. Mix variances need interpreting alongside quality and sales, not just cost."
+  ],
+  "acts": [
+   [
+    "Arden's labour standard for the Family is 1.6 hours, the best time ever recorded. Supervisors say it's never met. What type of standard is this, and what would you recommend?",
+    "An ideal standard: it assumes perfect conditions, so it produces adverse variances every month and demotivates staff. Use an attainable standard, e.g. 2 hours, allowing for normal fatigue, set-ups and learning."
+   ],
+   [
+    "1,500 Family machines; standard 2 hours at $18. Hours paid 3,200 at a cost of $59,200; hours worked 3,100. Calculate the rate, idle time and efficiency variances.",
+    "Rate 57,600 − 59,200 = 1,600 A; idle 100 × 18 = 1,800 A; efficiency (3,000 − 3,100) × 18 = 1,800 A; total 5,200 A."
+   ],
+   [
+    "Standard mix 50 resin ($4), 30 filler ($1), 20 glass fibre ($6) per 100 kg. Actual 10,500 / 7,500 / 4,000 kg. Calculate the mix variance.",
+    "Std mix of 22,000: 11,000 / 6,600 / 4,400. Resin 2,000 F; filler 900 A; glass 2,400 F; total 3,500 F."
+   ],
+   [
+    "100 kg should make 20 tubs; 22,000 kg made 4,250 tubs. Calculate the yield variance and the total usage variance.",
+    "Expected 4,400; shortfall 150 × $17.50 = 2,625 A. Usage = 3,500 F − 2,625 A = 875 F."
+   ],
+   [
+    "Budget: Compact 300, Family 1,800, Pro 300 (contribution $120, $150, $260). Actual: 360, 1,500, 340. Calculate the sales mix variance.",
+    "Actual total 2,200 in budget mix: 275 / 1,650 / 275. Compact 10,200 F; Family 22,500 A; Pro 16,900 F; total 4,600 F."
+   ],
+   [
+    "Calculate the sales quantity variance and reconcile to the sales volume variance by product.",
+    "Average 384,000 ÷ 2,400 = $160; (2,200 − 2,400) × 160 = 32,000 A. Volume 27,400 A = 4,600 F + 32,000 A; by product: 7,200 F − 45,000 A + 10,400 F."
+   ]
+  ],
+  "case": [
+   "Variances on the Pro tub line",
+   "Leon Price, the production manager, changed the tub blend last month to save money: more filler, less resin and glass fibre. 22,000 kg of compound made 4,250 tubs, against a standard of 20 tubs per 100 kg (50 resin at $4, 30 filler at $1, 20 glass fibre at $6). Actual use: resin 10,500 kg, filler 7,500 kg, glass fibre 4,000 kg. Warranty claims for cracked Pro tubs have risen. Meanwhile, sales were Compact 360, Family 1,500 and Pro 340, against a budget of 300, 1,800 and 300 (contribution $120, $150, $260).",
+   [
+    "Calculate the material mix and yield variances.",
+    "Calculate the sales mix and quantity variances.",
+    "Was Leon's change to the blend a good decision?",
+    "What might explain the sales variances?"
+   ],
+   "Mix 3,500 F; yield 2,625 A; usage 875 F. Sales mix 4,600 F; quantity 32,000 A. Blend: saved $875 a month on paper, but warranty claims, reputation and Pro sales are at risk; the change should have been approved and quality-tested; the standard may need revising if the new blend is kept. Sales: total market down or lost share in Family (quantity), Aura pre-launch cannibalising Family, hotel demand lifting the Pro (mix)."
+  ],
+  "exam": [
+   [
+    "Explain the difference between ideal and attainable standards, and the likely effect of each on employee motivation.",
+    4,
+    "Ideal: perfect conditions, no waste or idle time (1); demotivating because never achieved, constant adverse variances (1). Attainable: efficient conditions with allowances for normal losses (1); challenging but achievable, so usually motivating (1)."
+   ],
+   [
+    "A product uses 6 kg of X at $2 and 4 kg of Y at $5. In a period, 1,000 units were made using 6,500 kg of X and 4,300 kg of Y. Calculate the mix and yield variances.",
+    4,
+    "Std mix of 10,800 kg: X 6,480, Y 4,320. Mix: X 20 × 2 = 40 A; Y 20 × 5 = 100 F; total 60 F (2). Yield: std input 10,000 v 10,800; 800 × $3.20 = 2,560 A (2)."
+   ]
+  ],
+  "outcomes": [
+   "Explain types of standard and how standards are set",
+   "Calculate material and labour variances, including idle time",
+   "Calculate the material mix variance",
+   "Calculate the material yield variance and interpret mix and yield",
+   "Calculate the sales mix variance",
+   "Calculate the sales quantity variance and interpret both"
+  ],
+  "take": [
+   "Attainable standards motivate best",
+   "Idle time = hours paid − hours worked, at standard rate",
+   "Mix: actual v standard mix of actual total, at standard price",
+   "Yield: standard input for actual output v actual input",
+   "Sales mix: actual v budget mix of actual total, at standard contribution",
+   "Sales quantity: change in total units × budget average contribution"
+  ]
+ },
+ "12": {
+  "warmup": [
+   "Your fuel budget for a road trip assumed petrol at $1.50 a litre. Prices jumped to $1.80 the week you left, and you spent more than budget. You also took a wrong turn and drove an extra 50 miles. How much of the overspend was your fault?",
+   "Only the wrong turn. The price rise was outside your control: a planning variance. The extra miles were yours: an operational variance. Splitting the two is exactly what this lecture does."
+  ],
+  "acts": [
+   [
+    "Explain why Arden's purchasing manager feels the material price variance is unfair this month.",
+    "Steel prices rose after the budget was set, so the standard of $5 was unrealistic. The adverse variance reflects poor forecasting, not poor buying. She actually paid less than the market price."
+   ],
+   [
+    "Family: standard 12 kg at $5; revised price $5.60; 1,500 made; 18,600 kg used costing $102,300. Calculate planning and operational price variances and the usage variance.",
+    "Planning (5.00 − 5.60) × 18,600 = 11,160 A; operational (5.60 − 5.50) × 18,600 = 1,860 F; usage (18,000 − 18,600) × 5 = 3,000 A; total 12,300 A."
+   ],
+   [
+    "Aura: 400 units, original standard 5 hours, revised 768 hours for learning, actual 820 hours, $20 an hour. Calculate the planning and operational efficiency variances.",
+    "Planning (2,000 − 768) × 20 = 24,640 F; operational (768 − 820) × 20 = 1,040 A."
+   ],
+   [
+    "Family: budget 5% of 36,000; actual market 32,000; Arden sold 1,500; contribution $150. Calculate market size and market share variances.",
+    "Revised 1,600. Size (1,600 − 1,800) × 150 = 30,000 A; share (1,500 − 1,600) × 150 = 15,000 A; total 45,000 A."
+   ],
+   [
+    "The Family sales manager says the whole $45,000 shortfall was the market. How would you respond, and who should decide revisions?",
+    "Only $30,000 was market size; $15,000 was lost share, controllable by sales. Revisions should be made by an independent party (e.g. finance) using external evidence, applied to favourable and adverse items alike."
+   ],
+   [
+    "Arden is introducing JIT and TQM on the Aura line. Explain two problems this causes for standard costing and how to adapt.",
+    "JIT: price variances reward bulk buying; use total cost and supplier performance instead. TQM: fixed standards accept waste; use continuously revised standards, trends, and quality measures (defects, warranty claims)."
+   ]
+  ],
+  "case": [
+   "Explaining a bad month",
+   "Arden's operating statement shows a large adverse material price variance on steel, a large favourable labour efficiency variance on the Aura, and an adverse sales volume variance on the Family. Steel's market price rose from the standard $5 to $5.60 a kg; Arden paid $5.50 for 18,600 kg making 1,500 Family machines (standard 12 kg). The Aura's 400 units had a standard of 5 hours each, but the learning curve gives 768 hours; 820 hours were worked at $20. The Family market fell from 36,000 to 32,000; Arden expected 5% and sold 1,500 (contribution $150).",
+   [
+    "Calculate the planning and operational material variances.",
+    "Calculate the planning and operational labour efficiency variances for the Aura.",
+    "Calculate the market size and market share variances.",
+    "Assess the performance of the purchasing, Aura assembly and Family sales managers."
+   ],
+   "Materials: planning 11,160 A; operational price 1,860 F; usage 3,000 A. Labour: planning 24,640 F; operational 1,040 A. Sales: size 30,000 A; share 15,000 A. Assessment: purchasing did well (beat market); production used 600 kg too much (usage A: check quality of steel or waste); Aura team was slightly slower than the learning curve predicts, not the stars the original report suggested; Family sales lost share worth $15,000, perhaps to the Aura or competitors. Standards should be revised for learning and steel prices, independently."
+  ],
+  "exam": [
+   [
+    "Discuss two problems of using standard costing in a modern business environment.",
+    4,
+    "2 marks each, e.g.: TQM seeks continuous improvement while standards accept a level of waste; JIT conflicts with price variances that encourage bulk buying; automation makes labour variances less relevant; short life cycles and customisation make standards hard to set and quickly outdated; standards focus on cost, not quality or customer satisfaction."
+   ],
+   [
+    "A company budgeted to sell 10,000 units, a 10% share of the market, with a standard contribution of $20. The actual market was 90,000 units and the company sold 9,500. Calculate the market size and market share variances.",
+    4,
+    "Revised expected sales 9,000 (1). Market size (9,000 − 10,000) × 20 = 20,000 A (1.5). Market share (9,500 − 9,000) × 20 = 10,000 F (1.5)."
+   ]
+  ],
+  "outcomes": [
+   "Explain planning and operational variances and calculate a revised budget",
+   "Calculate planning and operational material price variances",
+   "Calculate planning and operational labour variances, including learning",
+   "Calculate market size and market share variances",
+   "Explain manipulation, controllability and behavioural effects of variances",
+   "Discuss standard costing in a modern business environment"
+  ],
+  "take": [
+   "Planning: original v revised; operational: revised v actual",
+   "Material planning price = (SP − revised) × AQ",
+   "Revise labour hours for learning before judging efficiency",
+   "Market size is planning; market share is operational",
+   "Revisions must be independent and evidence-based",
+   "Adapt standard costing for TQM, JIT and automation"
+  ]
+ },
+ "13": {
+  "warmup": [
+   "A hospital cut its average waiting time in A&E from 4 hours to 3 hours. Is it performing better? What else would you want to know?",
+   "Not necessarily. Patients might be rushed through and come back; costs may have soared; staff may be exhausted. You'd want quality (readmissions, mortality), cost per patient, staff turnover and patient satisfaction. One measure never tells the whole story."
+  ],
+  "acts": [
+   [
+    "Calculate Arden's ROCE, operating margin and asset turnover for both years and explain the change.",
+    "This year 1,400 ÷ 10,000 = 14%; margin 10%; turnover 1.4. Last year 1,584 ÷ 8,800 = 18%; margin 12%; turnover 1.5. Both fell: Aura launch costs and new assets not yet earning; expect recovery as Aura sales grow."
+   ],
+   [
+    "Arden's warranty claims rose from 1.4% to 2.1% of units sold, and on-time delivery fell from 97% to 94%. Explain why these matter for future profit.",
+    "Claims cost money now and damage reputation, which cuts future sales and prices. Late delivery upsets retailers, who may stock rivals. Both are leading indicators of future financial results."
+   ],
+   [
+    "Suggest one goal and one measure for each balanced scorecard perspective at Arden.",
+    "Financial: grow returns, ROCE ≥ 15%. Customer: reliable supply, 98% on time. Internal: quality, defects < 1% (tub cracks). Learning and growth: innovation, Aura and new products ≥ 20% of revenue; training hours per employee."
+   ],
+   [
+    "Using the building block model, suggest measures for Arden Care's quality of service, flexibility and resource utilisation.",
+    "Quality: first-time fix rate, response within 4 hours. Flexibility: ability to cover weekend call-outs, range of models serviced. Resource utilisation: chargeable hours ÷ available engineer hours."
+   ],
+   [
+    "Rowan Vale cost $8.68m for 1.40m visits (last year $8.40m for 1.30m). Assess efficiency and suggest two effectiveness measures.",
+    "$6.20 v $6.46 per visit: 4% improvement. Effectiveness: % residents active weekly v 40% target; % children able to swim 25m by age 11; usage by low-income groups."
+   ],
+   [
+    "Tom Hale wants managers' bonuses based only on operating profit. Explain two behavioural risks and how to reduce them.",
+    "Short-termism (cutting maintenance, training) and ignoring quality and customers. Use a balanced set of measures, relative targets against competitors, and long-term elements such as deferred bonuses."
+   ]
+  ],
+  "case": [
+   "Value for money at Rowan Vale",
+   "Rowan Vale Leisure Trust is a charity that runs four leisure centres under a contract with Rowan Vale Council. Its objectives are to increase physical activity, especially among low-income residents, and to break even. This year it cost $8.68m (last year $8.40m) and had 1.40m visits (1.30m). Its energy cost $0.31 per kWh (last year $0.28; regional average for leisure trusts $0.33). 38% of adult residents are active weekly (36% last year; council target 40%). Customer satisfaction fell from 85% to 82%. The council subsidy fell from $2.0m to $1.9m.",
+   [
+    "Calculate cost per visit for both years and comment on efficiency.",
+    "Assess Rowan Vale's economy and effectiveness.",
+    "Explain why measuring performance is harder for Rowan Vale than for Arden.",
+    "Suggest one measure for each balanced scorecard perspective for Rowan Vale."
+   ],
+   "Cost per visit $6.20 v $6.46: 4% better; visits up 7.7%, costs up 3.3%. Economy: energy price up 11% but still below the regional $0.33. Effectiveness: activity up to 38% but short of 40%; satisfaction down, so check quality; need data on low-income users. Harder: multiple objectives, non-financial outputs, no profit, political stakeholders, long-term health outcomes. BSC: financial, subsidy per visit; customer, satisfaction or low-income usage; internal, pool availability or class fill rate; learning, staff qualifications or new programmes."
+  ],
+  "exam": [
+   [
+    "Explain the terms economy, efficiency and effectiveness in the context of a public sector organisation, with an example of each.",
+    4,
+    "Economy: acquiring inputs of the right quality at the lowest cost, e.g. price per kWh of energy. Efficiency: maximising output from given inputs, e.g. cost per visit. Effectiveness: the extent to which objectives are achieved, e.g. % of residents active. ½–1 mark each for meaning and example, max 4."
+   ],
+   [
+    "A company has operating profit of $1.4m, capital employed of $10m and revenue of $14m. Calculate ROCE, operating margin and asset turnover, and show how they are related.",
+    4,
+    "ROCE 14% (1); margin 10% (1); asset turnover 1.4 times (1); ROCE = margin × asset turnover: 10% × 1.4 = 14% (1)."
+   ]
+  ],
+  "outcomes": [
+   "Calculate and interpret profitability, liquidity and gearing measures",
+   "Explain short-termism and the role of non-financial indicators",
+   "Apply the balanced scorecard",
+   "Apply Fitzgerald and Moon's building block model",
+   "Assess value for money in public and not-for-profit organisations",
+   "Explain external and behavioural influences on performance measurement"
+  ],
+  "take": [
+   "ROCE = margin × asset turnover",
+   "NFPIs lead, financial results lag",
+   "Balanced scorecard: financial, customer, internal, learning",
+   "Building blocks: dimensions, standards, rewards",
+   "Value for money: economy, efficiency, effectiveness",
+   "Allow for the market; measures shape behaviour"
+  ]
+ },
+ "14": {
+  "warmup": [
+   "Two flatmates share a car. One owns it; the other borrows it for work. How much should the borrower pay per mile? What happens if the owner charges too much or too little?",
+   "Too much and the borrower takes the bus, even when using the car would be cheaper overall. Too little and the owner loses out and stops lending. A fair price lies between the owner's extra cost (fuel, wear) and the borrower's alternative (bus fare). That's a transfer price."
+  ],
+  "acts": [
+   [
+    "Classify each Arden unit as a cost, revenue, profit or investment centre: the tub press line, the UK sales team, Arden Care, and the Components division.",
+    "Tub press: cost centre. UK sales team: revenue centre. Arden Care: profit centre (charges for service, costs controlled, little investment control). Components: investment centre (decides on machinery)."
+   ],
+   [
+    "Components earns $1.2m on $8m capital. A robot cell costs $2m and earns $260,000. Calculate ROI before and after. Would the manager invest?",
+    "ROI now 15%; cell 13%; after 1,460 ÷ 10,000 = 14.6%. ROI falls, so a manager judged on ROI would reject it."
+   ],
+   [
+    "Arden's cost of capital is 12%. Calculate RI for Components before and after the robot cell.",
+    "Before 1,200 − 960 = 240. Cell 260 − 240 = +20. After 1,460 − 1,200 = 260. RI rises, so the manager accepts: goal congruent."
+   ],
+   [
+    "Assembly earns $600,000 a year on a line that cost $4m, depreciated $1m a year. Calculate ROI on NBV for years 1–3 (NBV 4, 3, 2) and on gross book value.",
+    "NBV: 15%, 20%, 30%. Gross: 15% each year. NBV flatters old assets and discourages replacement."
+   ],
+   [
+    "Pump VC $40, outside price $70 (selling costs $3), Assembly can buy at $68. Find the minimum and maximum transfer price with spare capacity and at full capacity.",
+    "Spare: min $40, max $68. Full: min 40 + 27 = $67, max $68."
+   ],
+   [
+    "If the outside supplier's price falls to $65 and Components is at full capacity, should the pump be transferred? What should head office do?",
+    "Min 67 > max 65: no transfer. Assembly should buy outside, and Components sell outside; the group gains $2 a pump. Head office should not force a transfer."
+   ]
+  ],
+  "case": [
+   "Pumps for the Aura",
+   "The Components division (capital employed $8m, controllable profit $1.2m) is considering a $2m robot cell that would earn $260,000 a year; Arden's cost of capital is 12%. Components is at full capacity. It makes Aura pumps at a variable cost of $40 with $15 of fixed overhead, and sells pumps outside for $70 with $3 of selling costs. Assembly needs 10,000 Aura pumps a year, and an outside supplier offers them at $68. The Components manager insists on full cost plus 30%: $71.50.",
+   [
+    "Calculate ROI and RI for Components with and without the robot cell. Which would the manager choose?",
+    "What are the minimum and maximum transfer prices for the Aura pump?",
+    "What will happen at $71.50, and what is the effect on Arden as a whole?",
+    "Recommend a transfer pricing approach for Arden."
+   ],
+   "ROI 15% → 14.6% (reject); RI 240 → 260 (accept); the cell earns 13% > 12%, so RI gives the goal-congruent answer. Min = 40 + 27 = $67; max = $68. At $71.50 Assembly buys outside at $68; internal cost to the group is $67, so Arden loses $10,000 a year. Recommend a market-based price adjusted for selling costs ($67), or a negotiated price between $67 and $68; use standard costs for any cost-based price; head office to mediate disputes; judge Components on RI."
+  ],
+  "exam": [
+   [
+    "Explain why residual income may lead to better investment decisions than return on investment.",
+    4,
+    "ROI managers reject projects with returns above the cost of capital but below the current ROI (1–2); RI accepts any project earning more than the cost of capital, so decisions are goal congruent (1–2); RI can use different rates for different risks (1). Max 4."
+   ],
+   [
+    "Division A makes a component with variable cost $25 and sells it externally for $40. Division B can buy it externally for $38. Calculate the minimum and maximum transfer prices if A has spare capacity, and if A is at full capacity.",
+    4,
+    "Spare: min $25, max $38 (2). Full: min 25 + 15 = $40, max $38 (1); min > max, so B should buy externally (1)."
+   ]
+  ],
+  "outcomes": [
+   "Explain cost, revenue, profit and investment centres",
+   "Calculate and interpret return on investment",
+   "Calculate and interpret residual income",
+   "Explain how the asset base affects divisional measures",
+   "Calculate the minimum and maximum transfer price",
+   "Evaluate transfer pricing methods"
+  ],
+  "take": [
+   "Judge managers on what they control",
+   "ROI = controllable profit ÷ capital employed",
+   "RI = profit − capital charge; accept positive-RI projects",
+   "NBV makes ROI rise as assets age",
+   "Min TP = marginal cost + opportunity cost; max = buyer's outside price",
+   "Set a price in that range for goal congruence"
+  ]
+ }
+}

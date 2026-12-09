@@ -1,0 +1,626 @@
+{
+ "intro": "Welcome to Lecture 14, the final lecture, on divisional performance and transfer pricing, learning outcome E2. Large organisations split into divisions, and each division's manager is judged on its results. That raises two questions examiners love. First, how should we measure a division's performance: return on investment, or residual income? And second, when one division sells to another, what price should it charge? Get these wrong, and managers acting sensibly in their own interests will make decisions that hurt the whole group. At Arden, the Components division makes motors and pumps, and sells them both to the Assembly division and to outside customers. This year, the two divisions are arguing about the price of the Aura's pump, and the Components manager has just turned down an investment that Priya Shah thinks is a good idea.",
+ "outcomes": "By the end of this lecture you'll be able to explain cost, revenue, profit and investment centres, calculate and interpret return on investment and residual income, explain how the choice of asset base affects divisional measures, calculate the minimum and maximum transfer price, and evaluate transfer pricing methods.",
+ "warmup": [
+  "Here's the warm-up. Two flatmates share a car. One owns it; the other borrows it to drive to work. How much should the borrower pay per mile? What happens if the owner charges too much, or too little? Pause and think.",
+  "If the owner charges too much, the borrower takes the bus, even when using the car would be cheaper for the two of them overall. If the owner charges too little, the owner loses out, and stops lending the car. A fair price lies somewhere between the owner's extra cost, for fuel and wear, and the borrower's alternative, the bus fare. Inside a business, that price is called a transfer price, and the same logic gives us the minimum and maximum transfer price later in this lecture."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: divisional structures and responsibility centres. Learning outcome E2a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Arden's divisions",
+     "paras": [
+      "Components division: makes motors and pumps; sells to Assembly and to outside customers.",
+      "Assembly division: builds the Compact, Family, Pro and Aura dishwashers.",
+      "Arden Care: services Pro machines in hotels and cafés. Head office: strategy, finance, treasury."
+     ],
+     "say": "Arden is organised into divisions. The Components division makes motors and pumps. It supplies the Assembly division, and also sells to other manufacturers and to repairers. The Assembly division builds the Compact, Family, Pro and Aura dishwashers. Arden Care services Pro machines. And head office sets strategy, raises finance and manages treasury. Each divisional manager has a degree of autonomy, and is judged on the division's results."
+    },
+    {
+     "type": "compare",
+     "heading": "Four types of responsibility centre",
+     "cols": [
+      "Manager controls",
+      "Typical measures"
+     ],
+     "rows": [
+      [
+       "Cost centre",
+       "Costs",
+       "Cost variances, cost per unit"
+      ],
+      [
+       "Revenue centre",
+       "Revenue",
+       "Sales against target, market share"
+      ],
+      [
+       "Profit centre",
+       "Costs and revenue",
+       "Controllable profit, margin"
+      ],
+      [
+       "Investment centre",
+       "Costs, revenue and investment",
+       "ROI, residual income"
+      ]
+     ],
+     "say": "A responsibility centre is a part of the organisation whose manager is accountable for its performance. There are four types. A cost centre manager is responsible only for costs, like Arden's tub press line: judge it on cost variances. A revenue centre manager is responsible for sales, like the UK sales team. A profit centre manager controls both costs and revenue, like Arden Care, judged on controllable profit. And an investment centre manager also decides on investment in assets, like the Components division, so performance must relate profit to the capital employed."
+    },
+    {
+     "type": "compare",
+     "heading": "Divisionalisation: weighing it up",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Decisions",
+       "Faster, made by people closer to the market",
+       "Divisions may act against the group"
+      ],
+      [
+       "Motivation",
+       "Managers own their results",
+       "Rivalry and internal disputes"
+      ],
+      [
+       "Head office",
+       "Free to focus on strategy",
+       "Duplication of costs, e.g. IT, HR"
+      ],
+      [
+       "People",
+       "Trains future senior managers",
+       "Harder to coordinate the group"
+      ]
+     ],
+     "say": "Why divisionalise? Decisions are faster and made by people who understand their market. Managers are motivated by owning their results. Head office is freed to concentrate on strategy. And running a division is excellent training for future senior managers. The disadvantages are that divisional managers may pursue their own division's interests at the expense of the group, which is called dysfunctional behaviour; divisions compete and argue, especially over internal trading; costs may be duplicated; and the group becomes harder to coordinate."
+    },
+    {
+     "type": "list",
+     "heading": "Controllability and goal congruence",
+     "items": [
+      "Judge managers on what they control",
+      "Controllable profit: exclude head office charges they can't influence",
+      "Separate the division's performance from the manager's",
+      "Goal congruence: division's goals align with the group's"
+     ],
+     "say": "Two principles guide divisional measurement. First, controllability: managers should be judged on what they control. So a division's controllable profit excludes head office costs that the manager can't influence. It's also useful to separate the performance of the division as an economic unit, which includes all costs, from the performance of its manager. Second, goal congruence: measures should encourage managers to make decisions that are good for the group as a whole. The rest of this lecture tests ROI, residual income and transfer prices against that principle."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each of these as a cost, revenue, profit or investment centre: the tub press line, the UK sales team, Arden Care, and the Components division. Pause the video.",
+    "The tub press line is a cost centre: its manager controls the costs of running the press, but not prices or sales. The UK sales team is a revenue centre. Arden Care is a profit centre: it charges hotels and cafés for service and controls its costs, but major investment decisions are made centrally. The Components division is an investment centre: its manager decides on new machinery, so its profit should be related to the capital it uses."
+   ]
+  },
+  {
+   "open": "Topic two: return on investment. Learning outcome E2b.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Return on investment",
+     "big": "ROI = controllable profit ÷ capital employed × 100%",
+     "sub": "Components: 1,200 ÷ 8,000 = 15%",
+     "say": "Return on investment, or ROI, is the divisional version of ROCE from Lecture 13. It's controllable profit divided by the capital employed in the division, as a percentage. The Components division earned controllable profit of one point two million dollars on capital employed of eight million: an ROI of fifteen per cent. Like ROCE, it can be split into margin times asset turnover."
+    },
+    {
+     "type": "list",
+     "heading": "Strengths of ROI",
+     "items": [
+      "A relative measure: compare divisions of different sizes",
+      "Widely used and understood",
+      "Consistent with ROCE in the published accounts",
+      "Encourages managers to use assets efficiently"
+     ],
+     "say": "ROI is popular. It's a percentage, so you can compare divisions of different sizes. It's widely understood by managers and investors. It's consistent with ROCE, which shareholders see in the published accounts. And because it relates profit to assets, it encourages managers to get rid of idle assets and use the rest efficiently."
+    },
+    {
+     "type": "table",
+     "heading": "The robot cell decision, $000",
+     "rows": [
+      [
+       "Components today",
+       1200,
+       8000,
+       "15.0%"
+      ],
+      [
+       "Robot cell",
+       260,
+       2000,
+       "13.0%"
+      ],
+      [
+       "Components with the cell",
+       1460,
+       10000,
+       "14.6%",
+       "total"
+      ]
+     ],
+     "say": "Now the problem. The Components manager has been offered a robot cell for motor winding. It costs two million dollars and will add two hundred and sixty thousand a year to profit: a return of thirteen per cent. If the division invests, its profit rises to one point four six million on ten million of capital, so ROI falls from fifteen to fourteen point six per cent. A manager judged and rewarded on ROI will reject the project.",
+     "cols": [
+      "Profit",
+      "Capital",
+      "ROI"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "Why that's a bad decision",
+     "paras": [
+      "Arden's cost of capital is 12%.",
+      "The cell returns 13%, so it adds value for Arden's shareholders.",
+      "ROI rejects any project with a return below the division's current ROI, even if it beats the cost of capital."
+     ],
+     "say": "But Arden's cost of capital is twelve per cent. A project returning thirteen per cent earns more than the cost of financing it, so it's good for Arden's shareholders. The manager's decision isn't goal congruent. This is the main weakness of ROI: a division with a high current ROI will reject projects that beat the cost of capital but fall below its existing return. And a division with a low ROI may accept projects that are below the cost of capital, because they raise its average. Either way, the group loses."
+    },
+    {
+     "type": "list",
+     "heading": "Other weaknesses of ROI",
+     "items": [
+      "Discourages good investment, as here",
+      "Encourages disposal of assets to raise ROI",
+      "Rises as assets depreciate (topic four)",
+      "Short-termism: cutting spending boosts ROI",
+      "Different accounting policies distort comparisons"
+     ],
+     "say": "ROI has other weaknesses. Managers can raise it by selling assets, even useful ones, because the asset base falls. As we'll see in topic four, it rises automatically as assets depreciate, discouraging replacement. It encourages short-termism, because cutting training or maintenance raises profit without changing capital. And differences in accounting policies, such as depreciation methods, can distort comparisons between divisions."
+    }
+   ],
+   "act": [
+    "Activity. The Assembly division has an ROI of nine per cent. It's considering a project with a return of ten per cent. Arden's cost of capital is twelve per cent. What would an ROI-based manager do, and is that good for Arden? Pause the video.",
+    "The project's ten per cent is above Assembly's current nine per cent, so it would raise the division's ROI, and a manager judged on ROI would accept it. But ten per cent is below the twelve per cent cost of capital, so the project destroys value for Arden. Again, ROI isn't goal congruent: this time it encourages a bad investment rather than rejecting a good one."
+   ]
+  },
+  {
+   "open": "Topic three: residual income. Learning outcome E2b.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Residual income",
+     "big": "RI = controllable profit − (capital employed × cost of capital)",
+     "sub": "The capital charge is an imputed interest charge",
+     "say": "Residual income, or RI, deducts a charge for the capital the division uses. The charge is capital employed times the cost of capital. It's sometimes called imputed interest, because it's not a real interest payment: it represents the return the providers of capital expect. RI is the profit left after covering that charge, an absolute amount in dollars."
+    },
+    {
+     "type": "table",
+     "heading": "Components division: residual income, $000",
+     "rows": [
+      [
+       "Controllable profit",
+       1200,
+       260,
+       1460
+      ],
+      [
+       "Capital charge at 12%",
+       -960,
+       -240,
+       -1200
+      ],
+      [
+       "Residual income",
+       240,
+       20,
+       260,
+       "total"
+      ]
+     ],
+     "say": "For Components today, the capital charge is eight million times twelve per cent, nine hundred and sixty thousand, so residual income is two hundred and forty thousand. For the robot cell, the charge is two million times twelve per cent, two hundred and forty thousand, against profit of two hundred and sixty: RI of plus twenty thousand. With the cell, divisional RI rises from two hundred and forty to two hundred and sixty thousand. A manager judged on RI will accept, which is the goal-congruent decision.",
+     "cols": [
+      "Today",
+      "Robot cell",
+      "With cell"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "The decision rule",
+     "paras": [
+      "Under RI, a manager accepts any project whose return exceeds the cost of capital, because RI increases.",
+      "That matches what's good for the group.",
+      "Different capital charges can be used for divisions or projects with different risk."
+     ],
+     "say": "So the decision rule under RI is simple: any project with a return above the cost of capital increases RI, and will be accepted. Any project below it reduces RI, and will be rejected. That's exactly what's good for the group. RI is also flexible: head office can use a higher capital charge for a riskier division, or for riskier types of asset, which ROI can't do."
+    },
+    {
+     "type": "compare",
+     "heading": "ROI and RI compared",
+     "cols": [
+      "ROI",
+      "RI"
+     ],
+     "rows": [
+      [
+       "Type of measure",
+       "Relative: a percentage",
+       "Absolute: dollars"
+      ],
+      [
+       "Comparing divisions",
+       "Easy, whatever the size",
+       "Favours larger divisions"
+      ],
+      [
+       "Investment decisions",
+       "Can reject good projects",
+       "Goal congruent"
+      ],
+      [
+       "Cost of capital",
+       "Not needed",
+       "Needed, and can vary with risk"
+      ],
+      [
+       "Familiarity",
+       "Widely used",
+       "Less familiar to managers"
+      ]
+     ],
+     "say": "Let's compare them. ROI is a percentage, easy to compare across divisions of different sizes, and widely used. But it can lead to poor investment decisions. RI gives goal-congruent investment decisions and can reflect risk, but it's an absolute figure, so a large division will usually have a larger RI than a small one, even if it's less efficient. It needs a cost of capital, which may be hard to estimate. And it's less familiar to managers. Many groups report both, and set RI targets that reflect each division's size."
+    },
+    {
+     "type": "list",
+     "heading": "Limits shared by both",
+     "items": [
+      "Based on accounting profit: can be manipulated",
+      "Short-term: a single year",
+      "Asset base problems (topic four)",
+      "Ignore non-financial performance",
+      "Combine with a balanced scorecard"
+     ],
+     "say": "Both measures share some problems. They use accounting profit, which can be manipulated. They look at a single year, so both can encourage short-termism: a project with losses in year one and big profits later may be rejected, even if its net present value is positive. Both depend on how assets are valued, which is our next topic. And neither captures non-financial performance, so, as in Lecture 13, combine them with a balanced scorecard."
+    }
+   ],
+   "act": [
+    "Activity. A division has profit of five hundred thousand dollars and capital employed of three million. The cost of capital is ten per cent. It's offered a project costing one million that will earn a hundred and thirty thousand a year. Calculate ROI and RI before and after, and say what the manager would do under each. Pause the video.",
+    "Before: ROI is five hundred over three thousand, sixteen point seven per cent; RI is five hundred minus three hundred, two hundred thousand. The project returns thirteen per cent. After: ROI is six thirty over four thousand, fifteen point eight per cent, so an ROI manager rejects it. RI is six thirty minus four hundred, two hundred and thirty thousand, up thirty thousand, so an RI manager accepts it. Since thirteen per cent beats the ten per cent cost of capital, RI gives the right answer."
+   ]
+  },
+  {
+   "open": "Topic four: measuring the asset base. Learning outcome E2b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Assembly's ageing line, $000",
+     "rows": [
+      [
+       "Year 1",
+       600,
+       4000,
+       "15%"
+      ],
+      [
+       "Year 2",
+       600,
+       3000,
+       "20%"
+      ],
+      [
+       "Year 3",
+       600,
+       2000,
+       "30%"
+      ],
+      [
+       "Year 4",
+       600,
+       1000,
+       "60%"
+      ]
+     ],
+     "say": "How capital employed is measured makes a big difference. The Assembly division's main line cost four million dollars and is depreciated by a million a year. It earns a steady six hundred thousand dollars a year after depreciation. Using net book value, ROI is fifteen per cent in year one, twenty in year two, thirty in year three and sixty in year four. Nothing about the division's performance has changed: the asset is simply getting older.",
+     "cols": [
+      "Profit",
+      "NBV",
+      "ROI"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "The consequences",
+     "items": [
+      "Divisions with old assets look better than those with new ones",
+      "Managers delay replacing equipment",
+      "New investment makes ROI fall sharply",
+      "RI rises over time for the same reason",
+      "Comparisons between divisions are distorted"
+     ],
+     "say": "This creates serious problems. Divisions with old, heavily depreciated assets look better than those that have just invested. A manager approaching year four, with an ROI of sixty per cent, has a strong reason not to replace the line, even if it's becoming unreliable and costly to maintain. Any new investment causes ROI to drop sharply. RI rises over time for the same reason, because the capital charge falls. And comparing divisions becomes misleading."
+    },
+    {
+     "type": "compare",
+     "heading": "Alternative asset bases",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Net book value",
+       "Consistent with the financial statements",
+       "ROI rises as assets age"
+      ],
+      [
+       "Gross book value (original cost)",
+       "Stable, no ageing effect",
+       "Ignores wear; may overstate old assets"
+      ],
+      [
+       "Replacement cost",
+       "Current value; fair between divisions",
+       "Subjective and hard to estimate"
+      ],
+      [
+       "Annuity depreciation",
+       "Smooths returns over the asset's life",
+       "Complex, unfamiliar to managers"
+      ]
+     ],
+     "say": "There are alternatives. Gross book value, the original cost before depreciation, removes the ageing effect: Assembly's ROI would be fifteen per cent every year. But it ignores the fact that old assets wear out. Replacement cost values assets at what it would cost to replace them now, which is fair between divisions with assets of different ages, but it's subjective and hard to estimate. And some organisations use annuity depreciation to smooth the returns, but that's complex and unfamiliar. In the exam, discuss the trade-off, rather than declaring one correct."
+    },
+    {
+     "type": "list",
+     "heading": "What else goes in capital employed?",
+     "items": [
+      "Only assets the manager controls",
+      "Exclude head office assets, unless controllable",
+      "Include working capital the division manages",
+      "Cash held centrally is excluded",
+      "Leased assets: include for consistency"
+     ],
+     "say": "There are other questions too. Include only assets that the divisional manager controls. Shared head office assets, like the head office building, shouldn't be included unless the division can influence them. Include working capital that the division manages, such as its inventory and receivables, but not cash held centrally by treasury. And treat leased assets consistently, so that a division that leases equipment doesn't look better than one that buys it."
+    }
+   ],
+   "act": [
+    "Activity. Assembly is considering replacing its four-year-old line, with a net book value of one million, by a new line costing five million. The new line would raise profit from six hundred thousand to nine hundred thousand a year. Calculate ROI on net book value before and after, and explain what the manager is likely to do. Pause the video.",
+    "Before: six hundred over one thousand, sixty per cent. After: nine hundred over five thousand, eighteen per cent. ROI would collapse, so the manager is very likely to keep the old line, even if the new one is better for Arden. Using gross book value, or replacement cost, would make the comparison fairer: on gross book value, the old line's ROI is fifteen per cent, so the new line's eighteen looks like an improvement."
+   ]
+  },
+  {
+   "open": "Topic five: transfer pricing, and the minimum and maximum price. Learning outcomes E2c and E2d.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "What is a transfer price?",
+     "paras": [
+      "The price at which one division sells goods or services to another division of the same group.",
+      "It doesn't affect group profit directly: one division's revenue is the other's cost.",
+      "But it affects each division's reported profit, and so its decisions."
+     ],
+     "say": "A transfer price is the price at which one division of a group sells goods or services to another division of the same group. Components sells pumps to Assembly. The transfer price doesn't change the group's profit directly, because one division's revenue is exactly the other's cost. But it changes each division's reported profit, and so it changes their decisions: whether Components supplies internally, and whether Assembly buys internally or from outside."
+    },
+    {
+     "type": "list",
+     "heading": "Aims of a transfer pricing system",
+     "items": [
+      "Goal congruence: divisions make decisions good for the group",
+      "Fair performance measurement for both divisions",
+      "Preserve divisional autonomy",
+      "Simple to operate and understand",
+      "Multinational groups: tax and currency effects"
+     ],
+     "say": "A good transfer pricing system should achieve goal congruence, so that both divisions, acting in their own interests, make decisions that are best for the group. It should measure the performance of both divisions fairly. It should preserve divisional autonomy, so managers can make their own decisions. And it should be simple. In a multinational group, it also affects where profit is taxed, which we'll come to shortly. These aims can conflict: head office can always get the right decision by imposing it, but then autonomy is lost."
+    },
+    {
+     "type": "table",
+     "heading": "The Aura pump",
+     "rows": [
+      [
+       "Components: variable cost per pump",
+       40
+      ],
+      [
+       "Components: fixed overhead per pump",
+       15
+      ],
+      [
+       "Components: outside selling price",
+       70
+      ],
+      [
+       "Selling costs avoided on internal sales",
+       3
+      ],
+      [
+       "Outside supplier's price to Assembly",
+       68
+      ],
+      [
+       "Assembly needs a year",
+       10000
+      ]
+     ],
+     "say": "Here's the data for the Aura's pump. Components makes it for a variable cost of forty dollars, with fifteen dollars of fixed overhead absorbed per unit, a full cost of fifty-five. It sells the same pump to outside customers for seventy dollars, but those sales involve three dollars of selling and delivery costs that internal sales avoid. Assembly needs ten thousand pumps a year for the Aura, and an outside supplier has offered them at sixty-eight dollars."
+    },
+    {
+     "type": "formula",
+     "heading": "The minimum transfer price",
+     "big": "Minimum = marginal cost + opportunity cost to the selling division",
+     "sub": "Spare capacity: $40;  full capacity: 40 + (70 − 3 − 40) = $67",
+     "say": "The selling division must be no worse off by transferring. So the minimum transfer price is its marginal cost, plus any opportunity cost. If Components has spare capacity, there's no opportunity cost, and the minimum is the variable cost of forty dollars. If it's at full capacity, every pump sent to Assembly is one fewer sold outside, losing that contribution: seventy, less the three dollars of selling cost, less forty, twenty-seven dollars. So the minimum is sixty-seven. Fixed overhead isn't part of the minimum, because it doesn't change."
+    },
+    {
+     "type": "formula",
+     "heading": "The maximum transfer price",
+     "big": "Maximum = the buying division's best alternative",
+     "sub": "Here: the outside supplier's price of $68 (or the net revenue Assembly can earn, if lower)",
+     "say": "The buying division won't pay more than its best alternative. So the maximum transfer price is the price Assembly would pay outside: sixty-eight dollars. If there's no outside supplier, the maximum is the net marginal revenue Assembly earns from using the pump, which is the selling price of the Aura less Assembly's own variable costs, per pump. So at full capacity, any transfer price between sixty-seven and sixty-eight dollars will lead both divisions to choose the internal transfer, which is right for the group, because making the pump costs the group sixty-seven against sixty-eight outside."
+    },
+    {
+     "type": "text",
+     "heading": "When the minimum exceeds the maximum",
+     "paras": [
+      "If the outside supplier cut its price to $65, the minimum of $67 would exceed the maximum.",
+      "Then there should be no transfer: Assembly buys outside, Components sells outside.",
+      "Group gain: 67 − 65 = $2 a pump."
+     ],
+     "say": "What if the minimum is above the maximum? Suppose the outside supplier cuts its price to sixty-five dollars, and Components is at full capacity. The minimum of sixty-seven is now above the maximum of sixty-five. In that case, there should be no internal transfer. Assembly should buy outside at sixty-five, and Components should sell all its output to outside customers. The group is two dollars a pump better off. Head office should not force an internal transfer here, even though it may feel loyal to its own division."
+    }
+   ],
+   "act": [
+    "Activity. Division A makes a component with a variable cost of twenty-five dollars and sells it externally for forty. Division B can buy it externally for thirty-eight. Calculate the minimum and maximum transfer prices if A has spare capacity, and if A is at full capacity. Pause the video.",
+    "With spare capacity, the minimum is the variable cost of twenty-five, and the maximum is B's outside price of thirty-eight, so any price in that range works, and the transfer should happen. At full capacity, the minimum is twenty-five plus the fifteen of lost contribution: forty. The maximum is still thirty-eight. The minimum exceeds the maximum, so there should be no transfer: B buys outside, and A sells outside."
+   ]
+  },
+  {
+   "open": "Topic six: transfer pricing methods. Learning outcomes E2c and E2d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "At full cost plus 30%: $71.50",
+     "rows": [
+      [
+       "Components' price: 55 × 1.3",
+       71.5
+      ],
+      [
+       "Assembly's outside option",
+       68
+      ],
+      [
+       "Assembly's decision",
+       "buy outside"
+      ],
+      [
+       "Group cost of making internally: 40 + 27",
+       67
+      ],
+      [
+       "Group loss per pump: 68 − 67",
+       1
+      ],
+      [
+       "On 10,000 pumps a year",
+       10000,
+       "total"
+      ]
+     ],
+     "say": "Back to Arden. The Components manager insists on full cost plus thirty per cent: fifty-five times one point three, seventy-one fifty. That's above Assembly's outside option of sixty-eight, so Assembly buys outside. Components sells the ten thousand pumps to outside customers instead. But for the group, making internally would have cost sixty-seven, including the lost outside contribution, against sixty-eight outside. So Arden loses a dollar a pump, ten thousand dollars a year, because of a transfer price outside the range."
+    },
+    {
+     "type": "compare",
+     "heading": "Market-based transfer prices",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "When to use",
+       "A competitive outside market exists",
+       "Many components have no market"
+      ],
+      [
+       "Fairness",
+       "Divisions treated like independent firms",
+       "Market price may be temporary or distressed"
+      ],
+      [
+       "Adjustments",
+       "Deduct savings, e.g. selling costs",
+       "Choosing the right adjustment"
+      ]
+     ],
+     "say": "Where there's a competitive outside market for the item, the market price, adjusted for any costs saved by selling internally, is usually the best transfer price. Components would charge seventy minus three, sixty-seven: exactly the minimum at full capacity, and fair to both divisions, as if they were independent businesses. The problems are that many internal items have no outside market, and a market price may be temporary, for example a distress price from a struggling competitor."
+    },
+    {
+     "type": "compare",
+     "heading": "Cost-based transfer prices",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Variable cost",
+       "Right decision with spare capacity",
+       "Seller earns no profit"
+      ],
+      [
+       "Full cost",
+       "Covers the seller's fixed costs",
+       "Can exceed the buyer's outside price"
+      ],
+      [
+       "Cost plus mark-up",
+       "Seller earns a profit",
+       "Mark-up is arbitrary"
+      ],
+      [
+       "Standard, not actual, cost",
+       "Seller's inefficiency not passed on",
+       "Standards must be kept up to date"
+      ]
+     ],
+     "say": "Where there's no market, cost-based prices are common. Variable cost gives the right decision when the seller has spare capacity, but the selling division earns nothing, so it looks like a cost centre. Full cost covers fixed costs, but, as we've just seen, can push the price above the buyer's alternative. Cost plus a mark-up gives the seller a profit, but the mark-up is arbitrary. Whatever cost is used, it should be standard cost, not actual cost. Otherwise, the selling division passes its inefficiency to the buyer, and has no incentive to control costs."
+    },
+    {
+     "type": "list",
+     "heading": "Other approaches",
+     "items": [
+      "Two-part tariff: variable cost per unit + a fixed annual fee",
+      "Dual pricing: seller credited at market, buyer charged at variable cost",
+      "Negotiated price: managers agree within the range",
+      "Imposed price: head office decides, at a cost to autonomy"
+     ],
+     "say": "There are other options. A two-part tariff charges variable cost per unit, so the buyer sees the true marginal cost when deciding, plus a fixed annual fee to cover the seller's fixed costs and some profit. Dual pricing records a different price in each division: Components is credited with the market price, and Assembly is charged variable cost. It gives good decisions, but the divisional profits add up to more than the group's, which can confuse. A negotiated price lets managers agree a price within the range, which preserves autonomy, but takes time and may reflect bargaining power. And head office can impose a price, which gets the right decision but undermines autonomy and motivation."
+    },
+    {
+     "type": "text",
+     "heading": "Multinational transfer pricing",
+     "paras": [
+      "Different tax rates: a high transfer price into a high-tax country moves profit to a low-tax one.",
+      "Tax authorities require arm's length prices, following OECD guidelines, and may adjust prices and charge penalties.",
+      "Other issues: import duties, exchange rate movements, exchange controls on remitting profit, and fairness to local managers and minority shareholders."
+     ],
+     "say": "The syllabus now includes multinational issues. Suppose Arden opened a components plant in a country with a lower tax rate than the UK. A high price for pumps sold from that plant to UK assembly would move profit out of the UK, into the low-tax country, and reduce the group's total tax bill. That's why tax authorities insist on arm's length prices: the price independent businesses would agree, following OECD guidelines. If they think a price is artificial, they can adjust it and charge penalties. Transfer prices also affect import duties, which are often charged on the transfer price; exposure to exchange rate movements; the ability to get cash out of countries with exchange controls; and the fairness of performance measures for local managers and minority shareholders. So in a multinational group, the transfer price must balance goal congruence, tax rules and these other factors."
+    },
+    {
+     "type": "text",
+     "heading": "Recommendation for Arden",
+     "paras": [
+      "Use the market price less selling costs saved: $67 for the Aura pump.",
+      "Where there's no market, use standard variable cost plus a fixed fee (two-part tariff).",
+      "Judge Components on residual income, and let head office mediate disputes only when the group's interest is at stake."
+     ],
+     "say": "So what should Arden do? For the Aura pump, where there's a real outside market, use the market price less the selling costs saved: sixty-seven dollars. It's within the range, fair to both divisions, and simple. For items with no outside market, such as the Aura's custom motor, use a two-part tariff based on standard variable cost plus an agreed fixed fee. Judge the Components division on residual income rather than ROI, so it invests in the robot cell. And let head office mediate disputes only when the group's interests are at stake, to preserve autonomy as far as possible. That's the end of the syllabus content."
+    }
+   ],
+   "act": [
+    "Activity. Suppose Components has spare capacity, and charges Assembly full cost plus thirty per cent, seventy-one fifty, for a pump Assembly can buy outside at sixty-eight. What happens, and what transfer price would you recommend? Pause the video.",
+    "Assembly buys outside at sixty-eight. But with spare capacity, the pump costs the group only its variable cost of forty to make, so Arden loses twenty-eight dollars a pump. The transfer price should be between the minimum of forty and the maximum of sixty-eight. A two-part tariff of forty dollars per pump plus a fixed fee would lead Assembly to buy internally, while giving Components a contribution to its fixed costs."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: pumps for the Aura. The Components division has capital employed of eight million dollars and controllable profit of one point two million. It's considering a two million dollar robot cell that would earn two hundred and sixty thousand a year. Arden's cost of capital is twelve per cent. Components is at full capacity. It makes Aura pumps at a variable cost of forty dollars, with fifteen dollars of fixed overhead, and sells pumps outside for seventy dollars, with three dollars of selling costs. Assembly needs ten thousand Aura pumps a year, and an outside supplier offers them at sixty-eight. The Components manager insists on full cost plus thirty per cent: seventy-one fifty. Four questions.",
+  "Question one: Components' ROI is fifteen per cent now, and would fall to fourteen point six per cent with the cell, so a manager judged on ROI would reject it. Residual income is two hundred and forty thousand now, and would rise to two hundred and sixty thousand, so a manager judged on RI would accept it. The cell returns thirteen per cent, above the twelve per cent cost of capital, so RI gives the goal-congruent answer.",
+  "Question two: at full capacity, the minimum transfer price is the variable cost of forty, plus the lost outside contribution of twenty-seven: sixty-seven dollars. The maximum is Assembly's outside price: sixty-eight dollars.",
+  "Question three: at seventy-one fifty, Assembly will buy from the outside supplier at sixty-eight. Components will sell the pumps outside instead. But the cost to the group of supplying internally is sixty-seven, so Arden loses a dollar on each of ten thousand pumps: ten thousand dollars a year.",
+  "Question four: Arden should use a market-based transfer price, adjusted for the selling costs saved: sixty-seven dollars, or a negotiated price between sixty-seven and sixty-eight. Any cost-based price should use standard cost, not actual. Components should be judged on residual income, so it invests in the robot cell. And head office should step in only if the divisions can't agree a price within the range."
+ ],
+ "case_a": [
+  "ROI 15% → 14.6% (reject); RI 240 → 260 (accept)",
+  "Minimum $67; maximum $68",
+  "Assembly buys outside; Arden loses $10,000 a year",
+  "Market price less selling costs ($67); RI; mediate"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain why residual income may lead to better investment decisions than return on investment. Pause and plan your answer.",
+   "Up to two marks: a manager judged on ROI may reject a project whose return is above the cost of capital but below the division's current ROI, because it would reduce the division's ROI; or accept one below the cost of capital if the division's ROI is low. Up to two marks: under residual income, any project with a return above the cost of capital increases RI, so the manager's decision matches the group's interest, which is goal congruence. One mark for noting that RI can use different rates for different levels of risk."
+  ],
+  [
+   "Question two, four marks. Division A makes a component with a variable cost of twenty-five dollars and sells it externally for forty. Division B can buy it externally for thirty-eight. Calculate the minimum and maximum transfer prices if A has spare capacity, and if A is at full capacity. Pause the video.",
+   "With spare capacity: minimum twenty-five, the variable cost; maximum thirty-eight, B's outside price. Two marks. At full capacity: minimum twenty-five plus fifteen of lost contribution, forty dollars; maximum still thirty-eight. One mark. Because the minimum exceeds the maximum, there should be no transfer: B buys outside and A sells outside, for the final mark."
+  ]
+ ],
+ "close": "Here are the takeaways, for the last time. One: judge each manager on what they control, using the right type of responsibility centre. Two: ROI is controllable profit over capital employed; it's easy to compare, but can reject projects that beat the cost of capital. Three: residual income deducts a capital charge, and leads managers to accept any project that beats the cost of capital. Four: net book value makes ROI rise as assets age, which discourages replacement. Five: the minimum transfer price is marginal cost plus opportunity cost, and the maximum is the buyer's best outside price. And six: set a price within that range, usually the market price less savings, and both divisions will choose what's best for the group. That's the end of the course. Do the Lecture 14 exercises, then work through past exam questions from every part of the syllabus. Good luck in the exam, and thanks for watching."
+}

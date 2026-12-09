@@ -1,0 +1,633 @@
+{
+ "intro": "Welcome to Lecture 13, on measuring performance in every sector, learning outcomes E1, E3 and E4. This is the final part of the syllabus, and it's the part most often examined in Section C as a written performance evaluation. You'll calculate and interpret financial ratios, then look beyond them: at short-termism, non-financial indicators, the balanced scorecard and Fitzgerald and Moon's building block model. Then we'll leave the factory for the public and not-for-profit sector, where there's no profit to measure, and use value for money instead. Finally, we'll consider how external factors and behaviour affect any performance measure. We'll use two organisations: Arden, which has just had a disappointing year, and Rowan Vale Leisure Trust, a charity that runs leisure centres for its local council.",
+ "outcomes": "By the end of this lecture you'll be able to calculate and interpret profitability, liquidity and gearing measures, explain short-termism and the role of non-financial indicators, apply the balanced scorecard and the building block model, assess value for money in public and not-for-profit organisations, and explain how external factors and behaviour affect performance measurement.",
+ "warmup": [
+  "Here's the warm-up. A hospital cut its average waiting time in the emergency department from four hours to three. Is it performing better? What else would you want to know? Pause and think.",
+  "Not necessarily. Patients might be rushed through and come back a few days later. Costs might have soared because of agency staff. Staff might be exhausted and leaving. You'd want measures of quality, such as readmission rates; cost per patient; staff turnover; and patient satisfaction. One measure never tells the whole story, and if people are judged on one measure, they'll focus on it at the expense of everything else. Those two ideas run through this whole lecture."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: financial performance measures. Learning outcomes E1a and E1b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Arden: two years, $000",
+     "rows": [
+      [
+       "Revenue",
+       14000,
+       13200
+      ],
+      [
+       "Gross profit",
+       4200,
+       4224
+      ],
+      [
+       "Operating profit",
+       1400,
+       1584
+      ],
+      [
+       "Capital employed",
+       10000,
+       8800
+      ],
+      [
+       "Gross margin",
+       "30%",
+       "32%"
+      ],
+      [
+       "Operating margin",
+       "10%",
+       "12%"
+      ]
+     ],
+     "say": "Here are Arden's results. Revenue grew six per cent, from thirteen point two to fourteen million dollars. But gross profit was flat, so the gross margin fell from thirty-two to thirty per cent, perhaps because of higher steel prices, which we saw in Lecture 12. Operating profit fell from one point five eight four million to one point four million, so the operating margin fell from twelve to ten per cent. And capital employed rose from eight point eight to ten million, because of the investment in the Aura line.",
+     "cols": [
+      "This year",
+      "Last year"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Return on capital employed",
+     "big": "ROCE = operating profit ÷ capital employed = margin × asset turnover",
+     "sub": "This year: 10% × 1.4 = 14%;  last year: 12% × 1.5 = 18%",
+     "say": "The key profitability measure is return on capital employed: operating profit, before interest and tax, divided by capital employed, which is equity plus long-term debt. It shows how well the business uses its capital. ROCE can be broken into two parts: the operating margin, which measures profit per dollar of sales, times asset turnover, which measures sales per dollar of capital. This year, ten per cent times one point four gives fourteen per cent. Last year, twelve per cent times one point five gave eighteen. Both drivers fell."
+    },
+    {
+     "type": "list",
+     "heading": "Interpreting the fall in ROCE",
+     "items": [
+      "Margin: steel price rise, Aura launch and marketing costs",
+      "Asset turnover: new Aura line, not yet at full output",
+      "Learning curve: Aura costs still falling",
+      "Compare with industry and plans, not just last year",
+      "Expect recovery if Aura sales grow"
+     ],
+     "say": "Interpretation matters more than the numbers. The margin fell because of rising steel prices and the costs of launching the Aura, including marketing and early-batch labour times before learning kicks in. Asset turnover fell because the new line was bought this year, but hasn't yet reached full output. So the fall in ROCE may be temporary: it's the typical pattern of an investment year. To judge properly, compare with the plan for the Aura, and with competitors, not just with last year."
+    },
+    {
+     "type": "compare",
+     "heading": "Liquidity and gearing",
+     "cols": [
+      "Formula",
+      "Arden"
+     ],
+     "rows": [
+      [
+       "Current ratio",
+       "Current assets ÷ current liabilities",
+       "3,800 ÷ 2,500 = 1.52"
+      ],
+      [
+       "Quick ratio",
+       "(CA − inventory) ÷ CL",
+       "2,000 ÷ 2,500 = 0.80"
+      ],
+      [
+       "Receivable days",
+       "Receivables ÷ revenue × 365",
+       "1,700 ÷ 14,000 × 365 = 44"
+      ],
+      [
+       "Inventory days",
+       "Inventory ÷ cost of sales × 365",
+       "1,800 ÷ 9,800 × 365 = 67"
+      ],
+      [
+       "Gearing",
+       "Debt ÷ (debt + equity)",
+       "3,000 ÷ 10,000 = 30%"
+      ],
+      [
+       "Interest cover",
+       "Operating profit ÷ interest",
+       "1,400 ÷ 200 = 7 times"
+      ]
+     ],
+     "say": "Profitability isn't everything. Liquidity measures whether the business can pay its debts. Arden's current ratio is one point five two, and its quick ratio, which excludes inventory, is point eight. Receivables take forty-four days to collect, and inventory sits for sixty-seven days, which may reflect Aura stock built up before launch. Gearing measures financial risk: debt is thirty per cent of capital, and operating profit covers interest seven times. None of these is alarming, but they should be compared with the industry and watched as the Aura ramps up."
+    },
+    {
+     "type": "list",
+     "heading": "Using ratios well",
+     "items": [
+      "Compare: trends, budgets, competitors",
+      "Explain the cause, using the scenario",
+      "Link ratios together",
+      "Remember their limits: accounting policies, one point in time",
+      "Don't just calculate: interpret"
+     ],
+     "say": "A few rules for exam answers. Ratios mean nothing alone: compare them with previous years, with budgets, and with competitors. Explain the likely cause, using information in the scenario, rather than just saying a ratio went up or down. Link ratios together: the fall in asset turnover and the rise in inventory days both point to the Aura build-up. And remember the limits: accounting policies differ between companies, and the statement of financial position is just one day. Examiners consistently say the calculation marks are easy; the interpretation marks are where students lose out."
+    }
+   ],
+   "act": [
+    "Activity time. A rival dishwasher maker has operating profit of two million dollars on revenue of twenty-five million and capital employed of sixteen million. Calculate its ROCE, margin and asset turnover, and compare it with Arden. Pause the video.",
+    "ROCE is two over sixteen, twelve and a half per cent. Margin is two over twenty-five, eight per cent. Asset turnover is twenty-five over sixteen, about one point five six. So the rival earns a lower margin than Arden's ten per cent, but uses its assets harder. Arden's ROCE of fourteen per cent is still higher, despite the investment year, which suggests Arden competes on quality and price rather than volume."
+   ]
+  },
+  {
+   "open": "Topic two: short-termism and non-financial performance indicators. Learning outcomes E1c and E1d.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The problem of short-termism",
+     "paras": [
+      "Short-termism: decisions that improve short-term results at the expense of long-term performance.",
+      "Examples: cutting training, maintenance, research or marketing; delaying investment; squeezing suppliers.",
+      "Causes: bonuses on annual profit, pressure from investors, managers expecting to move on soon."
+     ],
+     "say": "Short-termism means decisions that improve this year's results at the expense of long-term performance. Arden could easily add half a million dollars to this year's profit by cutting training, delaying maintenance on the tub press, reducing marketing for the Aura, or squeezing suppliers. Each would hurt future performance. Short-termism is caused by bonuses linked to annual profit, pressure from investors, and managers who expect to move on before the consequences appear. Financial measures alone encourage it, because the benefits of training or maintenance don't show in this year's profit."
+    },
+    {
+     "type": "list",
+     "heading": "Limits of financial measures",
+     "items": [
+      "Historic: they report the past",
+      "Lagging: problems show up late",
+      "Can be manipulated by accounting choices",
+      "Ignore quality, customers, innovation and people",
+      "Encourage short-termism"
+     ],
+     "say": "Financial measures have other limits too. They're historic and lagging: by the time a quality problem shows up in profit, the damage is done. They can be manipulated through accounting choices, such as capitalising costs or timing provisions. And they ignore the things that create future profit: quality, customer satisfaction, innovation and people. That's why organisations use non-financial performance indicators, often called NFPIs, alongside them."
+    },
+    {
+     "type": "table",
+     "heading": "Arden's non-financial indicators",
+     "rows": [
+      [
+       "Warranty claims, % of units",
+       "2.1%",
+       "1.4%"
+      ],
+      [
+       "On-time delivery to retailers",
+       "94%",
+       "97%"
+      ],
+      [
+       "Customer satisfaction score (out of 10)",
+       7.8,
+       8.2
+      ],
+      [
+       "Staff turnover",
+       "11%",
+       "8%"
+      ],
+      [
+       "Press availability",
+       "92%",
+       "95%"
+      ],
+      [
+       "Energy per unit, kWh",
+       48,
+       52
+      ]
+     ],
+     "say": "Here are some of Arden's indicators. Warranty claims rose from one point four to two point one per cent of units: that's the tub blend from Lecture 11. On-time delivery fell from ninety-seven to ninety-four per cent. Customer satisfaction fell. Staff turnover rose to eleven per cent. Press availability fell. The only good news is energy use per unit, which fell, perhaps thanks to the environmental work in Lecture 4. These indicators warn that next year's financial results could suffer too, even if the Aura sells well.",
+     "cols": [
+      "This year",
+      "Last year"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Good NFPIs and reducing short-termism",
+     "items": [
+      "Linked to strategy and critical success factors",
+      "Leading: predict future financial results",
+      "Measurable, timely, and understood",
+      "Combined with financial measures",
+      "Rewards over several years; deferred bonuses; share schemes"
+     ],
+     "say": "Good non-financial indicators are linked to the organisation's strategy and its critical success factors, so they measure what really drives success. They're leading indicators, predicting future financial results. They're measurable, available quickly, and understood by the people being measured. To reduce short-termism, combine them with financial measures, link rewards to performance over several years, use deferred bonuses or share schemes, and evaluate investments over their whole life using net present value rather than first-year profit."
+    }
+   ],
+   "act": [
+    "Activity. Arden's warranty claims rose from one point four to two point one per cent of units sold, and on-time delivery fell from ninety-seven to ninety-four per cent. Explain why these matter for future profit. Pause the video.",
+    "Warranty claims cost money now, in repairs and replacements, and they damage Arden's reputation, which will cut future sales and the prices Arden can charge. Late deliveries upset retailers, who may give shelf space to rivals. Both are leading indicators: they warn of future falls in revenue and margin before those falls show up in the financial results, which is exactly why non-financial indicators are needed."
+   ]
+  },
+  {
+   "open": "Topic three: the balanced scorecard. Learning outcome E1e.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Kaplan and Norton's balanced scorecard",
+     "paras": [
+      "Developed by Robert Kaplan and David Norton in the 1990s.",
+      "Four perspectives, each with goals and measures linked to strategy.",
+      "Balances financial and non-financial, internal and external, lagging and leading measures."
+     ],
+     "say": "The balanced scorecard was developed by Robert Kaplan and David Norton. It measures performance from four perspectives, each with goals and measures linked to the organisation's strategy. It's balanced in several senses: financial and non-financial measures, internal and external views, and lagging measures of past results alongside leading measures of future performance. It's one of the most examined models in PM."
+    },
+    {
+     "type": "compare",
+     "heading": "Arden's balanced scorecard",
+     "cols": [
+      "Goal",
+      "Measure"
+     ],
+     "rows": [
+      [
+       "Financial: how do shareholders see us?",
+       "Restore returns",
+       "ROCE at least 15%; Aura margin"
+      ],
+      [
+       "Customer: how do customers see us?",
+       "Be the reliable British brand",
+       "98% on-time delivery; satisfaction 8.5"
+      ],
+      [
+       "Internal process: what must we excel at?",
+       "Right first time",
+       "Defects below 1%; press availability 96%"
+      ],
+      [
+       "Learning and growth: can we keep improving?",
+       "Innovate and develop people",
+       "20% of revenue from new products; training hours"
+      ]
+     ],
+     "say": "Here's a scorecard for Arden. The financial perspective asks how shareholders see the company: the goal is to restore returns, measured by ROCE of at least fifteen per cent and the Aura's margin. The customer perspective asks how customers see Arden: the goal is to be the reliable British brand, measured by on-time delivery and satisfaction. The internal business process perspective asks what Arden must excel at: getting it right first time, with defects below one per cent and press availability. And the learning and growth perspective asks whether Arden can keep improving: revenue from new products, and training hours per employee."
+    },
+    {
+     "type": "list",
+     "heading": "Cause and effect",
+     "items": [
+      "Learning: train press operators",
+      "Internal: fewer defects, higher availability",
+      "Customer: reliable delivery, fewer claims",
+      "Financial: higher sales, margin and ROCE"
+     ],
+     "say": "The perspectives are linked by cause and effect. If Arden trains its press operators, a learning and growth measure, defects fall and press availability rises, internal process measures. That means reliable deliveries and fewer warranty claims, customer measures. And that drives sales, margins and ROCE, the financial results. A good scorecard tells this story, so managers can see how their part contributes to the strategy."
+    },
+    {
+     "type": "list",
+     "heading": "Problems with the scorecard",
+     "items": [
+      "Choosing the right measures",
+      "Too many measures: information overload",
+      "Measures may conflict, e.g. cost v quality",
+      "Hard to weight measures for rewards",
+      "Non-financial data can be costly to collect",
+      "Managers may still focus on the financial ones"
+     ],
+     "say": "The scorecard has problems. Choosing measures is hard, and organisations often end up with too many. Measures can conflict: cutting costs may hurt quality. It's difficult to weight different measures when setting bonuses. Collecting good non-financial data can be expensive. And if rewards still depend mainly on profit, managers will still focus on the financial perspective. In the exam, apply the scorecard to the scenario: generic measures get few marks."
+    }
+   ],
+   "act": [
+    "Activity. Suggest one goal and one measure for each balanced scorecard perspective for the Aura, Arden's new smart dishwasher. Pause the video.",
+    "Financial: reach break-even quickly, measured by monthly Aura contribution against the target. Customer: be seen as the best smart dishwasher, measured by online review ratings or app usage. Internal process: hit the learning curve, measured by assembly hours per batch against the revised standard. Learning and growth: keep innovating, measured by the number of software updates or new app features released each year."
+   ]
+  },
+  {
+   "open": "Topic four: Fitzgerald and Moon's building block model. Learning outcome E1f.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Performance in service businesses",
+     "paras": [
+      "Services are intangible, variable, simultaneous and perishable, as we saw in Lecture 3.",
+      "Fitzgerald and Moon developed the building block model for service businesses.",
+      "Arden Care: Arden's service division, maintaining Pro dishwashers in hotels and cafés."
+     ],
+     "say": "Fitzgerald and Moon developed the building block model to measure performance in service businesses, where output is intangible, variable, produced and consumed at the same time, and perishable, as we saw in Lecture 3. Let's apply it to Arden Care, Arden's service division, whose engineers maintain and repair Pro dishwashers in hotels, cafés and pubs. If a café's dishwasher breaks down on a Saturday morning, how quickly Arden Care responds matters more than almost anything else."
+    },
+    {
+     "type": "compare",
+     "heading": "Block one: dimensions",
+     "cols": [
+      "Type",
+      "Arden Care measure"
+     ],
+     "rows": [
+      [
+       "Financial performance",
+       "Result",
+       "Profit per contract; revenue growth"
+      ],
+      [
+       "Competitiveness",
+       "Result",
+       "Market share; contract renewals"
+      ],
+      [
+       "Quality of service",
+       "Determinant",
+       "First-time fix rate; response time"
+      ],
+      [
+       "Flexibility",
+       "Determinant",
+       "Weekend cover; range of models serviced"
+      ],
+      [
+       "Resource utilisation",
+       "Determinant",
+       "Chargeable hours ÷ available hours"
+      ],
+      [
+       "Innovation",
+       "Determinant",
+       "New services, e.g. remote monitoring"
+      ]
+     ],
+     "say": "The first block is the dimensions of performance. Two are results: financial performance and competitiveness. Four are determinants, which drive those results: quality of service, flexibility, resource utilisation and innovation. For Arden Care, financial performance could be profit per contract; competitiveness, the renewal rate on service contracts. Quality, the first-time fix rate and response time. Flexibility, the ability to cover weekend call-outs. Resource utilisation, engineers' chargeable hours as a percentage of available hours. And innovation, new services such as remote monitoring through the Aura's smart technology."
+    },
+    {
+     "type": "compare",
+     "heading": "Block two: standards",
+     "cols": [
+      "Meaning",
+      "At Arden Care"
+     ],
+     "rows": [
+      [
+       "Ownership",
+       "Managers take part in setting them",
+       "Engineers help set response targets"
+      ],
+      [
+       "Achievability",
+       "Challenging but possible",
+       "4-hour response, not 1-hour"
+      ],
+      [
+       "Equity",
+       "Fair across units",
+       "Rural areas get longer targets"
+      ]
+     ],
+     "say": "The second block is standards: the targets set for each measure. They need ownership, which means managers participate in setting them, so they accept them. They must be achievable: challenging but possible, so a four-hour response, not one hour. And they must be equitable: fair across different units. Engineers covering rural Herefordshire can't be expected to match the response times of those in central Birmingham."
+    },
+    {
+     "type": "compare",
+     "heading": "Block three: rewards",
+     "cols": [
+      "Meaning",
+      "At Arden Care"
+     ],
+     "rows": [
+      [
+       "Clarity",
+       "Everyone understands the goals",
+       "Simple monthly dashboard"
+      ],
+      [
+       "Motivation",
+       "Rewards encourage the right effort",
+       "Bonus on fix rate and renewals"
+      ],
+      [
+       "Controllability",
+       "Only what managers can influence",
+       "Exclude parts delays from suppliers"
+      ]
+     ],
+     "say": "The third block is rewards. The reward system needs clarity: everyone understands the goals and how they're measured. It must motivate, rewarding the effort that matters, such as first-time fixes and contract renewals, not just the number of call-outs. And it should reflect controllability: managers are rewarded only on what they can influence. If an engineer can't fix a machine because a supplier hasn't delivered the part, that shouldn't count against them."
+    },
+    {
+     "type": "list",
+     "heading": "Applying the model in the exam",
+     "items": [
+      "Use all three blocks",
+      "Results v determinants: explain the link",
+      "Apply measures to the scenario",
+      "Standards and rewards are about behaviour"
+     ],
+     "say": "In the exam, use all three blocks. Explain that the results depend on the determinants: Arden Care's renewals and profit depend on its quality, flexibility and utilisation. Suggest measures specific to the scenario. And remember that standards and rewards are about behaviour: they determine whether people actually work towards the measures. The model is especially useful when a question describes a service business with problems in how targets are set or how staff are rewarded."
+    }
+   ],
+   "act": [
+    "Activity. Arden Care rewards engineers only on the number of jobs completed each week. Using the building block model, explain the problems and suggest improvements. Pause the video.",
+    "Rewarding the number of jobs encourages quick visits, not proper fixes, so the first-time fix rate and quality of service may fall, and repeat call-outs rise. It fails the motivation test, because it rewards the wrong effort, and it may fail controllability if job numbers depend on how many call-outs come in. Better: reward a balance of first-time fix rate, response time against an equitable standard, and customer satisfaction, set with engineers' input."
+   ]
+  },
+  {
+   "open": "Topic five: value for money in the public and not-for-profit sectors. Learning outcomes E3a to E3c.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Rowan Vale Leisure Trust",
+     "paras": [
+      "A charity running four leisure centres under contract to Rowan Vale Council.",
+      "Objectives: increase physical activity, especially among low-income residents, and break even.",
+      "Funded by customer fees and a council subsidy."
+     ],
+     "say": "Let's leave Arden. Rowan Vale Leisure Trust is a charity that runs four leisure centres, with swimming pools, gyms and sports halls, under a contract with Rowan Vale Council. Its objectives are to increase physical activity among residents, especially those on low incomes, and to break even. It's funded partly by customer fees and partly by a council subsidy. It doesn't aim to make a profit, so how should we judge its performance?"
+    },
+    {
+     "type": "list",
+     "heading": "Why performance is harder to measure",
+     "items": [
+      "Multiple objectives, which may conflict",
+      "Outputs are hard to measure: health, wellbeing",
+      "No profit and often no market price",
+      "Many stakeholders: council, residents, funders, staff",
+      "Political influence and long time horizons"
+     ],
+     "say": "Measuring performance in the public and not-for-profit sector is harder for several reasons. There are multiple objectives, which can conflict: raising prices helps Rowan Vale break even but cuts use by low-income residents. Outputs like better health are hard to measure, and they take years to appear. There's no profit figure and often no market price for the service. There are many stakeholders, including the council, residents, funders and staff, each with different priorities. And decisions can be political."
+    },
+    {
+     "type": "compare",
+     "heading": "Value for money: the three Es",
+     "cols": [
+      "Meaning",
+      "Rowan Vale measure"
+     ],
+     "rows": [
+      [
+       "Economy",
+       "Buying inputs of the right quality at the lowest cost",
+       "Energy price per kWh; staff cost per hour"
+      ],
+      [
+       "Efficiency",
+       "Getting the most output from the inputs",
+       "Cost per visit; visits per staff hour"
+      ],
+      [
+       "Effectiveness",
+       "Achieving the objectives",
+       "% residents active weekly; children swimming 25m"
+      ]
+     ],
+     "say": "The standard approach is value for money, measured by the three Es. Economy is about inputs: buying resources of the right quality at the lowest cost, such as the price per kilowatt hour of energy for the pools. Efficiency is about the relationship between inputs and outputs: cost per visit, or visits per staff hour. Effectiveness is about outcomes: whether the objectives are being achieved, such as the percentage of residents who are active each week, or the percentage of eleven-year-olds who can swim twenty-five metres."
+    },
+    {
+     "type": "table",
+     "heading": "Rowan Vale's results",
+     "rows": [
+      [
+       "Total cost, $m",
+       8.68,
+       8.4
+      ],
+      [
+       "Visits, millions",
+       1.4,
+       1.3
+      ],
+      [
+       "Cost per visit",
+       6.2,
+       6.46
+      ],
+      [
+       "Energy cost per kWh (regional average $0.33)",
+       "$0.31",
+       "$0.28"
+      ],
+      [
+       "Adult residents active weekly (target 40%)",
+       "38%",
+       "36%"
+      ],
+      [
+       "Customer satisfaction",
+       "82%",
+       "85%"
+      ],
+      [
+       "Council subsidy, $m",
+       1.9,
+       2.0
+      ]
+     ],
+     "say": "Here are Rowan Vale's results. Efficiency improved: cost per visit fell from six forty-six to six twenty, because visits grew by almost eight per cent while costs grew by just over three. Economy is mixed: energy prices rose eleven per cent, but Rowan Vale still pays less than the regional average for leisure trusts. Effectiveness improved but falls short: thirty-eight per cent of adults are active weekly, up from thirty-six, but below the council's target of forty. Customer satisfaction fell, which may be a warning about quality. And the trust needed less subsidy.",
+     "cols": [
+      "This year",
+      "Last year"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Other approaches",
+     "items": [
+      "Non-financial indicators and targets",
+      "Benchmarking against other trusts or councils",
+      "League tables: useful, but can be gamed",
+      "Balanced scorecard adapted: customer or community first",
+      "Effectiveness matters most, but is hardest to measure"
+     ],
+     "say": "Other tools help. Non-financial indicators and targets, like the council's forty per cent target. Benchmarking against similar trusts, as with the regional energy price. League tables, which make comparisons public, but can encourage gaming, such as focusing on easy visitors rather than low-income residents. And an adapted balanced scorecard, often with the customer or community perspective at the top instead of the financial one. The key point for the exam: effectiveness is the most important E, but the hardest to measure, and an organisation can be very efficient at doing the wrong things."
+    }
+   ],
+   "act": [
+    "Activity. A council's library service cut its opening hours by twenty per cent, which reduced costs by fifteen per cent. Visits fell by ten per cent. Assess the effect on economy, efficiency and effectiveness. Pause the video.",
+    "Economy is probably unchanged, since the price of each input hasn't changed. Efficiency improved: costs fell fifteen per cent while visits fell only ten, so cost per visit fell by about five and a half per cent. But effectiveness probably fell: fewer people are using the library, and if the objective is literacy or access for people without computers, the service is achieving less. So better efficiency doesn't mean better value for money."
+   ]
+  },
+  {
+   "open": "Topic six: external considerations and behavioural aspects. Learning outcomes E4a to E4c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Stakeholders and performance",
+     "cols": [
+      "Main interest",
+      "Possible measure"
+     ],
+     "rows": [
+      [
+       "Shareholders",
+       "Return and growth",
+       "ROCE, earnings, dividends"
+      ],
+      [
+       "Customers and retailers",
+       "Quality, price, reliability",
+       "Warranty claims, on-time delivery"
+      ],
+      [
+       "Employees",
+       "Pay, security, safety",
+       "Staff turnover, accident rate"
+      ],
+      [
+       "Suppliers",
+       "Prompt payment, steady orders",
+       "Payable days"
+      ],
+      [
+       "Community and government",
+       "Jobs, environment",
+       "Emissions, local employment"
+      ]
+     ],
+     "say": "Performance measures should reflect the interests of stakeholders, not just shareholders. Shareholders want return and growth. Customers and retailers want quality, price and reliability. Employees want fair pay, job security and safety. Suppliers want to be paid on time. The community and government care about jobs and the environment, measured by emissions and local employment. These interests can conflict: paying suppliers later improves Arden's cash, but hurts suppliers. A good performance management system makes these trade-offs visible."
+    },
+    {
+     "type": "text",
+     "heading": "Allowing for market conditions",
+     "paras": [
+      "Arden's profit fell, but the whole market shrank and every rival's margin fell too.",
+      "Compare with competitors and industry averages, not just with budget or last year.",
+      "Use relative targets, or planning and operational analysis, to separate uncontrollable factors."
+     ],
+     "say": "External conditions affect results. Arden's profit fell this year, but the whole dishwasher market shrank, as we saw in Lecture 12, and every rival's margin fell too. Judging Arden's managers against last year, or against an original budget, would be unfair. Better to compare with competitors and industry averages, use relative targets such as beating the market's growth, and use planning and operational analysis to separate factors outside managers' control. Also consider other external factors: exchange rates, government policy, and the actions of competitors."
+    },
+    {
+     "type": "list",
+     "heading": "Behavioural aspects of performance measurement",
+     "items": [
+      "What gets measured gets managed",
+      "Tunnel vision: focusing only on measured items",
+      "Gaming and manipulation of results",
+      "Sub-optimisation: one area at the expense of the whole",
+      "Myopia: short-term focus",
+      "Ossification: measures that never change"
+     ],
+     "say": "Finally, behaviour. The saying is: what gets measured gets managed. People focus on what's measured, and ignore what isn't, which is called tunnel vision. They may game the system, or manipulate results. A manager may optimise their own unit at the expense of the whole organisation, which is sub-optimisation. Short-term focus is called myopia. And an organisation may keep the same measures long after they've stopped being useful, which is ossification. The hospital waiting time in the warm-up is a classic example of tunnel vision."
+    },
+    {
+     "type": "list",
+     "heading": "Designing measures that work",
+     "items": [
+      "Link measures to strategy",
+      "Use a balanced set, not one measure",
+      "Involve people in setting targets",
+      "Make rewards fair and controllable",
+      "Review measures regularly",
+      "Allow for external factors"
+     ],
+     "say": "So, to design a performance measurement system that works: link measures to strategy, use a balanced set rather than one measure, involve people in setting targets, base rewards on what managers can control, review the measures regularly so they stay relevant, and allow for external factors. These points apply equally to Arden, Arden Care and Rowan Vale, and they lead us into the final lecture, on divisional performance."
+    }
+   ],
+   "act": [
+    "Activity. Tom Hale wants all managers' bonuses to be based only on operating profit. Explain two behavioural risks, and how to reduce them. Pause the video.",
+    "First, short-termism: managers may cut training, maintenance or marketing to hit this year's profit, damaging the future. Second, tunnel vision: they may ignore quality and customer service, which aren't measured, as with the rise in warranty claims. To reduce these risks, use a balanced set of measures such as a scorecard, compare with competitors to allow for market conditions, and include long-term elements such as deferred bonuses or targets over several years."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: value for money at Rowan Vale. Rowan Vale Leisure Trust is a charity that runs four leisure centres under a contract with Rowan Vale Council. Its objectives are to increase physical activity, especially among low-income residents, and to break even. This year it cost eight point six eight million dollars, against eight point four million last year, and had one point four million visits, up from one point three million. Its energy cost thirty-one cents per kilowatt hour, up from twenty-eight, against a regional average for leisure trusts of thirty-three. Thirty-eight per cent of adult residents are active weekly, up from thirty-six, against a council target of forty. Customer satisfaction fell from eighty-five to eighty-two per cent, and the council subsidy fell from two million to one point nine. Four questions.",
+  "Question one: cost per visit is six dollars twenty this year, against six forty-six last year, a four per cent improvement. Visits grew by seven point seven per cent while costs grew by only three point three per cent, so efficiency has improved, and the trust also needed less subsidy.",
+  "Question two: on economy, energy prices rose eleven per cent, which the trust couldn't fully control, but it still pays less than the regional average, so its buying looks good. On effectiveness, activity rose to thirty-eight per cent, which is progress, but it's still short of the forty per cent target. The fall in satisfaction is a warning that quality may be suffering. And we need data on low-income residents, because that's a key objective and the overall figure doesn't show it.",
+  "Question three: measuring performance is harder for Rowan Vale than for Arden because it has several objectives that can conflict, such as breaking even and attracting low-income residents. Its outputs, like better health, are hard to measure and take years to appear. There's no profit measure, there are many stakeholders, including the council and residents, and decisions can be political.",
+  "Question four: a scorecard for Rowan Vale might include, for the financial perspective, subsidy per visit; for the customer perspective, satisfaction, or visits by low-income residents; for the internal process perspective, pool availability or class fill rates; and for learning and growth, staff qualifications or new programmes launched for inactive groups."
+ ],
+ "case_a": [
+  "$6.20 v $6.46 per visit: efficiency improved 4%",
+  "Economy good v region; effectiveness short of target; satisfaction down",
+  "Multiple objectives, hard-to-measure outputs, no profit, stakeholders",
+  "Subsidy per visit; satisfaction; pool availability; staff skills"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the terms economy, efficiency and effectiveness in the context of a public sector organisation, with an example of each. Pause and plan your answer.",
+   "Economy means acquiring inputs of the right quality at the lowest cost, for example the price paid per kilowatt hour of energy, or per hour of agency staff. Efficiency means getting the maximum output from the inputs used, for example cost per visit or patients treated per doctor. Effectiveness means the extent to which the organisation achieves its objectives, for example the percentage of residents who are active, or exam pass rates in a school. Half to one mark for each meaning and example, up to four."
+  ],
+  [
+   "Question two, four marks. A company has operating profit of one point four million dollars, capital employed of ten million and revenue of fourteen million. Calculate ROCE, operating margin and asset turnover, and show how they're related. Pause the video.",
+   "ROCE is one point four over ten, fourteen per cent: one mark. Operating margin is one point four over fourteen, ten per cent: one mark. Asset turnover is fourteen over ten, one point four times: one mark. And ROCE equals margin times asset turnover: ten per cent times one point four is fourteen per cent, for the final mark."
+  ]
+ ],
+ "close": "Here are the takeaways. One: ROCE equals operating margin times asset turnover, and liquidity and gearing show risk; always interpret, don't just calculate. Two: financial measures lag, and invite short-termism; non-financial indicators lead. Three: the balanced scorecard uses four perspectives: financial, customer, internal business process, and learning and growth. Four: the building block model uses dimensions, standards and rewards, with results driven by determinants. Five: in the public and not-for-profit sectors, value for money means economy, efficiency and effectiveness, and effectiveness matters most. And six: allow for external conditions, and remember that measures shape behaviour. Do the Lecture 13 exercises next. In the final lecture, we look at divisional performance and transfer pricing. Thanks for watching."
+}

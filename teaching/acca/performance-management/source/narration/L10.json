@@ -1,0 +1,649 @@
+{
+ "intro": "Welcome to Lecture 10, on budgets and forecasting, learning outcomes D1 and D2. This is the start of the budgeting and control part of the syllabus. We'll look at why organisations budget at all, and at the people side of budgets: participation, targets and slack. Then the main types of budget: fixed and flexible, incremental and zero-based, rolling, activity-based, and the idea of beyond budgeting. Finally, three forecasting tools you must be able to calculate: the high-low method, time series with seasonal variation, and learning curves. Exam questions in this area often mix a calculation, such as a learning curve, with a discussion of which budgeting system suits the business. At Arden, Priya Shah is preparing the first budget for the Aura, and the usual incremental approach may not be good enough.",
+ "outcomes": "By the end of this lecture you'll be able to explain the purposes of budgets and the behavioural effects of participation, prepare a flexed budget and contrast incremental with zero-based budgeting, explain rolling budgets, activity-based budgeting and beyond budgeting, separate fixed and variable costs with the high-low method, forecast with a trend and seasonal variations, and calculate learning curve effects.",
+ "warmup": [
+  "Here's the warm-up. You're planning a family holiday budget. Do you start from what you spent last year and adjust it, or start from a blank sheet and justify every item? What might each approach miss? Pause and think about it.",
+  "Starting from last year is quick, and it's probably roughly right. But it repeats last year's waste: the expensive hire car nobody needed. It also misses changes, like the children being older. Starting from a blank sheet forces you to question everything, but it takes much longer. Most families mix the two. Businesses do the same: the first approach is incremental budgeting, the second is zero-based budgeting, and choosing between them is one of the key decisions in this lecture."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: the purposes of budgets, and their effect on behaviour. Learning outcomes D1a and D1b.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Six purposes of budgets",
+     "items": [
+      "Planning: think ahead, spot problems early",
+      "Coordination: sales, production and purchasing agree",
+      "Communication: everyone knows the targets",
+      "Motivation: a clear target to aim for",
+      "Control: compare actual with budget",
+      "Evaluation and authorisation"
+     ],
+     "say": "A budget is a quantified plan for a future period. Textbooks list several purposes, and you can remember them with the word PRIME, or simply as a list. Planning: thinking ahead and spotting problems, such as a cash shortage, before they happen. Coordination: making sure sales, production and purchasing plans fit together. Communication: telling every manager what's expected. Motivation: giving people a target. Control: comparing actual results with the budget and investigating differences. And evaluation and authorisation: judging managers' performance, and giving them authority to spend. The purposes can conflict. A budget used to motivate should be a stretching target, but one used for planning cash should be realistic."
+    },
+    {
+     "type": "compare",
+     "heading": "Top-down or bottom-up?",
+     "cols": [
+      "Imposed (top-down)",
+      "Participative (bottom-up)"
+     ],
+     "rows": [
+      [
+       "Who sets it",
+       "Senior management",
+       "Budget holders, then approved"
+      ],
+      [
+       "Speed",
+       "Quick",
+       "Slow, many rounds"
+      ],
+      [
+       "Knowledge",
+       "May lack local detail",
+       "Uses front-line knowledge"
+      ],
+      [
+       "Motivation",
+       "Can feel imposed",
+       "Ownership and commitment"
+      ],
+      [
+       "Main risk",
+       "Unrealistic, resented",
+       "Budgetary slack"
+      ]
+     ],
+     "say": "Who should set the budget? In an imposed, or top-down, budget, senior management decides. It's quick, consistent with strategy, and gives less room for games. But it may ignore local knowledge, and managers may resent it. In a participative, or bottom-up, budget, the people responsible help to set it. It uses their knowledge and builds commitment, but it takes longer, and it gives managers the chance to build in slack. Imposed budgets suit new businesses, crises and very junior staff. Participative budgets suit experienced managers in stable conditions. Many firms use a negotiated mix."
+    },
+    {
+     "type": "text",
+     "heading": "Budgetary slack",
+     "paras": [
+      "Slack: deliberately overstating costs or understating revenue.",
+      "Why: to make targets easy, protect bonuses, absorb surprises.",
+      "Signs: managers always beat budget; spending surges at year end.",
+      "Remedies: compare with benchmarks, link rewards to more than beating budget, and use ZBB."
+     ],
+     "say": "Budgetary slack is the difference between the budget a manager submits and the one they genuinely expect. Arden's sales manager forecasts eighteen hundred Pro sales when she privately expects twenty-one hundred. Why? To make her target easy to beat, protect her bonus, and give a cushion against surprises. Warning signs include managers who always beat budget, and spending rushes at the year end to avoid having next year's budget cut. Remedies include benchmarking against other divisions, rewarding more than just beating the budget, and challenging costs with zero-based budgeting."
+    },
+    {
+     "type": "list",
+     "heading": "Setting targets that motivate",
+     "items": [
+      "Challenging but achievable",
+      "Accepted by the manager",
+      "Within the manager's control",
+      "Linked to sensible rewards",
+      "Feedback during the year"
+     ],
+     "say": "Research suggests targets motivate best when they're challenging but achievable. A target that's too easy gives no reason to try. One that's too hard is rejected, and performance can fall below what an easier target would have produced. Targets should be accepted by the manager, cover only things they control, be linked to sensible rewards, and come with regular feedback. We'll come back to controllability in Lecture 14."
+    }
+   ],
+   "act": [
+    "Activity time. Tom Hale wants to impose next year's Assembly budget to save time. Give two arguments for and two against. Pause the video.",
+    "For: it's quicker, and it ensures the budget fits the company's plans for the Aura without being diluted by slack. Against: the assembly supervisors know far more about learning times and machine problems, so an imposed budget may be unrealistic; and they're less likely to commit to targets they had no say in, which could hurt motivation. A negotiated approach, where Tom sets the overall targets and supervisors build the detail, is a common compromise."
+   ]
+  },
+  {
+   "open": "Topic two: fixed and flexible budgets, and incremental and zero-based budgeting. Learning outcome D1c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Fixed and flexible budgets",
+     "cols": [
+      "Fixed budget",
+      "Flexible budget"
+     ],
+     "rows": [
+      [
+       "Activity level",
+       "One, set in advance",
+       "Adjusted to actual"
+      ],
+      [
+       "Use",
+       "Planning",
+       "Control"
+      ],
+      [
+       "Comparison with actual",
+       "Mixes volume and cost effects",
+       "Like with like"
+      ]
+     ],
+     "say": "A fixed budget is prepared for one level of activity, and it isn't changed when actual activity differs. That's fine for planning. But for control, comparing actual results with a fixed budget is misleading, because it mixes the effect of volume with the effect of efficiency and prices. A flexible budget is adjusted, or flexed, to the actual level of activity. Variable costs and revenue are recalculated for actual volume; fixed costs stay the same."
+    },
+    {
+     "type": "table",
+     "heading": "The Family line: one month, $000",
+     "rows": [
+      [
+       "Units",
+       1800,
+       1500,
+       1500
+      ],
+      [
+       "Revenue at $450",
+       810,
+       675,
+       682.5
+      ],
+      [
+       "Variable costs at $300",
+       540,
+       450,
+       462
+      ],
+      [
+       "Contribution",
+       270,
+       225,
+       220.5,
+       "total"
+      ],
+      [
+       "Fixed costs",
+       180,
+       180,
+       185
+      ],
+      [
+       "Profit",
+       90,
+       45,
+       35.5,
+       "total"
+      ]
+     ],
+     "say": "Here's the Family line for one month. The fixed budget was for eighteen hundred machines, at four hundred and fifty dollars each, with variable costs of three hundred and fixed costs of a hundred and eighty thousand. Budgeted profit, ninety thousand. Only fifteen hundred were made and sold. Actual profit was thirty-five and a half thousand. Compared with the fixed budget, variable costs look seventy-eight thousand favourable. But the flexed budget at fifteen hundred units shows variable costs should have been four hundred and fifty thousand. They were actually twelve thousand higher.",
+     "cols": [
+      "Fixed",
+      "Flexed",
+      "Actual"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Reconciling the profit: $000",
+     "rows": [
+      [
+       "Fixed budget profit",
+       90
+      ],
+      [
+       "Sales volume: 300 × $150",
+       -45
+      ],
+      [
+       "Flexed budget profit",
+       45,
+       "total"
+      ],
+      [
+       "Revenue: 682.5 − 675",
+       7.5
+      ],
+      [
+       "Variable costs: 450 − 462",
+       -12
+      ],
+      [
+       "Fixed costs: 180 − 185",
+       -5
+      ],
+      [
+       "Actual profit",
+       35.5,
+       "total"
+      ]
+     ],
+     "say": "Now we can explain the whole shortfall. Selling three hundred fewer machines, each with a contribution of a hundred and fifty, cost forty-five thousand. That takes us to the flexed profit of forty-five thousand. Then revenue was seven and a half thousand favourable, because the price was a bit higher. Variable costs were twelve thousand adverse, and fixed costs five thousand adverse. That gets us to the actual profit of thirty-five and a half thousand. This is the start of variance analysis, which we'll develop in Lectures 11 and 12."
+    },
+    {
+     "type": "compare",
+     "heading": "Incremental and zero-based budgeting",
+     "cols": [
+      "Incremental",
+      "Zero-based (ZBB)"
+     ],
+     "rows": [
+      [
+       "Starting point",
+       "Last year, adjusted",
+       "Zero: justify everything"
+      ],
+      [
+       "Time and cost",
+       "Low",
+       "High"
+      ],
+      [
+       "Waste",
+       "Carried forward",
+       "Challenged"
+      ],
+      [
+       "Suits",
+       "Stable, well-understood costs",
+       "Discretionary costs, e.g. marketing"
+      ]
+     ],
+     "say": "Incremental budgeting starts from last year's budget or actual results, and adds an increment for inflation and known changes. It's quick, cheap and easy to understand, and fine for stable costs. But it carries inefficiency forward year after year, and it encourages spend-it-or-lose-it. Zero-based budgeting starts from zero. Every activity must justify its cost as if it were new. It challenges waste and allocates resources where they add most value, but it's time-consuming, needs skilled managers, and can feel threatening. It suits discretionary costs, such as marketing, training and research, and public services."
+    },
+    {
+     "type": "list",
+     "heading": "Zero-based budgeting: the steps",
+     "items": [
+      "Define decision packages for each activity",
+      "Mutually exclusive packages: different ways to do it",
+      "Incremental packages: different levels of it",
+      "Evaluate and rank the packages",
+      "Fund in rank order up to the budget available"
+     ],
+     "say": "Here's how ZBB works. Managers describe each activity as a decision package. Mutually exclusive packages are alternative ways of doing the same thing: Arden could run its own showroom or use retailers. Incremental packages are different levels of the same activity: a basic marketing package, then extra packages for a TV campaign and social media. Senior managers rank all the packages by cost and benefit, and fund them in order until the money runs out. Because it's so much work, many organisations apply ZBB to one area each year, in rotation."
+    }
+   ],
+   "act": [
+    "Activity. Priya wants to use zero-based budgeting for marketing. Explain why it suits marketing better than direct materials. Pause the video.",
+    "Marketing is discretionary: there's no fixed link between spending and output, and spending tends to grow by habit. ZBB forces each campaign to show its benefit, so Arden can cut weak campaigns and fund the Aura launch. Direct materials are driven by production volume and set by standard quantities and prices, so a flexible, incremental approach is fine: there's little discretion to challenge."
+   ]
+  },
+  {
+   "open": "Topic three: rolling budgets, activity-based budgeting, and beyond budgeting. Learning outcomes D1c to D1f.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Rolling budgets",
+     "paras": [
+      "A rolling, or continuous, budget is updated regularly by adding a new period as each period ends.",
+      "Arden could budget the Aura quarterly: at the end of each quarter, revise the next three and add a new fourth.",
+      "There is always a twelve-month view ahead."
+     ],
+     "say": "A rolling budget, also called a continuous budget, is updated regularly by adding a new period as each one ends. For the Aura, Arden might budget by quarter. At the end of each quarter, it revises the next three in the light of what's happened, and adds a new quarter at the end. So there's always a full year ahead. This contrasts with a periodic budget, which is set once a year and gets steadily more out of date."
+    },
+    {
+     "type": "compare",
+     "heading": "Rolling budgets: weighing them up",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Realism",
+       "Up to date, reflects change",
+       "Time and cost of re-budgeting"
+      ],
+      [
+       "Planning",
+       "Always 12 months ahead",
+       "Managers may stop taking it seriously"
+      ],
+      [
+       "Control",
+       "Fairer targets in turbulence",
+       "Targets keep moving"
+      ],
+      [
+       "Suits",
+       "New products, fast change",
+       "Less needed in stable markets"
+      ]
+     ],
+     "say": "Rolling budgets keep plans realistic, so they suit new products and fast-changing markets, and they give managers fairer targets when conditions change. But they take a lot of time and effort, managers may treat each version as provisional, and moving targets can be demotivating, or can let managers off the hook. For a new product like the Aura, where learning times and demand are still being discovered, a rolling budget makes a lot of sense."
+    },
+    {
+     "type": "list",
+     "heading": "Activity-based budgeting",
+     "items": [
+      "Identify activities and cost drivers",
+      "Forecast the number of each driver",
+      "Budget = driver volume × cost per driver",
+      "Manage the activities, not just the departments"
+     ],
+     "say": "Activity-based budgeting applies the ideas of activity-based costing from Lecture 2 to planning. Identify the activities that cause overheads, such as set-ups, inspections and purchase orders, and their cost drivers. Forecast how many of each driver next year's plan will need. Multiply by the cost per driver. So if the Aura adds two hundred set-ups at a thousand dollars each, the set-up budget rises by two hundred thousand. It gives a much better picture of why overheads change, and it focuses managers on controlling activities. But it needs an ABC system to exist already, and it's costly."
+    },
+    {
+     "type": "text",
+     "heading": "Feed-forward and beyond budgeting",
+     "paras": [
+      "Feedback control compares actual results with plan, after the event.",
+      "Feed-forward control compares the forecast with plan, so action is taken before problems happen.",
+      "Beyond budgeting abandons the fixed annual budget: relative targets, rolling forecasts, devolved decisions."
+     ],
+     "say": "Two more ideas. Traditional budgetary control is feedback: compare actual with budget after the event and investigate. Feed-forward control compares the latest forecast with the plan, so managers can act before the problem happens. Rolling forecasts support this. Beyond budgeting goes further. Its supporters argue the annual budget is slow, encourages gaming and keeps decisions at the top. They suggest replacing it with relative targets, such as beating competitors or last year, rolling forecasts, resources available on demand, and decisions devolved to front-line teams. Critics point out that it needs a strong culture and good information."
+    },
+    {
+     "type": "list",
+     "heading": "Changing the budget system",
+     "items": [
+      "Why: the old system no longer fits",
+      "Costs: time, training, software",
+      "Resistance: managers used to the old way",
+      "Steps: plan, pilot, train, review"
+     ],
+     "say": "The syllabus also asks how an organisation changes its budget system. Change is needed when the old system no longer fits, for example when the market becomes turbulent. It costs time, training and perhaps new software. Managers who are comfortable with the old system may resist, especially if the new one threatens their slack. So plan carefully, pilot it in one area, such as the Aura, train people, and review the results before rolling it out."
+    }
+   ],
+   "act": [
+    "Activity. Arden's Aura is new, its demand is uncertain, and the assembly team is still learning. Recommend a budgeting approach for the Aura, and explain one drawback. Pause the video.",
+    "A rolling quarterly budget suits the Aura, because demand estimates and labour times will change as Arden learns, and the budget can be updated each quarter. Activity-based budgeting could be used for its overheads, such as set-ups and testing. The drawback is the time and cost of updating every quarter, and the risk that managers stop treating the targets seriously because they keep changing."
+   ]
+  },
+  {
+   "open": "Topic four: the high-low method. Learning outcome D2a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Why separate fixed and variable costs?",
+     "paras": [
+      "Flexible budgets need variable cost per unit and fixed cost.",
+      "Many costs are semi-variable: a fixed element plus a variable element.",
+      "The high-low method splits them using past data."
+     ],
+     "say": "To flex a budget, or forecast costs, we need to know how much of a cost is fixed and how much varies with activity. Many costs are semi-variable. Arden's maintenance cost includes a fixed contract and parts that vary with machine use. The high-low method is a simple way to split them using past records."
+    },
+    {
+     "type": "table",
+     "heading": "Arden's maintenance cost",
+     "rows": [
+      [
+       "Highest activity: March",
+       2400,
+       58000
+      ],
+      [
+       "Lowest activity: August",
+       1600,
+       46000
+      ],
+      [
+       "Difference",
+       800,
+       12000,
+       "total"
+      ]
+     ],
+     "say": "Here's the data. Take the highest and lowest activity levels, not the highest and lowest costs. In March, the factory made twenty-four hundred units, and maintenance cost fifty-eight thousand dollars. In August, during the summer shutdown, it made sixteen hundred, and the cost was forty-six thousand. The difference is eight hundred units and twelve thousand dollars. Because fixed costs don't change, the whole difference must be variable cost.",
+     "cols": [
+      "Units",
+      "Cost $"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "The high-low calculation",
+     "big": "VC per unit = 12,000 ÷ 800 = $15",
+     "sub": "Fixed cost = 58,000 − (2,400 × 15) = $22,000",
+     "say": "So variable cost per unit is twelve thousand divided by eight hundred, fifteen dollars. To find the fixed cost, take either point. At the high point, total cost is fifty-eight thousand; variable cost is twenty-four hundred times fifteen, thirty-six thousand; so fixed cost is twenty-two thousand. Check with the low point: sixteen hundred times fifteen is twenty-four thousand, plus twenty-two thousand is forty-six thousand. Correct. The cost formula is twenty-two thousand plus fifteen dollars a unit."
+    },
+    {
+     "type": "text",
+     "heading": "Step costs and inflation",
+     "paras": [
+      "If fixed costs step up between the two points, adjust for the step before calculating.",
+      "If prices have changed, restate costs to the same price level using an index first.",
+      "Then use the formula to forecast: at 2,000 units, 22,000 + 30,000 = $52,000."
+     ],
+     "say": "Two complications appear in exam questions. First, a step in fixed costs: if, say, an extra supervisor is needed above two thousand units, remove the step from the high point before calculating, then add it back when forecasting at that level. Second, inflation: if the two costs come from different price levels, restate them to the same level using an index before you start. Then use the formula. At two thousand units, the forecast is twenty-two thousand plus thirty thousand, fifty-two thousand dollars."
+    },
+    {
+     "type": "list",
+     "heading": "Limitations of high-low",
+     "items": [
+      "Uses only two observations",
+      "Extreme points may be unusual",
+      "Assumes a linear relationship",
+      "Only valid within the relevant range",
+      "Regression uses all the data"
+     ],
+     "say": "The high-low method is quick and easy, but it uses only two observations, and the highest and lowest months may be unusual, like August's shutdown. It assumes a straight-line relationship, and the formula is only reliable within the range of the data. Linear regression, which you may meet in spreadsheet work, uses all the data points and gives a more reliable line."
+    }
+   ],
+   "act": [
+    "Activity. Arden's power cost was thirty-one thousand dollars when output was three thousand units, and twenty-three thousand at two thousand units. Fixed costs rise by four thousand dollars when output exceeds twenty-eight hundred units. Estimate the variable cost per unit and the fixed cost below twenty-eight hundred units. Pause the video.",
+    "Remove the step from the high point: thirty-one thousand minus four thousand is twenty-seven thousand. The difference is now four thousand dollars over a thousand units, so variable cost is four dollars a unit. Fixed cost at the low point is twenty-three thousand minus eight thousand, fifteen thousand. Above twenty-eight hundred units, fixed cost is nineteen thousand."
+   ]
+  },
+  {
+   "open": "Topic five: time series analysis and seasonal variation. Learning outcome D2b.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Components of a time series",
+     "items": [
+      "Trend (T): the underlying long-term direction",
+      "Seasonal variation (S): a regular pattern within a year",
+      "Cyclical variation (C): longer economic cycles",
+      "Random variation (R): unpredictable"
+     ],
+     "say": "A time series is a set of values recorded over time, like Arden's quarterly Family sales. It has four components. The trend is the underlying long-term direction. Seasonal variation is the regular short-term pattern: dishwasher sales rise before Christmas and in autumn as people move house. Cyclical variation follows longer economic cycles. And random variation is the unpredictable remainder, such as a strike at a retailer."
+    },
+    {
+     "type": "text",
+     "heading": "Finding the trend",
+     "paras": [
+      "Moving averages smooth out the seasonal pattern.",
+      "For quarterly data, use a four-quarter moving average, then centre it.",
+      "Alternatively, fit a line by regression: here, trend = 4,200 + 50t."
+     ],
+     "say": "To find the trend, we smooth out the seasonal pattern. With quarterly data, take a four-quarter moving average, which includes one of each season, then centre it, because the average of four quarters falls between two of them. Alternatively, fit a straight line using regression. Arden's analysis gives a trend of four thousand two hundred plus fifty t, where t is the quarter number. So sales are growing by fifty machines a quarter."
+    },
+    {
+     "type": "compare",
+     "heading": "Additive and multiplicative models",
+     "cols": [
+      "Additive",
+      "Multiplicative"
+     ],
+     "rows": [
+      [
+       "Model",
+       "Actual = T + S",
+       "Actual = T × S"
+      ],
+      [
+       "Seasonal variation",
+       "Units, e.g. +400",
+       "Index, e.g. 1.08"
+      ],
+      [
+       "Sum or average",
+       "Variations add to zero",
+       "Indices average 1"
+      ],
+      [
+       "Suits",
+       "Stable seasonal swings",
+       "Swings that grow with the trend"
+      ]
+     ],
+     "say": "There are two ways to combine trend and seasonal variation. In the additive model, actual equals trend plus seasonal variation, measured in units, and the four variations add up to zero. In the multiplicative model, actual equals trend times a seasonal index, such as one point oh eight, and the indices average one. Use the additive model when the seasonal swings stay the same size; use the multiplicative model when they grow with the trend."
+    },
+    {
+     "type": "table",
+     "heading": "Forecasting Family sales",
+     "rows": [
+      [
+       "Q1 variation",
+       -300
+      ],
+      [
+       "Q2 variation",
+       100
+      ],
+      [
+       "Q3 variation",
+       -200
+      ],
+      [
+       "Q4 variation",
+       400
+      ],
+      [
+       "Quarter 12 (a Q4): trend 4,200 + 600",
+       4800
+      ],
+      [
+       "Plus Q4 variation",
+       400
+      ],
+      [
+       "Forecast",
+       5200,
+       "total"
+      ]
+     ],
+     "say": "Arden's additive seasonal variations are minus three hundred in quarter one, plus a hundred in quarter two, minus two hundred in quarter three, and plus four hundred in quarter four. They add to zero, as they should. To forecast quarter twelve, which is a fourth quarter, first find the trend: forty-two hundred plus fifty times twelve, forty-eight hundred. Then add the seasonal variation of four hundred. The forecast is fifty-two hundred machines."
+    },
+    {
+     "type": "list",
+     "heading": "Limits of time series forecasts",
+     "items": [
+      "Assume the past pattern continues",
+      "Ignore new products and competitors",
+      "Trend may not be linear",
+      "Further ahead = less reliable"
+     ],
+     "say": "Time series forecasts assume the past pattern will continue. They can't predict the effect of new events, such as the Aura taking sales from the Family, or a competitor's price cut. The trend may not be a straight line, and the further ahead you forecast, the less reliable it is. So treat the forecast as a starting point, and adjust it for what managers know about the future."
+    }
+   ],
+   "act": [
+    "Activity. Using a trend of forty-two hundred plus fifty t and the same seasonal variations, forecast Family sales for quarters thirteen and fourteen. Pause the video.",
+    "Quarter thirteen is a first quarter. The trend is forty-two hundred plus six hundred and fifty, forty-eight fifty, less three hundred: forty-five fifty. Quarter fourteen is a second quarter. The trend is forty-two hundred plus seven hundred, forty-nine hundred, plus a hundred: five thousand machines."
+   ]
+  },
+  {
+   "open": "Topic six: learning curves. Learning outcomes D2c to D2e.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The learning effect",
+     "paras": [
+      "When people repeat a new task, they get faster.",
+      "Wright's rule: each time cumulative output doubles, the cumulative average time per unit falls to a fixed percentage of its previous value.",
+      "That percentage is the learning rate, e.g. 80%."
+     ],
+     "say": "When a team starts a new, complex task, it gets faster with practice. The learning curve puts a number on this. Each time cumulative output doubles, the cumulative average time per unit falls to a fixed percentage of its previous value. That percentage is the learning rate. On an eighty per cent curve, doubling output cuts the average time to eighty per cent of what it was. Note: it's the cumulative average time that falls, not the time for the latest unit."
+    },
+    {
+     "type": "table",
+     "heading": "The Aura on an 80% curve",
+     "rows": [
+      [
+       "1 batch",
+       500,
+       500
+      ],
+      [
+       "2 batches",
+       400,
+       800
+      ],
+      [
+       "4 batches",
+       320,
+       1280
+      ],
+      [
+       "8 batches",
+       256,
+       2048
+      ],
+      [
+       "16 batches",
+       204.8,
+       3276.8,
+       "total"
+      ]
+     ],
+     "say": "Arden's first batch of a hundred Auras took five hundred hours. With an eighty per cent learning rate, the average for two batches is four hundred, so two batches take eight hundred hours: the second took just three hundred. For four batches the average is three twenty, a total of twelve eighty. For eight batches, two fifty-six, a total of two thousand and forty-eight. For sixteen, two hundred and four point eight. To find the time for batches five to eight, subtract: two thousand and forty-eight minus twelve eighty is seven hundred and sixty-eight hours.",
+     "cols": [
+      "Average hrs",
+      "Total hrs"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "The learning curve formula",
+     "big": "y = ax^b",
+     "sub": "y = cumulative average time; a = first unit; x = cumulative units; b = log r ÷ log 2",
+     "say": "For quantities that aren't doublings, use the formula, which is on the exam formula sheet. y is the cumulative average time per unit, a is the time for the first unit, x is the cumulative number of units, and b is the learning index: the log of the learning rate divided by the log of two. For eighty per cent, b is minus point three two one nine."
+    },
+    {
+     "type": "table",
+     "heading": "Ten batches and the tenth batch",
+     "rows": [
+      [
+       "Average for 10: 500 × 10^−0.3219",
+       238.25
+      ],
+      [
+       "Total for 10 batches",
+       2382.55
+      ],
+      [
+       "Average for 9: 500 × 9^−0.3219",
+       246.47
+      ],
+      [
+       "Total for 9 batches",
+       2218.27
+      ],
+      [
+       "Time for the 10th batch",
+       164.28,
+       "total"
+      ]
+     ],
+     "say": "Let's use it. For ten batches, ten to the power of minus point three two one nine is point four seven six five, so the average is two hundred and thirty-eight point two five hours, and the total is two thousand three hundred and eighty-two point five five. For nine batches, the average is two hundred and forty-six point four seven, a total of two thousand two hundred and eighteen point two seven. So the tenth batch alone takes a hundred and sixty-four point two eight hours. A common exam question asks for the time of one particular unit: always find two cumulative totals and subtract."
+    },
+    {
+     "type": "list",
+     "heading": "Using and limiting the learning curve",
+     "items": [
+      "Uses: pricing, budgeting labour, standard setting",
+      "Uses: target costing and life-cycle costing",
+      "Needs: new, manual, repetitive work",
+      "Needs: stable team, no long breaks",
+      "Steady state: learning eventually stops",
+      "Learning rate is hard to estimate"
+     ],
+     "say": "Learning curves matter for budgeting labour hours and cost, for setting standards, for pricing, and for target and life-cycle costing in Lecture 3: if you price the Aura using the first batch's cost, you'll overprice it. But the effect only applies to new, labour-intensive, repetitive work, carried out by a stable team without long breaks. It eventually stops, at a steady state, after which time per unit is constant. And the learning rate itself is hard to estimate in advance. If the standard is set with a learning curve that doesn't happen, labour variances will be adverse, which we'll see in Lecture 12."
+    }
+   ],
+   "act": [
+    "Activity. A new process takes two hundred hours for the first unit, and a ninety per cent learning curve applies. Calculate the total time for the first eight units, and the time for units five to eight. Pause the video.",
+    "The average falls from two hundred to a hundred and eighty for two units, a hundred and sixty-two for four, and a hundred and forty-five point eight for eight. Total for eight units is eleven hundred and sixty-six point four hours. Total for four is six hundred and forty-eight. So units five to eight take five hundred and eighteen point four hours."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: budgeting for the Aura. Priya Shah is preparing the Aura's first budget. The first batch of a hundred Auras took five hundred assembly hours, and the team expects an eighty per cent learning curve. Assembly maintenance cost was fifty-eight thousand dollars in March, with twenty-four hundred units across all models, and forty-six thousand in August, with sixteen hundred. Family sales follow a trend of forty-two hundred plus fifty t, with seasonal variations of minus three hundred, plus a hundred, minus two hundred, and plus four hundred. Tom Hale wants to keep the usual incremental annual budget. Four questions.",
+  "Question one: by the high-low method, variable cost is twelve thousand over eight hundred, fifteen dollars a unit, and fixed cost is twenty-two thousand. At two thousand units, maintenance is forecast at fifty-two thousand dollars.",
+  "Question two: quarter twelve is a fourth quarter. The trend is forty-eight hundred, plus a seasonal variation of four hundred: fifty-two hundred Family machines.",
+  "Question three: batches five to eight take two thousand and forty-eight minus twelve eighty, seven hundred and sixty-eight hours. For ten batches, the formula gives an average of two hundred and thirty-eight point two five hours a batch, and a total of two thousand three hundred and eighty-two and a half.",
+  "Question four: an incremental annual budget doesn't suit the Aura. There's no last year to build on, demand is uncertain, and labour time is falling as the team learns. A rolling quarterly budget would let Arden update both. Activity-based budgeting would help with the Aura's overheads, and the incremental approach can stay for stable costs in the mature lines. Priya should involve the assembly supervisors, because they understand the learning, but watch for slack."
+ ],
+ "case_a": [
+  "VC $15, FC $22,000; cost at 2,000 units $52,000",
+  "4,800 + 400 = 5,200",
+  "Batches 5–8: 768 hours; 10 batches: 238.25 average, 2,382.5 total",
+  "Rolling quarterly budget, ABB for overheads, participation with care"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain three advantages and one disadvantage of zero-based budgeting. Pause and plan your answer.",
+   "One mark each for three advantages: it challenges existing activities and removes waste, rather than carrying it forward; it allocates resources to the activities that add most value; it makes managers understand their costs and the alternatives; and it responds to change. One mark for a disadvantage: it's time-consuming and expensive; it needs skilled managers; managers may resist it; and ranking decision packages can be subjective."
+  ],
+  [
+   "Question two, four marks. The first unit of a new product takes two hundred hours, and a ninety per cent learning curve applies. Calculate the total time for the first eight units. Pause the video.",
+   "Use doubling. One unit, two hundred hours average. Two units, a hundred and eighty. Four units, a hundred and sixty-two. Eight units, a hundred and forty-five point eight. That's three marks for the averages. The total is eight times a hundred and forty-five point eight: eleven hundred and sixty-six point four hours, for the last mark. If you used the formula, eight to the power of minus point one five two gives the same answer."
+  ]
+ ],
+ "close": "Here are the takeaways. One: budgets plan, coordinate, communicate, motivate, control and evaluate, and participation helps motivation but invites slack. Two: always flex the budget to actual activity before comparing. Three: incremental budgets are quick but carry waste forward; zero-based budgets justify everything from zero; rolling budgets keep a twelve-month view. Four: the high-low method divides the change in cost by the change in activity. Five: a forecast is the trend plus the seasonal variation, or times the seasonal index. And six: on a learning curve, each doubling of cumulative output cuts the cumulative average time to the learning rate. Do the Lecture 10 exercises next. In Lecture 11 we turn to standard costing and mix and yield variances. Thanks for watching."
+}

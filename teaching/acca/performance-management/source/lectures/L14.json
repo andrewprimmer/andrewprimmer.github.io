@@ -1,0 +1,771 @@
+{
+ "meta": {
+  "n": 14,
+  "short": "Divisional performance and transfer pricing",
+  "title": "Divisional performance and transfer pricing",
+  "week": 14,
+  "ch": "E2a–E2d",
+  "part": "Performance measurement",
+  "summary": "Divisional structures and responsibility centres, return on investment and residual income, the effect of each on investment decisions and goal congruence, the choice of asset base, and transfer pricing: the minimum and maximum transfer price, and market, cost-based and negotiated methods."
+ },
+ "videos": [
+  {
+   "id": "14.1",
+   "title": "Divisions and responsibility centres",
+   "lecture": "Lecture 14 · Divisional performance and transfer pricing",
+   "take": "Cost, revenue, profit and investment centres; judge each manager on what they control",
+   "read": "Syllabus E2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Arden has two divisions: Components makes motors and pumps, and Assembly builds the dishwashers. How should each be judged?"
+    },
+    {
+     "type": "compare",
+     "heading": "Responsibility centres",
+     "cols": [
+      "Manager controls",
+      "Measure"
+     ],
+     "rows": [
+      [
+       "Cost centre",
+       "Costs",
+       "Variances"
+      ],
+      [
+       "Revenue centre",
+       "Revenue",
+       "Sales v target"
+      ],
+      [
+       "Profit centre",
+       "Costs and revenue",
+       "Controllable profit"
+      ],
+      [
+       "Investment centre",
+       "Profit and assets",
+       "ROI, RI"
+      ]
+     ],
+     "say": "A cost centre manager controls costs. A revenue centre manager controls sales. A profit centre controls both. An investment centre also controls investment in assets, so it's judged on return."
+    },
+    {
+     "type": "list",
+     "heading": "Why divisionalise?",
+     "items": [
+      "Faster, local decisions",
+      "Motivates divisional managers",
+      "Frees head office for strategy",
+      "Trains future leaders"
+     ],
+     "say": "Divisions allow faster, better-informed decisions, motivate managers, free head office for strategy, and train future leaders."
+    },
+    {
+     "type": "list",
+     "heading": "The risks",
+     "items": [
+      "Divisions act against the group",
+      "Duplicated costs",
+      "Internal trading disputes"
+     ],
+     "say": "But divisions may act against the group's interests, duplicate costs, and argue over internal trading."
+    },
+    {
+     "type": "key",
+     "big": "Goal congruence",
+     "sub": [
+      "What's good for the division",
+      "should be good for the group"
+     ],
+     "say": "The aim is goal congruence: what's good for the division should be good for the whole group."
+    },
+    {
+     "type": "quiz",
+     "q": "A division whose manager decides on new machinery is…",
+     "opts": [
+      "A cost centre",
+      "A revenue centre",
+      "A profit centre",
+      "An investment centre"
+     ],
+     "answer": 3,
+     "say": "Quick check. A division whose manager decides on buying new machinery. Which type of centre? Pause and pick.",
+     "reveal": "It's D, an investment centre."
+    }
+   ]
+  },
+  {
+   "id": "14.2",
+   "title": "Return on investment",
+   "lecture": "Lecture 14 · Divisional performance and transfer pricing",
+   "take": "ROI = controllable profit ÷ capital employed; easy to compare, but can discourage good investment",
+   "read": "Syllabus E2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The Components division earned one point two million dollars on eight million of assets. Is that good?"
+    },
+    {
+     "type": "formula",
+     "heading": "Return on investment",
+     "big": "ROI = 1.2 ÷ 8 = 15%",
+     "sub": [
+      "Controllable profit ÷ capital employed"
+     ],
+     "say": "Return on investment is controllable profit divided by capital employed: one point two over eight, fifteen per cent."
+    },
+    {
+     "type": "list",
+     "heading": "Strengths of ROI",
+     "items": [
+      "A percentage: easy to understand",
+      "Compare divisions of any size",
+      "Links profit to assets used"
+     ],
+     "say": "ROI is a percentage, so it's easy to understand and compare between divisions of different sizes, and it links profit to the assets used."
+    },
+    {
+     "type": "table",
+     "heading": "A new robot cell, $000",
+     "cols": [
+      "Profit",
+      "Capital",
+      "ROI"
+     ],
+     "rows": [
+      [
+       "Now",
+       1200,
+       8000,
+       "15%"
+      ],
+      [
+       "Robot cell",
+       260,
+       2000,
+       "13%"
+      ],
+      [
+       "After",
+       1460,
+       10000,
+       "14.6%",
+       "total"
+      ]
+     ],
+     "say": "Now the manager is offered a robot cell costing two million, earning two hundred and sixty thousand a year: thirteen per cent. The division's ROI would fall to fourteen point six per cent."
+    },
+    {
+     "type": "key",
+     "big": "The manager says no",
+     "sub": [
+      "But 13% beats the 12% cost of capital"
+     ],
+     "say": "So the manager rejects it. Yet thirteen per cent beats Arden's twelve per cent cost of capital. ROI has caused a bad decision."
+    },
+    {
+     "type": "quiz",
+     "q": "Profit $300,000, capital employed $2.5m. ROI?",
+     "opts": [
+      "8.3%",
+      "12%",
+      "25%",
+      "15%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Profit three hundred thousand, capital employed two and a half million. What's the ROI? Pause and pick.",
+     "reveal": "It's B. Point three over two point five is twelve per cent."
+    }
+   ]
+  },
+  {
+   "id": "14.3",
+   "title": "Residual income",
+   "lecture": "Lecture 14 · Divisional performance and transfer pricing",
+   "take": "RI = controllable profit − (capital employed × cost of capital); accept any project with positive RI",
+   "read": "Syllabus E2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Is there a measure that would have told the Components manager to buy the robot cell?"
+    },
+    {
+     "type": "formula",
+     "heading": "Residual income",
+     "big": "RI = profit − (capital × cost of capital)",
+     "sub": [
+      "The profit left after a charge for capital"
+     ],
+     "say": "Residual income is controllable profit minus an imputed interest charge: capital employed times the cost of capital."
+    },
+    {
+     "type": "table",
+     "heading": "Components division, $000",
+     "rows": [
+      [
+       "Profit",
+       1200
+      ],
+      [
+       "Capital charge: 8,000 × 12%",
+       -960
+      ],
+      [
+       "Residual income",
+       240,
+       "total"
+      ]
+     ],
+     "say": "For Components, one point two million less a capital charge of nine hundred and sixty thousand: residual income of two hundred and forty thousand."
+    },
+    {
+     "type": "table",
+     "heading": "The robot cell, $000",
+     "rows": [
+      [
+       "Profit",
+       260
+      ],
+      [
+       "Capital charge: 2,000 × 12%",
+       -240
+      ],
+      [
+       "Residual income",
+       20,
+       "total"
+      ]
+     ],
+     "say": "The robot cell earns two hundred and sixty thousand, less a capital charge of two forty: plus twenty thousand. RI rises, so the manager accepts."
+    },
+    {
+     "type": "compare",
+     "heading": "RI: weighing it up",
+     "cols": [
+      "For",
+      "Against"
+     ],
+     "rows": [
+      [
+       "Decisions",
+       "Goal congruent",
+       "Needs a cost of capital"
+      ],
+      [
+       "Flexibility",
+       "Risk-adjusted rates",
+       "An absolute figure"
+      ],
+      [
+       "Comparison",
+       "Rewards growth",
+       "Favours big divisions"
+      ]
+     ],
+     "say": "RI encourages goal-congruent decisions, and the rate can reflect risk. But it needs a cost of capital, and as a dollar figure it favours large divisions."
+    },
+    {
+     "type": "quiz",
+     "q": "Profit $500,000, capital $3m, cost of capital 10%. RI?",
+     "opts": [
+      "$200,000",
+      "$300,000",
+      "$50,000",
+      "$470,000"
+     ],
+     "answer": 0,
+     "say": "Quick check. Profit five hundred thousand, capital three million, cost of capital ten per cent. What's the RI? Pause and pick.",
+     "reveal": "It's A. Five hundred minus three hundred: two hundred thousand."
+    }
+   ]
+  },
+  {
+   "id": "14.4",
+   "title": "Measuring the asset base",
+   "lecture": "Lecture 14 · Divisional performance and transfer pricing",
+   "take": "Net book value makes ROI rise as assets age and discourages replacement; consider gross book value or replacement cost",
+   "read": "Syllabus E2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The Assembly division's ROI rises every year, without anyone doing anything. How?"
+    },
+    {
+     "type": "table",
+     "heading": "Same profit, ageing assets, $000",
+     "cols": [
+      "NBV",
+      "ROI"
+     ],
+     "rows": [
+      [
+       "Year 1",
+       4000,
+       "15%"
+      ],
+      [
+       "Year 2",
+       3000,
+       "20%"
+      ],
+      [
+       "Year 3",
+       2000,
+       "30%"
+      ]
+     ],
+     "say": "Assembly earns six hundred thousand a year on a line that cost four million. As it's depreciated, net book value falls, so ROI climbs from fifteen to thirty per cent."
+    },
+    {
+     "type": "list",
+     "heading": "The consequences",
+     "items": [
+      "Old divisions look better",
+      "Managers delay replacing assets",
+      "New investment looks bad"
+     ],
+     "say": "So divisions with old assets look better, managers delay replacing equipment, and any new investment looks bad at first."
+    },
+    {
+     "type": "compare",
+     "heading": "Choosing the asset base",
+     "cols": [
+      "For",
+      "Against"
+     ],
+     "rows": [
+      [
+       "Net book value",
+       "Matches the accounts",
+       "ROI rises with age"
+      ],
+      [
+       "Gross book value",
+       "Stable over time",
+       "Ignores ageing"
+      ],
+      [
+       "Replacement cost",
+       "Current value",
+       "Hard to estimate"
+      ]
+     ],
+     "say": "Net book value matches the accounts but rises with age. Gross book value is stable. Replacement cost shows current value but is hard to estimate."
+    },
+    {
+     "type": "key",
+     "big": "Controllable assets only",
+     "sub": [
+      "Exclude head office assets"
+     ],
+     "say": "And include only assets the manager controls, not shared head office assets."
+    },
+    {
+     "type": "quiz",
+     "q": "As assets depreciate, ROI based on net book value tends to…",
+     "opts": [
+      "Fall",
+      "Rise",
+      "Stay the same",
+      "Become negative"
+     ],
+     "answer": 1,
+     "say": "Quick check. As assets depreciate, what happens to ROI based on net book value? Pause and pick.",
+     "reveal": "It's B. It rises, because the asset base shrinks."
+    }
+   ]
+  },
+  {
+   "id": "14.5",
+   "title": "Transfer prices: the limits",
+   "lecture": "Lecture 14 · Divisional performance and transfer pricing",
+   "take": "Minimum = marginal cost + opportunity cost to the seller; maximum = the buyer's best outside price",
+   "read": "Syllabus E2c–E2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Components sells pumps to Assembly for the Aura. What price should it charge?"
+    },
+    {
+     "type": "list",
+     "heading": "What a transfer price must do",
+     "items": [
+      "Goal congruence",
+      "Fair performance measurement",
+      "Divisional autonomy"
+     ],
+     "say": "A transfer price should encourage goal congruence, measure both divisions fairly, and preserve their autonomy."
+    },
+    {
+     "type": "table",
+     "heading": "The Aura pump",
+     "rows": [
+      [
+       "Variable cost",
+       40
+      ],
+      [
+       "Fixed overhead per unit",
+       15
+      ],
+      [
+       "Outside selling price",
+       70
+      ],
+      [
+       "Selling costs saved internally",
+       3
+      ],
+      [
+       "Outside supplier's price to Assembly",
+       68
+      ]
+     ],
+     "say": "Each pump has a variable cost of forty dollars and fifteen of fixed overhead. Components sells pumps outside for seventy, with three dollars of selling costs. An outside supplier offers Assembly a pump for sixty-eight."
+    },
+    {
+     "type": "table",
+     "heading": "Minimum transfer price",
+     "cols": [
+      "Spare capacity",
+      "Full capacity"
+     ],
+     "rows": [
+      [
+       "Variable cost",
+       40,
+       40
+      ],
+      [
+       "Lost contribution: 70 − 3 − 40",
+       0,
+       27
+      ],
+      [
+       "Minimum",
+       40,
+       67,
+       "total"
+      ]
+     ],
+     "say": "The minimum is marginal cost plus opportunity cost. With spare capacity, forty dollars. At full capacity, Components gives up twenty-seven of outside contribution: sixty-seven."
+    },
+    {
+     "type": "key",
+     "big": "Maximum = $68",
+     "sub": [
+      "The buyer's outside price"
+     ],
+     "say": "The maximum is what Assembly would pay outside: sixty-eight. At full capacity, any price from sixty-seven to sixty-eight works."
+    },
+    {
+     "type": "quiz",
+     "q": "Seller at full capacity: VC $25, outside price $40. Minimum transfer price?",
+     "opts": [
+      "$25",
+      "$40",
+      "$15",
+      "$65"
+     ],
+     "answer": 1,
+     "say": "Quick check. The seller is at full capacity, with a variable cost of twenty-five and an outside price of forty. What's the minimum transfer price? Pause and pick.",
+     "reveal": "It's B. Twenty-five plus fifteen lost contribution: forty."
+    }
+   ]
+  },
+  {
+   "id": "14.6",
+   "title": "Transfer pricing methods",
+   "lecture": "Lecture 14 · Divisional performance and transfer pricing",
+   "take": "Market price where a market exists; otherwise cost-based (variable or full, plus mark-up), two-part tariffs, dual or negotiated prices",
+   "read": "Syllabus E2c–E2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Components wants to charge full cost plus thirty per cent: seventy-one fifty. What happens?"
+    },
+    {
+     "type": "table",
+     "heading": "At $71.50",
+     "rows": [
+      [
+       "Assembly's outside price",
+       68
+      ],
+      [
+       "Assembly buys outside",
+       ""
+      ],
+      [
+       "Group cost of making internally: 40 + 27",
+       67
+      ],
+      [
+       "Group loss per pump",
+       1
+      ],
+      [
+       "On 10,000 pumps",
+       10000,
+       "total"
+      ]
+     ],
+     "say": "At seventy-one fifty, Assembly buys outside for sixty-eight. But making internally costs the group only sixty-seven, including lost outside sales. The group loses a dollar a pump: ten thousand dollars."
+    },
+    {
+     "type": "compare",
+     "heading": "Methods",
+     "cols": [
+      "How",
+      "Watch out"
+     ],
+     "rows": [
+      [
+       "Market price",
+       "Adjusted for savings",
+       "Needs a market"
+      ],
+      [
+       "Cost-plus",
+       "Standard cost + mark-up",
+       "Use standard, not actual"
+      ],
+      [
+       "Two-part tariff",
+       "VC + fixed fee",
+       "Fee is hard to set"
+      ]
+     ],
+     "say": "Market price, adjusted for savings, is best when there's a real market. Cost-plus uses standard cost, so inefficiency isn't passed on. A two-part tariff charges variable cost plus a fixed fee."
+    },
+    {
+     "type": "list",
+     "heading": "Other approaches",
+     "items": [
+      "Dual pricing: different prices each side",
+      "Negotiated prices",
+      "Head office imposes a price"
+     ],
+     "say": "Dual pricing records different prices in each division. Prices can be negotiated. Or head office can impose a price, at a cost to autonomy."
+    },
+    {
+     "type": "key",
+     "big": "Price between minimum and maximum",
+     "sub": [
+      "Then both divisions choose the group's best"
+     ],
+     "say": "The key is a price between the minimum and the maximum. Then both divisions, acting in their own interests, choose what's best for the group."
+    },
+    {
+     "type": "list",
+     "heading": "Across borders",
+     "items": [
+      "Tax: profit shifted to low-tax countries",
+      "Arm's length rule: price as if independent",
+      "Currency risk and exchange controls"
+     ],
+     "say": "Across borders, transfer prices also move profit between tax regimes, so tax authorities insist on arm's length prices, as if the divisions were independent. Currency risk and exchange controls add more complications."
+    },
+    {
+     "type": "quiz",
+     "q": "Why should cost-based transfer prices use standard cost rather than actual cost?",
+     "opts": [
+      "It's cheaper",
+      "So the seller's inefficiency isn't passed on",
+      "It's required by law",
+      "Actual cost is unknown"
+     ],
+     "answer": 1,
+     "say": "Quick check. Why should cost-based transfer prices use standard cost, not actual? Pause and pick.",
+     "reveal": "It's B. So the selling division's inefficiency isn't passed to the buyer."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Two flatmates share a car. One owns it; the other borrows it for work. How much should the borrower pay per mile? What happens if the owner charges too much or too little?",
+   "Too much and the borrower takes the bus, even when using the car would be cheaper overall. Too little and the owner loses out and stops lending. A fair price lies between the owner's extra cost (fuel, wear) and the borrower's alternative (bus fare). That's a transfer price."
+  ],
+  "acts": [
+   [
+    "Classify each Arden unit as a cost, revenue, profit or investment centre: the tub press line, the UK sales team, Arden Care, and the Components division.",
+    "Tub press: cost centre. UK sales team: revenue centre. Arden Care: profit centre (charges for service, costs controlled, little investment control). Components: investment centre (decides on machinery)."
+   ],
+   [
+    "Components earns $1.2m on $8m capital. A robot cell costs $2m and earns $260,000. Calculate ROI before and after. Would the manager invest?",
+    "ROI now 15%; cell 13%; after 1,460 ÷ 10,000 = 14.6%. ROI falls, so a manager judged on ROI would reject it."
+   ],
+   [
+    "Arden's cost of capital is 12%. Calculate RI for Components before and after the robot cell.",
+    "Before 1,200 − 960 = 240. Cell 260 − 240 = +20. After 1,460 − 1,200 = 260. RI rises, so the manager accepts: goal congruent."
+   ],
+   [
+    "Assembly earns $600,000 a year on a line that cost $4m, depreciated $1m a year. Calculate ROI on NBV for years 1–3 (NBV 4, 3, 2) and on gross book value.",
+    "NBV: 15%, 20%, 30%. Gross: 15% each year. NBV flatters old assets and discourages replacement."
+   ],
+   [
+    "Pump VC $40, outside price $70 (selling costs $3), Assembly can buy at $68. Find the minimum and maximum transfer price with spare capacity and at full capacity.",
+    "Spare: min $40, max $68. Full: min 40 + 27 = $67, max $68."
+   ],
+   [
+    "If the outside supplier's price falls to $65 and Components is at full capacity, should the pump be transferred? What should head office do?",
+    "Min 67 > max 65: no transfer. Assembly should buy outside, and Components sell outside; the group gains $2 a pump. Head office should not force a transfer."
+   ]
+  ],
+  "case": [
+   "Pumps for the Aura",
+   "The Components division (capital employed $8m, controllable profit $1.2m) is considering a $2m robot cell that would earn $260,000 a year; Arden's cost of capital is 12%. Components is at full capacity. It makes Aura pumps at a variable cost of $40 with $15 of fixed overhead, and sells pumps outside for $70 with $3 of selling costs. Assembly needs 10,000 Aura pumps a year, and an outside supplier offers them at $68. The Components manager insists on full cost plus 30%: $71.50.",
+   [
+    "Calculate ROI and RI for Components with and without the robot cell. Which would the manager choose?",
+    "What are the minimum and maximum transfer prices for the Aura pump?",
+    "What will happen at $71.50, and what is the effect on Arden as a whole?",
+    "Recommend a transfer pricing approach for Arden."
+   ],
+   "ROI 15% → 14.6% (reject); RI 240 → 260 (accept); the cell earns 13% > 12%, so RI gives the goal-congruent answer. Min = 40 + 27 = $67; max = $68. At $71.50 Assembly buys outside at $68; internal cost to the group is $67, so Arden loses $10,000 a year. Recommend a market-based price adjusted for selling costs ($67), or a negotiated price between $67 and $68; use standard costs for any cost-based price; head office to mediate disputes; judge Components on RI."
+  ],
+  "exam": [
+   [
+    "Explain why residual income may lead to better investment decisions than return on investment.",
+    4,
+    "ROI managers reject projects with returns above the cost of capital but below the current ROI (1–2); RI accepts any project earning more than the cost of capital, so decisions are goal congruent (1–2); RI can use different rates for different risks (1). Max 4."
+   ],
+   [
+    "Division A makes a component with variable cost $25 and sells it externally for $40. Division B can buy it externally for $38. Calculate the minimum and maximum transfer prices if A has spare capacity, and if A is at full capacity.",
+    4,
+    "Spare: min $25, max $38 (2). Full: min 25 + 15 = $40, max $38 (1); min > max, so B should buy externally (1)."
+   ]
+  ],
+  "outcomes": [
+   "Explain cost, revenue, profit and investment centres",
+   "Calculate and interpret return on investment",
+   "Calculate and interpret residual income",
+   "Explain how the asset base affects divisional measures",
+   "Calculate the minimum and maximum transfer price",
+   "Evaluate transfer pricing methods"
+  ],
+  "take": [
+   "Judge managers on what they control",
+   "ROI = controllable profit ÷ capital employed",
+   "RI = profit − capital charge; accept positive-RI projects",
+   "NBV makes ROI rise as assets age",
+   "Min TP = marginal cost + opportunity cost; max = buyer's outside price",
+   "Set a price in that range for goal congruence"
+  ]
+ },
+ "ex": [
+  {
+   "type": "match",
+   "q": "Match each responsibility centre to what its manager controls.",
+   "pairs": [
+    [
+     "Cost centre",
+     "Costs only"
+    ],
+    [
+     "Revenue centre",
+     "Revenue only"
+    ],
+    [
+     "Profit centre",
+     "Costs and revenue"
+    ],
+    [
+     "Investment centre",
+     "Profit and capital investment"
+    ]
+   ],
+   "why": "Each type adds another element of control.",
+   "video": "14.1"
+  },
+  {
+   "type": "num",
+   "q": "Controllable profit $1,460,000 and capital employed $10,000,000. What is ROI?",
+   "a": 14.6,
+   "tol": 0.05,
+   "unit": "%",
+   "why": "1.46 ÷ 10 = 14.6%.",
+   "video": "14.2"
+  },
+  {
+   "type": "num",
+   "q": "Profit $1,200,000, capital employed $8,000,000, cost of capital 12%. What is residual income?",
+   "a": 240000,
+   "unit": "$",
+   "why": "1,200,000 − 960,000 = 240,000.",
+   "video": "14.3"
+  },
+  {
+   "type": "mcq",
+   "q": "A division with ROI of 15% is offered a project returning 13%. The cost of capital is 12%. Judged on ROI, the manager will…",
+   "opts": [
+    "Accept, as 13% > 12%",
+    "Reject, as 13% < 15%",
+    "Be indifferent",
+    "Accept, as RI falls"
+   ],
+   "a": 1,
+   "why": "ROI would fall, so the manager rejects a project that benefits the group.",
+   "video": "14.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does ROI based on net book value tend to rise over time?",
+   "opts": [
+    "Profits always grow",
+    "Depreciation shrinks the asset base",
+    "Cost of capital falls",
+    "Revenue rises with inflation"
+   ],
+   "a": 1,
+   "why": "Lower NBV with constant profit means a higher ROI.",
+   "video": "14.4"
+  },
+  {
+   "type": "num",
+   "q": "The selling division has spare capacity and a variable cost of $40 a unit. What is the minimum transfer price?",
+   "a": 40,
+   "unit": "$",
+   "why": "No opportunity cost, so marginal cost.",
+   "video": "14.5"
+  },
+  {
+   "type": "num",
+   "q": "At full capacity: variable cost $40, outside price $70, selling costs saved internally $3. What is the minimum transfer price?",
+   "a": 67,
+   "unit": "$",
+   "why": "40 + (70 − 3 − 40) = 67.",
+   "video": "14.5"
+  },
+  {
+   "type": "sort",
+   "q": "Advantage of ROI or of RI?",
+   "cats": [
+    "ROI",
+    "RI"
+   ],
+   "items": [
+    [
+     "Easy to compare divisions of different sizes",
+     0
+    ],
+    [
+     "Encourages goal-congruent investment",
+     1
+    ],
+    [
+     "Widely understood percentage",
+     0
+    ],
+    [
+     "Can use a risk-adjusted cost of capital",
+     1
+    ]
+   ],
+   "why": "ROI is relative and familiar; RI gives better investment signals.",
+   "video": "14.3"
+  }
+ ]
+}

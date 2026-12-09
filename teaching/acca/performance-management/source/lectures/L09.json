@@ -1,0 +1,755 @@
+{
+ "meta": {
+  "n": 9,
+  "short": "Risk and uncertainty",
+  "title": "Risk and uncertainty",
+  "week": 9,
+  "ch": "C6a–C6f",
+  "part": "Decisions",
+  "summary": "Risk and uncertainty in decisions, research to reduce uncertainty, attitudes to risk, expected values and payoff tables, the maximax, maximin and minimax regret rules, decision trees, the value of perfect information, sensitivity analysis and simulation."
+ },
+ "videos": [
+  {
+   "id": "9.1",
+   "title": "Risk, uncertainty and attitudes to risk",
+   "lecture": "Lecture 9 · Risk and uncertainty",
+   "take": "Risk can be measured with probabilities; uncertainty can't. Research reduces uncertainty, and attitude to risk shapes the choice",
+   "read": "Syllabus C6a–C6b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Arden must decide how big a production line to build for the Aura, without knowing how many it will sell."
+    },
+    {
+     "type": "compare",
+     "heading": "Risk or uncertainty?",
+     "cols": [
+      "Risk",
+      "Uncertainty"
+     ],
+     "rows": [
+      [
+       "Outcomes",
+       "Known range",
+       "Not all known"
+      ],
+      [
+       "Probabilities",
+       "Can be estimated",
+       "Can't be estimated"
+      ],
+      [
+       "Example",
+       "Machine failure rates",
+       "A brand-new product"
+      ]
+     ],
+     "say": "Risk means the possible outcomes are known and we can estimate their probabilities, from past data or experience. Uncertainty means we can't: there's no history to go on. The Aura is new, so demand is uncertain."
+    },
+    {
+     "type": "list",
+     "heading": "Research to reduce uncertainty",
+     "items": [
+      "Desk research: published data",
+      "Field research: surveys, interviews",
+      "Focus groups",
+      "Test marketing in one region"
+     ],
+     "say": "Firms reduce uncertainty with research. Desk research uses published data. Field research gathers new data through surveys and interviews. Focus groups test reactions in depth. Test marketing launches in one region first."
+    },
+    {
+     "type": "compare",
+     "heading": "Attitudes to risk",
+     "cols": [
+      "Rule",
+      "Focus"
+     ],
+     "rows": [
+      [
+       "Risk seeker",
+       "Maximax",
+       "The best outcome"
+      ],
+      [
+       "Risk neutral",
+       "Expected value",
+       "The average"
+      ],
+      [
+       "Risk averse",
+       "Maximin",
+       "The worst outcome"
+      ]
+     ],
+     "say": "Attitude to risk matters too. A risk seeker goes for the best possible result. A risk-neutral manager uses expected values. A risk-averse manager protects against the worst case. Each attitude has its own decision rule."
+    },
+    {
+     "type": "key",
+     "big": "Match the rule to the attitude",
+     "sub": [
+      "Exam questions often ask which rule",
+      "suits the manager described"
+     ],
+     "say": "So read the scenario for clues about the decision-maker's attitude, because exam questions often ask which rule suits them."
+    },
+    {
+     "type": "quiz",
+     "q": "A manager always picks the option with the best worst outcome. Their attitude is…",
+     "opts": [
+      "Risk seeking",
+      "Risk neutral",
+      "Risk averse",
+      "Indifferent"
+     ],
+     "answer": 2,
+     "say": "Quick check. A manager always picks the option whose worst outcome is best. What's their attitude? Pause and pick.",
+     "reveal": "It's C, risk averse. That's the maximin rule."
+    }
+   ]
+  },
+  {
+   "id": "9.2",
+   "title": "Expected values and payoff tables",
+   "lecture": "Lecture 9 · Risk and uncertainty",
+   "take": "EV = Σ (outcome × probability); choose the highest EV if risk neutral, but EV is a long-run average",
+   "read": "Syllabus C6c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Three line sizes, three levels of demand. Which line gives Arden the best result on average?"
+    },
+    {
+     "type": "formula",
+     "heading": "Expected value",
+     "big": "EV = Σ px",
+     "sub": [
+      "p = probability, x = outcome"
+     ],
+     "say": "Expected value is the sum of each outcome times its probability. It's a weighted average of what might happen."
+    },
+    {
+     "type": "table",
+     "heading": "Payoff table: profit $000",
+     "cols": [
+      "Low 0.3",
+      "Med 0.5",
+      "High 0.2"
+     ],
+     "rows": [
+      [
+       "Small line",
+       660,
+       660,
+       660
+      ],
+      [
+       "Medium line",
+       60,
+       1100,
+       1100
+      ],
+      [
+       "Large line",
+       -740,
+       300,
+       1340
+      ]
+     ],
+     "say": "Here's Arden's payoff table, in thousands. Demand is low, medium or high, with probabilities of point three, point five and point two. A small line makes six hundred and sixty whatever happens. A large line ranges from a loss of seven forty to a profit of thirteen forty."
+    },
+    {
+     "type": "table",
+     "heading": "Expected values: $000",
+     "rows": [
+      [
+       "Small line",
+       660
+      ],
+      [
+       "Medium: 18 + 550 + 220",
+       788,
+       "total"
+      ],
+      [
+       "Large: −222 + 150 + 268",
+       196
+      ]
+     ],
+     "say": "The small line's expected value is six sixty. The medium line's is eighteen plus five fifty plus two twenty: seven eighty-eight. The large line's is just a hundred and ninety-six. A risk-neutral manager chooses the medium line."
+    },
+    {
+     "type": "list",
+     "heading": "Limits of expected value",
+     "items": [
+      "A long-run average, not a likely result",
+      "Ignores the spread of outcomes",
+      "Probabilities are estimates"
+     ],
+     "say": "But remember the limits. Expected value is a long-run average, best for repeated decisions. It ignores the spread of outcomes, and the probabilities are only estimates."
+    },
+    {
+     "type": "quiz",
+     "q": "Outcomes $100 (p 0.6) and $−50 (p 0.4). What is the EV?",
+     "opts": [
+      "$25",
+      "$40",
+      "$50",
+      "$60"
+     ],
+     "answer": 1,
+     "say": "Quick check. Outcomes of a hundred dollars with probability point six, or a loss of fifty with probability point four. What's the expected value? Pause and pick.",
+     "reveal": "It's B. Sixty minus twenty is forty dollars."
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "title": "Maximax, maximin and minimax regret",
+   "lecture": "Lecture 9 · Risk and uncertainty",
+   "take": "Maximax picks the best best; maximin the best worst; minimax regret the smallest maximum regret",
+   "read": "Syllabus C6d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "When probabilities can't be estimated, Arden needs different rules."
+    },
+    {
+     "type": "compare",
+     "heading": "Two simple rules",
+     "cols": [
+      "Maximax",
+      "Maximin"
+     ],
+     "rows": [
+      [
+       "Look at",
+       "Each option's best",
+       "Each option's worst"
+      ],
+      [
+       "Choose",
+       "Highest best",
+       "Highest worst"
+      ],
+      [
+       "Arden",
+       "Large: 1,340",
+       "Small: 660"
+      ]
+     ],
+     "say": "Maximax looks at each option's best outcome and picks the highest: the large line, at thirteen forty. Maximin looks at each option's worst outcome and picks the highest: the small line, at six sixty."
+    },
+    {
+     "type": "define",
+     "big": "Regret",
+     "sub": [
+      "Best payoff in that state",
+      "minus the payoff you got"
+     ],
+     "say": "Regret is the opportunity loss of a choice: the best payoff you could have had in that state, minus the payoff you actually got."
+    },
+    {
+     "type": "table",
+     "heading": "Regret table: $000",
+     "cols": [
+      "Low",
+      "Med",
+      "High"
+     ],
+     "rows": [
+      [
+       "Small line",
+       0,
+       440,
+       680
+      ],
+      [
+       "Medium line",
+       600,
+       0,
+       240
+      ],
+      [
+       "Large line",
+       1400,
+       800,
+       0
+      ]
+     ],
+     "say": "Here's the regret table. For low demand the best is six sixty, so the medium line's regret is six hundred. Work down each column the same way."
+    },
+    {
+     "type": "table",
+     "heading": "Maximum regret",
+     "rows": [
+      [
+       "Small line",
+       680
+      ],
+      [
+       "Medium line",
+       600,
+       "total"
+      ],
+      [
+       "Large line",
+       1400
+      ]
+     ],
+     "say": "Now take each option's maximum regret: six eighty, six hundred and fourteen hundred. Minimax regret chooses the smallest: the medium line."
+    },
+    {
+     "type": "quiz",
+     "q": "Which rule suits a cautious manager with no probabilities?",
+     "opts": [
+      "Maximax",
+      "Maximin",
+      "Expected value",
+      "Simulation"
+     ],
+     "answer": 1,
+     "say": "Quick check. A cautious manager, with no probabilities to use. Which rule suits them? Pause and pick.",
+     "reveal": "It's B, maximin. It protects the worst outcome."
+    }
+   ]
+  },
+  {
+   "id": "9.4",
+   "title": "Decision trees",
+   "lecture": "Lecture 9 · Risk and uncertainty",
+   "take": "Draw left to right, evaluate right to left: EVs at chance nodes, best value at decision nodes",
+   "read": "Syllabus C6e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "What if Arden could build the medium line now, and expand later if demand turns out high?"
+    },
+    {
+     "type": "list",
+     "heading": "Drawing a decision tree",
+     "items": [
+      "Square: a decision",
+      "Circle: a chance outcome",
+      "Probabilities on chance branches",
+      "Payoffs at the ends"
+     ],
+     "say": "A decision tree shows a sequence of decisions and chance events. A square is a decision. A circle is a chance outcome, with probabilities on its branches. Payoffs go at the ends."
+    },
+    {
+     "type": "flow",
+     "heading": "Medium line with an expansion option",
+     "items": [
+      "Build medium line",
+      "Demand low 0.3: 60",
+      "Demand medium 0.5: 1,100",
+      "Demand high 0.2: expand for $500k?",
+      "Expand: 1,640 or stay: 1,100"
+     ],
+     "say": "Here's the new option. Build the medium line. If demand is high, Arden can add capacity for five hundred thousand, which earns four thousand more units at two sixty: profit rises to sixteen forty."
+    },
+    {
+     "type": "key",
+     "big": "Evaluate right to left",
+     "sub": [
+      "Decision node: take the best",
+      "Chance node: take the EV"
+     ],
+     "say": "Draw the tree left to right, then evaluate right to left. At a decision node, take the best branch. At a chance node, take the expected value."
+    },
+    {
+     "type": "table",
+     "heading": "Rolling back: $000",
+     "rows": [
+      [
+       "High demand: expand",
+       1640
+      ],
+      [
+       "EV: 18 + 550 + 328",
+       896,
+       "total"
+      ],
+      [
+       "Medium line with no option",
+       788
+      ],
+      [
+       "Value of the option",
+       108,
+       "total"
+      ]
+     ],
+     "say": "At the high-demand decision, expanding wins: sixteen forty. The expected value is now eight ninety-six, up from seven eighty-eight. The flexibility to expand is worth a hundred and eight thousand."
+    },
+    {
+     "type": "quiz",
+     "q": "At a chance node in a decision tree you…",
+     "opts": [
+      "Choose the best branch",
+      "Calculate the expected value",
+      "Add the payoffs",
+      "Ignore probabilities"
+     ],
+     "answer": 1,
+     "say": "Quick check. At a chance node, what do you do? Pause and pick.",
+     "reveal": "It's B. Chance nodes take the expected value; decision nodes take the best branch."
+    }
+   ]
+  },
+  {
+   "id": "9.5",
+   "title": "The value of perfect information",
+   "lecture": "Lecture 9 · Risk and uncertainty",
+   "take": "VPI = EV with perfect information − EV without it; it's the most worth paying for research",
+   "read": "Syllabus C6c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A research agency offers to tell Arden, for a fee, exactly what Aura demand will be. What's that worth?"
+    },
+    {
+     "type": "define",
+     "big": "Perfect information",
+     "sub": [
+      "A forecast that is always right"
+     ],
+     "say": "Perfect information means a forecast that is always right. Arden would know the demand before choosing a line."
+    },
+    {
+     "type": "table",
+     "heading": "With perfect information: $000",
+     "cols": [
+      "Best choice",
+      "p × payoff"
+     ],
+     "rows": [
+      [
+       "Low (0.3)",
+       660,
+       198
+      ],
+      [
+       "Medium (0.5)",
+       1100,
+       550
+      ],
+      [
+       "High (0.2)",
+       1340,
+       268
+      ],
+      [
+       "EV with information",
+       "",
+       1016,
+       "total"
+      ]
+     ],
+     "say": "With perfect information, Arden picks the best line for each state. Low: small, six sixty. Medium: the medium line, eleven hundred. High: large, thirteen forty. Weighted by probability, that's ten sixteen."
+    },
+    {
+     "type": "formula",
+     "heading": "Value of perfect information",
+     "big": "1,016 − 788 = 228",
+     "sub": [
+      "$228,000: the most to pay for it"
+     ],
+     "say": "Without the information, the best expected value is seven eighty-eight. So perfect information is worth two hundred and twenty-eight thousand dollars. That's the maximum Arden should pay."
+    },
+    {
+     "type": "list",
+     "heading": "In practice",
+     "items": [
+      "No forecast is perfect",
+      "Real research is worth less",
+      "Use VPI as a ceiling"
+     ],
+     "say": "In practice no forecast is perfect, so real research is worth less than this. Use the value of perfect information as a ceiling on what to spend."
+    },
+    {
+     "type": "quiz",
+     "q": "EV without information $500k; with perfect information $620k. A survey costs $150k. Should Arden buy it?",
+     "opts": [
+      "Yes",
+      "No",
+      "Only if accurate",
+      "Can't tell"
+     ],
+     "answer": 1,
+     "say": "Quick check. Expected value is five hundred thousand without information, six twenty with perfect information. A survey costs a hundred and fifty thousand. Buy it? Pause and pick.",
+     "reveal": "It's B. Even perfect information is worth only a hundred and twenty thousand."
+    }
+   ]
+  },
+  {
+   "id": "9.6",
+   "title": "Sensitivity analysis and simulation",
+   "lecture": "Lecture 9 · Risk and uncertainty",
+   "take": "Sensitivity asks how far each estimate can move before the decision changes; simulation models many uncertain variables at once",
+   "read": "Syllabus C6f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The Aura's profit is forecast at one point two million. How wrong could the estimates be before it turns into a loss?"
+    },
+    {
+     "type": "formula",
+     "heading": "Sensitivity",
+     "big": "Profit ÷ the item's total",
+     "sub": [
+      "The % change that makes profit zero"
+     ],
+     "say": "Sensitivity analysis changes one estimate at a time. The sensitivity of an item is the profit divided by that item's total: the percentage change that would wipe out the profit."
+    },
+    {
+     "type": "table",
+     "heading": "Aura sensitivity: profit $1,204,000",
+     "cols": [
+      "Total $000",
+      "Sensitivity"
+     ],
+     "rows": [
+      [
+       "Sales price",
+       6656,
+       "18%"
+      ],
+      [
+       "Variable cost",
+       3952,
+       "30%"
+      ],
+      [
+       "Sales volume (contribution)",
+       2704,
+       "45%"
+      ],
+      [
+       "Fixed costs",
+       1500,
+       "80%"
+      ]
+     ],
+     "say": "The Aura's revenue is six point six six million, so price can fall only eighteen per cent before profit is gone. Variable cost can rise thirty per cent, volume can fall forty-five, and fixed costs can rise eighty. Price is the critical estimate."
+    },
+    {
+     "type": "list",
+     "heading": "Monte Carlo simulation",
+     "items": [
+      "Probability distribution for each variable",
+      "Assign random number ranges",
+      "Draw random numbers, many runs",
+      "Build a distribution of outcomes"
+     ],
+     "say": "Sensitivity changes one thing at a time. Simulation varies many together. Give each variable a probability distribution, assign ranges of random numbers, draw numbers for many runs, and build up a picture of possible outcomes."
+    },
+    {
+     "type": "table",
+     "heading": "Random numbers for demand",
+     "cols": [
+      "Probability",
+      "Numbers"
+     ],
+     "rows": [
+      [
+       "Low",
+       0.3,
+       "00–29"
+      ],
+      [
+       "Medium",
+       0.5,
+       "30–79"
+      ],
+      [
+       "High",
+       0.2,
+       "80–99"
+      ]
+     ],
+     "say": "For Aura demand, low gets numbers zero to twenty-nine, medium thirty to seventy-nine, and high eighty to ninety-nine. A random number of eighty-three means high demand in that run."
+    },
+    {
+     "type": "quiz",
+     "q": "Which estimate is the Aura's profit most sensitive to?",
+     "opts": [
+      "Fixed costs",
+      "Sales volume",
+      "Variable cost",
+      "Sales price"
+     ],
+     "answer": 3,
+     "say": "Quick check. Which estimate is the Aura's profit most sensitive to? Pause and pick.",
+     "reveal": "It's D, sales price. An eighteen per cent fall wipes out the profit."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You're offered a bet: toss a coin, heads you win $1,000, tails you lose $800. Would you take it? Would you take it a hundred times? What's the difference?",
+   "The expected value is 0.5 × 1,000 − 0.5 × 800 = $100, so a risk-neutral person takes it. Once, you could lose $800, and many people wouldn't risk that. A hundred times, you'd be very likely to come out ahead. Expected values suit repeated decisions; attitude to risk matters for one-off ones."
+  ],
+  "acts": [
+   [
+    "Arden is launching the Aura. Is demand a matter of risk or uncertainty? Suggest two ways to reduce it.",
+    "Uncertainty: the product is new with no sales history. Reduce it with market research (surveys, focus groups with kitchen retailers) or a test launch in one region before national roll-out."
+   ],
+   [
+    "Using the payoff table (Small 660/660/660; Medium 60/1,100/1,100; Large −740/300/1,340; p 0.3/0.5/0.2), calculate the EV of each line. Which is chosen by a risk-neutral manager?",
+    "Small 660; Medium 18 + 550 + 220 = 788; Large −222 + 150 + 268 = 196. Medium."
+   ],
+   [
+    "Build the regret table and apply minimax regret. Then state which line maximax and maximin would choose.",
+    "Regrets: Small 0/440/680; Medium 600/0/240; Large 1,400/800/0. Max regret 680/600/1,400: Medium. Maximax: Large (1,340). Maximin: Small (660)."
+   ],
+   [
+    "Add the option to expand the medium line for $500,000 if demand is high, giving an extra 4,000 units at $260. Draw the tree and find the new EV.",
+    "High: expand 1,100 − 500 + 1,040 = 1,640 v 1,100 → expand. EV = 0.3 × 60 + 0.5 × 1,100 + 0.2 × 1,640 = 896. Option worth 108."
+   ],
+   [
+    "Calculate the value of perfect information about Aura demand.",
+    "EV with PI = 0.3 × 660 + 0.5 × 1,100 + 0.2 × 1,340 = 1,016; less 788 = $228,000."
+   ],
+   [
+    "Aura revenue is $6,656,000, variable costs $3,952,000, fixed costs $1,500,000. Calculate the sensitivity of profit to each and say which matters most.",
+    "Profit 1,204,000. Price 18.1%; variable cost 30.5%; volume (contribution) 44.5%; fixed costs 80.3%. Price is most critical."
+   ]
+  ],
+  "case": [
+   "Choosing the Aura line",
+   "Arden must choose a small, medium or large Aura production line. Fixed costs are $0.9m, $1.5m and $2.3m a year, and capacities 6,000, 10,000 and 14,000 units. Contribution is $260 a unit. Demand could be 6,000 (p 0.3), 10,000 (p 0.5) or 14,000 (p 0.2). Tom Hale, the managing director, says 'we should go big: the Aura is the future'. Priya Shah is worried about the downside.",
+   [
+    "Prepare the payoff table and calculate expected values.",
+    "Which line would maximax, maximin and minimax regret choose?",
+    "What is the value of perfect information?",
+    "Advise Arden, with reference to Tom's and Priya's attitudes to risk."
+   ],
+   "Payoffs ($000): Small 660/660/660; Medium 60/1,100/1,100; Large −740/300/1,340. EVs 660, 788, 196 → Medium. Maximax Large; maximin Small; minimax regret Medium (max regrets 680, 600, 1,400). VPI 1,016 − 788 = $228,000. Advice: Medium by EV and regret; Tom's view is maximax (risk seeking), Priya's maximin (risk averse); Medium is a reasonable compromise; build in an expansion option (EV 896); test-market if research costs well under $228,000."
+  ],
+  "exam": [
+   [
+    "Explain the difference between risk and uncertainty, and describe two methods of reducing uncertainty.",
+    4,
+    "Risk: outcomes and probabilities can be estimated (1); uncertainty: they can't (1). Methods, 1 each: market research (desk or field), focus groups, test marketing, simulation, gathering more information."
+   ],
+   [
+    "A company's payoffs ($000) for two options are: Option A 200 (p 0.4) or 50 (p 0.6); Option B 120 (p 0.4) or 100 (p 0.6). Calculate the EV of each and the option chosen under maximin.",
+    4,
+    "EV A = 80 + 30 = 110; EV B = 48 + 60 = 108 (2). Maximin: worst A 50, worst B 100 → B (2)."
+   ]
+  ],
+  "outcomes": [
+   "Distinguish risk from uncertainty and explain research to reduce it",
+   "Calculate expected values from a payoff table",
+   "Apply the maximax, maximin and minimax regret rules",
+   "Draw and evaluate a decision tree",
+   "Calculate the value of perfect information",
+   "Apply sensitivity analysis and explain simulation"
+  ],
+  "take": [
+   "Risk has probabilities; uncertainty doesn't",
+   "EV = Σ px, a long-run average",
+   "Maximax best, maximin worst, regret opportunity loss",
+   "Trees: draw left to right, roll back right to left",
+   "VPI = EV with PI − EV without",
+   "Sensitivity = profit ÷ item total"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "Outcomes are $40,000 (p 0.25), $20,000 (p 0.5) and −$10,000 (p 0.25). What is the expected value?",
+   "a": 17500,
+   "unit": "$",
+   "why": "10,000 + 10,000 − 2,500 = 17,500.",
+   "video": "9.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each decision-maker to the rule that suits them.",
+   "pairs": [
+    [
+     "Risk seeker",
+     "Maximax"
+    ],
+    [
+     "Risk averse",
+     "Maximin"
+    ],
+    [
+     "Risk neutral",
+     "Expected value"
+    ],
+    [
+     "Fears missing out",
+     "Minimax regret"
+    ]
+   ],
+   "why": "Each rule reflects an attitude to risk.",
+   "video": "9.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Payoffs: A 500/100, B 300/250, C 400/150. Which option does maximin choose?",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "None"
+   ],
+   "a": 1,
+   "why": "Worst outcomes 100, 250, 150: B has the best worst.",
+   "video": "9.3"
+  },
+  {
+   "type": "num",
+   "q": "In a state, the best payoff is $900 and you chose an option paying $650. What is the regret?",
+   "a": 250,
+   "unit": "$",
+   "why": "900 − 650 = 250.",
+   "video": "9.3"
+  },
+  {
+   "type": "mcq",
+   "q": "When rolling back a decision tree, at a decision node you…",
+   "opts": [
+    "Take the expected value",
+    "Take the best branch",
+    "Add all branches",
+    "Multiply by probability"
+   ],
+   "a": 1,
+   "why": "Decision nodes take the best branch; chance nodes take the EV.",
+   "video": "9.4"
+  },
+  {
+   "type": "num",
+   "q": "EV with perfect information is $1,016,000 and the best EV without it is $788,000. What is the value of perfect information?",
+   "a": 228000,
+   "unit": "$",
+   "why": "1,016,000 − 788,000 = 228,000.",
+   "video": "9.5"
+  },
+  {
+   "type": "num",
+   "q": "Profit is $90,000 and total fixed costs are $360,000. By what percentage can fixed costs rise before profit is zero?",
+   "a": 25,
+   "unit": "%",
+   "why": "90 ÷ 360 = 25%.",
+   "video": "9.6"
+  },
+  {
+   "type": "order",
+   "q": "Put the steps of a Monte Carlo simulation in order.",
+   "items": [
+    "Set a probability distribution for each variable",
+    "Assign random number ranges",
+    "Draw random numbers for many runs",
+    "Analyse the distribution of outcomes"
+   ],
+   "why": "Distribution, ranges, runs, analysis.",
+   "video": "9.6"
+  }
+ ]
+}

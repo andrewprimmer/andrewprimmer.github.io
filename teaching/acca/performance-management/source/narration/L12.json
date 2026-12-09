@@ -1,0 +1,603 @@
+{
+ "intro": "Welcome to Lecture 12, on planning and operational variances, and performance analysis, learning outcomes D6 and D7. In Lecture 11, every variance compared actual results with the original standard. But what if the standard itself was wrong? Prices change, markets shrink, and new products get faster to make as the team learns. Planning and operational variances separate the part of a variance caused by an unrealistic standard from the part caused by how well managers actually performed. Then we'll step back and ask the bigger questions examiners love: who controls each variance, how do variances affect behaviour, and is standard costing still useful in a modern business? At Arden, this month's operating statement makes three managers look bad, or good, for the wrong reasons.",
+ "outcomes": "By the end of this lecture you'll be able to explain planning and operational variances, calculate them for materials, for labour including the learning curve, and for sales as market size and market share variances, explain how revised standards can be manipulated, apply the controllability principle and discuss the behavioural effects of variances, and discuss the usefulness of standard costing in a modern business environment.",
+ "warmup": [
+  "Here's the warm-up. Your fuel budget for a road trip assumed petrol at a dollar fifty a litre. The week you left, prices jumped to a dollar eighty, and you spent more than budget. You also took a wrong turn and drove an extra fifty miles. How much of the overspend was your fault? Pause and think.",
+  "Only the wrong turn. The price rise happened after you set your budget, and you couldn't control it. In variance terms, that's a planning variance: the budget was unrealistic. The extra fifty miles were your doing: an operational variance. If someone judged you on the whole overspend, you'd feel it was unfair, and you'd be right. Splitting variances into planning and operational is exactly what this lecture is about."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: the idea of planning and operational variances. Learning outcome D6a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Why revise the standard?",
+     "paras": [
+      "Standards are set in advance, based on forecasts.",
+      "If conditions change in ways nobody could control, the original standard becomes unrealistic.",
+      "Comparing actual results with an unrealistic standard gives misleading variances, and unfair judgements on managers."
+     ],
+     "say": "Standards are set in advance, based on forecasts of prices, efficiency and demand. If conditions change after the standard is set, in ways nobody in the business could control, the original standard becomes unrealistic. Comparing actual results with it then gives misleading variances. A buyer might be blamed for a world price rise, or a production team might be praised for beating a standard that was too slack. Planning and operational variance analysis fixes this by introducing a revised standard."
+    },
+    {
+     "type": "formula",
+     "heading": "Splitting the total variance",
+     "big": "Total = planning (original v revised) + operational (revised v actual)",
+     "sub": "The revised, or ex-post, standard reflects conditions that actually applied",
+     "say": "The revised standard, sometimes called the ex-post standard, is what the standard would have been if the forecasters had known what was going to happen. The planning variance is the difference between the original standard and the revised standard. It measures the cost of poor forecasting, or of an unforeseeable change. The operational variance is the difference between the revised standard and actual results. It measures how well managers performed in the conditions they actually faced. Together, they add up to the total variance."
+    },
+    {
+     "type": "compare",
+     "heading": "Planning and operational variances",
+     "cols": [
+      "Planning variance",
+      "Operational variance"
+     ],
+     "rows": [
+      [
+       "Compares",
+       "Original v revised standard",
+       "Revised standard v actual"
+      ],
+      [
+       "Caused by",
+       "Forecasting errors, outside events",
+       "Management decisions and effort"
+      ],
+      [
+       "Controllable by operational managers?",
+       "No",
+       "Yes"
+      ],
+      [
+       "Used to",
+       "Improve forecasting and planning",
+       "Assess and motivate managers"
+      ]
+     ],
+     "say": "So planning variances arise from forecasting errors or outside events. Operational managers can't control them, so they shouldn't be judged on them, but they're useful for improving the planning process. Operational variances arise from management decisions and effort, so they're a fair basis for assessing managers. The benefits are fairer performance assessment, better motivation, and a clearer picture of what really happened. The costs are extra work, and the risk that revised standards are manipulated, which we'll come back to in topic five."
+    },
+    {
+     "type": "list",
+     "heading": "When should a standard be revised?",
+     "items": [
+      "Changes outside the organisation's control",
+      "For example: world commodity prices, a national pay award, a market-wide fall in demand",
+      "Technical changes: a new process, or the learning curve",
+      "Not: poor buying, inefficiency, or lost market share"
+     ],
+     "say": "When should a standard be revised? Only for changes that were outside the organisation's control, or that couldn't reasonably have been foreseen. Examples include a rise in world commodity prices, a nationally negotiated pay award, a fall in the whole market's demand, or a technical change such as a new process or the effect of learning. Things managers can control, like poor buying, inefficiency or losing market share to rivals, are not reasons to revise. They stay in the operational variances."
+    }
+   ],
+   "act": [
+    "Activity time. Arden's purchasing manager has an adverse material price variance of nine thousand three hundred dollars on steel this month. She says it's unfair. What would you want to know before agreeing? Pause the video.",
+    "I'd want to know what happened to the market price of steel after the standard was set. If the market price rose for everyone, part of the variance is a planning variance that she couldn't control. I'd also compare her actual price with that market price: if she paid less than the market, she actually did well. And I'd check whether she could have foreseen the rise, for example by fixing prices in a contract."
+   ]
+  },
+  {
+   "open": "Topic two: planning and operational material variances. Learning outcome D6c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Family steel: the data",
+     "rows": [
+      [
+       "Standard quantity per machine (kg)",
+       12
+      ],
+      [
+       "Standard price per kg",
+       5
+      ],
+      [
+       "Standard cost per machine",
+       60
+      ],
+      [
+       "Revised market price per kg",
+       5.6
+      ],
+      [
+       "Machines made",
+       1500
+      ],
+      [
+       "Steel used (kg)",
+       18600
+      ],
+      [
+       "Actual price per kg",
+       5.5
+      ],
+      [
+       "Actual cost",
+       102300,
+       "total"
+      ]
+     ],
+     "say": "Here's the data. Each Family dishwasher uses twelve kilograms of stainless steel, at a standard price of five dollars: sixty dollars a machine. After the standard was set, world steel prices rose, and the market price for the whole month was five dollars sixty. Arden made fifteen hundred machines, using eighteen thousand six hundred kilograms, at an actual price of five dollars fifty: a total of a hundred and two thousand three hundred dollars."
+    },
+    {
+     "type": "table",
+     "heading": "The traditional view",
+     "rows": [
+      [
+       "Price: (5.00 − 5.50) × 18,600",
+       -9300
+      ],
+      [
+       "Usage: (18,000 − 18,600) × $5",
+       -3000
+      ],
+      [
+       "Total: 90,000 − 102,300",
+       -12300,
+       "total"
+      ]
+     ],
+     "say": "First, the traditional variances, from Lecture 11. The price variance is fifty cents a kilogram adverse on eighteen thousand six hundred kilograms: ninety-three hundred adverse. The usage variance: fifteen hundred machines should use eighteen thousand kilograms; six hundred extra at five dollars is three thousand adverse. Total, twelve thousand three hundred adverse. On this report, the purchasing manager looks like the main problem."
+    },
+    {
+     "type": "table",
+     "heading": "Planning and operational price variances",
+     "rows": [
+      [
+       "Planning: (5.00 − 5.60) × 18,600",
+       -11160
+      ],
+      [
+       "Operational: (5.60 − 5.50) × 18,600",
+       1860
+      ],
+      [
+       "Total price variance",
+       -9300,
+       "total"
+      ]
+     ],
+     "say": "Now split the price variance. The planning price variance compares the original standard price of five dollars with the revised price of five sixty, for the actual quantity: sixty cents on eighteen thousand six hundred kilograms, eleven thousand one hundred and sixty adverse. That's the cost of the steel price rise, which nobody at Arden controlled. The operational price variance compares the revised price with the actual price: Arden paid ten cents less than the market, so it's eighteen sixty favourable. Together they make the ninety-three hundred adverse."
+    },
+    {
+     "type": "text",
+     "heading": "What about the usage variance?",
+     "paras": [
+      "In PM, when only the price is revised, the usage variance is calculated as usual: (SQ − AQ) × original standard price.",
+      "Usage: 3,000 A, an operational variance for the production manager.",
+      "If the standard quantity were revised, there would be a planning usage variance too."
+     ],
+     "say": "What about usage? When only the price has been revised, the usage variance is calculated as normal, at the original standard price: three thousand dollars adverse. It's an operational variance, and it belongs to the production manager, who used six hundred kilograms too many. If the question also revised the standard quantity, for example because of a design change, you'd split usage into planning and operational parts in exactly the same way: original against revised quantity, then revised against actual."
+    },
+    {
+     "type": "table",
+     "heading": "The full picture",
+     "rows": [
+      [
+       "Planning price variance",
+       -11160
+      ],
+      [
+       "Operational price variance",
+       1860
+      ],
+      [
+       "Operational usage variance",
+       -3000
+      ],
+      [
+       "Total material variance",
+       -12300,
+       "total"
+      ]
+     ],
+     "say": "Here's the complete picture. A planning variance of eleven thousand one hundred and sixty adverse, which is a forecasting issue. An operational price variance of eighteen sixty favourable: the buyer did well. And an operational usage variance of three thousand adverse: production needs to explain the waste. The total is still twelve thousand three hundred adverse, but the story is completely different from the traditional report."
+    }
+   ],
+   "act": [
+    "Activity. A material has a standard price of ten dollars a kilogram. After the budget was set, the market price rose to twelve dollars. The company bought and used a thousand kilograms at eleven fifty, and the standard quantity for actual output was nine hundred and fifty kilograms. Calculate the planning and operational price variances and the usage variance. Pause the video.",
+    "Planning price variance: ten minus twelve, two dollars, times a thousand: two thousand adverse. Operational price variance: twelve minus eleven fifty, fifty cents, times a thousand: five hundred favourable. Usage: nine fifty minus a thousand, fifty kilograms too many, at the standard ten dollars: five hundred adverse. Total, two thousand adverse: check, the standard cost was ninety-five hundred and the actual cost eleven thousand five hundred."
+   ]
+  },
+  {
+   "open": "Topic three: planning and operational labour variances, including the learning curve. Learning outcome D6d.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Revising labour standards",
+     "paras": [
+      "Labour rate: e.g. a national pay award after the standard was set.",
+      "Labour efficiency: e.g. a new method, new machinery, or the learning curve.",
+      "The learning curve is a favourite exam link between D2 and D6."
+     ],
+     "say": "Labour standards may need revising for two reasons. The rate may change, for example because of a national pay award agreed after the standard was set. Or the expected efficiency may change, because of a new method, new machinery or, very often in exam questions, the learning curve. If a standard is set without allowing for learning, it becomes more and more unrealistic as the team gets faster. This is a favourite exam link between the learning curve in Lecture 10 and the variances in this one."
+    },
+    {
+     "type": "table",
+     "heading": "The Aura: hours this month",
+     "rows": [
+      [
+       "Auras made: batches 5 to 8",
+       400
+      ],
+      [
+       "Original standard: 5 hours each",
+       2000
+      ],
+      [
+       "Revised: 80% curve, 2,048 − 1,280",
+       768
+      ],
+      [
+       "Actual hours worked",
+       820
+      ],
+      [
+       "Rate: standard and actual, per hour",
+       20
+      ]
+     ],
+     "say": "Here's the Aura. The original labour standard was set at five hours a machine, the time the very first batch took. This month, Arden made batches five to eight, four hundred Auras. At five hours, that's two thousand standard hours. But from Lecture 10, on an eighty per cent learning curve, the first eight batches take two thousand and forty-eight hours, and the first four take twelve eighty. So batches five to eight should take seven hundred and sixty-eight hours. Actual hours worked were eight hundred and twenty. The rate was twenty dollars an hour, as planned."
+    },
+    {
+     "type": "table",
+     "heading": "Labour efficiency: planning and operational",
+     "rows": [
+      [
+       "Traditional: (2,000 − 820) × $20",
+       23600
+      ],
+      [
+       "Planning: (2,000 − 768) × $20",
+       24640
+      ],
+      [
+       "Operational: (768 − 820) × $20",
+       -1040
+      ],
+      [
+       "Check: 24,640 F − 1,040 A",
+       23600,
+       "total"
+      ]
+     ],
+     "say": "The traditional efficiency variance looks wonderful: two thousand standard hours against eight hundred and twenty, twenty-three thousand six hundred dollars favourable. But split it. The planning variance, comparing the original standard with the revised standard, is twelve hundred and thirty-two hours at twenty: twenty-four thousand six hundred and forty favourable. That's just the standard being wrong. The operational variance compares the revised seven hundred and sixty-eight hours with the eight hundred and twenty worked: fifty-two hours over, a thousand and forty adverse. Against a realistic standard, the team was slightly slower than expected."
+    },
+    {
+     "type": "list",
+     "heading": "Why it matters",
+     "items": [
+      "The original report would praise the team",
+      "It might reward them with a bonus",
+      "Or lead Arden to under-price the Aura",
+      "The real message: slightly behind the learning curve"
+     ],
+     "say": "Why does this matter? The original report would praise the Aura team, and might even trigger a bonus, for a result that was entirely due to a bad standard. Worse, if managers believed the team was performing brilliantly, they might not investigate why it's actually slightly behind the learning curve. Perhaps a key worker left, or the learning rate is really nearer eighty-five per cent. The operational variance points to the right question."
+    },
+    {
+     "type": "table",
+     "heading": "A rate revision example",
+     "rows": [
+      [
+       "Standard rate",
+       18
+      ],
+      [
+       "National pay award: revised rate",
+       18.9
+      ],
+      [
+       "Actual rate paid",
+       19.2
+      ],
+      [
+       "Hours paid",
+       3200
+      ],
+      [
+       "Planning rate: (18 − 18.90) × 3,200",
+       -2880
+      ],
+      [
+       "Operational rate: (18.90 − 19.20) × 3,200",
+       -960
+      ]
+     ],
+     "say": "Labour rates work in the same way as material prices. Suppose Arden's Family assembly standard rate was eighteen dollars, and then a national pay award raised it to eighteen ninety. Arden actually paid nineteen twenty, because of extra overtime. On thirty-two hundred hours paid, the planning rate variance is ninety cents an hour, twenty-eight eighty adverse. The operational rate variance is thirty cents an hour, nine sixty adverse, which the production manager should explain."
+    }
+   ],
+   "act": [
+    "Activity. A new product's labour standard was set at a thousand hours for this month's output, ignoring learning. Allowing for the learning curve, the revised standard is nine hundred hours. Actual hours were nine hundred and fifty, at the standard rate of ten dollars. Calculate the planning and operational efficiency variances, and comment. Pause the video.",
+    "Planning: a thousand minus nine hundred, a hundred hours at ten dollars, a thousand favourable. Operational: nine hundred minus nine fifty, fifty hours at ten, five hundred adverse. The traditional variance would show five hundred favourable, suggesting good performance. In fact the team took fifty hours longer than a realistic standard, so managers should investigate why learning is slower than expected."
+   ]
+  },
+  {
+   "open": "Topic four: market size and market share variances. Learning outcome D6b.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Splitting the sales volume variance",
+     "paras": [
+      "The sales volume variance can be split into a planning part and an operational part.",
+      "Market size variance (planning): the effect of the whole market being bigger or smaller than forecast.",
+      "Market share variance (operational): the effect of the business winning a bigger or smaller share."
+     ],
+     "say": "The same idea applies to sales. The sales volume variance compares actual and budgeted sales units at standard contribution. When the whole market turns out bigger or smaller than forecast, part of that variance is outside the sales team's control. The market size variance is the planning variance: the effect of the total market being different from forecast, assuming the budgeted market share. The market share variance is the operational variance: the effect of the business winning a bigger or smaller share of the actual market."
+    },
+    {
+     "type": "table",
+     "heading": "The Family market",
+     "rows": [
+      [
+       "Budgeted market (machines a month)",
+       36000
+      ],
+      [
+       "Budgeted share",
+       "5%"
+      ],
+      [
+       "Budgeted Arden sales",
+       1800
+      ],
+      [
+       "Actual market",
+       32000
+      ],
+      [
+       "Revised expected sales: 5% × 32,000",
+       1600
+      ],
+      [
+       "Actual Arden sales",
+       1500
+      ],
+      [
+       "Standard contribution",
+       150
+      ]
+     ],
+     "say": "Back to the Family. Arden budgeted a five per cent share of a UK market of thirty-six thousand machines a month: eighteen hundred. During the year, a squeeze on household incomes shrank the whole market to thirty-two thousand. At the budgeted five per cent share, Arden would have expected to sell sixteen hundred. It actually sold fifteen hundred. The standard contribution is a hundred and fifty dollars."
+    },
+    {
+     "type": "table",
+     "heading": "Market size and market share variances",
+     "rows": [
+      [
+       "Market size: (1,600 − 1,800) × $150",
+       -30000
+      ],
+      [
+       "Market share: (1,500 − 1,600) × $150",
+       -15000
+      ],
+      [
+       "Sales volume variance: (1,500 − 1,800) × $150",
+       -45000,
+       "total"
+      ]
+     ],
+     "say": "The market size variance compares the revised expected sales of sixteen hundred with the budget of eighteen hundred: two hundred machines at a hundred and fifty, thirty thousand adverse. That's the effect of the smaller market. The market share variance compares actual sales of fifteen hundred with the revised sixteen hundred: a hundred machines at a hundred and fifty, fifteen thousand adverse. Arden's share fell from five per cent to about four point seven. Together, they make the forty-five thousand adverse sales volume variance from Lectures 10 and 11."
+    },
+    {
+     "type": "list",
+     "heading": "Interpreting the variances",
+     "items": [
+      "Market size: forecasting, the economy",
+      "Market share: price, product, promotion, service",
+      "Did customers wait for the Aura?",
+      "Did rivals cut prices?",
+      "Is the market data reliable?"
+     ],
+     "say": "So two thirds of the shortfall came from the market. That's a lesson for the forecasters, not the sales team. But a third came from lost share, and the Family sales manager needs to explain it. Did competitors cut prices? Did customers wait for the Aura, which would mean the loss is partly a deliberate trade-off? Was there less promotion? Also check the market data: the split is only as reliable as the estimate of the total market, which often comes from trade associations and may be revised later."
+    },
+    {
+     "type": "text",
+     "heading": "Linking to mix and quantity",
+     "paras": [
+      "Lecture 11: volume = mix + quantity.",
+      "Lecture 12: quantity can be split further into market size and market share.",
+      "An exam question may combine them for a multi-product business."
+     ],
+     "say": "You can combine this with Lecture 11. For a multi-product business, the sales volume variance splits into mix and quantity. The quantity variance can then be split further into market size and market share, using the budgeted average contribution. Exam questions sometimes ask for this full analysis. Take it one step at a time, and always check that the parts add up to the total."
+    }
+   ],
+   "act": [
+    "Activity. A company budgeted to sell ten thousand units, a ten per cent share of the market, with a standard contribution of twenty dollars. The actual market was ninety thousand units, and the company sold ninety-five hundred. Calculate the market size and market share variances, and comment. Pause the video.",
+    "Revised expected sales are ten per cent of ninety thousand: nine thousand. Market size: nine thousand minus ten thousand, a thousand units at twenty, twenty thousand adverse. Market share: ninety-five hundred minus nine thousand, five hundred at twenty, ten thousand favourable. The sales team actually increased market share, to about ten and a half per cent, in a shrinking market. The traditional volume variance of ten thousand adverse would have hidden that."
+   ]
+  },
+  {
+   "open": "Topic five: manipulation, controllability and the behavioural effects of variances. Learning outcomes D6e and D7a to D7e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "The risk of manipulation",
+     "items": [
+      "Managers argue every adverse variance is 'planning'",
+      "Revised standards set too generously",
+      "Only adverse variances get revised",
+      "Revisions made after results are known, to fit them"
+     ],
+     "say": "Planning and operational analysis has a weakness. Once managers know about it, there's a temptation to claim that every adverse variance was caused by something outside their control. A manager may push for a generous revised standard, or for revisions only when variances are adverse, never when they're favourable. And because revisions are made after the event, they can be shaped to fit the results. If this happens, operational variances become meaningless, and the system loses credibility."
+    },
+    {
+     "type": "list",
+     "heading": "Safeguards",
+     "items": [
+      "Revise only for uncontrollable, unforeseeable changes",
+      "Set revisions independently, e.g. by finance",
+      "Use external evidence: price indices, market data",
+      "Revise favourable and adverse items alike",
+      "Report planning variances too, to improve forecasting"
+     ],
+     "say": "The safeguards are straightforward. Revise standards only for changes that were genuinely outside management's control and couldn't reasonably have been foreseen. Have the revision set by someone independent, such as the finance team, not by the manager being judged. Base it on external evidence, like a steel price index or trade association market data. Apply revisions to favourable and adverse items alike. And report the planning variances too, so that the people who make forecasts learn from them."
+    },
+    {
+     "type": "compare",
+     "heading": "Controllability at Arden",
+     "cols": [
+      "Variance",
+      "Main responsibility"
+     ],
+     "rows": [
+      [
+       "Planning variances",
+       "Forecasts and budgets",
+       "Finance and senior managers"
+      ],
+      [
+       "Operational material price",
+       "Buying decisions",
+       "Purchasing manager"
+      ],
+      [
+       "Material usage",
+       "Waste, quality of steel",
+       "Production, maybe purchasing"
+      ],
+      [
+       "Labour efficiency, idle time",
+       "Methods, breakdowns",
+       "Production and maintenance"
+      ],
+      [
+       "Market share",
+       "Selling and pricing",
+       "Sales and marketing"
+      ]
+     ],
+     "say": "The controllability principle says managers should be held responsible only for things they can control or significantly influence. At Arden, planning variances belong to the finance team and senior managers who set the budget. The operational price variance belongs to the purchasing manager. Usage is mainly production's, but if cheap, poor-quality steel caused the waste, purchasing shares responsibility. Labour efficiency belongs to production, and idle time from breakdowns may belong to maintenance. Market share belongs to sales and marketing. Because variances are linked, responsibility is often shared, so investigate before allocating blame."
+    },
+    {
+     "type": "list",
+     "heading": "Behavioural effects of variance reporting",
+     "items": [
+      "Motivation: fair targets and feedback help",
+      "Blame culture: managers hide problems",
+      "Gaming: slack, timing purchases, skipping maintenance",
+      "Quality sacrificed to hit cost standards",
+      "Short-termism and silo thinking",
+      "Information overload: too many variances"
+     ],
+     "say": "Variances affect behaviour, for better or worse. Fair, achievable standards with timely feedback can motivate. But if variances are used to blame, managers hide problems, and build slack into standards. They game the system, for example by timing purchases to hit price targets, or skipping maintenance to save cost this month. Quality can suffer, as with Leon's tub blend in Lecture 11. Managers may focus on their own variances, not on what's best for Arden. And a report with too many variances buries the important ones. That's why management by exception, investigating only significant variances, matters."
+    },
+    {
+     "type": "list",
+     "heading": "Deciding which variances to investigate",
+     "items": [
+      "Size: absolute or percentage",
+      "Trend: a growing variance",
+      "Controllability: can anyone act on it?",
+      "Cost of investigating v likely benefit",
+      "Favourable variances too: a slack standard?"
+     ],
+     "say": "Not every variance deserves an investigation. Look at its size, in dollars or as a percentage of standard. Look at the trend: a small variance growing every month matters more than a one-off. Ask whether it's controllable: there's no point investigating a variance nobody can act on. Weigh the cost of investigating against the likely benefit. And don't ignore favourable variances: they may reveal a slack standard, or a cost-cutting decision that will cause problems later."
+    }
+   ],
+   "act": [
+    "Activity. The Family sales manager says the whole forty-five thousand dollar shortfall was due to the market, and asks for the standard to be revised so it disappears. How would you respond? Pause the video.",
+    "Only thirty thousand dollars is a market size, or planning, variance, based on the trade association's market data. The remaining fifteen thousand is a market share variance: Arden's share fell, which is the sales team's responsibility. The revision should be made by finance, using that independent market data, and it shouldn't be adjusted just because the manager asks. I'd ask the manager to explain the lost share, for example rival price cuts or customers waiting for the Aura."
+   ]
+  },
+  {
+   "open": "Topic six: standard costing in a modern business environment. Learning outcome D7f.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Modern methods and standard costing",
+     "cols": [
+      "Modern approach",
+      "Conflict with standard costing"
+     ],
+     "rows": [
+      [
+       "Total quality management",
+       "Continuous improvement, zero defects",
+       "Standards accept a 'normal' level of waste"
+      ],
+      [
+       "Just-in-time",
+       "Small, frequent deliveries",
+       "Price variances reward bulk buying"
+      ],
+      [
+       "Automation",
+       "Few direct labour hours",
+       "Labour variances lose relevance"
+      ],
+      [
+       "Flexible manufacturing",
+       "Many customised products",
+       "Standards hard to set for each"
+      ]
+     ],
+     "say": "Standard costing was developed for mass production of standard products by large labour forces. Several modern approaches conflict with it. Total quality management aims for continuous improvement and zero defects, while a standard builds in a normal level of waste and is fixed for a year. Just-in-time buys small quantities frequently, but price variances reward buying in bulk for discounts. In automated factories, direct labour is a small part of cost, so labour variances matter less. And flexible manufacturing of customised products makes it hard to set a standard for each one."
+    },
+    {
+     "type": "list",
+     "heading": "More challenges",
+     "items": [
+      "Short product life cycles: standards quickly out of date",
+      "Fast-changing prices: frequent revisions needed",
+      "Focus on cost, not quality or customers",
+      "Services: output hard to define",
+      "Information arrives too late for action"
+     ],
+     "say": "There are more challenges. Product life cycles are shorter, so standards go out of date quickly. Prices change fast, so standards need frequent revision. Standard costing focuses on cost, when customers care about quality, delivery and innovation. In services, output is hard to define and measure. And monthly variance reports may arrive too late: by the time the report shows the problem with the tub blend, hundreds of weak tubs have been made."
+    },
+    {
+     "type": "list",
+     "heading": "Why it's still useful",
+     "items": [
+      "Budgeting and planning",
+      "Pricing and inventory valuation",
+      "Control in repetitive operations",
+      "Management by exception",
+      "Useful when combined with non-financial measures"
+     ],
+     "say": "Yet surveys show most manufacturers still use standard costing. It's useful for budgeting and planning, for pricing and valuing inventory, and for control in repetitive operations, like assembling Family dishwashers. It supports management by exception. And it works well alongside non-financial measures, which we'll study in Lecture 13."
+    },
+    {
+     "type": "list",
+     "heading": "Adapting it for Arden",
+     "items": [
+      "Revise standards more often, e.g. quarterly",
+      "Use planning and operational variances",
+      "Add quality, delivery and waste measures",
+      "Use total cost of ownership for JIT purchasing",
+      "Report trends and causes, not blame",
+      "Real-time data from the ERP system"
+     ],
+     "say": "How could Arden adapt it? Revise standards more often, perhaps quarterly, and use planning and operational variances when conditions change. Add non-financial measures such as defect rates, warranty claims and on-time delivery. For JIT purchasing, judge buyers on total cost, including quality and reliability, rather than price alone. Report trends and causes, not blame. And use the real-time data from the ERP system we met in Lecture 1, so problems are spotted in hours, not weeks."
+    }
+   ],
+   "act": [
+    "Activity. Arden is introducing just-in-time and total quality management on the Aura line. Explain two problems this causes for standard costing, and suggest how to adapt. Pause the video.",
+    "First, just-in-time means frequent small deliveries, often at a higher price per unit than bulk buying, so the price variance will look adverse even though inventory costs fall. Arden should judge buyers on total cost and supplier reliability instead. Second, total quality management aims for continuous improvement and zero defects, but a fixed standard accepts some waste. Arden could revise standards regularly to reflect improvements, and report quality measures such as defects and warranty claims alongside the variances."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: explaining a bad month. Arden's operating statement shows a large adverse material price variance on steel, a large favourable labour efficiency variance on the Aura, and an adverse sales volume variance on the Family. Steel's market price rose from the standard of five dollars to five sixty a kilogram. Arden paid five fifty, for eighteen thousand six hundred kilograms, making fifteen hundred Family machines with a standard of twelve kilograms each. The Aura's four hundred units had a standard of five hours each, but the learning curve gives seven hundred and sixty-eight hours, and eight hundred and twenty were worked, at twenty dollars an hour. The Family market fell from thirty-six thousand to thirty-two thousand machines. Arden expected a five per cent share and sold fifteen hundred, at a contribution of a hundred and fifty dollars. Four questions.",
+  "Question one: the planning material price variance is eleven thousand one hundred and sixty adverse. The operational price variance is eighteen sixty favourable, and the usage variance is three thousand adverse.",
+  "Question two: for the Aura, the planning efficiency variance is twenty-four thousand six hundred and forty favourable, and the operational efficiency variance is a thousand and forty adverse.",
+  "Question three: the market size variance is thirty thousand adverse, and the market share variance is fifteen thousand adverse.",
+  "Question four: the purchasing manager did well: she bought steel ten cents below the market, and the big adverse variance was a forecasting problem. Production used six hundred kilograms too much steel, which needs explaining, possibly through waste or poor-quality steel. The Aura team isn't the success the original report suggested: it's slightly behind the learning curve, so Arden should investigate. And the Family sales team lost share worth fifteen thousand dollars, possibly to competitors or to customers waiting for the Aura. Finance should revise the standards for steel and learning independently, and the planning variances should feed back into better forecasting."
+ ],
+ "case_a": [
+  "Planning 11,160 A; operational price 1,860 F; usage 3,000 A",
+  "Planning 24,640 F; operational 1,040 A",
+  "Market size 30,000 A; market share 15,000 A",
+  "Buyer did well; production waste; Aura slightly slow; lost share"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: discuss two problems of using standard costing in a modern business environment. Pause and plan your answer.",
+   "Two marks for each well-explained problem. For example: total quality management seeks continuous improvement and zero defects, while standard costing accepts a set level of waste for the year. Just-in-time involves frequent small purchases, which conflicts with price variances that reward bulk buying. In automated businesses, direct labour is a small part of cost, so labour variances lose relevance. And short life cycles and customised products make standards hard to set and quickly out of date."
+  ],
+  [
+   "Question two, four marks. A company budgeted to sell ten thousand units, a ten per cent share of the market, with a standard contribution of twenty dollars. The actual market was ninety thousand units, and the company sold ninety-five hundred. Calculate the market size and market share variances. Pause the video.",
+   "One mark for the revised expected sales: ten per cent of ninety thousand, nine thousand. Market size variance: nine thousand minus ten thousand, a thousand units at twenty dollars, twenty thousand adverse. Market share variance: ninety-five hundred minus nine thousand, five hundred units at twenty, ten thousand favourable. Check: the total sales volume variance is five hundred units below budget at twenty, ten thousand adverse."
+  ]
+ ],
+ "close": "Here are the takeaways. One: planning variances compare the original standard with a revised standard; operational variances compare the revised standard with actual. Two: the material planning price variance is the original minus the revised price, times the actual quantity. Three: revise labour hours for learning before judging efficiency, or good news may be an illusion. Four: market size is a planning variance and market share is an operational one. Five: revisions must be independent, evidence-based and applied to favourable items too, and managers should be judged on what they control. And six: standard costing still has a place, but it must be adapted for quality, just-in-time and automation. Do the Lecture 12 exercises next. In Lecture 13 we turn to performance measurement, in every kind of organisation. Thanks for watching."
+}

@@ -1,0 +1,641 @@
+{
+ "intro": "Welcome to Lecture 11, on standard costing and mix variances, learning outcomes D3 to D5. You've met basic variances in earlier studies. PM expects you to know them well, and then goes further. When a product uses several materials that can be substituted for each other, the usage variance splits into a mix variance and a yield variance. When a business sells several related products, the sales volume variance splits into a sales mix variance and a sales quantity variance. These calculations appear in almost every sitting, often in Section C, and they always come with marks for explaining what the variances mean. At Arden, the production manager has changed the recipe for the Pro's tub to save money, and the numbers tell an interesting story.",
+ "outcomes": "By the end of this lecture you'll be able to explain the types of standard and how standards are set, calculate material and labour variances including idle time, calculate and interpret material mix and yield variances, and calculate and interpret sales mix and quantity variances.",
+ "warmup": [
+  "Here's the warm-up. A café's flat white uses eighteen grams of coffee and two hundred millilitres of milk. One barista uses twenty grams of coffee and a hundred and eighty of milk. The drinks taste stronger, and customers love them. Is that good or bad for the café? Pause and think.",
+  "Coffee costs much more per gram than milk, so the barista's recipe is more expensive. In variance terms, that's an adverse mix variance. But if customers love the drinks and come back more often, sales and contribution may rise by much more than the extra cost. So a variance on its own doesn't tell you whether something is good or bad. You have to interpret it alongside quality and sales. That's the theme of this whole lecture."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: standard costs, types of standard, and setting standards. Learning outcomes D3a and D3b.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "What is a standard cost?",
+     "paras": [
+      "A standard cost is a predetermined cost per unit, built from standard quantities and standard prices.",
+      "Family standard: assembly labour 2 hours at $18 = $36.",
+      "Standards are used for budgeting, inventory valuation, pricing and control through variances."
+     ],
+     "say": "A standard cost is a planned, predetermined cost for one unit of output. It's built up from standard quantities, such as kilograms of material and hours of labour, and standard prices, such as cost per kilogram and pay rate per hour. For example, Arden's Family dishwasher has a standard of two hours of assembly labour at eighteen dollars an hour: thirty-six dollars. Standards are used to build budgets, value inventory, support pricing, and above all for control: comparing actual results with standard to produce variances."
+    },
+    {
+     "type": "compare",
+     "heading": "Four types of standard",
+     "cols": [
+      "Assumption",
+      "Effect on behaviour"
+     ],
+     "rows": [
+      [
+       "Ideal",
+       "Perfect conditions: no waste, breakdowns or idle time",
+       "Never achieved: constant adverse variances, demotivating"
+      ],
+      [
+       "Attainable",
+       "Efficient conditions with normal allowances",
+       "Challenging but possible: usually motivates best"
+      ],
+      [
+       "Current",
+       "Today's conditions, including today's waste",
+       "Realistic, but builds in inefficiency"
+      ],
+      [
+       "Basic",
+       "Set long ago and left unchanged",
+       "Shows trends over time, little use for control"
+      ]
+     ],
+     "say": "There are four types of standard, and the syllabus expects you to discuss their effect on behaviour. An ideal standard assumes perfect conditions: no waste, no breakdowns, no idle time. It's never achieved, so staff see adverse variances every month and may give up. An attainable standard assumes efficient working but allows for normal losses, fatigue and set-ups. It's challenging but achievable, which usually motivates best. A current standard is based on today's conditions, including today's waste, so it doesn't push for improvement. And a basic standard is set once and left unchanged, which is useful for showing trends but not for control."
+    },
+    {
+     "type": "list",
+     "heading": "Setting standards",
+     "items": [
+      "Material quantity: product specification, allow for normal loss",
+      "Material price: supplier quotes, contracts, expected inflation",
+      "Labour time: work study, past records, learning curves",
+      "Labour rate: pay agreements, grades of staff",
+      "Overheads: budgeted overhead ÷ budgeted activity"
+     ],
+     "say": "How are standards set? Material quantities come from the product specification and design, with an allowance for normal loss. Material prices come from supplier quotes, contracts and expected inflation. Labour times come from work study, past records and, for new products, learning curves. Labour rates come from pay agreements and the grade of staff needed. And overhead absorption rates divide budgeted overhead by budgeted activity. Involving the people who'll be measured helps acceptance, but, as with budgets, watch for slack."
+    },
+    {
+     "type": "text",
+     "heading": "Standards with uncertainty and learning",
+     "paras": [
+      "When prices or times are uncertain, use expected values or ranges.",
+      "For new products, the standard should reflect the learning curve, not first-batch times.",
+      "Review standards regularly, or variances lose meaning."
+     ],
+     "say": "Two complications. First, uncertainty: if a material price could be one of several values, the standard might use the expected value, and the variance should be interpreted with that in mind. Second, learning: for a new product like the Aura, setting the labour standard at the first batch's time would give huge favourable efficiency variances later, which mean nothing. The standard should follow the learning curve. And all standards should be reviewed regularly. A standard that's out of date produces variances that nobody trusts."
+    }
+   ],
+   "act": [
+    "Activity time. Arden's labour standard for the Family is one point six hours, the best time ever recorded. Supervisors say it's never met. What type of standard is this, and what would you recommend? Pause the video.",
+    "It's an ideal standard. It assumes perfect conditions, so every month there's an adverse efficiency variance, and supervisors stop paying attention to it, or feel blamed for something they can't control. Arden should switch to an attainable standard, perhaps two hours, which allows for normal fatigue, set-ups and minor stoppages. That's still a challenge, but it's achievable, and the variances will be meaningful again."
+   ]
+  },
+  {
+   "open": "Topic two: material and labour variances, including idle time. Learning outcome D3c.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Material variances",
+     "big": "Price = (SP − AP) × AQ;  Usage = (SQ − AQ) × SP",
+     "sub": "SQ = standard quantity for actual output",
+     "say": "Let's revise the basic variances. The material price variance compares the standard price with the actual price, for the actual quantity bought or used. The material usage variance compares the standard quantity for the actual output with the actual quantity used, valued at the standard price. Together they explain the total difference between the standard cost of actual output and the actual cost. A common mistake is to use budgeted output instead of actual output for the standard quantity."
+    },
+    {
+     "type": "table",
+     "heading": "Family assembly labour: the data",
+     "rows": [
+      [
+       "Standard hours per machine",
+       2
+      ],
+      [
+       "Standard rate per hour",
+       18
+      ],
+      [
+       "Machines made",
+       1500
+      ],
+      [
+       "Hours paid",
+       3200
+      ],
+      [
+       "Actual cost",
+       59200
+      ],
+      [
+       "Hours worked",
+       3100
+      ]
+     ],
+     "say": "Now labour. The Family's standard is two hours at eighteen dollars. Last month, fifteen hundred machines were made. Thirty-two hundred hours were paid, at a total cost of fifty-nine thousand two hundred dollars. But a press breakdown meant only thirty-one hundred hours were actually worked. So a hundred hours were idle: paid for, but nothing produced."
+    },
+    {
+     "type": "table",
+     "heading": "Labour variances",
+     "rows": [
+      [
+       "Rate: (3,200 × $18) − $59,200",
+       -1600
+      ],
+      [
+       "Idle time: 100 hours × $18",
+       -1800
+      ],
+      [
+       "Efficiency: (3,000 − 3,100) × $18",
+       -1800
+      ],
+      [
+       "Total: standard $54,000 − actual $59,200",
+       -5200,
+       "total"
+      ]
+     ],
+     "say": "The labour rate variance compares hours paid at the standard rate, fifty-seven thousand six hundred, with the actual cost of fifty-nine thousand two hundred: sixteen hundred adverse. The idle time variance is a hundred idle hours at the standard rate: eighteen hundred adverse. The efficiency variance compares the standard hours for actual output, fifteen hundred times two, three thousand, with the hours actually worked, thirty-one hundred: a hundred hours at eighteen, eighteen hundred adverse. The three add up to the total variance of fifty-two hundred adverse."
+    },
+    {
+     "type": "list",
+     "heading": "Points to remember on idle time",
+     "items": [
+      "Idle time variance is always adverse (or nil)",
+      "Efficiency uses hours worked, not hours paid",
+      "Some idle time may be expected: build it into the standard",
+      "Then compare actual idle time with the expected idle time"
+     ],
+     "say": "A few points about idle time. The variance is always adverse, or nil, because idle hours are paid for and produce nothing. The efficiency variance must use hours worked, not hours paid, or you'll double count. And some organisations expect a certain amount of idle time, for example two per cent. In that case, the standard allows for it, and the idle time variance compares actual idle time with the expected amount, so it can be favourable."
+    },
+    {
+     "type": "compare",
+     "heading": "Interrelated variances",
+     "cols": [
+      "One variance",
+      "Linked variance"
+     ],
+     "rows": [
+      [
+       "Cheaper, lower-grade material",
+       "Material price F",
+       "Material usage A, labour efficiency A"
+      ],
+      [
+       "Less skilled, cheaper staff",
+       "Labour rate F",
+       "Labour efficiency A, material usage A"
+      ],
+      [
+       "Overtime to meet a rush order",
+       "Labour rate A",
+       "Sales volume F"
+      ],
+      [
+       "Press breakdown",
+       "Idle time A",
+       "Labour efficiency A after restart"
+      ]
+     ],
+     "say": "Exam questions reward you for spotting links between variances. Buying cheaper, lower-grade material gives a favourable price variance but may cause adverse usage and labour efficiency, because the material is harder to work. Using less skilled staff gives a favourable rate variance but adverse efficiency and more waste. Paying overtime gives an adverse rate variance, but may be worth it to win sales. Always ask what caused a variance, and who controls it, before you praise or blame a manager."
+    }
+   ],
+   "act": [
+    "Activity. Arden's Compact line made eight hundred units with a standard of one and a half hours at eighteen dollars. Twelve hundred and fifty hours were paid, costing twenty-two thousand five hundred dollars, and twelve hundred and twenty were worked. Calculate the rate, idle time and efficiency variances. Pause the video.",
+    "Rate: twelve fifty times eighteen is twenty-two thousand five hundred, which equals the actual cost, so the rate variance is nil. Idle time: thirty hours at eighteen, five hundred and forty adverse. Efficiency: the standard hours are eight hundred times one and a half, twelve hundred; hours worked were twelve twenty; twenty hours at eighteen is three hundred and sixty adverse. Total, nine hundred adverse."
+   ]
+  },
+  {
+   "open": "Topic three: the material mix variance. Learning outcome D4a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "When do mix and yield variances apply?",
+     "paras": [
+      "When a product uses two or more materials that can be substituted for each other.",
+      "Here: the Pro's tub compound blends resin, filler and glass fibre.",
+      "The usage variance then splits into mix (the proportions) and yield (the output from the total input)."
+     ],
+     "say": "Mix and yield variances apply when a product uses two or more materials that can be substituted for each other, within limits. Think of a recipe or a chemical blend. The Pro's tub is moulded from a compound of resin, filler and glass fibre, and the proportions can be varied. In that situation, the material usage variance can be split into two parts. The mix variance shows the effect of changing the proportions. The yield variance shows the effect of getting more or less output from the total input."
+    },
+    {
+     "type": "table",
+     "heading": "The standard mix: 100 kg makes 20 tubs",
+     "rows": [
+      [
+       "Resin at $4 a kg",
+       50,
+       200
+      ],
+      [
+       "Filler at $1 a kg",
+       30,
+       30
+      ],
+      [
+       "Glass fibre at $6 a kg",
+       20,
+       120
+      ],
+      [
+       "Total input",
+       100,
+       350,
+       "total"
+      ],
+      [
+       "Standard cost per tub: 350 ÷ 20",
+       "",
+       17.5
+      ],
+      [
+       "Average standard price per kg: 350 ÷ 100",
+       "",
+       3.5
+      ]
+     ],
+     "say": "Here's the standard. A hundred kilograms of compound, made of fifty kilograms of resin at four dollars, thirty of filler at one dollar, and twenty of glass fibre at six dollars, costs three hundred and fifty dollars, and should make twenty tubs. So the standard material cost is seventeen dollars fifty a tub, and the average standard price is three dollars fifty a kilogram. Keep both numbers: we'll need them for the yield variance.",
+     "cols": [
+      "kg",
+      "$"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Last month: actual and standard mix",
+     "rows": [
+      [
+       "Resin",
+       10500,
+       11000,
+       -500
+      ],
+      [
+       "Filler",
+       7500,
+       6600,
+       900
+      ],
+      [
+       "Glass fibre",
+       4000,
+       4400,
+       -400
+      ],
+      [
+       "Total",
+       22000,
+       22000,
+       0,
+       "total"
+      ]
+     ],
+     "say": "Last month, Leon Price changed the blend to save money. The line used twenty-two thousand kilograms in total: ten thousand five hundred of resin, seventy-five hundred of filler and four thousand of glass fibre. If that total had been used in the standard proportions of fifty, thirty and twenty per cent, it would have been eleven thousand, sixty-six hundred and forty-four hundred. So the team used five hundred kilograms less resin, nine hundred more filler, and four hundred less glass fibre. Notice the differences add to zero: the mix variance is only about proportions.",
+     "cols": [
+      "Actual",
+      "Std mix",
+      "Difference"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "The mix variance at standard prices",
+     "rows": [
+      [
+       "Resin: 500 kg less × $4",
+       2000
+      ],
+      [
+       "Filler: 900 kg more × $1",
+       -900
+      ],
+      [
+       "Glass fibre: 400 kg less × $6",
+       2400
+      ],
+      [
+       "Total mix variance",
+       3500,
+       "total"
+      ]
+     ],
+     "say": "Value each difference at the material's own standard price. Using five hundred kilograms less resin saves two thousand dollars: favourable. Using nine hundred more filler costs nine hundred: adverse. Using four hundred less glass fibre saves twenty-four hundred: favourable. The total mix variance is thirty-five hundred dollars favourable. That's the saving from using a cheaper blend, before we look at what it did to output."
+    },
+    {
+     "type": "list",
+     "heading": "The mix variance: method and pitfalls",
+     "items": [
+      "Take the actual total input",
+      "Split it in the standard proportions",
+      "Compare with the actual quantity of each",
+      "Value at each material's standard price",
+      "The total is the mix variance"
+     ],
+     "say": "So the method is: take the actual total input, split it in the standard proportions, compare with the actual quantity of each material, and value each difference at that material's standard price. There's an alternative method using the difference between each material's price and the average price, but this one is simpler and less error-prone. Two pitfalls: don't use actual prices, which belong in the price variance, and don't use the standard quantity for actual output, which belongs in the yield variance."
+    }
+   ],
+   "act": [
+    "Activity. A sauce uses sixty per cent tomatoes at two dollars a kilogram and forty per cent peppers at five dollars. In a week, five thousand kilograms were used: thirty-two hundred of tomatoes and eighteen hundred of peppers. Calculate the mix variance. Pause the video.",
+    "In the standard mix, five thousand kilograms would be three thousand of tomatoes and two thousand of peppers. Tomatoes: two hundred kilograms more at two dollars, four hundred adverse. Peppers: two hundred less at five dollars, a thousand favourable. The mix variance is six hundred favourable, because the cheaper ingredient was used in a larger proportion."
+   ]
+  },
+  {
+   "open": "Topic four: the material yield variance, and interpreting mix and yield. Learning outcomes D4a and D4b.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "The yield variance",
+     "big": "Yield = (expected output from actual input − actual output) × standard cost per unit of output",
+     "sub": "Or: (SQ for actual output − actual total input) × average standard price per kg",
+     "say": "The yield variance measures whether the total input produced the output it should have. There are two equivalent ways to calculate it. On the output side: compare the output that the actual input should have produced with the actual output, and value the difference at the standard cost per unit of output. On the input side: compare the standard total input for the actual output with the actual total input, and value the difference at the average standard price per kilogram. Use whichever the question makes easier."
+    },
+    {
+     "type": "table",
+     "heading": "Pro tubs: the yield variance",
+     "rows": [
+      [
+       "Expected output: 22,000 kg ÷ 100 × 20",
+       4400
+      ],
+      [
+       "Actual output",
+       4250
+      ],
+      [
+       "Shortfall in tubs",
+       150
+      ],
+      [
+       "× standard cost per tub $17.50",
+       -2625,
+       "total"
+      ],
+      [
+       "Check: standard input for 4,250 tubs",
+       21250
+      ],
+      [
+       "(21,250 − 22,000) × $3.50",
+       -2625,
+       "total"
+      ]
+     ],
+     "say": "Twenty-two thousand kilograms should have made forty-four hundred tubs. Only forty-two hundred and fifty were made: a shortfall of a hundred and fifty tubs. At seventeen dollars fifty, the yield variance is twenty-six twenty-five adverse. Check from the input side: forty-two fifty tubs should have used twenty-one thousand two hundred and fifty kilograms. The team used twenty-two thousand, seven hundred and fifty too many, at three dollars fifty: twenty-six twenty-five adverse. Same answer."
+    },
+    {
+     "type": "table",
+     "heading": "Reconciling to the usage variance",
+     "rows": [
+      [
+       "Mix variance",
+       3500
+      ],
+      [
+       "Yield variance",
+       -2625
+      ],
+      [
+       "Total usage variance",
+       875,
+       "total"
+      ],
+      [
+       "Check, resin: (10,625 − 10,500) × $4",
+       500
+      ],
+      [
+       "Filler: (6,375 − 7,500) × $1",
+       -1125
+      ],
+      [
+       "Glass fibre: (4,250 − 4,000) × $6",
+       1500
+      ]
+     ],
+     "say": "Mix plus yield is the total usage variance: thirty-five hundred favourable less twenty-six twenty-five adverse, eight hundred and seventy-five favourable. Let's check with the usual usage variance for each material. For forty-two fifty tubs, the standard quantities are ten thousand six twenty-five of resin, sixty-three seventy-five of filler, and forty-two fifty of glass fibre. The usage variances are five hundred favourable, eleven twenty-five adverse, and fifteen hundred favourable: eight hundred and seventy-five favourable in total. It reconciles."
+    },
+    {
+     "type": "list",
+     "heading": "Interpreting mix and yield",
+     "items": [
+      "A cheaper mix often lowers yield: a trade-off",
+      "Quality: weaker product, more rejects and returns",
+      "Who decided? Was it approved?",
+      "Was the change forced by supply or price?",
+      "If kept, revise the standard"
+     ],
+     "say": "Now the important part: what does it mean? A cheaper mix often lowers yield, because cheaper materials are harder to work or waste more. Here the saving on mix outweighed the lost yield, so on paper the change saved eight hundred and seventy-five dollars. But consider quality. If the weaker blend produces tubs that crack, the cost of warranty claims and lost reputation could dwarf that saving. Ask who made the decision and whether it was approved, whether it was forced by a shortage or price rise, and, if the new blend is better overall, whether the standard should be revised."
+    },
+    {
+     "type": "text",
+     "heading": "Limits of mix and yield analysis",
+     "paras": [
+      "Only meaningful where materials really can be substituted.",
+      "Assumes that each material's standard price is the right measure of value.",
+      "Ignores the effect on quality, which may show up elsewhere: rejects, returns, sales."
+     ],
+     "say": "Mix and yield analysis has limits. It only makes sense where materials can genuinely be substituted. If the recipe is fixed, a mix variance just reflects waste of one material. It values everything at standard price, which may not reflect what the materials are really worth today. And it says nothing about quality, which often shows up somewhere else entirely: in the reject rate, in warranty costs, or in falling sales of the Pro. A good answer looks for those links."
+    }
+   ],
+   "act": [
+    "Activity. Using the sauce from the last activity, the standard is that a hundred kilograms of input makes ninety kilograms of sauce. Five thousand kilograms of input made forty-four hundred kilograms of sauce. The standard average price is three dollars twenty a kilogram of input. Calculate the yield variance. Pause the video.",
+    "Five thousand kilograms should make forty-five hundred kilograms of sauce. Actual output was forty-four hundred, a shortfall of a hundred. Each kilogram of sauce has a standard cost of three hundred and twenty dollars divided by ninety, about three fifty-six. So the yield variance is about three hundred and fifty-six dollars adverse. From the input side: forty-four hundred kilograms of sauce should use forty-eight eighty-nine kilograms; actual was five thousand; a hundred and eleven too many at three twenty, about three hundred and fifty-six adverse."
+   ]
+  },
+  {
+   "open": "Topic five: the sales mix variance. Learning outcome D5a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Sales volume, mix and quantity",
+     "paras": [
+      "The sales volume variance compares actual and budgeted units at standard contribution.",
+      "When products are related, it splits into a mix variance and a quantity variance.",
+      "Under marginal costing, use standard contribution; under absorption costing, standard profit."
+     ],
+     "say": "The sales volume variance compares actual units sold with budgeted units, valued at standard contribution per unit, if the business uses marginal costing, or standard profit under absorption costing. When a business sells several related products, the volume variance can be split. The sales mix variance shows the effect of selling a different mix of products from budget. The sales quantity variance shows the effect of selling more or fewer units in total."
+    },
+    {
+     "type": "table",
+     "heading": "Arden: budget and actual sales",
+     "rows": [
+      [
+       "Compact",
+       300,
+       360,
+       120
+      ],
+      [
+       "Family",
+       1800,
+       1500,
+       150
+      ],
+      [
+       "Pro",
+       300,
+       340,
+       260
+      ],
+      [
+       "Total",
+       2400,
+       2200,
+       "",
+       "total"
+      ]
+     ],
+     "say": "Here's Arden's data for the month. The budget was twenty-four hundred machines: three hundred Compacts, eighteen hundred Family machines and three hundred Pros. That's a mix of twelve and a half, seventy-five and twelve and a half per cent. Actual sales were twenty-two hundred: three sixty Compacts, fifteen hundred Family, and three forty Pros. The standard contributions are a hundred and twenty, a hundred and fifty and two hundred and sixty dollars.",
+     "cols": [
+      "Budget",
+      "Actual",
+      "Contrib $"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "The sales mix variance",
+     "rows": [
+      [
+       "Compact",
+       360,
+       275,
+       10200
+      ],
+      [
+       "Family",
+       1500,
+       1650,
+       -22500
+      ],
+      [
+       "Pro",
+       340,
+       275,
+       16900
+      ],
+      [
+       "Mix variance",
+       "",
+       "",
+       4600,
+       "total"
+      ]
+     ],
+     "say": "To calculate the mix variance, put the actual total of twenty-two hundred into the budgeted mix: two seventy-five Compacts, sixteen fifty Family machines and two seventy-five Pros. Compare each with actual sales and value at standard contribution. Compacts: eighty-five more at a hundred and twenty, ten thousand two hundred favourable. Family: a hundred and fifty fewer at a hundred and fifty, twenty-two thousand five hundred adverse. Pro: sixty-five more at two sixty, sixteen thousand nine hundred favourable. The mix variance is forty-six hundred favourable.",
+     "cols": [
+      "Actual",
+      "Budget mix",
+      "Variance $"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Reading the mix variance",
+     "items": [
+      "Favourable: shift towards higher-contribution products",
+      "Adverse: shift towards lower-contribution products",
+      "Total of the unit differences is zero",
+      "Only meaningful if products are substitutes or complements"
+     ],
+     "say": "A favourable mix variance means the mix moved towards products with a higher contribution, here the Pro. An adverse one means it moved towards lower-contribution products. Notice that the unit differences add to zero, as with the material mix. And the variance only makes sense if the products are related, as substitutes or complements. If Arden also sold spare parts to a completely different market, there'd be no point in a mix variance between parts and dishwashers."
+    }
+   ],
+   "act": [
+    "Activity. A firm budgets to sell a thousand units: twenty-five per cent of X, with a contribution of forty dollars, and seventy-five per cent of Y, with twenty. It actually sells three hundred of X and seven hundred of Y. Calculate the sales mix variance. Pause the video.",
+    "The actual total is a thousand, so in the budget mix that's two fifty of X and seven fifty of Y. X: fifty more at forty, two thousand favourable. Y: fifty fewer at twenty, a thousand adverse. The mix variance is a thousand favourable: the mix moved towards the higher-contribution product."
+   ]
+  },
+  {
+   "open": "Topic six: the sales quantity variance, and interpreting both. Learning outcomes D5a and D5b.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "The sales quantity variance",
+     "big": "(Actual total units − budgeted total units) × budgeted weighted average contribution",
+     "sub": "Arden: (2,200 − 2,400) × $160 = $32,000 A",
+     "say": "The sales quantity variance is the difference between the actual total units and the budgeted total units, valued at the budgeted weighted average contribution per unit. Arden's budgeted contribution is thirty-six thousand from Compacts, two hundred and seventy thousand from Family machines and seventy-eight thousand from Pros: three hundred and eighty-four thousand dollars for twenty-four hundred machines. That's an average of a hundred and sixty dollars. Selling two hundred fewer machines in total cost two hundred times a hundred and sixty: thirty-two thousand dollars adverse."
+    },
+    {
+     "type": "table",
+     "heading": "Reconciling to the sales volume variance",
+     "rows": [
+      [
+       "Compact: +60 × $120",
+       7200
+      ],
+      [
+       "Family: −300 × $150",
+       -45000
+      ],
+      [
+       "Pro: +40 × $260",
+       10400
+      ],
+      [
+       "Sales volume variance",
+       -27400,
+       "total"
+      ],
+      [
+       "= mix 4,600 F + quantity 32,000 A",
+       -27400,
+       "total"
+      ]
+     ],
+     "say": "Let's check it reconciles. The sales volume variance for each product compares actual and budgeted units at standard contribution: seventy-two hundred favourable for Compacts, forty-five thousand adverse for Family machines, ten thousand four hundred favourable for Pros. Total, twenty-seven thousand four hundred adverse. And mix plus quantity, forty-six hundred favourable plus thirty-two thousand adverse, gives the same twenty-seven thousand four hundred adverse."
+    },
+    {
+     "type": "table",
+     "heading": "An alternative layout for quantity",
+     "rows": [
+      [
+       "Compact: (275 − 300) × $120",
+       -3000
+      ],
+      [
+       "Family: (1,650 − 1,800) × $150",
+       -22500
+      ],
+      [
+       "Pro: (275 − 300) × $260",
+       -6500
+      ],
+      [
+       "Quantity variance",
+       -32000,
+       "total"
+      ]
+     ],
+     "say": "There's another way to calculate the quantity variance, which some students prefer: product by product, compare the actual total in budget mix with the budget, at standard contribution. Compacts, two seventy-five against three hundred, three thousand adverse. Family, sixteen fifty against eighteen hundred, twenty-two thousand five hundred adverse. Pros, two seventy-five against three hundred, sixty-five hundred adverse. Total, thirty-two thousand adverse. Either method is fine; use the one you find more reliable."
+    },
+    {
+     "type": "list",
+     "heading": "Interpreting the sales variances",
+     "items": [
+      "Quantity: market size, market share, sales effort",
+      "Mix: which products customers chose and staff pushed",
+      "Rewards: commission on revenue can push the wrong mix",
+      "Check the market: was the budget realistic?",
+      "Links to planning variances in Lecture 12"
+     ],
+     "say": "What explains Arden's results? The quantity variance reflects total demand: a smaller market, lost market share, or less sales effort. Family sales may also have dropped because customers are waiting for the Aura. The mix variance reflects which products customers chose and which the sales team pushed. Hotels buying more Pros improved the mix. Watch the reward system: if staff earn commission on revenue rather than contribution, they may push the wrong products. And always ask whether the budget itself was realistic. If the whole market shrank, part of the quantity variance is a planning variance, which is where Lecture 12 begins."
+    }
+   ],
+   "act": [
+    "Activity. A firm budgets to sell a thousand units with an average standard contribution of fifty dollars. It actually sells eleven hundred, with a mix variance of three thousand dollars adverse. Calculate the quantity variance and the volume variance, and suggest one explanation. Pause the video.",
+    "The quantity variance is a hundred extra units at fifty dollars, five thousand favourable. The volume variance is five thousand favourable plus three thousand adverse, two thousand favourable. One explanation: a price promotion on the cheapest product increased total sales, but shifted the mix towards lower-contribution products, so the extra volume earned less than it might have."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: variances on the Pro tub line. Leon Price, the production manager, changed the tub blend last month to save money: more filler, less resin and glass fibre. Twenty-two thousand kilograms of compound made forty-two fifty tubs, against a standard of twenty tubs per hundred kilograms. The standard blend is fifty kilograms of resin at four dollars, thirty of filler at one dollar, and twenty of glass fibre at six. Actual use was ten thousand five hundred kilograms of resin, seventy-five hundred of filler and four thousand of glass fibre. Warranty claims for cracked Pro tubs have risen. Meanwhile, sales were three sixty Compacts, fifteen hundred Family machines and three forty Pros, against a budget of three hundred, eighteen hundred and three hundred, with contributions of a hundred and twenty, a hundred and fifty and two hundred and sixty dollars. Four questions.",
+  "Question one: the mix variance is thirty-five hundred favourable: two thousand favourable on resin, nine hundred adverse on filler, and twenty-four hundred favourable on glass fibre. The yield variance is a hundred and fifty tubs short at seventeen fifty: twenty-six twenty-five adverse. The total usage variance is eight hundred and seventy-five favourable.",
+  "Question two: the sales mix variance is forty-six hundred favourable, because more Pros and Compacts and fewer Family machines were sold than the budget mix. The sales quantity variance is two hundred machines short at a hundred and sixty dollars: thirty-two thousand adverse.",
+  "Question three: on paper, Leon's change saved eight hundred and seventy-five dollars a month. But the rising warranty claims suggest the weaker blend is causing cracked tubs, and the cost of repairs, replacements and lost reputation with hotel customers could be far greater. A change to the product specification should have been tested and approved, not made to hit a cost target. Unless quality tests show the new blend is sound, Arden should return to the standard mix.",
+  "Question four: the quantity variance suggests a fall in total demand or market share, and Family customers may be waiting for the Aura. The favourable mix reflects strong hotel demand for the Pro, which is exactly where quality problems would do the most damage. Arden should also check whether the budget was realistic for the market, which is the subject of planning variances."
+ ],
+ "case_a": [
+  "Mix 3,500 F; yield 2,625 A; usage 875 F",
+  "Sales mix 4,600 F; quantity 32,000 A",
+  "Saving small v quality risk; test and approve, or revert",
+  "Market or share fall; Aura waiting; Pro demand strong"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the difference between ideal and attainable standards, and the likely effect of each on employee motivation. Pause and plan your answer.",
+   "One mark: an ideal standard assumes perfect operating conditions, with no waste, breakdowns or idle time. One mark: because it's never achieved, staff see constant adverse variances, which is demotivating and may lead them to ignore the standard. One mark: an attainable standard assumes efficient conditions but includes allowances for normal losses, fatigue and set-ups. One mark: it's challenging but achievable, so it usually motivates staff and gives meaningful variances."
+  ],
+  [
+   "Question two, four marks. A product uses six kilograms of X at two dollars and four kilograms of Y at five dollars per unit. In a period, a thousand units were made using sixty-five hundred kilograms of X and forty-three hundred of Y. Calculate the mix and yield variances. Pause the video.",
+   "Total input is ten thousand eight hundred kilograms. In the standard mix of sixty and forty per cent, that's sixty-four eighty of X and forty-three twenty of Y. X: twenty kilograms more at two dollars, forty adverse. Y: twenty less at five dollars, a hundred favourable. Mix variance, sixty favourable. For yield, a thousand units should use ten thousand kilograms; actual was ten thousand eight hundred. The average standard price is thirty-two dollars over ten kilograms, three twenty. Yield variance, eight hundred times three twenty: twenty-five sixty adverse."
+  ]
+ ],
+ "close": "Here are the takeaways. One: attainable standards usually motivate best; ideal standards demotivate. Two: the idle time variance is hours paid but not worked, at the standard rate, and efficiency uses hours worked. Three: the mix variance compares the actual quantities with the actual total in the standard mix, at standard prices. Four: the yield variance compares the standard input for actual output with the actual input, at the average standard price, and a cheaper mix often means a lower yield and a quality risk. Five: the sales mix variance compares actual sales with the actual total in the budget mix, at standard contribution. And six: the sales quantity variance is the change in total units at the budgeted average contribution. Do the Lecture 11 exercises next. In Lecture 12 we look at planning and operational variances, and at performance analysis. Thanks for watching."
+}

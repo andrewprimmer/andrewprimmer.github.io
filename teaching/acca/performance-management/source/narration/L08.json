@@ -1,0 +1,513 @@
+{
+ "intro": "Welcome to Lecture 8, on pricing decisions, learning outcome C4. Price is the one decision that changes revenue directly, and it's the decision most managers find hardest. In this lecture you'll measure how sensitive demand is to price, turn market research into a demand equation, and use it to find the price that maximises profit. Then we'll look at the practical methods firms actually use, such as cost-plus pricing, and at strategies for new products, price discrimination and relevant cost pricing for one-off orders. Section C questions often ask you to calculate an optimal price and then discuss whether it's realistic. At Arden, the big question this year is how to price the new Aura smart dishwasher.",
+ "outcomes": "By the end of this lecture you'll be able to calculate and interpret price elasticity of demand, derive the demand equation P equals a minus b Q, find the profit-maximising price where marginal revenue equals marginal cost, explain cost-plus pricing and its limitations, recommend pricing strategies for new products, and explain price discrimination and relevant cost pricing.",
+ "warmup": [
+  "Here's the warm-up. A cinema charges fourteen dollars on Saturday night, seven dollars on Tuesday afternoon, and five dollars for students. Same film, same seats. Why does it do this, and why doesn't it simply charge everyone fourteen dollars? Pause and think about it.",
+  "The answer is that different groups of customers respond differently to price. On Saturday night, people have planned a night out and will pay. On a Tuesday afternoon, the cinema is half empty, and a lower price fills seats that would otherwise earn nothing. Students have little money and plenty of alternatives. If the cinema charged everyone fourteen dollars, it would lose most of the Tuesday and student audience. Charging different prices to separate groups with different sensitivity to price is price discrimination, and the sensitivity itself is price elasticity. Both are in this lecture."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: price elasticity of demand, and the factors that affect price. Learning outcomes C4a and C4b.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Factors that affect price",
+     "items": [
+      "Demand and price elasticity",
+      "Costs: the floor in the long run",
+      "Competitors and market structure",
+      "The product life cycle stage",
+      "Quality, brand and customer perception",
+      "Inflation, income and regulation"
+     ],
+     "say": "Before any calculation, remember that price is influenced by many factors. Demand, and how sensitive it is to price. Costs, which set a floor in the long run, since you can't sell below cost forever. Competitors, and the market structure: whether you're one of many sellers or one of a few. The stage of the product life cycle. Quality, brand and how customers perceive value. And the wider economy: inflation, incomes, exchange rates and regulation. Discussion questions reward you for linking these factors to the scenario, not for listing them."
+    },
+    {
+     "type": "compare",
+     "heading": "Elastic and inelastic demand",
+     "say": "Price elasticity of demand measures how responsive demand is to a change in price. It's the percentage change in quantity demanded divided by the percentage change in price, ignoring the minus sign. If it's above one, demand is elastic: a price cut increases revenue, because volume rises by more than price falls. If it's below one, demand is inelastic: a price rise increases revenue. Elasticity is higher where there are many substitutes, where the product is a large part of the customer's budget, and in the long run. Arden's budget Compact faces many rivals, so its demand is elastic; spare parts for Arden machines are inelastic.",
+     "cols": [
+      "Elastic",
+      "Inelastic"
+     ],
+     "rows": [
+      [
+       "Elasticity",
+       "PED above 1",
+       "PED below 1"
+      ],
+      [
+       "Response",
+       "Demand changes by more than price",
+       "Demand changes by less than price"
+      ],
+      [
+       "Revenue",
+       "Price cut raises revenue",
+       "Price rise raises revenue"
+      ],
+      [
+       "Example",
+       "Many substitutes, e.g. budget models",
+       "Few substitutes, e.g. replacement parts"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Arden's Compact price rise",
+     "rows": [
+      [
+       "Price",
+       400,
+       420
+      ],
+      [
+       "Weekly units",
+       100,
+       92
+      ],
+      [
+       "Revenue",
+       40000,
+       38640,
+       "total"
+      ]
+     ],
+     "say": "Here's an example. Arden raised the Compact's price from four hundred dollars to four hundred and twenty, a five per cent rise. Weekly sales fell from a hundred to ninety-two, an eight per cent fall. Elasticity is eight divided by five, one point six. Demand is elastic, and as we'd expect, revenue fell, from forty thousand dollars to thirty-eight thousand six hundred and forty. Remember, though, that revenue isn't profit. Selling eight fewer machines also saves their variable cost, so check contribution before you condemn the decision.",
+     "cols": [
+      "Before",
+      "After"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "Market structures",
+     "paras": [
+      "Perfect competition: many sellers, a market price; the firm is a price taker.",
+      "Monopolistic competition: many sellers with differentiated products; some freedom over price.",
+      "Oligopoly: a few large sellers; prices tend to be sticky and firms watch each other.",
+      "Monopoly: one seller; the firm sets price, subject to regulation."
+     ],
+     "say": "The syllabus also expects you to know how market structure affects pricing. In perfect competition there are many sellers of an identical product, so each firm takes the market price. In monopolistic competition products are differentiated, which gives each firm some freedom. In an oligopoly a few large firms dominate, so prices tend to be sticky: if you cut, rivals follow, and if you raise, they don't. In a monopoly one firm sets the price, usually under regulation. The UK dishwasher market is close to an oligopoly, with a few big brands, which is why Arden watches rivals' prices closely."
+    }
+   ],
+   "act": [
+    "Activity time. Arden's spare parts business raised the price of a pump from forty dollars to forty-four, and monthly sales fell from five hundred to four hundred and eighty. Calculate the price elasticity and say whether the rise was good for revenue. Pause the video.",
+    "Price rose ten per cent. Volume fell from five hundred to four hundred and eighty, a four per cent fall. Elasticity is four divided by ten, point four: inelastic. Revenue rose from twenty thousand dollars to twenty-one thousand one hundred and twenty. With inelastic demand, a price rise increases revenue, and because fewer pumps are made, costs fall too, so profit rises on both counts."
+   ]
+  },
+  {
+   "open": "Topic two: the demand equation. Learning outcome C4c.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "The demand equation",
+     "big": "P = a − bQ",
+     "sub": "b = change in price ÷ change in quantity; a = price at which demand is zero",
+     "say": "The exam gives you the demand equation in the formulae sheet: P equals a minus b Q. P is price, Q is quantity demanded. b is the slope: the change in price divided by the change in quantity. a is the intercept: the price at which demand would fall to zero. To find them, you usually need two facts from the question: a current price and quantity, and how much demand changes for a given change in price."
+    },
+    {
+     "type": "list",
+     "heading": "Deriving it: the steps",
+     "items": [
+      "b = change in price ÷ change in quantity",
+      "Substitute a known price and quantity",
+      "a = P + bQ",
+      "Write the equation and check it"
+     ],
+     "say": "Here are the steps. First, calculate b as the change in price divided by the change in quantity. Second, take a known price and quantity from the question. Third, rearrange: a equals P plus b Q. Finally, write out the equation and check it by substituting the known point back in. It takes a minute and catches most errors."
+    },
+    {
+     "type": "table",
+     "heading": "The Aura's demand equation",
+     "rows": [
+      [
+       "Price change",
+       10
+      ],
+      [
+       "Quantity change",
+       400
+      ],
+      [
+       "b = 10 ÷ 400",
+       0.025
+      ],
+      [
+       "Known point: P $650, Q 10,000",
+       ""
+      ],
+      [
+       "a = 650 + 0.025 × 10,000",
+       900,
+       "total"
+      ]
+     ],
+     "say": "Let's derive the Aura's equation. Market research says each ten dollar change in price changes demand by four hundred units, so b is ten divided by four hundred, point oh two five. At six hundred and fifty dollars, demand is ten thousand units. So a is six hundred and fifty plus point oh two five times ten thousand, which is six hundred and fifty plus two hundred and fifty: nine hundred. The demand equation is P equals nine hundred minus point oh two five Q. Check: at ten thousand units, nine hundred minus two hundred and fifty is six hundred and fifty. Correct."
+    }
+   ],
+   "act": [
+    "Activity. A product sells ten thousand units at twenty-five dollars. Each one dollar rise in price cuts demand by five hundred units. Find the demand equation. Pause the video.",
+    "b is one divided by five hundred, point oh oh two. a is twenty-five plus point oh oh two times ten thousand, which is twenty-five plus twenty: forty-five. So P equals forty-five minus point oh oh two Q. Check: at ten thousand units, forty-five minus twenty is twenty-five dollars. Correct."
+   ]
+  },
+  {
+   "open": "Topic three: the profit-maximising price, where marginal revenue equals marginal cost. Learning outcomes C4c and C4d.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Marginal revenue",
+     "big": "MR = a − 2bQ",
+     "sub": "Profit is maximised where MR = MC; MC is the variable cost per unit",
+     "say": "Profit is maximised where marginal revenue, the extra revenue from one more unit, equals marginal cost, the extra cost of one more unit. If marginal revenue is higher, selling more adds profit. If marginal cost is higher, selling more reduces it. The formulae sheet gives marginal revenue as a minus two b Q: the same intercept, twice the slope. In PM questions, marginal cost is usually the variable cost per unit, assumed constant."
+    },
+    {
+     "type": "list",
+     "heading": "The four-step method",
+     "items": [
+      "Find the demand equation P = a − bQ",
+      "Write MR = a − 2bQ",
+      "Set MR = MC and solve for Q",
+      "Put Q into the demand equation to get P"
+     ],
+     "say": "Here's the method, and it's worth memorising. One: find the demand equation. Two: write the marginal revenue equation by doubling b. Three: set marginal revenue equal to marginal cost and solve for Q. Four: put that Q back into the demand equation, not the marginal revenue equation, to find the price. Using the marginal revenue equation for the price is the most common mistake in this topic."
+    },
+    {
+     "type": "table",
+     "heading": "Pricing the Aura",
+     "rows": [
+      [
+       "MR = 900 − 0.05Q = 380",
+       ""
+      ],
+      [
+       "Q",
+       10400
+      ],
+      [
+       "P = 900 − 0.025 × 10,400",
+       640
+      ],
+      [
+       "Contribution per unit",
+       260
+      ],
+      [
+       "Total contribution",
+       2704000,
+       "total"
+      ],
+      [
+       "Less fixed costs",
+       -1500000
+      ],
+      [
+       "Profit",
+       1204000,
+       "total"
+      ]
+     ],
+     "say": "Let's apply it to the Aura. Marginal revenue is nine hundred minus point oh five Q. Marginal cost is the variable cost of three hundred and eighty dollars. Set them equal: point oh five Q is five hundred and twenty, so Q is ten thousand four hundred. The price is nine hundred minus point oh two five times ten thousand four hundred: six hundred and forty dollars. Contribution is two hundred and sixty a unit, two million seven hundred and four thousand dollars in total. Less fixed costs of one and a half million, profit is one million two hundred and four thousand."
+    },
+    {
+     "type": "list",
+     "heading": "Limitations of the model",
+     "items": [
+      "Demand is hard to estimate",
+      "Assumes a straight-line demand curve",
+      "Assumes constant marginal cost",
+      "Ignores competitors' reactions",
+      "Ignores other objectives, e.g. market share",
+      "Price may affect other products"
+     ],
+     "say": "Exam questions almost always ask for limitations. Demand is very hard to estimate accurately, especially for a new product like the Aura. The model assumes a straight-line demand curve and a constant marginal cost, when in reality bulk discounts or overtime change costs. It ignores how competitors will react. It assumes the only objective is short-term profit, when a firm may want market share. And it treats each product alone, when the Aura's price could take sales from the Pro."
+    }
+   ],
+   "act": [
+    "Activity. Using the demand equation P equals forty-five minus point oh oh two Q, and a variable cost of thirteen dollars a unit, find the profit-maximising quantity and price. Pause the video.",
+    "Marginal revenue is forty-five minus point oh oh four Q. Set it equal to thirteen: point oh oh four Q is thirty-two, so Q is eight thousand units. The price is forty-five minus point oh oh two times eight thousand, forty-five minus sixteen: twenty-nine dollars. Contribution is sixteen dollars a unit, a hundred and twenty-eight thousand dollars in total."
+   ]
+  },
+  {
+   "open": "Topic four: cost-plus pricing. Learning outcome C4e.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Full cost-plus and marginal cost-plus",
+     "say": "Cost-plus pricing adds a mark-up to cost. Full cost-plus uses total cost per unit, including a share of fixed overheads. It's simple, easy to justify to customers, and covers fixed costs if the budgeted volume is achieved. Marginal cost-plus, or mark-up pricing, adds a larger mark-up to variable cost. It shows the contribution clearly, and it's common in retail, but there's a risk the mark-up is too small to cover fixed costs.",
+     "cols": [
+      "Full cost-plus",
+      "Marginal cost-plus"
+     ],
+     "rows": [
+      [
+       "Base",
+       "Mark-up on full cost",
+       "Mark-up on variable cost"
+      ],
+      [
+       "Fixed costs",
+       "Covers fixed costs if volume is achieved",
+       "Mark-up must cover fixed costs and profit"
+      ],
+      [
+       "Strength",
+       "Simple and easy to justify",
+       "Useful for short-term decisions"
+      ],
+      [
+       "Risk",
+       "Price moves with volume",
+       "Can lead to underpricing"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "The Compact: the volume trap",
+     "rows": [
+      [
+       "Variable cost",
+       300,
+       300
+      ],
+      [
+       "Fixed overhead per unit",
+       40,
+       50
+      ],
+      [
+       "Full cost",
+       340,
+       350,
+       "total"
+      ],
+      [
+       "Price at cost + 25%",
+       425,
+       437.5,
+       "total"
+      ]
+     ],
+     "say": "Here's the main weakness. The Compact's fixed overheads are a hundred and sixty thousand dollars. At four thousand units, that's forty dollars a unit, a full cost of three hundred and forty, and a price at cost plus twenty-five per cent of four hundred and twenty-five dollars. If volume falls to thirty-two hundred, fixed overhead per unit rises to fifty, full cost to three hundred and fifty, and the price to four hundred and thirty-seven fifty. So falling sales push the price up, which pushes sales down further. Cost-plus pricing ignores demand.",
+     "cols": [
+      "4,000 units",
+      "3,200 units"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Cost-plus: weighing it up",
+     "items": [
+      "Simple, quick, easy to delegate",
+      "Justifiable, e.g. on government contracts",
+      "Ignores demand and competitors",
+      "Depends on volume and overhead absorption",
+      "Mark-up is arbitrary",
+      "Still useful as a floor or starting point"
+     ],
+     "say": "So weigh it up. On the plus side, cost-plus is simple and quick, can be delegated to sales staff, and is easy to justify, which is why it's used for government and cost-reimbursed contracts. Against it: it ignores demand and competitors, depends on the volume used to absorb overheads, and the mark-up is arbitrary. In practice it's best treated as a starting point, then adjusted for what the market will bear."
+    }
+   ],
+   "act": [
+    "Activity. Arden's policy prices at full cost plus thirty per cent. For the Aura, variable cost is three hundred and eighty, and fixed costs of one and a half million are spread over ten thousand units. What price does the policy give, and how does its contribution compare with the profit-maximising price? Pause the video.",
+    "Fixed cost per unit is a hundred and fifty, so full cost is five hundred and thirty. Plus thirty per cent gives six hundred and eighty-nine dollars. At that price, demand is nine hundred minus six eighty-nine, divided by point oh two five: eight thousand four hundred and forty units. Contribution is three hundred and nine a unit, about two million six hundred and eight thousand dollars. That's about ninety-six thousand dollars less than at six hundred and forty, and notice the volume isn't even the ten thousand the cost was based on."
+   ]
+  },
+  {
+   "open": "Topic five: pricing strategies for new products, and other strategies. Learning outcomes C4f and C4g.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Skimming and penetration",
+     "say": "For a new product there are two main strategies. Market skimming sets a high price at launch, to capture customers who'll pay a premium, then lowers it over time. It suits a product that's genuinely new, protected by patents or brand, with inelastic early demand, and it recovers development costs quickly. Penetration pricing sets a low price to win market share fast. It suits elastic demand, products with economies of scale, and markets where you want to discourage competitors before they arrive.",
+     "cols": [
+      "Skimming",
+      "Penetration"
+     ],
+     "rows": [
+      [
+       "Price",
+       "High launch price, cut later",
+       "Low launch price to win share"
+      ],
+      [
+       "Suits",
+       "New, unique, protected product",
+       "Elastic demand"
+      ],
+      [
+       "Demand",
+       "Inelastic early demand",
+       "Economies of scale"
+      ],
+      [
+       "Aim",
+       "Recovers development costs fast",
+       "Discourages rivals from entering"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Other pricing strategies",
+     "items": [
+      "Complementary product pricing",
+      "Product line pricing",
+      "Volume discounting",
+      "Premium pricing",
+      "Loss leaders"
+     ],
+     "say": "The syllabus lists other strategies too. Complementary product pricing: sell the main product cheaply and make money on items used with it, like printers and ink. Product line pricing: set prices across a range so each step up looks worth paying for, like the Compact, Family and Pro. Volume discounting: lower prices for larger orders. Premium pricing: a high price to signal quality. And loss leaders: sell one item below cost to bring customers in."
+    },
+    {
+     "type": "table",
+     "heading": "Aura launch options",
+     "rows": [
+      [
+       "$750 (skim)",
+       6000,
+       2220000
+      ],
+      [
+       "$689 (cost-plus)",
+       8440,
+       2607960
+      ],
+      [
+       "$640 (MR = MC)",
+       10400,
+       2704000,
+       "total"
+      ],
+      [
+       "$600 (volume)",
+       12000,
+       2640000
+      ]
+     ],
+     "say": "Here are Arden's options for the Aura, using the demand equation. Skimming at seven hundred and fifty dollars sells six thousand units and earns two point two two million dollars. Cost-plus at six eighty-nine earns about two point six one million. The profit-maximising price of six hundred and forty earns two point seven million. And the sales director's six hundred earns two point six four million. So skimming costs about four hundred and eighty-four thousand dollars a year, unless early buyers are less price-sensitive than the research suggests, which is exactly the argument for skimming.",
+     "cols": [
+      "Units",
+      "Contribution"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Price over the life cycle",
+     "items": [
+      "Introduction: skim or penetrate",
+      "Growth: lower price as rivals enter",
+      "Maturity: competitive pricing and promotions",
+      "Decline: cut to clear, or price up for loyal buyers"
+     ],
+     "say": "Price should change over the life cycle. At introduction, choose skimming or penetration. In growth, competitors enter, so prices usually fall. In maturity, competition is on price and promotions, and costs per unit are at their lowest. In decline, firms either cut prices to clear stock, or raise them for the loyal few if competitors have left. Link this to Lecture 3: target costing sets the cost the product must achieve to support these prices."
+    }
+   ],
+   "act": [
+    "Activity. Arden is also developing a detergent pod that only fits the Aura. Explain how complementary pricing could change the Aura's price. Pause the video.",
+    "If every Aura owner buys pods for years, each Aura sold brings a stream of pod contribution. Arden could set the Aura's price below six hundred and forty to sell more machines, accepting lower machine contribution in return for pod sales. The risks are that customers find compatible pods elsewhere, that the extra pod contribution is overestimated, and that buyers see the pods as overpriced and turn against the brand."
+   ]
+  },
+  {
+   "open": "Topic six: price discrimination and relevant cost pricing. Learning outcomes C4g and C4h.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Conditions for price discrimination",
+     "items": [
+      "Separate market segments",
+      "Different price elasticities",
+      "No resale between segments",
+      "Legal and acceptable to customers",
+      "Cost of separation below the gain"
+     ],
+     "say": "Price discrimination means charging different prices to different customers for the same product, for reasons not linked to cost. It works only under certain conditions. The market must be divisible into separate segments. Each segment must have a different price elasticity. Customers mustn't be able to buy in the cheap market and resell in the dear one. It must be legal and acceptable to customers. And the cost of keeping the markets apart must be less than the extra revenue. This list is worth four marks in the exam."
+    },
+    {
+     "type": "text",
+     "heading": "Ways to separate markets",
+     "paras": [
+      "By time: peak and off-peak prices.",
+      "By customer type: students, trade or commercial buyers.",
+      "By place: different countries or regions.",
+      "By product version: a branded and an own-label version."
+     ],
+     "say": "Markets can be separated in several ways. By time, like the cinema's Saturday and Tuesday prices, or peak and off-peak train fares. By customer type, such as students or trade buyers. By place, charging different prices in different countries. Or by product version, selling the same machine under a supermarket's own label at a lower price. For Arden, hotels buying the Pro through commercial dealers on a five-year service contract are a separate segment from households buying online."
+    },
+    {
+     "type": "table",
+     "heading": "A one-off order: relevant cost price",
+     "rows": [
+      [
+       "Materials (in stock, no other use)",
+       0
+      ],
+      [
+       "Materials to buy",
+       210
+      ],
+      [
+       "Labour (spare capacity)",
+       0
+      ],
+      [
+       "Variable overhead",
+       30
+      ],
+      [
+       "Lost Family contribution (press time)",
+       60
+      ],
+      [
+       "Minimum price",
+       300,
+       "total"
+      ]
+     ],
+     "say": "Relevant cost pricing is for one-off decisions, using what you learned in Lecture 5. The minimum price for a special order is the relevant cost of doing it. Suppose a hotel chain wants a one-off batch of modified Pros. Materials already in stock with no other use cost nothing. New materials cost two hundred and ten dollars a unit. Labour is idle anyway, so it's nil. Variable overhead is thirty. And the order uses press time that would otherwise make Family machines, losing sixty dollars of contribution. The minimum price is three hundred dollars a unit. Below that, Arden is worse off."
+    },
+    {
+     "type": "list",
+     "heading": "Using the minimum price",
+     "items": [
+      "It's a floor, not a recommended price",
+      "Charge what the customer will pay above it",
+      "Watch effects on regular customers",
+      "Use only for genuinely one-off orders"
+     ],
+     "say": "Remember that the relevant cost is a floor, not the price to charge. Arden should charge what the hotel will pay, above that floor. Also consider qualitative factors: whether regular customers will hear about the low price and demand the same, whether it will bring repeat business, and whether the order is truly one-off. If low prices become regular, fixed costs are never covered."
+    }
+   ],
+   "act": [
+    "Activity. The hotel chain offers four hundred and twenty dollars a unit for the modified Pros. Using the minimum price of three hundred, should Arden accept, and what else should it consider? Pause the video.",
+    "On the numbers, yes: four hundred and twenty is a hundred and twenty above the relevant cost, so each unit adds a hundred and twenty dollars to profit. But think about the hotel's other options: if it values Arden's service contract, it may pay more. Check that household buyers can't get the hotel price, that the order won't displace more profitable work if capacity tightens, and that future orders will be priced to cover full cost."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: pricing the Aura. Market research suggests that at six hundred and fifty dollars the Aura will sell ten thousand units a year, and each ten dollar change in price changes demand by four hundred units. The variable cost is three hundred and eighty dollars, and the Aura's fixed costs are one and a half million a year. The marketing director wants to launch at seven hundred and fifty dollars, because it's new. The sales director wants six hundred, to build volume. And Arden normally prices at full cost plus thirty per cent. Four questions.",
+  "Question one: the demand equation is P equals nine hundred minus point oh two five Q. Marginal revenue is nine hundred minus point oh five Q. Setting that equal to the marginal cost of three hundred and eighty gives Q of ten thousand four hundred and a price of six hundred and forty dollars. Contribution is two million seven hundred and four thousand dollars, and profit after fixed costs is one million two hundred and four thousand.",
+  "Question two: at seven hundred and fifty dollars, demand is six thousand units, and contribution is three hundred and seventy times six thousand: two million two hundred and twenty thousand. At six hundred dollars, demand is twelve thousand units, and contribution is two hundred and twenty times twelve thousand: two million six hundred and forty thousand. Both are below the optimum, the high price by much more.",
+  "Question three: full cost is three hundred and eighty plus a hundred and fifty of fixed cost per unit: five hundred and thirty. Plus thirty per cent gives six hundred and eighty-nine dollars. At that price, demand is only eight thousand four hundred and forty, so the cost per unit it was based on is wrong, and contribution is about two million six hundred and eight thousand.",
+  "Question four: Arden should price close to six hundred and forty, provided the demand estimate is reliable. Skimming at seven hundred and fifty gives up about four hundred and eighty-four thousand dollars a year, unless early buyers are less price-sensitive than the research suggests. So the real recommendation is to test the estimate: a regional trial, or a launch at around six ninety-nine for early adopters, cutting to six forty as rivals respond. And consider complementary pricing with the detergent pods."
+ ],
+ "case_a": [
+  "P = 900 − 0.025Q; Q 10,400; P $640; contribution $2,704,000",
+  "$750: $2,220,000; $600: $2,640,000",
+  "$689; Q 8,440; contribution about $2,608,000",
+  "About $640 if estimate reliable; test demand; consider pods"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the conditions needed for price discrimination to be effective. Pause and plan your answer.",
+   "One mark for each condition, up to four. The market must divide into separate segments. Each segment must have a different price elasticity of demand. There must be no resale between segments, so customers can't buy cheap and sell dear. It must be legal and acceptable to customers. And the cost of keeping the segments separate must be less than the extra revenue earned."
+  ],
+  [
+   "Question two, four marks. At a price of forty dollars, demand is five thousand units. For every two dollar increase in price, demand falls by two hundred units. Variable cost is sixteen dollars a unit. Calculate the profit-maximising price. Pause the video.",
+   "b is two divided by two hundred, point oh one. a is forty plus point oh one times five thousand: ninety. Marginal revenue is ninety minus point oh two Q. Set it equal to sixteen: point oh two Q is seventy-four, so Q is three thousand seven hundred. The price is ninety minus point oh one times three thousand seven hundred: fifty-three dollars. Marks go for b, a, the marginal revenue equation, Q and the price, so show every step."
+  ]
+ ],
+ "close": "Here are the takeaways. One: price elasticity is the percentage change in demand divided by the percentage change in price. Two: the demand equation is P equals a minus b Q, where b is the change in price over the change in quantity. Three: marginal revenue is a minus two b Q; set it equal to marginal cost, then use the demand equation for the price. Four: cost-plus is simple but ignores demand. Five: skimming starts high, penetration starts low. And six: price discrimination needs separate markets with different elasticities, and relevant cost gives the minimum price for a one-off order. Do the Lecture 8 exercises next. In Lecture 9 we look at risk and uncertainty. Thanks for watching."
+}

@@ -1,0 +1,607 @@
+{
+ "intro": "Welcome to Lecture 9, on risk and uncertainty, learning outcome C6. Every decision we've made so far assumed we knew the numbers: the demand, the price, the cost. In reality, those are estimates, and some of them will be wrong. This lecture gives you the tools PM uses to make decisions when the future isn't known: expected values and payoff tables, the maximax, maximin and minimax regret rules, decision trees, the value of perfect information, sensitivity analysis and simulation. These are some of the most examinable calculations in the syllabus, and they come with discussion marks about attitudes to risk. At Arden, Tom Hale and Priya Shah disagree about how big a production line to build for the Aura, and the tools in this lecture help settle the argument.",
+ "outcomes": "By the end of this lecture you'll be able to distinguish risk from uncertainty and explain how research reduces uncertainty, calculate expected values from a payoff table, apply the maximax, maximin and minimax regret rules, draw and evaluate a decision tree, calculate the value of perfect information, and apply sensitivity analysis and explain simulation.",
+ "warmup": [
+  "Here's the warm-up. You're offered a bet. Toss a coin: heads, you win a thousand dollars; tails, you lose eight hundred. Would you take it? Now, would you take it a hundred times in a row? Pause and think about why your answers might differ.",
+  "The expected value of one bet is half of a thousand minus half of eight hundred: a hundred dollars. So on average, the bet is good, and a risk-neutral person would take it. But once, there's a fifty-fifty chance of losing eight hundred dollars, and many people can't afford that, so they'd refuse. A hundred times, the wins and losses average out and you'd almost certainly come out ahead. That's the key idea of this lecture: expected values work well for repeated decisions, but for big one-off decisions, attitude to risk matters too."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: risk, uncertainty and attitudes to risk. Learning outcomes C6a and C6b.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Risk and uncertainty",
+     "cols": [
+      "Risk",
+      "Uncertainty"
+     ],
+     "rows": [
+      [
+       "Outcomes",
+       "A known range",
+       "Not all known"
+      ],
+      [
+       "Probabilities",
+       "Estimated from data or experience",
+       "Can't be reliably estimated"
+      ],
+      [
+       "Arden example",
+       "Pump failure rates",
+       "Demand for the new Aura"
+      ],
+      [
+       "Tools",
+       "Expected values",
+       "Maximax, maximin, regret"
+      ]
+     ],
+     "say": "Let's start with two words that are often used loosely but mean different things in PM. Risk exists when the possible outcomes are known and we can estimate their probabilities, from past data or experience. Arden knows from years of records how often its pumps fail, so that's risk. Uncertainty exists when we can't reliably estimate probabilities, because there's no history. The Aura is a brand-new product, so its demand is uncertain. When probabilities are available, expected values work. When they aren't, we use rules like maximax and maximin."
+    },
+    {
+     "type": "list",
+     "heading": "Reducing uncertainty: research",
+     "items": [
+      "Desk research: published reports, trade data",
+      "Field research: surveys, interviews, observation",
+      "Focus groups: small groups discuss in depth",
+      "Test marketing: launch in one region first",
+      "Prototypes and pilot schemes"
+     ],
+     "say": "The syllabus asks you to describe research techniques that reduce uncertainty. Desk research, or secondary research, uses data that already exists, such as industry reports and government statistics. Field research, or primary research, collects new data through surveys, interviews or observation. Focus groups bring a small group together to discuss a product in depth, which is good for understanding why people react as they do. Test marketing launches a product in one region before the whole country, so real sales data replaces guesswork. For the Aura, Arden could run focus groups with kitchen retailers and a launch in the Midlands first."
+    },
+    {
+     "type": "compare",
+     "heading": "Attitudes to risk",
+     "cols": [
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Risk seeker",
+       "Maximax: go for the best possible result"
+      ],
+      [
+       "Risk neutral",
+       "Expected value: the best average"
+      ],
+      [
+       "Risk averse",
+       "Maximin: protect against the worst"
+      ],
+      [
+       "Fears missing out",
+       "Minimax regret: avoid the biggest regret"
+      ]
+     ],
+     "say": "The right decision also depends on who is deciding. A risk seeker is attracted by the chance of the best outcome and will accept the risk of a bad one. That's the maximax rule. A risk-neutral decision-maker cares only about the average, so uses expected values. A risk-averse decision-maker wants to protect against the worst, using maximin. And someone who hates to look back and realise they chose badly will use minimax regret. Exam scenarios often describe a manager's personality, so use those clues."
+    },
+    {
+     "type": "text",
+     "heading": "Reading the scenario",
+     "paras": [
+      "Tom Hale: 'We should go big: the Aura is the future.' That's a risk seeker.",
+      "Priya Shah: 'If demand is low, a big line could sink us.' That's risk averse.",
+      "Shareholders with diversified portfolios are often treated as risk neutral."
+     ],
+     "say": "At Arden, Tom Hale, the managing director, says they should go big because the Aura is the future. That's the language of a risk seeker. Priya Shah, the finance director, worries that a big line could sink them if demand is low. That's risk aversion. And shareholders who hold many different investments are often treated as risk neutral, because the risks of one company average out across their portfolio. A good exam answer links each person to a rule and explains what that rule would choose."
+    }
+   ],
+   "act": [
+    "Activity time. Arden is launching the Aura. Is its demand a matter of risk or uncertainty? Suggest two ways Arden could reduce it. Pause the video.",
+    "It's uncertainty, because the product is new and there's no sales history to base probabilities on. Arden could run market research, such as a survey of kitchen retailers or focus groups with households, and it could test-market the Aura in one region before a national launch. Either would give it data to estimate probabilities, turning uncertainty into something closer to risk."
+   ]
+  },
+  {
+   "open": "Topic two: expected values and payoff tables. Learning outcome C6c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "The Aura line: the data",
+     "rows": [
+      [
+       "Small line: fixed costs $0.9m",
+       "capacity 6,000"
+      ],
+      [
+       "Medium line: fixed costs $1.5m",
+       "capacity 10,000"
+      ],
+      [
+       "Large line: fixed costs $2.3m",
+       "capacity 14,000"
+      ],
+      [
+       "Contribution per unit",
+       "$260"
+      ],
+      [
+       "Demand: 6,000 / 10,000 / 14,000",
+       "p 0.3 / 0.5 / 0.2"
+      ]
+     ],
+     "say": "Here's the case we'll use all lecture. Arden must choose a small, medium or large production line for the Aura. The small line costs nine hundred thousand dollars a year in fixed costs and can make six thousand units. The medium line costs one and a half million and makes ten thousand. The large line costs two point three million and makes fourteen thousand. Each Aura earns two hundred and sixty dollars of contribution. Demand could be six thousand, ten thousand or fourteen thousand, with probabilities of point three, point five and point two."
+    },
+    {
+     "type": "list",
+     "heading": "Building a payoff table",
+     "items": [
+      "Rows: the options you control",
+      "Columns: the states you don't",
+      "Each cell: the outcome for that pair",
+      "Sales = the lower of demand and capacity"
+     ],
+     "say": "A payoff table has the options you control as rows and the states of nature, which you don't control, as columns. Each cell shows the outcome for that option in that state. Here, the key is that Arden sells the lower of demand and capacity. If it builds a small line and demand is high, it can still only sell six thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Payoff table: profit, $000",
+     "rows": [
+      [
+       "Small line",
+       660,
+       660,
+       660
+      ],
+      [
+       "Medium line",
+       60,
+       1100,
+       1100
+      ],
+      [
+       "Large line",
+       -740,
+       300,
+       1340
+      ]
+     ],
+     "say": "Let's fill it in. The small line always sells six thousand units: six thousand times two sixty is one million five hundred and sixty thousand, less nine hundred thousand fixed costs, six hundred and sixty thousand in every state. The medium line sells six thousand if demand is low, giving sixty thousand profit, and ten thousand otherwise, giving one point one million. The large line makes a loss of seven hundred and forty thousand if demand is low, three hundred thousand if it's medium, and one million three hundred and forty thousand if it's high.",
+     "cols": [
+      "Low 0.3",
+      "Med 0.5",
+      "High 0.2"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Expected value",
+     "big": "EV = Σ px",
+     "sub": "Multiply each outcome by its probability and add them up",
+     "say": "The expected value is the sum of each outcome multiplied by its probability. For the small line it's six hundred and sixty. For the medium line, point three times sixty is eighteen, point five times eleven hundred is five hundred and fifty, and point two times eleven hundred is two hundred and twenty: seven hundred and eighty-eight. For the large line, minus two twenty-two plus one fifty plus two sixty-eight: just a hundred and ninety-six. A risk-neutral decision-maker chooses the medium line."
+    },
+    {
+     "type": "compare",
+     "heading": "Expected values: weighing them up",
+     "cols": [
+      "Strengths",
+      "Weaknesses"
+     ],
+     "rows": [
+      [
+       "",
+       "Uses all the information",
+       "Probabilities are subjective"
+      ],
+      [
+       "",
+       "One number per option",
+       "It's an average, not a likely result"
+      ],
+      [
+       "",
+       "Ideal for repeated decisions",
+       "Ignores the spread of outcomes"
+      ],
+      [
+       "",
+       "Easy to explain",
+       "Ignores attitude to risk"
+      ]
+     ],
+     "say": "Expected values are popular because they use all the information, including the probabilities, and reduce each option to one number. They're ideal for decisions repeated many times, where the average really is what you'll get. But the probabilities are often subjective. The expected value may not even be a possible outcome: the medium line can't actually make seven hundred and eighty-eight. And it ignores the spread of outcomes: an option with a slightly higher EV but a big chance of disaster may be the wrong choice for a one-off decision."
+    }
+   ],
+   "act": [
+    "Activity. Two options. Option A pays two hundred thousand with probability point four, or fifty thousand with probability point six. Option B pays a hundred and twenty thousand with probability point four, or a hundred thousand with probability point six. Calculate each expected value, and say which a risk-averse manager might prefer. Pause the video.",
+    "Option A's expected value is eighty plus thirty, a hundred and ten thousand. Option B's is forty-eight plus sixty, a hundred and eight thousand. On expected value, A is slightly better. But A's outcomes range from fifty to two hundred, while B's range only from a hundred to a hundred and twenty. A risk-averse manager would probably prefer B, giving up two thousand of expected value for much less risk."
+   ]
+  },
+  {
+   "open": "Topic three: maximax, maximin and minimax regret. Learning outcome C6d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Maximax and maximin: $000",
+     "rows": [
+      [
+       "Small line",
+       660,
+       660
+      ],
+      [
+       "Medium line",
+       1100,
+       60
+      ],
+      [
+       "Large line",
+       1340,
+       -740
+      ]
+     ],
+     "say": "When probabilities can't be estimated, we use decision rules that look only at the payoffs. Maximax takes each option's best outcome and chooses the highest of those. The bests are six sixty, eleven hundred and thirteen forty, so maximax chooses the large line. This is Tom's choice: the optimist. Maximin takes each option's worst outcome and chooses the highest. The worsts are six sixty, sixty and minus seven forty, so maximin chooses the small line. That's Priya's choice: the pessimist.",
+     "cols": [
+      "Best",
+      "Worst"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Regret",
+     "big": "Regret = best payoff in that state − payoff received",
+     "sub": "Also called opportunity loss",
+     "say": "Minimax regret uses a different idea. Regret is the opportunity loss of a decision once you know what happened: the best payoff you could have had in that state, minus the payoff you actually got. If demand turns out high and you built the medium line, you'll regret not building the large one, by thirteen forty minus eleven hundred: two hundred and forty thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Regret table: $000",
+     "rows": [
+      [
+       "Small line",
+       0,
+       440,
+       680
+      ],
+      [
+       "Medium line",
+       600,
+       0,
+       240
+      ],
+      [
+       "Large line",
+       1400,
+       800,
+       0
+      ]
+     ],
+     "say": "To build the regret table, work one column at a time. For low demand, the best payoff is six sixty, from the small line. So the small line's regret is zero, the medium line's is six hundred, and the large line's is fourteen hundred. For medium demand, the best is eleven hundred, so the regrets are four forty, zero and eight hundred. For high demand, the best is thirteen forty, so the regrets are six eighty, two forty and zero. A common mistake is to work across the rows. Always work down the columns.",
+     "cols": [
+      "Low",
+      "Med",
+      "High"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Minimax regret",
+     "rows": [
+      [
+       "Small line",
+       680
+      ],
+      [
+       "Medium line",
+       600,
+       "total"
+      ],
+      [
+       "Large line",
+       1400
+      ]
+     ],
+     "say": "Now take each option's maximum regret: six eighty for the small line, six hundred for the medium, fourteen hundred for the large. Minimax regret chooses the option with the smallest maximum regret: the medium line. So in this case, expected value and minimax regret both choose the medium line, maximax chooses large, and maximin chooses small. That's a common exam pattern: the rules disagree, and your discussion of which suits the decision-maker earns the marks."
+    },
+    {
+     "type": "list",
+     "heading": "Weaknesses of the rules",
+     "items": [
+      "Maximax ignores the downside",
+      "Maximin ignores the upside, and may be too cautious",
+      "Regret depends on the options considered",
+      "None of them use probabilities"
+     ],
+     "say": "Each rule has weaknesses. Maximax ignores what might go wrong. Maximin ignores what might go right, and can lead to very cautious, low-return choices. Minimax regret can change if you add or remove an option, even an option nobody would pick. And none of them use probabilities, so if reasonable estimates exist, they're throwing information away."
+    }
+   ],
+   "act": [
+    "Activity. Payoffs in thousands for three options: A pays five hundred or a hundred, B pays three hundred or two fifty, and C pays four hundred or a hundred and fifty, in two states. Which option does each rule choose? Pause the video.",
+    "Maximax looks at the bests: five hundred, three hundred, four hundred, so it chooses A. Maximin looks at the worsts: a hundred, two fifty, a hundred and fifty, so it chooses B. For regret, the best in state one is five hundred and in state two is two fifty. Regrets are A: nought and a hundred and fifty; B: two hundred and nought; C: a hundred and a hundred. Maximum regrets are a hundred and fifty, two hundred and a hundred, so minimax regret chooses C."
+   ]
+  },
+  {
+   "open": "Topic four: decision trees. Learning outcome C6e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Decision tree conventions",
+     "items": [
+      "Square: a decision point",
+      "Circle: a chance event",
+      "Probabilities on chance branches, adding to 1",
+      "Payoffs at the ends of branches",
+      "Draw left to right, evaluate right to left"
+     ],
+     "say": "A decision tree is a diagram of a sequence of decisions and chance events. A square marks a decision point, where management chooses. A circle marks a chance event, where the outcome isn't controlled, and its branches carry probabilities that must add to one. Payoffs go at the end of each branch. Draw the tree from left to right, in time order, then evaluate it from right to left, which is called rolling back."
+    },
+    {
+     "type": "text",
+     "heading": "Arden's expansion option",
+     "paras": [
+      "Build the medium line now for $1.5m.",
+      "If demand is high, add a $500,000 extension, making 4,000 more units at $260.",
+      "High-demand profit: 1,100 − 500 + 1,040 = $1,640k, instead of $1,100k."
+     ],
+     "say": "Here's a new idea from Leon Price, the production manager. Build the medium line now, but design it so it can be extended. If demand turns out high, Arden can spend five hundred thousand dollars to add capacity for four thousand more units, earning another one million and forty thousand of contribution. So in the high-demand state, profit would rise from eleven hundred to sixteen forty. This creates a second decision, after the chance event. That's exactly what decision trees are for."
+    },
+    {
+     "type": "table",
+     "heading": "Rolling back the tree: $000",
+     "rows": [
+      [
+       "Decision at high demand: expand 1,640 v stay 1,100",
+       1640
+      ],
+      [
+       "Chance node: 0.3 × 60",
+       18
+      ],
+      [
+       "0.5 × 1,100",
+       550
+      ],
+      [
+       "0.2 × 1,640",
+       328
+      ],
+      [
+       "EV of medium line with option",
+       896,
+       "total"
+      ],
+      [
+       "Compare: large line EV",
+       196
+      ],
+      [
+       "Compare: small line EV",
+       660
+      ]
+     ],
+     "say": "Let's roll back. Start at the right. At the decision node after high demand, expanding gives sixteen forty and staying gives eleven hundred, so Arden would expand: the node is worth sixteen forty. Now the chance node: eighteen plus five fifty plus three twenty-eight, eight hundred and ninety-six. Compare that with the other first-stage choices: the large line at a hundred and ninety-six and the small line at six sixty. The medium line with the expansion option is best."
+    },
+    {
+     "type": "formula",
+     "heading": "The value of flexibility",
+     "big": "896 − 788 = 108",
+     "sub": "The option to expand is worth $108,000 in expected value",
+     "say": "The medium line without the option had an expected value of seven eighty-eight. With the option, it's eight ninety-six. So the flexibility to expand later is worth a hundred and eight thousand dollars of expected value. If designing the line to be extendable cost less than that, it would be worth doing. This idea, that waiting and keeping options open has value, comes up again in strategic exams."
+    },
+    {
+     "type": "list",
+     "heading": "Decision trees: pros and cons",
+     "items": [
+      "Shows the structure of the decision clearly",
+      "Handles sequences of decisions",
+      "Forces you to consider all outcomes",
+      "Relies on expected values and estimates",
+      "Can get very large",
+      "Ignores the time value of money unless discounted"
+     ],
+     "say": "Decision trees make the structure of a complicated decision clear, handle sequences of decisions, and force you to think about every outcome. But they rely on expected values, with all the weaknesses we've seen, and on estimated probabilities. Real trees can become very large. And they usually ignore the time value of money, unless you discount the payoffs."
+    }
+   ],
+   "act": [
+    "Activity. Arden could spend fifty thousand dollars on a trial launch before deciding. Without a trial, the best expected value is eight ninety-six thousand. Explain how you would add the trial to the decision tree. Pause the video.",
+    "Add a first decision: trial or no trial. The no-trial branch leads to the tree we've just evaluated, worth eight ninety-six. The trial branch leads to a chance node, with outcomes such as a good or poor trial result and their probabilities. After each result, there's a decision about which line to build, using revised probabilities of demand. Roll back, deduct the fifty thousand cost, and compare the trial branch with eight ninety-six."
+   ]
+  },
+  {
+   "open": "Topic five: the value of perfect information. Learning outcome C6c.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "What is perfect information?",
+     "paras": [
+      "A forecast that is always correct.",
+      "Arden would know the demand before choosing the line, so it would always pick the best line for that demand.",
+      "It doesn't change demand: it changes the decision."
+     ],
+     "say": "Perfect information is a forecast that is always right. If Arden had it, it would know before choosing a line whether demand would be low, medium or high, and it would always choose the best line for that demand. Notice that the information doesn't change what demand will be. It changes the decision Arden makes, and that's where its value comes from."
+    },
+    {
+     "type": "table",
+     "heading": "EV with perfect information: $000",
+     "rows": [
+      [
+       "Low (0.3): small line",
+       660,
+       198
+      ],
+      [
+       "Medium (0.5): medium line",
+       1100,
+       550
+      ],
+      [
+       "High (0.2): large line",
+       1340,
+       268
+      ],
+      [
+       "EV with perfect information",
+       "",
+       1016,
+       "total"
+      ]
+     ],
+     "say": "Here's the calculation. If the forecast says low demand, Arden builds the small line and makes six sixty. Medium demand: the medium line, eleven hundred. High demand: the large line, thirteen forty. Before buying the forecast, Arden still doesn't know which it will say, so weight each by its probability: one ninety-eight plus five fifty plus two sixty-eight, ten sixteen.",
+     "cols": [
+      "Best payoff",
+      "p × payoff"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Value of perfect information",
+     "big": "VPI = EV with PI − EV without PI",
+     "sub": "1,016 − 788 = $228,000",
+     "say": "The value of perfect information is the expected value with perfect information, minus the best expected value without it. Ten sixteen minus seven eighty-eight is two hundred and twenty-eight thousand dollars. That's the most Arden should pay for perfect information. In this calculation, use the original payoff table, without the expansion option, unless the question says otherwise."
+    },
+    {
+     "type": "list",
+     "heading": "The method in four steps",
+     "items": [
+      "Find the best EV without information",
+      "For each state, take the best payoff",
+      "Weight by probability: EV with PI",
+      "Subtract to get the VPI"
+     ],
+     "say": "So the method is: first, find the best expected value without information. Second, for each state, pick the best payoff, which is the maximum in each column. Third, weight those by their probabilities to get the expected value with perfect information. Finally, subtract. It's quick, and examiners use it often."
+    },
+    {
+     "type": "text",
+     "heading": "Imperfect information in practice",
+     "paras": [
+      "Real research is never perfect, so it's worth less than the VPI.",
+      "The VPI is a ceiling on what to spend on research.",
+      "If a survey costs more than the VPI, reject it straight away."
+     ],
+     "say": "In reality, no market research is perfect. A survey might say high demand when demand turns out medium. So real information is worth less than perfect information, and the VPI becomes a ceiling. If the agency wants three hundred thousand dollars for its research, Arden can reject it immediately, because even a perfect forecast is worth only two hundred and twenty-eight thousand."
+    }
+   ],
+   "act": [
+    "Activity. A company has two options and two states. Option A pays a hundred or forty; option B pays sixty or eighty. The probabilities are point six and point four. Calculate the value of perfect information. Pause the video.",
+    "Without information, A's expected value is sixty plus sixteen, seventy-six, and B's is thirty-six plus thirty-two, sixty-eight. So the best is seventy-six. With perfect information, choose A in state one for a hundred, and B in state two for eighty: point six times a hundred plus point four times eighty, sixty plus thirty-two, ninety-two. The value of perfect information is ninety-two minus seventy-six, sixteen."
+   ]
+  },
+  {
+   "open": "Topic six: sensitivity analysis and simulation. Learning outcome C6f.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Sensitivity analysis",
+     "big": "Sensitivity = profit ÷ total of the item",
+     "sub": "The % change in one estimate that would reduce profit to zero",
+     "say": "Sensitivity analysis asks: how far can each estimate move before the decision changes? We change one estimate at a time, holding the others constant. A quick way to measure it is to divide the profit, or net present value, by the total of the item in question. That gives the percentage change in that item that would wipe out the profit entirely."
+    },
+    {
+     "type": "table",
+     "heading": "The Aura: profit $1,204,000",
+     "rows": [
+      [
+       "Sales revenue: 640 × 10,400",
+       6656,
+       "18.1%"
+      ],
+      [
+       "Variable costs: 380 × 10,400",
+       3952,
+       "30.5%"
+      ],
+      [
+       "Contribution (for volume)",
+       2704,
+       "44.5%"
+      ],
+      [
+       "Fixed costs",
+       1500,
+       "80.3%"
+      ]
+     ],
+     "say": "Let's go back to the Aura from Lecture 8. Profit at six hundred and forty dollars is one million two hundred and four thousand. Sales revenue is six point six five six million, so the selling price can fall by only eighteen point one per cent before profit is zero. Variable costs are three point nine five two million, so they can rise thirty point five per cent. For volume, divide by contribution, because if volume falls, revenue and variable costs fall together: forty-four point five per cent. Fixed costs can rise eighty point three per cent.",
+     "cols": [
+      "Total $000",
+      "Sensitivity"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Using the results",
+     "items": [
+      "Small % = critical estimate",
+      "Check how reliable it is",
+      "Spend research money there",
+      "Monitor it closely after launch"
+     ],
+     "say": "The smaller the percentage, the more critical the estimate. For the Aura, price is the most sensitive, then variable cost. So Arden should check how reliable its price estimate is, spend research money there, and monitor it closely after launch. The weakness is that sensitivity changes one thing at a time, when in reality several estimates might be wrong together, and it says nothing about how likely each change is."
+    },
+    {
+     "type": "list",
+     "heading": "Monte Carlo simulation",
+     "items": [
+      "Identify the uncertain variables",
+      "Give each a probability distribution",
+      "Assign random number ranges",
+      "Run the model many times with random numbers",
+      "Analyse the spread of results"
+     ],
+     "say": "Simulation deals with that weakness. Identify the uncertain variables, such as demand, price and cost. Give each a probability distribution. Assign ranges of random numbers in proportion to the probabilities. Then run the model many times, usually by computer, drawing random numbers for each variable in each run. The results build up into a distribution of possible profits, showing not just the average but the chance of a loss."
+    },
+    {
+     "type": "table",
+     "heading": "Simulating Aura demand",
+     "rows": [
+      [
+       "Low (6,000)",
+       0.3,
+       "00–29"
+      ],
+      [
+       "Medium (10,000)",
+       0.5,
+       "30–79"
+      ],
+      [
+       "High (14,000)",
+       0.2,
+       "80–99"
+      ],
+      [
+       "Random numbers 47, 91, 12, 65, 83",
+       "",
+       "M, H, L, M, H"
+      ]
+     ],
+     "say": "Here's a small example. Low demand has a probability of point three, so it gets thirty random numbers, zero zero to twenty-nine. Medium gets fifty, thirty to seventy-nine. High gets twenty, eighty to ninety-nine. If the random numbers are forty-seven, ninety-one, twelve, sixty-five and eighty-three, the simulated demands are medium, high, low, medium, high. In practice you'd run thousands of trials and simulate price and cost at the same time. Simulation is flexible, but it needs good probability estimates and computing power, and it doesn't give one answer: managers still have to interpret the results.",
+     "cols": [
+      "Probability",
+      "Random numbers"
+     ]
+    }
+   ],
+   "act": [
+    "Activity. A project has a profit of ninety thousand dollars. Revenue is six hundred thousand, variable costs are three hundred and sixty thousand, and fixed costs are a hundred and fifty thousand. Calculate the sensitivity of profit to each, and say which estimate is most critical. Pause the video.",
+    "Price: ninety over six hundred, fifteen per cent. Variable cost: ninety over three sixty, twenty-five per cent. Volume: divide by contribution, which is six hundred minus three sixty, two hundred and forty, giving thirty-seven and a half per cent. Fixed costs: ninety over a hundred and fifty, sixty per cent. Price is the most critical, at fifteen per cent."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: choosing the Aura line. Arden must choose a small, medium or large production line, with fixed costs of point nine, one point five and two point three million dollars a year, and capacities of six, ten and fourteen thousand units. Contribution is two hundred and sixty dollars a unit. Demand could be six thousand, ten thousand or fourteen thousand, with probabilities of point three, point five and point two. Tom Hale says, we should go big: the Aura is the future. Priya Shah is worried about the downside. Four questions.",
+  "Question one: the payoffs, in thousands, are six sixty in every state for the small line; sixty, eleven hundred and eleven hundred for the medium line; and minus seven forty, three hundred and thirteen forty for the large line. The expected values are six sixty, seven eighty-eight and one ninety-six, so on expected value, the medium line is best.",
+  "Question two: maximax chooses the large line, with the best possible outcome of thirteen forty. Maximin chooses the small line, with the best worst outcome of six sixty. Minimax regret chooses the medium line, with a maximum regret of six hundred, against six eighty and fourteen hundred.",
+  "Question three: with perfect information, the expected value is point three times six sixty, plus point five times eleven hundred, plus point two times thirteen forty: ten sixteen. Less seven eighty-eight, the value of perfect information is two hundred and twenty-eight thousand dollars.",
+  "Question four: Tom's view is the maximax rule of a risk seeker, and Priya's is the maximin rule of someone risk averse. The medium line is best on expected value and on minimax regret, and its worst case is still a small profit, so it's a sensible compromise. Arden should design the line so it can be extended, which raises the expected value to eight ninety-six, and it could commission research or a test launch if the cost is well below two hundred and twenty-eight thousand. It should also remember that the probabilities are estimates, and test how sensitive the choice is to them."
+ ],
+ "case_a": [
+  "EVs: Small 660, Medium 788, Large 196 ($000)",
+  "Maximax Large; maximin Small; minimax regret Medium",
+  "VPI = 1,016 − 788 = $228,000",
+  "Medium line with expansion option; research if under $228,000"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the difference between risk and uncertainty, and describe two methods of reducing uncertainty. Pause and plan your answer.",
+   "One mark for risk: a situation where the possible outcomes and their probabilities can be estimated, often from past data. One mark for uncertainty: a situation where the probabilities can't be reliably estimated, such as a new product. Then one mark each for two methods, explained in context: market research, either desk or field; focus groups; test marketing in one area; or gathering more information through pilot schemes."
+  ],
+  [
+   "Question two, four marks. A company's payoffs in thousands for two options are: Option A, two hundred with probability point four or fifty with probability point six; Option B, a hundred and twenty with probability point four or a hundred with probability point six. Calculate the expected value of each, and identify the option chosen under maximin. Pause the video.",
+   "Expected value of A: eighty plus thirty, a hundred and ten thousand. Expected value of B: forty-eight plus sixty, a hundred and eight thousand. Two marks. Under maximin, compare the worst outcomes: fifty for A and a hundred for B. B has the better worst outcome, so maximin chooses B. Two marks. Notice that the rules disagree, which is often the point of the question."
+  ]
+ ],
+ "close": "Here are the takeaways. One: risk has probabilities we can estimate; uncertainty doesn't, and research reduces it. Two: expected value is the sum of each outcome times its probability, a long-run average that suits a risk-neutral decision-maker. Three: maximax picks the best best, maximin the best worst, and minimax regret the smallest maximum opportunity loss. Four: decision trees are drawn left to right and rolled back right to left. Five: the value of perfect information is the expected value with it minus the expected value without it, a ceiling on what to pay for research. And six: sensitivity is profit divided by the item's total, and simulation varies many estimates at once. Do the Lecture 9 exercises next. In Lecture 10 we move to budgeting and forecasting. Thanks for watching."
+}
