@@ -204,6 +204,13 @@ def draw_scene(vid, sc, reveal, state, d, im):
         y += 40
         for s in sc.get("sub", []):
             y = ctext(d, y, s, F(44, "Medium"), SOFT, 920) + 8
+    elif t == "formula":
+        y = heading(d, sc["heading"]) + 80
+        big = sc["big"]; size = 84 if len(big) < 18 else (68 if len(big) < 30 else 56)
+        y = ctext(d, y, big, F(size, "Black"), GOLD, 960, 1.15) + 50
+        sub = sc.get("sub", []); sub = [sub] if isinstance(sub, str) else sub
+        for s2 in sub:
+            y = ctext(d, y, s2, F(42, "Medium"), SOFT, 920) + 8
     elif t == "journal":
         y = heading(d, sc["heading"])
         cols = (100, 700, 880)  # account x, debit right edge, credit right edge
