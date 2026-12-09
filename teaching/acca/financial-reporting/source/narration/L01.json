@@ -1,0 +1,515 @@
+{
+ "intro": "Welcome to the ACCA Financial Reporting course, and to Lecture 1, on the conceptual and regulatory framework, syllabus area A1 to A3. FR is about preparing and interpreting financial statements under IFRS Accounting Standards. Before we get into individual standards, we need the foundations: what financial reporting is for, what makes information useful, what an asset and a liability are, how to measure them, and who sets the rules. These ideas come back in every later lecture, and they're examined both in the objective test questions and in written discussion. Throughout the course we'll follow one company, Malvern Orchard plc, a listed cider and apple juice maker in Worcestershire, and its finance director, Grace Bennett.",
+ "outcomes": "By the end of this lecture you'll be able to explain what a conceptual framework is and why it's needed, discuss the qualitative characteristics of useful information, apply the definitions of the elements and the recognition criteria, compare the measurement bases, explain the regulatory framework and the IASB's due process, and explain the role of national standard setters and the ISSB.",
+ "warmup": [
+  "Here's the warm-up. Malvern spent four hundred thousand dollars advertising a new cider brand. The marketing director says the brand is now worth three million dollars and should go on the statement of financial position as an asset. Should it? Pause and decide.",
+  "The answer is no. The advertising spend is an expense. A brand built up inside the business can't be measured reliably: there's no transaction and no market price for it, so recognising three million dollars wouldn't be a faithful representation. IAS 38 specifically bans recognising internally generated brands. If Malvern had bought the brand from another company, the price paid would give a reliable cost, and it could be recognised. Keep that distinction in mind: it's the Framework at work."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why a conceptual framework? Learning outcomes A1a and A1b.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The Conceptual Framework covers",
+     "paras": [
+      "The objective of general purpose financial reporting",
+      "Qualitative characteristics of useful information",
+      "The reporting entity",
+      "The elements, recognition and derecognition",
+      "Measurement, presentation and disclosure, and capital maintenance"
+     ],
+     "say": "The IASB's Conceptual Framework for Financial Reporting was revised in 2018. It covers the objective of financial reporting, which is to give existing and potential investors, lenders and other creditors useful information for decisions about providing resources to the entity. It covers the qualitative characteristics, the reporting entity, the definitions of the elements, recognition and derecognition, measurement, presentation and disclosure, and capital maintenance. Notice who the primary users are: investors, lenders and other creditors. They can't demand information directly, so they rely on general purpose financial reports."
+    },
+    {
+     "type": "list",
+     "heading": "Who uses Malvern's accounts?",
+     "items": [
+      "Shareholders: return and stewardship",
+      "Banks: ability to repay",
+      "Suppliers: will we be paid?",
+      "Employees: job security, pay",
+      "Government: tax, regulation"
+     ],
+     "say": "Many groups use Malvern's accounts. Shareholders want to judge return and how well the directors have looked after their money, which is stewardship. Banks want to know Malvern can repay its loans. Suppliers want to be paid. Employees care about job security. Government uses the figures for tax and regulation. The Framework focuses on investors and lenders, on the basis that information meeting their needs will meet most others' needs too."
+    },
+    {
+     "type": "compare",
+     "heading": "Status of the Framework",
+     "cols": [
+      "The Framework",
+      "An IFRS Standard"
+     ],
+     "rows": [
+      [
+       "",
+       "Not a standard",
+       "Mandatory"
+      ],
+      [
+       "",
+       "Sets concepts",
+       "Sets requirements"
+      ],
+      [
+       "",
+       "Never overrides a standard",
+       "Prevails in a conflict"
+      ],
+      [
+       "",
+       "Guides policy choices",
+       "Specific to a topic"
+      ]
+     ],
+     "say": "An important exam point: the Framework is not an IFRS Standard. It doesn't override any standard. If a standard conflicts with the Framework, the standard wins. The Framework helps the IASB develop standards, and under IAS 8 it helps preparers develop a policy when no standard applies to a transaction."
+    },
+    {
+     "type": "ask",
+     "q": "Why not just write a rule for everything?",
+     "a": "Rules multiply, conflict and invite structuring around them; new transactions have no rule; standards lose consistency.",
+     "say": "Pause and think: why doesn't the IASB just write detailed rules for everything? What would go wrong?",
+     "reveal": "A rule-for-everything approach has three problems. First, rules multiply and conflict, because each was written to solve one problem at one time. Second, new kinds of transaction have no rule until one is written, so practice diverges. Third, detailed rules invite structuring: a company designs a transaction just to fall outside the rule. A framework of principles gives consistency and a way to reason about new problems."
+    }
+   ],
+   "act": [
+    "Your turn. Explain two reasons why the IASB needs a conceptual framework, and one alternative approach. Pause the video and work it through.",
+    "Here's the answer. It gives consistent principles for new standards, and guidance where no standard applies (also: reduces lobbying, helps interpretation). Alternative: a rules-based approach with a rule for each issue as it arises."
+   ]
+  },
+  {
+   "open": "Topic two: the qualitative characteristics of useful information. Learning outcomes A1c to A1g.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Relevance in detail",
+     "rows": [
+      [
+       "Predictive value",
+       "helps forecast"
+      ],
+      [
+       "Confirmatory value",
+       "checks past forecasts"
+      ],
+      [
+       "Materiality",
+       "entity-specific relevance"
+      ]
+     ],
+     "say": "Relevance has three parts. Information has predictive value if it helps users forecast the future, such as Malvern's revenue trend. It has confirmatory value if it confirms or corrects earlier expectations. And materiality is an entity-specific aspect of relevance: information is material if omitting, misstating or obscuring it could reasonably be expected to influence users' decisions. A hundred-thousand-dollar error might be immaterial to a large company and material to a small one."
+    },
+    {
+     "type": "table",
+     "heading": "Faithful representation in detail",
+     "rows": [
+      [
+       "Complete",
+       "all information needed"
+      ],
+      [
+       "Neutral",
+       "no bias, supported by prudence"
+      ],
+      [
+       "Free from error",
+       "no errors in the process"
+      ],
+      [
+       "Substance over form",
+       "economic reality"
+      ]
+     ],
+     "say": "Faithful representation means complete, neutral and free from error. Neutral means without bias, and the Framework says neutrality is supported by prudence: caution when making judgements under uncertainty, without deliberately understating assets or overstating liabilities. Free from error doesn't mean perfectly accurate; estimates are fine if they're clearly described and the process has no errors. And faithful representation needs substance over legal form."
+    },
+    {
+     "type": "text",
+     "heading": "Substance over form: a sale and leaseback",
+     "paras": [
+      "Malvern sells its bottling line to a bank for $2m and leases it back for its whole life.",
+      "Legal form: a sale.",
+      "Substance: a secured loan. Malvern still controls the line.",
+      "Reporting a $2m sale and a profit would not be faithful."
+     ],
+     "say": "Here's why faithful representation is more than compliance. Suppose Malvern sells its bottling line to a bank for two million dollars and leases it straight back for the rest of its life. The legal form is a sale. But Malvern still uses the line and bears its risks, so in substance it has borrowed two million dollars secured on the line. Reporting a sale and a profit would follow the legal paperwork but mislead users. We'll see the IFRS 16 treatment in Lecture 7."
+    },
+    {
+     "type": "compare",
+     "heading": "Trade-offs between characteristics",
+     "cols": [
+      "Gain",
+      "Cost"
+     ],
+     "rows": [
+      [
+       "",
+       "Timeliness",
+       "Less verification"
+      ],
+      [
+       "",
+       "Fair values (relevance)",
+       "More estimation"
+      ],
+      [
+       "",
+       "More detail (complete)",
+       "Less understandable"
+      ],
+      [
+       "",
+       "New policy (relevance)",
+       "Less comparability"
+      ]
+     ],
+     "say": "The characteristics sometimes pull against each other. Faster reporting improves timeliness but leaves less time to verify. Fair values are more relevant but involve more estimation. More detail improves completeness but can bury the message. And changing to a better policy improves relevance at a cost to comparability, which is why IAS 8 requires retrospective application and restated comparatives. The cost constraint applies too: the benefit of information should justify its cost."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern publishes its accounts eight months after the year end, with every figure audited. Which characteristic suffers, and why does it matter? Pause the video and work it through.",
+    "Here's the answer. Timeliness (an enhancing characteristic). Late information loses relevance, so users may have already made decisions. there is a trade-off with verifiability."
+   ]
+  },
+  {
+   "open": "Topic three: the elements and recognition. Learning outcomes A2a and A2b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Asset definition, piece by piece",
+     "rows": [
+      [
+       "Economic resource",
+       "a right with potential to produce benefits"
+      ],
+      [
+       "Present",
+       "exists at the reporting date"
+      ],
+      [
+       "Controlled",
+       "can direct use, keep the benefits"
+      ],
+      [
+       "Past event",
+       "e.g. a purchase"
+      ]
+     ],
+     "say": "Let's take the asset definition apart. An asset is a present economic resource controlled by the entity as a result of past events. An economic resource is a right that has the potential to produce economic benefits. It doesn't need to be certain. Control means the entity can direct its use and obtain the benefits, and stop others doing so. And there must be a past event, such as buying it. Malvern's skilled cider-makers aren't an asset: Malvern doesn't control them."
+    },
+    {
+     "type": "table",
+     "heading": "Liability definition, piece by piece",
+     "rows": [
+      [
+       "Present obligation",
+       "no practical ability to avoid"
+      ],
+      [
+       "Transfer an economic resource",
+       "cash, goods, services"
+      ],
+      [
+       "Past event",
+       "obligating event has happened"
+      ]
+     ],
+     "say": "A liability is a present obligation of the entity to transfer an economic resource as a result of past events. The key word is obligation: a duty the entity has no practical ability to avoid. That can be legal, or constructive, arising from the entity's practices. An intention to spend money in future, such as planned repairs, isn't a liability, because the entity could change its mind."
+    },
+    {
+     "type": "list",
+     "heading": "Income, expenses and equity",
+     "items": [
+      "Income: increases in assets or decreases in liabilities",
+      "Expenses: decreases in assets or increases in liabilities",
+      "Excluding contributions from and distributions to owners",
+      "Equity = assets − liabilities"
+     ],
+     "say": "Income and expenses are defined from assets and liabilities. Income is an increase in assets or decrease in liabilities that increases equity, other than contributions from owners. Expenses are the reverse, other than distributions to owners, such as dividends. So the statement of financial position comes first: profit is the change in net assets, apart from transactions with owners."
+    },
+    {
+     "type": "ask",
+     "q": "Recognise or not?",
+     "a": "1 Yes: present obligation, measurable. 2 No: no present obligation. 3 No: not controlled. 4 Yes, at cost.",
+     "say": "Pause and decide whether Malvern should recognise each of these. One, a fine for a pollution incident last month, likely to be about fifty thousand dollars. Two, planned spending on a new website next year. Three, its loyal supermarket customers. Four, a patent bought from a university for eighty thousand dollars.",
+     "reveal": "One: yes, recognise a liability. The pollution was the past event, and the fine can be estimated. Two: no. Nothing has happened yet, and Malvern can cancel its plans. Three: no. Customer relationships without a contract aren't controlled. Four: yes, recognise an intangible asset at its cost of eighty thousand dollars."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern has signed a contract to buy a press next year for $300,000, and has guaranteed a $200,000 bank loan for a supplier who is struggling. Which, if any, is a liability now? Pause the video and work it through.",
+    "Here's the answer. The purchase contract is an executory contract: no present obligation yet (no transfer has taken place). The guarantee is a present obligation from a past event. recognise or disclose depending on the probability of having to pay."
+   ]
+  },
+  {
+   "open": "Topic four: measurement bases. Learning outcomes A2c to A2e.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Measuring Malvern's apple press",
+     "rows": [
+      [
+       "Historical cost: paid 20X3",
+       "$500,000"
+      ],
+      [
+       "Current cost: new equivalent",
+       "$620,000"
+      ],
+      [
+       "Fair value: second-hand market",
+       "$300,000"
+      ],
+      [
+       "Value in use: PV of cash flows",
+       "$560,000"
+      ]
+     ],
+     "say": "Let's measure one asset four ways. Malvern bought an apple press in 20X3 for five hundred thousand dollars. A new equivalent press would cost six hundred and twenty thousand: that's current cost. On the second-hand market it would fetch three hundred thousand: that's fair value, an exit price. And the present value of the cash flows it will generate in Malvern's business is five hundred and sixty thousand: that's value in use. Four answers, all correct for different purposes."
+    },
+    {
+     "type": "table",
+     "heading": "Value in use: a calculation",
+     "rows": [
+      [
+       "Year 1: $200,000 × 0.909",
+       181800
+      ],
+      [
+       "Year 2: $200,000 × 0.826",
+       165200
+      ],
+      [
+       "Year 3: $200,000 × 0.751",
+       150200
+      ],
+      [
+       "Value in use (10%)",
+       497200,
+       "total"
+      ]
+     ],
+     "say": "Here's how value in use is calculated. If an asset will generate two hundred thousand dollars of net cash flow a year for three years, and the discount rate is ten percent, we multiply each year's cash flow by its discount factor: point nine oh nine, point eight two six and point seven five one. That gives a value in use of four hundred and ninety-seven thousand two hundred dollars. You'll need this calculation for impairment in Lecture 4."
+    },
+    {
+     "type": "compare",
+     "heading": "Current value accounting: does it solve the problems?",
+     "cols": [
+      "Solves",
+      "Doesn't solve"
+     ],
+     "rows": [
+      [
+       "",
+       "Assets at up-to-date values",
+       "Subjective estimates"
+      ],
+      [
+       "",
+       "Realistic depreciation",
+       "Volatile profit"
+      ],
+      [
+       "",
+       "Fairer ROCE",
+       "Costly to prepare"
+      ],
+      [
+       "",
+       "Shows holding gains",
+       "Hard to verify"
+      ]
+     ],
+     "say": "Does current value accounting solve historical cost's problems? Partly. Assets are shown at up-to-date amounts, depreciation reflects the current cost of using them, and return on capital isn't flattered by old asset values. But current values need estimates and judgement, make profit more volatile, cost more to prepare and are harder to audit. That's why IFRS uses a mixed measurement model: historical cost for most items, fair value for some, such as investment property and many financial assets."
+    },
+    {
+     "type": "define",
+     "big": "Fair value (IFRS 13)",
+     "sub": [
+      "The price received to sell an asset",
+      "or paid to transfer a liability",
+      "in an orderly transaction at the measurement date"
+     ],
+     "say": "Fair value has a precise definition in IFRS 13: the price that would be received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants at the measurement date. It's a market-based exit price, not the entity's own view. IFRS 13 has a hierarchy: level one inputs are quoted prices for identical items, level two are other observable inputs, and level three are unobservable inputs, such as the entity's own cash flow forecasts."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern's warehouse cost $2m ten years ago (life 40 years) and is worth $3.2m. Annual profit is $900,000 and capital employed $6m. Explain how historical cost could mislead. Pause the video and work it through.",
+    "Here's the answer. HC carrying amount $1.5m understates the asset. depreciation $50,000 a year is based on old cost. ROCE 15% is flattered by the low asset base. A current value would raise assets and lower ROCE."
+   ]
+  },
+  {
+   "open": "Topic five: the regulatory framework and the IASB. Learning outcomes A3a to A3d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "The IFRS Foundation structure",
+     "rows": [
+      [
+       "Monitoring Board",
+       "links to public authorities"
+      ],
+      [
+       "IFRS Foundation Trustees",
+       "governance, funding"
+      ],
+      [
+       "IASB",
+       "sets IFRS Accounting Standards"
+      ],
+      [
+       "ISSB",
+       "sets sustainability standards"
+      ],
+      [
+       "IFRS Interpretations Committee",
+       "application issues"
+      ],
+      [
+       "Advisory Council",
+       "advice to the boards"
+      ]
+     ],
+     "say": "Here's the structure. The IFRS Foundation is an independent, not-for-profit body. The Monitoring Board connects it with public capital market authorities. The Trustees oversee governance and funding and appoint the board members. The IASB sets IFRS Accounting Standards, and the ISSB sets sustainability standards. The IFRS Interpretations Committee deals with questions on how standards apply, and the Advisory Council gives the boards wide-ranging advice."
+    },
+    {
+     "type": "list",
+     "heading": "Due process in more detail",
+     "items": [
+      "Agenda consultation every five years",
+      "Discussion paper sets out views and options",
+      "Exposure draft: comment period, usually 120 days",
+      "Redeliberation in public meetings",
+      "Standard issued with basis for conclusions",
+      "Post-implementation review after two years"
+     ],
+     "say": "The due process is designed to be open. The agenda is consulted on every five years. A discussion paper explores the issue and options. An exposure draft sets out the proposed standard, usually with a comment period of a hundred and twenty days. The board redeliberates in public meetings, then issues the standard with a basis for conclusions explaining its reasoning. A post-implementation review checks whether it works in practice."
+    },
+    {
+     "type": "compare",
+     "heading": "National frameworks and IFRS",
+     "cols": [
+      "National GAAP",
+      "IFRS"
+     ],
+     "rows": [
+      [
+       "",
+       "Tailored to local law",
+       "Global comparability"
+      ],
+      [
+       "",
+       "Often tax-driven",
+       "Investor-focused"
+      ],
+      [
+       "",
+       "Simpler for small firms",
+       "Lower cost of capital"
+      ],
+      [
+       "",
+       "Local control",
+       "Less local control"
+      ]
+     ],
+     "say": "Why use IFRS rather than national standards? Global investors can compare companies across countries, and multinational groups can report once. That can lower the cost of capital. National standards may suit small companies and local law better, and countries keep control. Many countries require IFRS for listed groups and allow national standards for others. In the UK, listed groups use UK-adopted IFRS."
+    },
+    {
+     "type": "ask",
+     "q": "Principles and rules together",
+     "a": "Principles give a framework for judgement; targeted rules add consistency where judgement varies too much (e.g. lease exemptions, bright lines).",
+     "say": "Pause and think: can a principles-based framework and detailed rules complement each other? Give an example.",
+     "reveal": "Yes. Principles give the framework for judgement, and targeted rules give consistency where judgement would vary too much. IFRS 16 is a good example: the principle is that a lessee recognises the right to use an asset, but there's a practical rule exempting leases of twelve months or less. Most IFRS standards mix both."
+    }
+   ],
+   "act": [
+    "Your turn. Describe the stages in the IASB's standard-setting process. Pause the video and work it through.",
+    "Here's the answer. Research and agenda consultation. discussion paper. exposure draft with comment period. redeliberation and issue of the standard. post-implementation review. Interpretations committee handles application issues."
+   ]
+  },
+  {
+   "open": "Topic six: national standard setters and the ISSB. Learning outcomes A3e and A3f.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "National standard setters' roles",
+     "items": [
+      "Endorse IFRS for local use",
+      "Converge national standards with IFRS",
+      "Respond to IASB consultations",
+      "Research and liaison with the IASB",
+      "Set standards for entities not using IFRS"
+     ],
+     "say": "National standard setters, such as the UK's Financial Reporting Council and the UK Endorsement Board, play several roles. They endorse IFRS for use in their country, converge their own national standards with it, respond to IASB consultations, contribute research, and set standards for entities that don't use IFRS, such as small private companies."
+    },
+    {
+     "type": "table",
+     "heading": "The first ISSB standards",
+     "rows": [
+      [
+       "IFRS S1",
+       "general sustainability-related disclosures"
+      ],
+      [
+       "IFRS S2",
+       "climate-related disclosures"
+      ],
+      [
+       "Four pillars",
+       "governance, strategy, risk, metrics"
+      ]
+     ],
+     "say": "The ISSB's first two standards were issued in 2023. IFRS S1 sets general requirements for disclosing sustainability-related risks and opportunities that could affect a company's prospects. IFRS S2 deals with climate. Both are built around four pillars: governance, strategy, risk management, and metrics and targets. We'll look at IFRS S1 more closely in Lecture 9."
+    },
+    {
+     "type": "text",
+     "heading": "Why Malvern's investors care",
+     "paras": [
+      "Drought and heat stress could cut the apple harvest",
+      "Carbon pricing raises glass and transport costs",
+      "Supermarkets set suppliers' emission targets",
+      "These affect future cash flows, asset lives and impairment"
+     ],
+     "say": "Why does this matter to Malvern? A drought could cut its apple harvest. Carbon pricing would raise the cost of glass bottles and transport. Supermarkets set emission targets for their suppliers. All of these affect future cash flows, the useful lives of assets and possible impairments. Sustainability information connected to the financial statements helps investors judge those risks."
+    },
+    {
+     "type": "key",
+     "big": "From FR to E2",
+     "sub": [
+      "E2 Financial Reporting adds IFRS S1, S2",
+      "and double materiality from September 2027"
+     ],
+     "say": "One note on the future. From September 2027 FR is replaced by E2 Financial Reporting, which gives sustainability reporting its own syllabus area, including IFRS S2 and the idea of double materiality. Everything in this lecture carries straight over."
+    }
+   ],
+   "act": [
+    "Your turn. Explain the role of the ISSB and why Malvern's investors might value IFRS S2 information. Pause the video and work it through.",
+    "Here's the answer. The ISSB sets a global baseline of sustainability disclosure for investors. IFRS S2 climate disclosure shows how carbon prices, droughts or heat stress on orchards might affect Malvern's cash flows and value."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Malvern Orchard's annual report. Grace Bennett is preparing Malvern Orchard's annual report. The chief executive, Owen Clarke, wants to show the new cider brand as a $3m asset, stop depreciating the Ledbury warehouse because 'it's going up in value', and leave out a climate-risk section because 'it's not accounting'. An investor has also asked why the accounts use historical cost. There are 4 questions. Try each one before the answer.",
+  "Question 1. The brand is internally generated. There's no transaction or market price, so three million dollars can't be measured reliably, and IAS 38 prohibits recognising internally generated brands. Only a purchased brand could be recognised, at cost.",
+  "Question 2. Depreciation allocates the cost of the warehouse over the period Malvern uses it up. A rise in market value doesn't mean the building isn't being used. If Malvern wants current values, it can adopt the revaluation model under IAS 16, but it must still depreciate the revalued amount.",
+  "Question 3. Historical cost is objective, verifiable and based on real transactions. But it shows old values and can flatter return on capital. IFRS uses a mixed model, allowing revaluation of property, plant and equipment and fair value for investment property.",
+  "Question 4. The section should be included. The ISSB's IFRS S1 and S2 give a global baseline that investors expect, and climate risks connect directly to the accounts, through asset lives, impairment and provisions."
+ ],
+ "case_a": [
+  "No: internally generated, can't be measured reliably; IAS 38 bans it",
+  "Depreciation allocates cost of use; revalue if wished, still depreciate",
+  "HC: objective, verifiable; but out of date; IFRS uses a mixed model",
+  "Include it: ISSB baseline, investor demand, links to asset lives"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Explain the two fundamental qualitative characteristics of useful financial information. Pause the video and plan your answer.",
+   "Here's how the marks go. Relevance: capable of making a difference to decisions, through predictive and/or confirmatory value. includes materiality. Faithful representation: complete, neutral and free from error, reflecting substance."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. Discuss two advantages and two disadvantages of historical cost accounting. Pause the video and plan your answer.",
+   "Here's how the marks go. Advantages (1 each): objective and verifiable. based on actual transactions. easy to understand. Disadvantages (1 each): assets out of date. profit overstated in inflation as depreciation is low. ROCE inflated. ignores holding gains."
+  ]
+ ],
+ "close": "Here are the takeaways. One: the Conceptual Framework underpins standards and guides preparers, but never overrides a standard. Two: relevance and faithful representation are the fundamental characteristics, enhanced by comparability, verifiability, timeliness and understandability. Three: recognise an item when it meets the definition of an element and recognition gives useful information. Four: historical cost is reliable but dated; current values are relevant but need judgement. Five: IFRS is principles-based and set by the IASB through due process. And six: the ISSB sets sustainability disclosure standards alongside it. Do the Lecture 1 exercises next. In Lecture 2 we start on individual standards, with property, plant and equipment. Thanks for watching."
+}

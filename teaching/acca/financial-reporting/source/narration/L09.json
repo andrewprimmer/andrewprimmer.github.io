@@ -1,0 +1,527 @@
+{
+ "intro": "Welcome to Lecture 9, on tax, reporting performance and earnings per share, syllabus areas B8 and B9c to B9f. This lecture brings together several standards that shape the bottom of the statement of profit or loss and how users read it. IAS 12 Income Taxes, for current and deferred tax. IAS 8, for changes in accounting policies, estimates and errors, with IAS 1's rules on material items. IAS 33 Earnings per Share, the most quoted single number about a listed company. And IFRS S1, the ISSB's general sustainability disclosure standard. At Malvern Orchard, Grace is finalising the tax charge, has found an error in last year's accounts, made a rights issue, and has convertible bonds that could dilute earnings.",
+ "outcomes": "By the end of this lecture you'll be able to account for current tax and over- or under-provisions, explain temporary differences and calculate deferred tax, account for policy changes, estimates, errors and material items, calculate basic EPS with bonus, full price and rights issues, calculate diluted EPS, and describe IFRS S1.",
+ "warmup": [
+  "Here's the warm-up. Malvern's accounting profit is two million dollars, but its taxable profit is only one point six million, because the tax authority gives faster allowances on new machinery than the accounts' depreciation. The tax rate is twenty-five percent. Should the tax charge be four hundred thousand or five hundred thousand? Pause and think.",
+  "Current tax payable is four hundred thousand: twenty-five percent of one point six million. But the faster allowances only bring the tax forward. In later years, the allowances will be lower than the depreciation, and Malvern will pay more tax. IAS 12 recognises that future tax now, as a deferred tax liability of a hundred thousand: twenty-five percent of the four hundred thousand difference. So the total tax charge is five hundred thousand, which is twenty-five percent of the accounting profit. That matching is what deferred tax is for."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: current tax. Learning outcome B8a.",
+   "deep": [
+    {
+     "type": "journal",
+     "heading": "Recording 20X7 current tax",
+     "rows": [
+      [
+       "Tax expense (profit or loss)",
+       520000,
+       ""
+      ],
+      [
+       "Current tax payable",
+       "",
+       520000
+      ]
+     ],
+     "say": "Here's the entry for the 20X7 estimate. Debit tax expense, credit current tax payable, five hundred and twenty thousand. It's an estimate, because the tax computation won't be agreed with the tax authority until after the accounts are finished."
+    },
+    {
+     "type": "table",
+     "heading": "The 20X6 tax account ($)",
+     "rows": [
+      [
+       "Liability brought forward (estimate)",
+       400000
+      ],
+      [
+       "Paid to tax authority",
+       -420000
+      ],
+      [
+       "Under-provision: debit to 20X7 tax expense",
+       -20000,
+       "total"
+      ]
+     ],
+     "say": "Here's what happens to last year's liability. Malvern brought forward a liability of four hundred thousand, but paid four hundred and twenty. The extra twenty thousand is an under-provision. Because the original figure was an estimate, the difference is a change in accounting estimate, so it goes into this year's tax expense. It isn't a prior period error unless the original estimate was obviously wrong when made."
+    },
+    {
+     "type": "list",
+     "heading": "Presentation of tax",
+     "items": [
+      "Tax on profit: in profit or loss",
+      "Tax on OCI items: in OCI",
+      "Tax on equity items: in equity",
+      "Current tax: current liability or asset",
+      "Deferred tax: non-current"
+     ],
+     "say": "Tax follows the item it relates to. Tax on profit goes to profit or loss, tax on items in OCI, such as revaluation gains, goes to OCI, and tax on items recognised directly in equity goes to equity. Current tax is a current liability, or an asset if overpaid. Deferred tax is always non-current. Current tax assets and liabilities can be offset only if there's a legal right to do so."
+    },
+    {
+     "type": "ask",
+     "q": "Tax in an accounts question",
+     "a": "Charge: 610,000 − 25,000 + 40,000 = 625,000. SOFP: current tax 610,000; DTL 340,000.",
+     "say": "Pause and try this. In a trial balance, there's a credit of twenty-five thousand for tax, because last year's liability was overestimated and has now been settled. This year's estimate is six hundred and ten thousand, and the deferred tax liability needs to rise from three hundred thousand to three hundred and forty thousand. What's the tax charge, and what goes in the statement of financial position?",
+     "reveal": "A credit balance on the tax account in the trial balance means an over-provision, which reduces this year's charge. So the charge is six hundred and ten thousand, less twenty-five thousand, plus the forty thousand increase in deferred tax: six hundred and twenty-five thousand. On the statement of financial position, current tax payable is six hundred and ten thousand and the deferred tax liability is three hundred and forty thousand."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern's 20X6 estimate was $350,000, settled at $335,000. The 20X7 estimate is $480,000. The deferred tax liability rose from $120,000 to $150,000. Calculate the tax charge and the liabilities. Pause the video and work it through.",
+    "Here's the answer. Charge: 480,000 minus 15,000 over-provision plus 30,000 equals $495,000. SOFP: current tax 480,000. DTL 150,000 (non-current)."
+   ]
+  },
+  {
+   "open": "Topic two: deferred tax. Learning outcomes B8b and B8c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Why deferred tax: the plant over its life ($000)",
+     "rows": [
+      [
+       "Year 1",
+       300,
+       500,
+       -200,
+       50
+      ],
+      [
+       "Year 2",
+       300,
+       300,
+       0,
+       50
+      ],
+      [
+       "Year 3",
+       300,
+       100,
+       200,
+       0
+      ]
+     ],
+     "say": "Here's why deferred tax exists. Suppose a machine costing nine hundred thousand is depreciated at three hundred a year in the accounts, but tax allowances are five hundred, three hundred and a hundred. In year one, taxable profit is two hundred thousand lower than accounting profit, so less tax is paid; in year three it's two hundred thousand higher. Over the three years it evens out. Deferred tax recognises the future tax in year one, so the tax charge matches the accounting profit each year.",
+     "cols": [
+      "Depreciation",
+      "Tax allowance",
+      "Difference",
+      "DTL at 25%"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Causes of temporary differences",
+     "rows": [
+      [
+       "Accelerated tax allowances",
+       "DTL"
+      ],
+      [
+       "Revaluation, not taxed until sale",
+       "DTL"
+      ],
+      [
+       "Development costs deducted as incurred",
+       "DTL"
+      ],
+      [
+       "Provisions deductible when paid",
+       "DTA"
+      ],
+      [
+       "Unused tax losses",
+       "DTA"
+      ]
+     ],
+     "say": "Common causes of temporary differences: accelerated tax allowances, giving a liability; revaluations not taxed until sale, also a liability; development costs that are capitalised in the accounts but deducted for tax as incurred, a liability. Deductible differences give a deferred tax asset: provisions that are deductible for tax only when paid, and unused tax losses, recognised only to the extent that future taxable profits are probable."
+    },
+    {
+     "type": "table",
+     "heading": "Deferred tax on the warehouse revaluation ($)",
+     "rows": [
+      [
+       "Revaluation gain (L2)",
+       1500000
+      ],
+      [
+       "Deferred tax at 25%",
+       -375000
+      ],
+      [
+       "Net gain in OCI",
+       1125000,
+       "total"
+      ]
+     ],
+     "say": "Revaluations need deferred tax too. When Malvern revalued its warehouse by one point five million in Lecture 2, the tax base didn't change, so the temporary difference grew by one point five million. At twenty-five percent, that's a deferred tax liability of three hundred and seventy-five thousand, charged to OCI, not profit, because it relates to an OCI item. The revaluation surplus is shown net, one million one hundred and twenty-five thousand."
+    },
+    {
+     "type": "ask",
+     "q": "A deductible difference",
+     "a": "Provision CA 45,000; tax base 0 (liability): deductible difference 45,000 × 25% = DTA 11,250.",
+     "say": "Pause and think. Malvern's warranty provision of forty-five thousand will be deductible for tax only when the repairs are paid. What's the deferred tax effect?",
+     "reveal": "For a liability, the tax base is its carrying amount less any amount that will be deductible in future, so the tax base of the provision is nil. That's a deductible temporary difference of forty-five thousand, giving a deferred tax asset of twenty-five percent, eleven thousand two hundred and fifty. Malvern will get the tax relief when it pays the repairs."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern revalued land from $1m to $1.6m (tax base $1m) and its plant has CA $2.4m and tax base $1.8m. Tax rate 25%. Opening DTL $100,000. Calculate the closing DTL and how the movement is split. Pause the video and work it through.",
+    "Here's the answer. Plant 600,000 times 25% equals 150,000. land 600,000 times 25% equals 150,000. closing DTL 300,000. Movement 200,000: 150,000 to OCI (revaluation), 50,000 to profit."
+   ]
+  },
+  {
+   "open": "Topic three: policies, estimates, errors and material items. Learning outcomes B9c and B9d.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "When can a policy change?",
+     "items": [
+      "Required by a new or amended IFRS",
+      "Gives more reliable and relevant information",
+      "Not: a new policy for new transactions",
+      "Not: a policy for immaterial items"
+     ],
+     "say": "A company can change an accounting policy only if a standard requires it, or if the change gives reliable and more relevant information. Applying a policy to transactions that differ in substance from those before, or to transactions that are new, isn't a change in policy. Where a new standard requires a change, its transitional provisions are followed; otherwise the change is retrospective."
+    },
+    {
+     "type": "table",
+     "heading": "FIFO to weighted average: retrospective ($)",
+     "rows": [
+      [
+       "Opening inventory under FIFO",
+       420000
+      ],
+      [
+       "Opening inventory under weighted average",
+       405000
+      ],
+      [
+       "Adjust opening retained earnings",
+       -15000
+      ],
+      [
+       "Restate 20X6 comparatives",
+       "yes"
+      ]
+     ],
+     "say": "Here's a policy change. Malvern moves its concentrate from FIFO to weighted average. Opening inventory would have been fifteen thousand lower under the new policy. So opening retained earnings for 20X7 are reduced by fifteen thousand, and the 20X6 figures are restated, so both years use weighted average. The statement of changes in equity shows the adjustment separately. If retrospective application is impracticable, the change is applied from the earliest date practicable."
+    },
+    {
+     "type": "compare",
+     "heading": "Estimate or error?",
+     "cols": [
+      "Change in estimate",
+      "Prior period error"
+     ],
+     "rows": [
+      [
+       "",
+       "New information, better estimate",
+       "Info existed, was misused"
+      ],
+      [
+       "",
+       "Bad debt turns out worse",
+       "Mistake in arithmetic"
+      ],
+      [
+       "",
+       "Prospective",
+       "Retrospective"
+      ],
+      [
+       "",
+       "No restatement",
+       "Restate comparatives"
+      ]
+     ],
+     "say": "How do you tell an estimate revision from an error? An estimate is revised because new information arrives or circumstances change: a customer's position worsens, so the bad debt allowance goes up. A prior period error is an omission or misstatement from failing to use, or misusing, information that was available: arithmetic mistakes, misapplying a policy, oversights or fraud. Material prior period errors are corrected retrospectively."
+    },
+    {
+     "type": "ask",
+     "q": "Material item?",
+     "a": "Disclose separately: material by size and nature (unusual, one-off). Not an 'extraordinary item': IAS 1 bans that term.",
+     "say": "Pause and think. Malvern writes down its canning line by three hundred thousand, which is about four percent of profit before tax, and makes a restructuring provision of four hundred thousand. How should these appear in the statement of profit or loss?",
+     "reveal": "Both are material items: significant in size and unusual in nature, so IAS 1 requires their nature and amount to be disclosed separately, either on the face of the statement or in the notes. They're still part of profit from operations. Note that IAS 1 prohibits calling anything an extraordinary item, so they can't be shown below the profit line."
+    }
+   ],
+   "act": [
+    "Your turn. Classify and explain the treatment: (a) a change from FIFO to weighted average. (b) revising a warranty provision. (c) discovering that 20X6 revenue was overstated by $200,000. (d) a $1.2m restructuring cost. Pause the video and work it through.",
+    "Here's the answer. (a) Policy: retrospective, restate. (b) Estimate: prospective, current year. (c) Prior period error: restate 20X6 and opening RE. (d) Material item: disclose separately by nature and amount."
+   ]
+  },
+  {
+   "open": "Topic four: basic earnings per share. Learning outcome B9e.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Earnings for EPS ($)",
+     "rows": [
+      [
+       "Profit for the year",
+       6400000
+      ],
+      [
+       "Less: profit to non-controlling interest",
+       -250000
+      ],
+      [
+       "Less: irredeemable preference dividends",
+       -150000
+      ],
+      [
+       "Earnings for basic EPS",
+       6000000,
+       "total"
+      ]
+     ],
+     "say": "First, earnings. Start with profit for the year. In group accounts, deduct the non-controlling interest's share. Deduct dividends on irredeemable preference shares that are classified as equity. Dividends on redeemable preference shares are already deducted as finance costs. Here, six point four million less two hundred and fifty thousand and a hundred and fifty thousand: six million for basic EPS."
+    },
+    {
+     "type": "table",
+     "heading": "Rights issue: 1 for 4 at $2 (market $3)",
+     "rows": [
+      [
+       "4 shares × $3",
+       12.0
+      ],
+      [
+       "1 share × $2",
+       2.0
+      ],
+      [
+       "5 shares worth",
+       14.0
+      ],
+      [
+       "TERP: 14 ÷ 5",
+       2.8,
+       "total"
+      ],
+      [
+       "Bonus fraction: 3.00 ÷ 2.80",
+       "1.071"
+      ]
+     ],
+     "say": "A rights issue below market price is part full-price issue and part bonus issue. The theoretical ex-rights price is the value of a share after the issue. A holder with four shares worth three dollars each buys one more at two: five shares worth fourteen dollars, so two dollars eighty each. The bonus fraction is the market price before the issue over the TERP: three over two eighty."
+    },
+    {
+     "type": "table",
+     "heading": "Rights issue: weighted average",
+     "rows": [
+      [
+       "Jan–Sep: 10m × 3/2.8 × 9/12",
+       8035714
+      ],
+      [
+       "Oct–Dec: 12.5m × 3/12",
+       3125000
+      ],
+      [
+       "Weighted average",
+       11160714,
+       "total"
+      ],
+      [
+       "EPS: $6m ÷ 11,160,714",
+       "53.8¢"
+      ],
+      [
+       "Restate 20X6 EPS × 2.8/3",
+       ""
+      ]
+     ],
+     "say": "Now weight the shares. For the nine months before the issue, ten million shares, multiplied by the bonus fraction: eight million and thirty-five thousand. For the three months after, twelve and a half million. Total: eleven million one hundred and sixty thousand. EPS is fifty-three point eight cents. Last year's EPS is restated by multiplying by the inverse of the bonus fraction, two eighty over three."
+    },
+    {
+     "type": "ask",
+     "q": "Bonus and full price in one year",
+     "a": "Weighted shares: 3.0m + 3.6m + 7.2m = 13.8m; EPS = 6m ÷ 13.8m ≈ 43.5¢.",
+     "say": "Pause and try this. Malvern has ten million shares on the first of January. On the first of April it issues two million at full price. On the first of July it makes a one-for-five bonus issue. Profit is six million. What's EPS?",
+     "reveal": "Work in time order, applying the bonus fraction of six fifths to everything before the bonus issue. January to March: ten million times six fifths times three twelfths, three million. April to June: twelve million times six fifths times three twelfths, three point six million. July to December: fourteen point four million times six twelfths, seven point two million. Total thirteen point eight million shares. EPS is six million divided by thirteen point eight million: about forty-three point five cents."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern: profit $6m. 10m shares at 1 January. 1 for 4 rights issue at $2 on 1 October when the market price was $3. Calculate the TERP, the weighted average and EPS. Pause the video and work it through.",
+    "Here's the answer. TERP (4 times 3 plus 2) divided by 5 equals 2.80. Factor 3 divided by 2.80. Weighted: 10m times 9/12 times 3/2.8 equals 8,035,714 plus 12.5m times 3/12 equals 3,125,000, so 11,160,714. EPS 53.8¢."
+   ]
+  },
+  {
+   "open": "Topic five: diluted earnings per share. Learning outcome B9e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Potential ordinary shares",
+     "items": [
+      "Convertible bonds and preference shares",
+      "Share options and warrants",
+      "Employee share schemes",
+      "Contingently issuable shares"
+     ],
+     "say": "Diluted EPS deals with potential ordinary shares: instruments that might become ordinary shares, such as convertible bonds and convertible preference shares, options and warrants, and employee share schemes. They're assumed converted at the start of the year, or when issued if later. Only dilutive ones are included: anything that would increase EPS is left out."
+    },
+    {
+     "type": "table",
+     "heading": "Diluted EPS with both instruments",
+     "rows": [
+      [
+       "Basic earnings",
+       6000000
+      ],
+      [
+       "Add back after-tax interest",
+       276855
+      ],
+      [
+       "Diluted earnings",
+       6276855,
+       "total"
+      ],
+      [
+       "Basic shares",
+       10000000
+      ],
+      [
+       "Convertible + options: 2m + 0.2m",
+       2200000
+      ],
+      [
+       "Diluted EPS: 6,276,855 ÷ 12.2m",
+       "51.4¢"
+      ]
+     ],
+     "say": "Here's diluted EPS with both the convertible and the options, ignoring the rights issue for simplicity. Earnings rise by the after-tax interest saved, two hundred and seventy-six thousand eight hundred and fifty-five. Shares rise by two million for the bonds and two hundred thousand free shares for the options. Diluted EPS is fifty-one point four cents, against basic of sixty."
+    },
+    {
+     "type": "text",
+     "heading": "Why the free-share approach for options?",
+     "paras": [
+      "Exercise raises cash: holders pay $2 a share",
+      "Part of the issue is like selling at fair value: no dilution",
+      "The rest is like a bonus issue: dilutes",
+      "No adjustment to earnings"
+     ],
+     "say": "Why only the free shares for options? When options are exercised, Malvern receives cash. The part of the issue that's matched by cash at fair value is like a normal full-price issue, which doesn't dilute: the company has more money to earn more profit. The rest is shares given away, like a bonus issue, which does dilute. There's no earnings adjustment for options, because there's no interest saved."
+    },
+    {
+     "type": "ask",
+     "q": "Convertible preference shares",
+     "a": "Add back the preference dividend (no tax relief): earnings 6.15m; shares +1.5m; check it's dilutive.",
+     "say": "Pause and think. Instead of bonds, suppose Malvern had irredeemable preference shares carrying a hundred and fifty thousand dollars of dividends, convertible into one and a half million ordinary shares. How do they affect diluted EPS?",
+     "reveal": "Assume conversion: the preference dividend wouldn't be paid, so add the hundred and fifty thousand back to earnings, with no tax effect because dividends aren't tax-deductible. Add one and a half million shares. Then check it's dilutive: the extra earnings per extra share is ten cents, below basic EPS of sixty cents, so it dilutes and is included."
+    }
+   ],
+   "act": [
+    "Your turn. Basic earnings $6m, 10m shares. $5m convertible bonds (interest $369,140, tax 25%) convert into 2m shares. 1m options at $2 when the average price is $2.50. Calculate diluted EPS. Pause the video and work it through.",
+    "Here's the answer. Earnings 6,276,855. shares 10m plus 2m plus 0.2m equals 12.2m. diluted EPS 51.4¢."
+   ]
+  },
+  {
+   "open": "Topic six: IFRS S1. Learning outcome B9f.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "The four pillars at Malvern",
+     "rows": [
+      [
+       "Governance",
+       "board's water and climate committee"
+      ],
+      [
+       "Strategy",
+       "drought-resistant varieties"
+      ],
+      [
+       "Risk management",
+       "harvest risk assessment"
+      ],
+      [
+       "Metrics and targets",
+       "water per litre; emissions"
+      ]
+     ],
+     "say": "Here are the four pillars applied to Malvern. Governance: a board committee that oversees water and climate risk, and how it's informed. Strategy: the effect of droughts on the business model, and the shift to drought-resistant apple varieties. Risk management: the process for identifying and assessing harvest risks. Metrics and targets: water used per litre of cider, and emissions reduction targets."
+    },
+    {
+     "type": "list",
+     "heading": "Key requirements of IFRS S1",
+     "items": [
+      "Material information for investors (financial materiality)",
+      "Same reporting entity and period as the financial statements",
+      "Connected information: links to the accounts",
+      "Use IFRS S2 for climate; other sources for other topics",
+      "Statement of compliance"
+     ],
+     "say": "Some key requirements. Information is material if omitting it could influence investors' decisions. That's financial materiality, not the wider impact on society. The disclosures cover the same entity and period as the financial statements, and must be connected to them, for example by using consistent assumptions about harvest yields in impairment tests and in the sustainability report. For climate, IFRS S2 applies. Companies that comply say so explicitly."
+    },
+    {
+     "type": "compare",
+     "heading": "Financial reporting and IFRS S1",
+     "cols": [
+      "Financial statements",
+      "IFRS S1 disclosures"
+     ],
+     "rows": [
+      [
+       "",
+       "Past transactions",
+       "Future risks and opportunities"
+      ],
+      [
+       "",
+       "Measured amounts",
+       "Mostly narrative and metrics"
+      ],
+      [
+       "",
+       "IASB",
+       "ISSB"
+      ],
+      [
+       "",
+       "Required by law",
+       "Adopted country by country"
+      ]
+     ],
+     "say": "How does IFRS S1 relate to the financial statements? The accounts measure past transactions; S1 explains future risks and opportunities, mostly through narrative and metrics. They come from sister boards under the IFRS Foundation. Whether S1 is mandatory depends on each country: many jurisdictions are adopting it, and in the UK, the UK Sustainability Reporting Standards are based on it."
+    },
+    {
+     "type": "key",
+     "big": "From FR to E2",
+     "sub": [
+      "E2 adds IFRS S2 and",
+      "double materiality"
+     ],
+     "say": "In FR, you need the objective, scope and core content of IFRS S1. E2, from September 2027, goes further: IFRS S2 on climate, and double materiality, which also considers the company's impact on the world."
+    }
+   ],
+   "act": [
+    "Your turn. Give one example for Malvern under each IFRS S1 pillar. Pause the video and work it through.",
+    "Here's the answer. Governance: board committee overseeing water and climate risk. Strategy: shifting to drought-resistant apple varieties. Risk management: process for assessing harvest risk. Metrics and targets: water used per litre of cider. emissions target."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Malvern's performance reporting. For 20X7 Malvern's profit before tax is $8.57m. Current tax is estimated at $520,000. 20X6 tax was under-provided by $20,000. the DTL rose by $30,000. A $60,000 depreciation error in 20X6 has been found. Malvern had 10m shares at 1 January and made a 1 for 4 rights issue at $2 on 1 October (market price $3). Its $5m convertible bonds (interest $369,140) could convert into 2m shares. Assume tax at 25% and profit after tax of $6m attributable to ordinary shareholders. There are 4 questions. Try each one before the answer.",
+  "Question 1. The tax charge is the current estimate of five hundred and twenty thousand, plus the twenty-thousand under-provision from last year, plus the thirty-thousand increase in deferred tax: five hundred and seventy thousand. The statement of financial position shows current tax of five hundred and twenty thousand.",
+  "Question 2. It's a prior period error, so it's corrected retrospectively. The 20X6 comparatives are restated, with depreciation sixty thousand higher and PPE sixty thousand lower, and opening retained earnings for 20X7 are reduced by sixty thousand, shown in the statement of changes in equity. It's not charged in 20X7's profit.",
+  "Question 3. The theoretical ex-rights price is two dollars eighty, giving a bonus fraction of three over two point eight. Weighted shares are eight million and thirty-five thousand for the nine months before the issue, plus three million one hundred and twenty-five thousand after: eleven million one hundred and sixty thousand seven hundred and fourteen. Basic EPS is fifty-three point eight cents.",
+  "Question 4. Add back the after-tax interest of two hundred and seventy-six thousand eight hundred and fifty-five to earnings, and two million shares to the weighted average. Diluted EPS is six million two hundred and seventy-six thousand eight hundred and fifty-five divided by thirteen million one hundred and sixty thousand seven hundred and fourteen: forty-seven point seven cents. It's disclosed to warn shareholders how far EPS could fall if the bonds convert."
+ ],
+ "case_a": [
+  "520,000 + 20,000 + 30,000 = $570,000",
+  "Retrospective: restate 20X6; adjust opening retained earnings",
+  "TERP $2.80; weighted shares 11,160,714; EPS 53.8¢",
+  "(6m + 276,855) ÷ 13,160,714 = 47.7¢; shows potential dilution"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Explain why deferred tax is recognised, and calculate the deferred tax liability for an asset with a carrying amount of $900,000 and a tax base of $600,000 at 20%. Pause the video and plan your answer.",
+   "Here's how the marks go. Accruals: matches tax to accounting profit. future tax consequences of recovering assets at carrying amount. TD 300,000 times 20% equals $60,000 DTL."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. A company's profit is $3m and it had 6m shares at the start of the year. On 1 July it made a 1 for 3 bonus issue. Calculate EPS and the restated prior year EPS if last year's was 45¢. Pause the video and plan your answer.",
+   "Here's how the marks go. Shares 8m treated as in issue all year. EPS 3m divided by 8m equals 37.5¢. Restate prior year times 3/4 equals 33.75¢."
+  ]
+ ],
+ "close": "Here are the takeaways. One: the tax charge is this year's current tax estimate, adjusted for last year's over- or under-provision, plus the movement in deferred tax. Two: deferred tax is the temporary difference between carrying amount and tax base, times the tax rate, and it follows the item it relates to. Three: policy changes and prior period errors are retrospective; changes in estimates are prospective; material items are disclosed separately. Four: basic EPS divides earnings by the weighted average shares, with bonus elements treated as if they'd always been there. Five: diluted EPS adds back after-tax interest on convertibles and adds the free shares from options. And six: IFRS S1 asks for sustainability-related risks and opportunities under governance, strategy, risk management, and metrics and targets. Do the Lecture 9 exercises next. In Lecture 10 we turn to revenue. Thanks for watching."
+}

@@ -1,0 +1,689 @@
+{
+ "meta": {
+  "n": 10,
+  "short": "Revenue",
+  "title": "Revenue from contracts with customers",
+  "week": 10,
+  "ch": "B10a–B10f",
+  "part": "Accounting for transactions",
+  "e2": "E2 area B12 (revenue from contracts with customers)",
+  "summary": "IFRS 15: the five steps, performance obligations and allocating the transaction price, revenue over time or at a point in time, measuring progress and preparing extracts for contracts, contract costs, and principal and agent, repurchase, bill-and-hold and consignment arrangements."
+ },
+ "videos": [
+  {
+   "id": "10.1",
+   "title": "The five steps of IFRS 15",
+   "lecture": "Lecture 10 · Revenue",
+   "take": "Identify the contract, identify the performance obligations, set the transaction price, allocate it, and recognise revenue as each obligation is satisfied",
+   "read": "Syllabus B10a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "When has Malvern earned the money for a lorry-load of cider sent to a supermarket?"
+    },
+    {
+     "type": "flow",
+     "heading": "IFRS 15: five steps",
+     "items": [
+      "1 Identify the contract",
+      "2 Identify the performance obligations",
+      "3 Determine the transaction price",
+      "4 Allocate the price to the obligations",
+      "5 Recognise revenue when each is satisfied"
+     ],
+     "say": "IFRS 15 has one model for all contracts with customers, in five steps. Identify the contract. Identify the separate performance obligations. Determine the transaction price. Allocate it to the obligations. And recognise revenue when, or as, each obligation is satisfied."
+    },
+    {
+     "type": "list",
+     "heading": "Step 1: a contract exists if",
+     "items": [
+      "Approved, parties committed",
+      "Rights identifiable",
+      "Payment terms identifiable",
+      "Commercial substance",
+      "Payment probable"
+     ],
+     "say": "A contract exists when it's approved and the parties are committed, each party's rights and the payment terms can be identified, it has commercial substance, and it's probable the seller will collect what it's owed."
+    },
+    {
+     "type": "key",
+     "big": "Control is the key",
+     "sub": [
+      "Revenue when the customer",
+      "obtains control of the goods or services"
+     ],
+     "say": "The core idea is control. Revenue is recognised when the customer obtains control of the promised goods or services: the ability to direct their use and get the benefits."
+    },
+    {
+     "type": "quiz",
+     "q": "In which step is the transaction price shared between obligations?",
+     "opts": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 5"
+     ],
+     "answer": 2,
+     "say": "Quick check. In which step is the transaction price shared between the performance obligations? Pause and pick.",
+     "reveal": "It's C, step four, allocation."
+    }
+   ]
+  },
+  {
+   "id": "10.2",
+   "title": "Performance obligations and allocating the price",
+   "lecture": "Lecture 10 · Revenue",
+   "take": "Each distinct good or service is a performance obligation; allocate the price in proportion to stand-alone selling prices",
+   "read": "Syllabus B10a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern sells pubs a cider dispenser with two years of maintenance, all for $3,600."
+    },
+    {
+     "type": "define",
+     "big": "Performance obligation",
+     "sub": [
+      "A promise to transfer a distinct",
+      "good or service to the customer"
+     ],
+     "say": "A performance obligation is a promise to transfer a distinct good or service. It's distinct if the customer can benefit from it on its own and it's separately identifiable in the contract."
+    },
+    {
+     "type": "table",
+     "heading": "Allocating the $3,600 bundle",
+     "rows": [
+      [
+       "Dispenser: stand-alone price",
+       3000
+      ],
+      [
+       "Maintenance: stand-alone price",
+       1500
+      ],
+      [
+       "Total stand-alone prices",
+       4500
+      ],
+      [
+       "Dispenser: 3,600 × 3,000/4,500",
+       2400,
+       "total"
+      ],
+      [
+       "Maintenance: 3,600 × 1,500/4,500",
+       1200,
+       "total"
+      ]
+     ],
+     "say": "The dispenser and maintenance are distinct. Sold separately they'd cost three thousand and fifteen hundred. The thirty-six hundred is allocated in proportion: two thousand four hundred to the dispenser and twelve hundred to maintenance."
+    },
+    {
+     "type": "table",
+     "heading": "Revenue recognised",
+     "rows": [
+      [
+       "Dispenser on installation",
+       2400
+      ],
+      [
+       "Maintenance: 1,200 ÷ 24 months",
+       "$50 a month"
+      ]
+     ],
+     "say": "Revenue on the dispenser is recognised when it's installed and the pub controls it. Maintenance revenue is recognised over the twenty-four months: fifty dollars a month."
+    },
+    {
+     "type": "quiz",
+     "q": "A $900 bundle: product (SSP $800) and support (SSP $400). Revenue allocated to the product?",
+     "opts": [
+      "$800",
+      "$600",
+      "$900",
+      "$500"
+     ],
+     "answer": 1,
+     "say": "Quick check. A nine-hundred-dollar bundle: product worth eight hundred, support worth four hundred on their own. How much goes to the product? Pause and pick.",
+     "reveal": "It's B. Nine hundred times eight over twelve: six hundred."
+    }
+   ]
+  },
+  {
+   "id": "10.3",
+   "title": "Over time or at a point in time?",
+   "lecture": "Lecture 10 · Revenue",
+   "take": "Revenue is recognised over time if the customer gets the benefit as the work is done, controls the asset as it's built, or the asset has no other use and the seller has a right to payment",
+   "read": "Syllabus B10b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's engineering team is building a juice-pressing plant for a farm cooperative. When is revenue earned?"
+    },
+    {
+     "type": "list",
+     "heading": "Over time if any one applies",
+     "items": [
+      "Customer receives the benefit as work is done",
+      "Customer controls the asset as it's built",
+      "No alternative use + right to payment for work done"
+     ],
+     "say": "Revenue is recognised over time if any one of three criteria is met: the customer receives the benefits as the work is performed, like cleaning; the customer controls the asset as it's created, like building on its land; or the asset has no alternative use to the seller and the seller has an enforceable right to payment for work done so far."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's contracts",
+     "rows": [
+      [
+       "Cider to supermarkets",
+       "Point in time"
+      ],
+      [
+       "Maintenance service",
+       "Over time"
+      ],
+      [
+       "Pressing plant on the co-op's land",
+       "Over time"
+      ],
+      [
+       "Dispenser sale",
+       "Point in time"
+      ]
+     ],
+     "say": "Cider sold to supermarkets is a point-in-time sale. Maintenance is over time. The pressing plant is built on the cooperative's land, so it controls it as it's built: over time."
+    },
+    {
+     "type": "list",
+     "heading": "Point in time: signs of control",
+     "items": [
+      "Seller has a right to payment",
+      "Customer has legal title",
+      "Customer has physical possession",
+      "Risks and rewards transferred",
+      "Customer has accepted the asset"
+     ],
+     "say": "If none of the over-time criteria applies, revenue is recognised at the point control passes. Signs include a right to payment, legal title, physical possession, transfer of risks and rewards, and customer acceptance."
+    },
+    {
+     "type": "quiz",
+     "q": "A builder constructs a factory on the customer's land. Revenue is recognised…",
+     "opts": [
+      "When the factory is finished",
+      "Over time, as the customer controls it while built",
+      "When the customer pays",
+      "When the contract is signed"
+     ],
+     "answer": 1,
+     "say": "Quick check. A builder constructs a factory on the customer's land. When is revenue recognised? Pause and pick.",
+     "reveal": "It's B, over time."
+    }
+   ]
+  },
+  {
+   "id": "10.4",
+   "title": "Measuring progress: the pressing plant",
+   "lecture": "Lecture 10 · Revenue",
+   "take": "Measure progress with an output method (work certified) or an input method (costs incurred); recognise any expected loss immediately",
+   "read": "Syllabus B10c, B10f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The pressing plant contract: price $5 million, expected costs $4 million. At the year end it's partly built."
+    },
+    {
+     "type": "compare",
+     "heading": "Measuring progress",
+     "cols": [
+      "Output methods",
+      "Input methods"
+     ],
+     "rows": [
+      [
+       "Based on",
+       "Value delivered",
+       "Effort used"
+      ],
+      [
+       "Examples",
+       "Work certified, milestones",
+       "Costs incurred, hours"
+      ],
+      [
+       "Plant",
+       "2.2m ÷ 5m = 44%",
+       "1.5m ÷ 4m = 37.5%"
+      ]
+     ],
+     "say": "IFRS 15 allows output methods, such as work certified by a surveyor, or input methods, such as costs incurred as a proportion of total expected costs. Work certified is two point two million, forty-four percent. Costs to date are one point five million, thirty-seven and a half percent."
+    },
+    {
+     "type": "table",
+     "heading": "Pressing plant: output method ($000)",
+     "rows": [
+      [
+       "Revenue: 44% × 5,000",
+       2200
+      ],
+      [
+       "Cost of sales: 44% × 4,000",
+       -1760
+      ],
+      [
+       "Profit",
+       440,
+       "total"
+      ]
+     ],
+     "say": "Using the output method, revenue is two point two million and cost of sales forty-four percent of total costs, one point seven six million. Profit: four hundred and forty thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Statement of financial position ($000)",
+     "rows": [
+      [
+       "Costs incurred",
+       1500
+      ],
+      [
+       "Profit recognised",
+       440
+      ],
+      [
+       "Less amounts billed",
+       -1800
+      ],
+      [
+       "Contract asset",
+       140,
+       "total"
+      ]
+     ],
+     "say": "If Malvern has billed the cooperative one point eight million, then costs incurred plus profit recognised, less billings, gives a contract asset of a hundred and forty thousand. If billings were higher, it would be a contract liability."
+    },
+    {
+     "type": "quiz",
+     "q": "A contract is expected to make a loss of $200,000 and is 30% complete. The loss recognised now is…",
+     "opts": [
+      "$60,000",
+      "$200,000",
+      "$140,000",
+      "Nil"
+     ],
+     "answer": 1,
+     "say": "Quick check. A contract expected to lose two hundred thousand is thirty percent complete. What loss is recognised now? Pause and pick.",
+     "reveal": "It's B. The whole expected loss is recognised immediately."
+    }
+   ]
+  },
+  {
+   "id": "10.5",
+   "title": "Contract costs",
+   "lecture": "Lecture 10 · Revenue",
+   "take": "Capitalise the incremental costs of obtaining a contract, and costs to fulfil it that aren't covered by another standard; amortise them as the related revenue is recognised",
+   "read": "Syllabus B10d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern pays its sales rep a $30,000 commission for winning a 3-year supply deal with a pub chain."
+    },
+    {
+     "type": "compare",
+     "heading": "Two kinds of contract cost",
+     "cols": [
+      "Costs to obtain",
+      "Costs to fulfil"
+     ],
+     "rows": [
+      [
+       "What",
+       "Incremental: only if won",
+       "Relate directly to it"
+      ],
+      [
+       "Example",
+       "Sales commission",
+       "Set-up, design work"
+      ],
+      [
+       "Not",
+       "Bid costs incurred anyway",
+       "Waste, general overheads"
+      ]
+     ],
+     "say": "IFRS 15 says the incremental costs of obtaining a contract, ones that would not have been incurred without it, such as a sales commission, are capitalised if expected to be recovered. Costs to fulfil a contract are capitalised if they relate directly to it, create resources used to satisfy it, and are recoverable."
+    },
+    {
+     "type": "table",
+     "heading": "The commission ($)",
+     "rows": [
+      [
+       "Commission capitalised",
+       30000
+      ],
+      [
+       "Amortised over 3 years",
+       10000
+      ],
+      [
+       "Asset after year 1",
+       20000,
+       "total"
+      ]
+     ],
+     "say": "The thirty thousand commission is capitalised and amortised over the three years of supply, as the revenue is earned: ten thousand a year."
+    },
+    {
+     "type": "list",
+     "heading": "Always expensed",
+     "items": [
+      "Costs of bidding, whether or not won",
+      "General and admin costs",
+      "Wasted materials and labour",
+      "Costs of past performance"
+     ],
+     "say": "Costs that would have been incurred anyway, such as bidding costs, general and admin costs, abnormal waste, and costs relating to obligations already satisfied, are expensed."
+    },
+    {
+     "type": "quiz",
+     "q": "Legal fees for drafting a bid that Malvern loses are…",
+     "opts": [
+      "Capitalised",
+      "Expensed",
+      "Deducted from revenue",
+      "Deferred to next year"
+     ],
+     "answer": 1,
+     "say": "Quick check. Legal fees for a bid Malvern loses. Pause and pick.",
+     "reveal": "It's B. They're not incremental to winning a contract, so they're expensed."
+    }
+   ]
+  },
+  {
+   "id": "10.6",
+   "title": "Principal or agent, and special arrangements",
+   "lecture": "Lecture 10 · Revenue",
+   "take": "A principal controls the goods before transfer and reports gross revenue; an agent reports only its commission. Repurchase, bill-and-hold and consignment depend on who controls the goods",
+   "read": "Syllabus B10e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's website also sells other makers' ciders. Is the whole price Malvern's revenue?"
+    },
+    {
+     "type": "compare",
+     "heading": "Principal or agent?",
+     "cols": [
+      "Principal",
+      "Agent"
+     ],
+     "rows": [
+      [
+       "Controls goods first?",
+       "Yes",
+       "No"
+      ],
+      [
+       "Revenue",
+       "Gross sale price",
+       "Commission only"
+      ],
+      [
+       "Signs",
+       "Inventory risk, sets price",
+       "Arranges sales for others"
+      ]
+     ],
+     "say": "If Malvern controls the goods before they're passed to the customer, it's a principal and reports the full sale price as revenue. If it just arranges for another supplier to provide them, it's an agent and reports only its commission. Inventory risk and price-setting point to a principal."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's arrangements",
+     "rows": [
+      [
+       "Must buy back",
+       "Loan"
+      ],
+      [
+       "Bill-and-hold",
+       "Revenue now"
+      ],
+      [
+       "On consignment",
+       "When shop sells"
+      ],
+      [
+       "Other makers' cider",
+       "Commission"
+      ]
+     ],
+     "say": "Three special arrangements. A repurchase agreement, where Malvern must buy goods back, often means control hasn't passed: treat it as a loan. In bill-and-hold, revenue is recognised if the customer has obtained control, even though Malvern still holds the goods. Goods on consignment are Malvern's until the shop sells them."
+    },
+    {
+     "type": "table",
+     "heading": "Sale and repurchase of matured cider ($)",
+     "rows": [
+      [
+       "Cash received from bank",
+       1000000
+      ],
+      [
+       "Buy back in 1 year for",
+       1080000
+      ],
+      [
+       "Treatment: loan; interest",
+       80000,
+       "total"
+      ]
+     ],
+     "say": "For example, Malvern sells a million dollars of maturing cider to a bank and must buy it back in a year for one point zero eight million. It's really a secured loan: no revenue, and eighty thousand of interest."
+    },
+    {
+     "type": "quiz",
+     "q": "Goods sent to a retailer on consignment, unsold at the year end, are…",
+     "opts": [
+      "Revenue for Malvern",
+      "Malvern's inventory",
+      "The retailer's inventory",
+      "A contract asset"
+     ],
+     "answer": 1,
+     "say": "Quick check. Goods on consignment, still unsold at the year end. Whose are they? Pause and pick.",
+     "reveal": "It's B. Malvern still controls them, so they're its inventory."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "On 20 December a pub chain pays Malvern $50,000 in advance for cider to be delivered in January. Owen wants it in this year's revenue because the cash is in the bank. Is he right?",
+   "No. Revenue is recognised when the customer obtains control of the goods, on delivery in January. At 31 December the $50,000 is a contract liability (deferred income)."
+  ],
+  "acts": [
+   [
+    "Apply the five steps: Malvern agrees to supply a supermarket with 10,000 cases at $12, with a 2% discount if more than 8,000 are ordered in the year, plus free in-store promotion displays (stand-alone value $5,000).",
+    "1 Contract: signed agreement. 2 POs: cider (each delivery) and the displays. 3 Price: variable; 10,000 × 12 × 98% = 117,600 if discount expected. 4 Allocate in proportion to SSPs. 5 Recognise cider on delivery, displays when provided."
+   ],
+   [
+    "Malvern sells a cider-making kit for $500, including a $200 kit (sold separately for $240), a training day (sold separately for $160) and a year's online support (sold separately for $100). Allocate the price.",
+    "Total SSP 500 → allocation equals SSP here: kit 240, training 160, support 100 (scale 500/500). If price were 450: kit 216, training 144, support 90."
+   ],
+   [
+    "Over time or point in time? (a) Pub cleaning contracts; (b) bespoke cider tanks Malvern builds for a customer with a right to payment for work done; (c) standard bottles of cider; (d) a festival ticket for next summer.",
+    "(a) Over time (benefit as performed). (b) Over time (no alternative use + right to payment). (c) Point in time. (d) Point in time when the festival happens (contract liability until then)."
+   ],
+   [
+    "Pressing plant: price $5m; costs to date $1.5m; expected further costs $2.5m; work certified $2.2m; billed $1.8m. Using the input method, calculate revenue, cost of sales, profit and the contract asset or liability.",
+    "Progress 1.5 ÷ 4 = 37.5%. Revenue 1,875,000; cost of sales 1,500,000; profit 375,000. Contract asset 1,500 + 375 − 1,800 = $75,000."
+   ],
+   [
+    "Which costs can Malvern capitalise for a 4-year pub-chain contract? (a) $40,000 commission paid only because the deal was won; (b) $12,000 travel to make the pitch; (c) $25,000 to install dispensers in the pubs (Malvern keeps ownership).",
+    "(a) Capitalise, amortise over 4 years ($10,000 a year). (b) Expense: incurred whether or not won. (c) Install costs: dispensers are PPE (IAS 16); not IFRS 15 contract costs."
+   ],
+   [
+    "Malvern's website sells a craft brewer's beer for $20 a bottle; the brewer ships directly and Malvern keeps $4. Separately, Malvern sells cider for $300,000 to a distributor on 31 December, but agrees to store it until the distributor's new warehouse is ready in February; the cider is separately identified and ready to ship. How much revenue?",
+    "Website: agent: $4 a bottle. Bill-and-hold: control has passed (separately identified, ready, customer requested, can't be used elsewhere): revenue $300,000 in 20X7."
+   ]
+  ],
+  "case": [
+   "Malvern's revenue",
+   "In 20X7: (1) Malvern sold 600 dispenser-plus-maintenance bundles for $3,600 each on 1 July (dispenser SSP $3,000; 2-year maintenance SSP $1,500). (2) The pressing plant contract: price $5m, expected costs $4m, work certified $2.2m, costs to date $1.5m, billed $1.8m (output method). (3) Malvern 'sold' $1m of maturing cider to a bank on 31 December, repurchasing it for $1.08m a year later. (4) Goods costing $90,000 were on consignment at a farm shop, unsold.",
+   [
+    "Calculate the bundle revenue for 20X7.",
+    "Calculate the plant revenue, profit and contract balance.",
+    "Account for the cider sold to the bank.",
+    "Account for the consignment goods."
+   ],
+   "Bundles: dispensers 600 × 2,400 = 1,440,000; maintenance 600 × 1,200 × 6/24 = 180,000; total 1,620,000; contract liability 540,000. Plant: revenue 2.2m; cost of sales 1.76m; profit 440,000; contract asset 140,000. Bank: secured loan $1m; interest accrues; no revenue; inventory stays. Consignment: inventory $90,000; no revenue until sold."
+  ],
+  "exam": [
+   [
+    "List the five steps in IFRS 15 and explain when revenue is recognised over time.",
+    4,
+    "Five steps (2, ½ each beyond one): contract, POs, price, allocate, recognise. Over time if: customer receives benefit as performed; or controls asset as created; or no alternative use and enforceable right to payment for work to date (2)."
+   ],
+   [
+    "A contract has a price of $10m and expected costs of $8m. At the year end costs incurred are $3m and progress (input method) is 37.5%. Calculate revenue and profit, and explain the treatment if total costs were expected to be $11m.",
+    4,
+    "Revenue 3.75m (1); profit 0.75m (1). If loss-making: recognise the whole expected loss of $1m immediately (1), as an onerous contract provision/cost of sales (1)."
+   ]
+  ],
+  "outcomes": [
+   "Apply the five steps of IFRS 15",
+   "Identify performance obligations and allocate the transaction price",
+   "Decide whether revenue is recognised over time or at a point in time",
+   "Measure progress and prepare extracts for contracts",
+   "Account for the costs of obtaining and fulfilling contracts",
+   "Account for principal and agent, repurchase, bill-and-hold and consignment arrangements"
+  ],
+  "take": [
+   "Five steps: contract, obligations, price, allocate, recognise",
+   "Allocate in proportion to stand-alone selling prices",
+   "Over time if the customer benefits or controls as work is done",
+   "Progress by output or input; recognise expected losses at once",
+   "Capitalise incremental costs of obtaining a contract",
+   "Control decides principal or agent, and who has the goods"
+  ]
+ },
+ "ex": [
+  {
+   "type": "order",
+   "q": "Put the five steps of IFRS 15 in order.",
+   "items": [
+    "Identify the contract",
+    "Identify the performance obligations",
+    "Determine the transaction price",
+    "Allocate the transaction price",
+    "Recognise revenue as obligations are satisfied"
+   ],
+   "why": "Contract, obligations, price, allocate, recognise.",
+   "video": "10.1"
+  },
+  {
+   "type": "num",
+   "q": "A $1,000 bundle contains a product (SSP $900) and a service (SSP $300). How much revenue is allocated to the service?",
+   "a": 250,
+   "unit": "$",
+   "why": "1,000 × 300 ÷ 1,200.",
+   "video": "10.2"
+  },
+  {
+   "type": "sort",
+   "q": "Over time or at a point in time?",
+   "cats": [
+    "Over time",
+    "Point in time"
+   ],
+   "items": [
+    [
+     "Monthly cleaning service",
+     0
+    ],
+    [
+     "Sale of bottled cider",
+     1
+    ],
+    [
+     "Building on the customer's land",
+     0
+    ],
+    [
+     "Sale of a standard machine",
+     1
+    ],
+    [
+     "Annual maintenance contract",
+     0
+    ]
+   ],
+   "why": "Over time if the customer benefits or controls as the work is done.",
+   "video": "10.3"
+  },
+  {
+   "type": "num",
+   "q": "Contract price $8m; expected total costs $6m; costs to date $2.4m. Using the input method, what profit is recognised?",
+   "a": 800000,
+   "unit": "$",
+   "why": "Progress 40%; revenue 3.2m − costs 2.4m = 0.8m.",
+   "video": "10.4"
+  },
+  {
+   "type": "num",
+   "q": "Costs incurred $1.2m, profit recognised $0.3m, amounts billed $1.7m. What is the contract liability?",
+   "a": 200000,
+   "unit": "$",
+   "why": "1.2 + 0.3 − 1.7 = −0.2m, a liability.",
+   "video": "10.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Which cost is capitalised as a cost of obtaining a contract?",
+   "opts": [
+    "Travel to a pitch",
+    "A commission paid only if the contract is won",
+    "Legal fees for a lost bid",
+    "Head office costs"
+   ],
+   "a": 1,
+   "why": "Only incremental costs that wouldn't otherwise arise.",
+   "video": "10.5"
+  },
+  {
+   "type": "mcq",
+   "q": "An online marketplace that never controls the goods it lists reports as revenue…",
+   "opts": [
+    "The full sale price",
+    "Its commission",
+    "Nothing",
+    "The supplier's profit"
+   ],
+   "a": 1,
+   "why": "As an agent it reports its net fee.",
+   "video": "10.6"
+  },
+  {
+   "type": "match",
+   "q": "Match each arrangement to its treatment.",
+   "pairs": [
+    [
+     "Must buy goods back at a higher price",
+     "Financing: no revenue"
+    ],
+    [
+     "Goods on consignment, unsold",
+     "Seller's inventory"
+    ],
+    [
+     "Bill-and-hold, customer has control",
+     "Revenue now"
+    ],
+    [
+     "Advance payment for future delivery",
+     "Contract liability"
+    ]
+   ],
+   "why": "Each turns on who controls the goods.",
+   "video": "10.6"
+  }
+ ]
+}

@@ -1,0 +1,681 @@
+{
+ "meta": {
+  "n": 3,
+  "short": "Investment property and intangibles",
+  "title": "Investment property and intangible assets",
+  "week": 3,
+  "ch": "B1f–B1g, B2a–B2e",
+  "part": "Accounting for transactions",
+  "e2": "E2 areas B1 (investment property) and B4 (intangible assets)",
+  "summary": "IAS 40 and IAS 38: what makes a property an investment property, the fair value and cost models and transfers, the definition and recognition of intangible assets, purchased and internally generated intangibles, goodwill, research and development, and amortisation."
+ },
+ "videos": [
+  {
+   "id": "3.1",
+   "title": "What is investment property?",
+   "lecture": "Lecture 3 · Investment property and intangibles",
+   "take": "Property held to earn rentals or for capital appreciation, not for use in the business or for sale in the ordinary course",
+   "read": "Syllabus B1f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern Orchard owns an office block in Worcester and lets the whole building to other firms. Is it PPE?"
+    },
+    {
+     "type": "define",
+     "big": "Investment property",
+     "sub": [
+      "Land or buildings held to earn rentals",
+      "or for capital appreciation, or both"
+     ],
+     "say": "Under IAS 40, investment property is land or buildings held to earn rentals or for capital appreciation, or both. It's not used in producing goods or for admin, and it's not held for sale in the ordinary course of business."
+    },
+    {
+     "type": "table",
+     "heading": "Which properties are investment property?",
+     "rows": [
+      [
+       "Offices let to tenants",
+       "IAS 40"
+      ],
+      [
+       "Land held for growth",
+       "IAS 40"
+      ],
+      [
+       "Own bottling hall",
+       "IAS 16"
+      ],
+      [
+       "Houses built to sell",
+       "IAS 2"
+      ],
+      [
+       "Let to a subsidiary",
+       "IAS 16 in group"
+      ]
+     ],
+     "say": "So the Worcester offices are investment property, and so is land held for its rise in value. Malvern's own bottling hall is PPE. Houses built to sell are inventory. And property let to a subsidiary is owner-occupied from the group's point of view."
+    },
+    {
+     "type": "key",
+     "big": "Why treat it differently?",
+     "sub": [
+      "Its cash flows come from the property itself,",
+      "largely independent of the business"
+     ],
+     "say": "Why a separate standard? Because investment property generates cash flows largely independently of the company's other assets. Users care most about its current value, which is why IAS 40 allows a fair value model."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is an investment property for Malvern?",
+     "opts": [
+      "Its own head office",
+      "Land held for long-term capital growth",
+      "Cider in its warehouse",
+      "A building under construction for its own use"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which is an investment property? Pause and pick.",
+     "reveal": "It's B. Land held for capital appreciation is investment property."
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "title": "The fair value and cost models",
+   "lecture": "Lecture 3 · Investment property and intangibles",
+   "take": "Fair value model: no depreciation, all gains and losses in profit or loss; cost model: as IAS 16, with fair value disclosed",
+   "read": "Syllabus B1g",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern bought the Worcester offices for $4 million. A year later they're worth $4.3 million."
+    },
+    {
+     "type": "compare",
+     "heading": "Two models for investment property",
+     "cols": [
+      "Fair value model",
+      "Cost model"
+     ],
+     "rows": [
+      [
+       "Measure at",
+       "Fair value each year end",
+       "Cost less depreciation"
+      ],
+      [
+       "Depreciation",
+       "None",
+       "Yes, as IAS 16"
+      ],
+      [
+       "Value changes",
+       "Profit or loss",
+       "Fair value disclosed"
+      ]
+     ],
+     "say": "IAS 40 gives a choice, applied to all investment property. Under the fair value model the property is remeasured at each year end, with no depreciation, and changes go to profit or loss. Under the cost model it's treated like PPE, with fair value disclosed."
+    },
+    {
+     "type": "table",
+     "heading": "The Worcester offices: fair value model",
+     "rows": [
+      [
+       "Cost 1 January 20X6",
+       4000000
+      ],
+      [
+       "Fair value 31 December 20X6",
+       4300000
+      ],
+      [
+       "Gain in profit or loss, 20X6",
+       300000,
+       "total"
+      ],
+      [
+       "Fair value 31 December 20X7",
+       4150000
+      ],
+      [
+       "Loss in profit or loss, 20X7",
+       -150000,
+       "total"
+      ]
+     ],
+     "say": "Under the fair value model, the gain of three hundred thousand in 20X6 goes to profit or loss, not OCI. In 20X7 the value falls to four point one five million, and the loss of a hundred and fifty thousand also goes to profit or loss."
+    },
+    {
+     "type": "key",
+     "big": "IAS 16 revaluation ≠ IAS 40 fair value",
+     "sub": [
+      "IAS 16 gain: OCI, still depreciated",
+      "IAS 40 gain: profit, not depreciated"
+     ],
+     "say": "This is a classic exam trap. A revaluation gain on PPE goes to OCI and the asset is still depreciated. A fair value gain on investment property goes to profit, with no depreciation."
+    },
+    {
+     "type": "quiz",
+     "q": "Under the fair value model, a gain on investment property goes to…",
+     "opts": [
+      "OCI",
+      "Profit or loss",
+      "Revaluation surplus",
+      "Retained earnings directly"
+     ],
+     "answer": 1,
+     "say": "Quick check. Under the fair value model, where does a gain on investment property go? Pause and pick.",
+     "reveal": "It's B, profit or loss."
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "title": "Intangible assets: definition and recognition",
+   "lecture": "Lecture 3 · Investment property and intangibles",
+   "take": "An intangible is identifiable, controlled and gives future benefits; recognise it if benefits are probable and cost is reliably measurable",
+   "read": "Syllabus B2a, B2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern pays $250,000 for a five-year licence to a famous cider recipe. Is that an asset?"
+    },
+    {
+     "type": "define",
+     "big": "Intangible asset",
+     "sub": [
+      "An identifiable non-monetary asset",
+      "without physical substance"
+     ],
+     "say": "IAS 38 defines an intangible asset as an identifiable non-monetary asset without physical substance."
+    },
+    {
+     "type": "list",
+     "heading": "Three tests from the definition",
+     "items": [
+      "Identifiable: separable, or from legal rights",
+      "Control: power to get the benefits",
+      "Future economic benefits: revenue or savings"
+     ],
+     "say": "Three tests come out of the definition. It must be identifiable: separable from the business, or arising from contractual or legal rights. The company must control it. And it must generate future economic benefits."
+    },
+    {
+     "type": "compare",
+     "heading": "Purchased or internally generated?",
+     "cols": [
+      "Purchased",
+      "Internally generated"
+     ],
+     "rows": [
+      [
+       "Cost",
+       "Price paid: reliable",
+       "Often hard to isolate"
+      ],
+      [
+       "Brands, lists",
+       "Recognise at cost",
+       "Never recognise"
+      ],
+      [
+       "Development",
+       "Recognise at cost",
+       "Only if criteria met"
+      ]
+     ],
+     "say": "Recognition needs probable benefits and a reliable cost. For a purchased intangible like Malvern's recipe licence, the price gives a reliable cost. Internally generated brands, mastheads and customer lists are never recognised."
+    },
+    {
+     "type": "quiz",
+     "q": "Which internally generated item can be recognised as an asset?",
+     "opts": [
+      "A brand",
+      "A customer list",
+      "Development costs meeting the criteria",
+      "Staff training"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which internally generated item can be recognised? Pause and pick.",
+     "reveal": "It's C, development costs, but only when all the criteria are met."
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "title": "Goodwill and other intangibles",
+   "lecture": "Lecture 3 · Investment property and intangibles",
+   "take": "Goodwill can't be separated from the business; only purchased goodwill is recognised, in a business combination, and it is tested for impairment, not amortised",
+   "read": "Syllabus B2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "When Malvern buys another business, it pays more than the assets are worth. What is the extra?"
+    },
+    {
+     "type": "define",
+     "big": "Goodwill",
+     "sub": [
+      "Future benefits from assets that can't be",
+      "individually identified and separately recognised"
+     ],
+     "say": "Goodwill is the future economic benefits arising from assets that can't be individually identified and separately recognised: reputation, a workforce, synergies, customer loyalty."
+    },
+    {
+     "type": "compare",
+     "heading": "Goodwill versus other intangibles",
+     "cols": [
+      "Goodwill",
+      "Other intangibles"
+     ],
+     "rows": [
+      [
+       "Identifiable?",
+       "No",
+       "Yes"
+      ],
+      [
+       "Recognised",
+       "Only if purchased",
+       "Purchased or meeting tests"
+      ],
+      [
+       "After",
+       "Impairment test, yearly",
+       "Amortise or test"
+      ]
+     ],
+     "say": "Goodwill isn't identifiable, which is what separates it from other intangibles. Internally generated goodwill is never recognised. Purchased goodwill arises only in a business combination and isn't amortised; it's tested for impairment every year."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern buys a cider business",
+     "rows": [
+      [
+       "Consideration paid",
+       5000000
+      ],
+      [
+       "Fair value of net assets",
+       -4200000
+      ],
+      [
+       "Goodwill",
+       800000,
+       "total"
+      ]
+     ],
+     "say": "If Malvern pays five million for a business whose identifiable net assets are worth four point two million, goodwill is eight hundred thousand. We'll calculate it properly in Lecture 12."
+    },
+    {
+     "type": "quiz",
+     "q": "Internally generated goodwill is…",
+     "opts": [
+      "Recognised at fair value",
+      "Recognised at cost",
+      "Never recognised",
+      "Amortised over 10 years"
+     ],
+     "answer": 2,
+     "say": "Quick check. What happens to internally generated goodwill? Pause and pick.",
+     "reveal": "It's C. It's never recognised."
+    }
+   ]
+  },
+  {
+   "id": "3.5",
+   "title": "Research and development",
+   "lecture": "Lecture 3 · Investment property and intangibles",
+   "take": "Research is always expensed; development is capitalised once all six criteria are met, and not before",
+   "read": "Syllabus B2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern is developing a low-sugar apple juice. When does the spending become an asset?"
+    },
+    {
+     "type": "compare",
+     "heading": "Research or development?",
+     "cols": [
+      "Research",
+      "Development"
+     ],
+     "rows": [
+      [
+       "Aim",
+       "New knowledge",
+       "Apply it to a product"
+      ],
+      [
+       "Example",
+       "Testing natural sweeteners",
+       "Building a pilot recipe"
+      ],
+      [
+       "Treatment",
+       "Always expense",
+       "Capitalise if criteria met"
+      ]
+     ],
+     "say": "Research is original investigation to gain new knowledge, such as testing which natural sweeteners work. It's always expensed. Development applies that knowledge to a product. It's capitalised once all the criteria are met."
+    },
+    {
+     "type": "list",
+     "heading": "The six development criteria",
+     "items": [
+      "Technically feasible",
+      "Intention to complete",
+      "Able to use or sell it",
+      "Probable future benefits",
+      "Resources to finish it",
+      "Costs reliably measurable"
+     ],
+     "say": "There are six criteria: technical feasibility, the intention to complete, the ability to use or sell it, probable future economic benefits, adequate resources to finish it, and reliable measurement of costs. Some students remember them as PIRATE."
+    },
+    {
+     "type": "table",
+     "heading": "The low-sugar juice: 20X7",
+     "rows": [
+      [
+       "Research: expense",
+       120000
+      ],
+      [
+       "Before criteria: expense",
+       160000
+      ],
+      [
+       "After 1 July: capitalise",
+       200000,
+       "total"
+      ]
+     ],
+     "say": "Malvern spent a hundred and twenty thousand on research, expensed. Of the development spending, a hundred and sixty thousand came before the criteria were all met on the first of July, so it's expensed too, and can't be reinstated later. The two hundred thousand after that is capitalised."
+    },
+    {
+     "type": "quiz",
+     "q": "Development costs of $90,000 were expensed last year before the criteria were met. This year the criteria are met. Malvern should…",
+     "opts": [
+      "Reinstate the $90,000",
+      "Leave it as an expense",
+      "Credit profit with $90,000",
+      "Capitalise it as goodwill"
+     ],
+     "answer": 1,
+     "say": "Quick check. Costs expensed last year, before the criteria were met. What now? Pause and pick.",
+     "reveal": "It's B. Costs once expensed can't be reinstated."
+    }
+   ]
+  },
+  {
+   "id": "3.6",
+   "title": "Amortisation and subsequent measurement",
+   "lecture": "Lecture 3 · Investment property and intangibles",
+   "take": "Amortise intangibles with finite lives; test indefinite-life intangibles and goodwill for impairment each year; revalue only with an active market",
+   "read": "Syllabus B2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's recipe licence runs for five years. How should it be measured afterwards?"
+    },
+    {
+     "type": "compare",
+     "heading": "Finite or indefinite life?",
+     "cols": [
+      "Finite life",
+      "Indefinite life"
+     ],
+     "rows": [
+      [
+       "Examples",
+       "Licence, patent",
+       "Some brands, goodwill"
+      ],
+      [
+       "Charge",
+       "Amortise over life",
+       "No amortisation"
+      ],
+      [
+       "Test",
+       "If indicators",
+       "Every year"
+      ]
+     ],
+     "say": "An intangible with a finite life is amortised over that life, normally straight-line, from when it's available for use. One with an indefinite life, meaning no foreseeable limit, isn't amortised but is tested for impairment every year."
+    },
+    {
+     "type": "table",
+     "heading": "Amortising Malvern's intangibles",
+     "rows": [
+      [
+       "Recipe licence: $250,000 ÷ 5",
+       50000
+      ],
+      [
+       "Juice development: $200,000 ÷ 4",
+       50000
+      ],
+      [
+       "Annual amortisation",
+       100000,
+       "total"
+      ]
+     ],
+     "say": "Malvern's recipe licence costs two hundred and fifty thousand over five years: fifty thousand a year. The low-sugar juice development, two hundred thousand, is amortised over its expected four years of sales, starting when it's launched."
+    },
+    {
+     "type": "key",
+     "big": "Revaluation needs an active market",
+     "sub": [
+      "Rare for intangibles:",
+      "brands and patents are unique"
+     ],
+     "say": "IAS 38 allows the revaluation model only if there's an active market, which is rare. Brands and patents are unique, so most intangibles use the cost model."
+    },
+    {
+     "type": "quiz",
+     "q": "A 3-year licence costs $90,000 on 1 July. Year end is 31 December. Amortisation in the first year is…",
+     "opts": [
+      "$30,000",
+      "$15,000",
+      "$90,000",
+      "$0"
+     ],
+     "answer": 1,
+     "say": "Quick check. A three-year licence costing ninety thousand, bought on the first of July. What's the first year's amortisation? Pause and pick.",
+     "reveal": "It's B. Thirty thousand a year, for six months: fifteen thousand."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern has two buildings that are each worth more than their carrying amount. One is its own bottling hall; the other is an office block let to tenants. Should the gains be treated the same way?",
+   "Not necessarily. The bottling hall is PPE: a revaluation gain (if the revaluation model is used) goes to OCI and depreciation continues. The office block is investment property: under the IAS 40 fair value model the gain goes to profit or loss and there is no depreciation."
+  ],
+  "acts": [
+   [
+    "Classify: (a) a warehouse Malvern leases out to a logistics firm; (b) land bought for an undecided future use; (c) a property occupied by Malvern's staff and also partly let, where the parts can't be sold separately and the let part is small; (d) a building being built for use as investment property.",
+    "(a) IP; (b) IP (held for capital appreciation); (c) PPE: can't be separated and the let portion is insignificant; (d) IP under construction (IAS 40 applies)."
+   ],
+   [
+    "The Worcester offices (cost $4m, building element $3m, life 50 years) are worth $4.3m after one year. Show the first-year effect on profit under each model.",
+    "Fair value model: gain $300,000 in profit; carrying amount 4.3m. Cost model: depreciation 3m ÷ 50 = $60,000 charge; carrying amount 3.94m; fair value 4.3m disclosed."
+   ],
+   [
+    "Which of these are intangible assets Malvern can recognise: (a) a $40,000 trademark bought from a rival; (b) its own apple-press know-how; (c) a 3-year software licence for $60,000; (d) $70,000 spent on a staff away-day.",
+    "(a) Yes, purchased; (b) no, not identifiable/separately measurable; (c) yes, separable licence; (d) no, expense, not controlled."
+   ],
+   [
+    "Malvern pays $2.6m for a juice bottler whose identifiable net assets have a fair value of $2.1m. What is goodwill, and how is it treated afterwards?",
+    "Goodwill $500,000. Not amortised; tested for impairment at least annually; impairment losses never reversed."
+   ],
+   [
+    "A project cost $50,000 in January (research), $80,000 Feb–May (development, criteria not met), and $150,000 June–December (criteria met from 1 June). Launch is 1 January next year, with sales expected for 5 years. Show the treatment.",
+    "Expense 130,000 this year. Capitalise $150,000; amortise $30,000 a year from 1 January next year."
+   ],
+   [
+    "Malvern buys a 10-year distribution licence for $500,000 on 1 April 20X7. Its year end is 31 December. Calculate amortisation for 20X7 and the carrying amount at 31 December.",
+    "50,000 × 9/12 = $37,500; carrying amount $462,500."
+   ]
+  ],
+  "case": [
+   "Malvern's property and intangibles",
+   "Grace is finalising Malvern's 20X7 accounts. (1) Malvern moved out of its old Malvern Link head office on 1 July 20X7 and let it to a law firm. The building cost $1.2m and had a carrying amount of $900,000 at that date; its fair value was $1.4m. Malvern uses the fair value model, and the fair value at 31 December was $1.45m. (2) $310,000 was spent on a new cider brand's advertising. (3) The low-sugar juice project met all six criteria from 1 July; $200,000 was spent after that date.",
+   [
+    "How is the head office treated on transfer and at the year end?",
+    "Can the advertising be capitalised?",
+    "How much development cost is capitalised and when does amortisation start?",
+    "Owen Clarke asks why the head office gain doesn't all go through profit. Explain."
+   ],
+   "Transfer from owner-occupied to IP at fair value: apply IAS 16 to the date of change, so revalue 900,000 to 1.4m with $500,000 to OCI; then FV model: +50,000 in profit at year end. Advertising: expense (internally generated brand). Development: $200,000 capitalised; amortise from launch. The gain up to transfer relates to the period of owner-occupation (IAS 16 rules), and only later fair value changes go to profit."
+  ],
+  "exam": [
+   [
+    "Explain how investment property is measured under the fair value model and how this differs from the IAS 16 revaluation model.",
+    4,
+    "FV model: remeasure at FV each reporting date (1), no depreciation (1), gains and losses to profit or loss (1). IAS 16: gains to OCI/revaluation surplus and the asset is depreciated (1)."
+   ],
+   [
+    "List the criteria that must be met before development expenditure is capitalised, and explain the treatment of research expenditure.",
+    4,
+    "Any six of: technically feasible, intention to complete, ability to use or sell, probable future benefits, adequate resources, reliable measurement (3, ½ each). Research is always expensed as incurred (1)."
+   ]
+  ],
+  "outcomes": [
+   "Explain why investment property is treated differently from PPE",
+   "Apply the fair value and cost models to investment property",
+   "Apply the definition and recognition criteria for intangible assets",
+   "Distinguish goodwill from other intangible assets",
+   "Account for research and development",
+   "Account for intangibles after recognition"
+  ],
+  "take": [
+   "Investment property earns rentals or capital growth",
+   "Fair value model: no depreciation, gains in profit",
+   "Intangibles: identifiable, controlled, future benefits",
+   "Only purchased goodwill is recognised",
+   "Research expensed; development capitalised if all criteria met",
+   "Amortise finite lives; test indefinite lives every year"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Investment property, PPE or inventory?",
+   "cats": [
+    "Investment property",
+    "PPE",
+    "Inventory"
+   ],
+   "items": [
+    [
+     "Offices let to unrelated tenants",
+     0
+    ],
+    [
+     "Malvern's own warehouse",
+     1
+    ],
+    [
+     "Flats built to sell",
+     2
+    ],
+    [
+     "Land held for capital growth",
+     0
+    ],
+    [
+     "Head office",
+     1
+    ]
+   ],
+   "why": "IP earns rentals or appreciation; PPE is used in the business; inventory is held for sale.",
+   "video": "3.1"
+  },
+  {
+   "type": "num",
+   "q": "Investment property cost $2,500,000. At the year end its fair value is $2,750,000. Under the fair value model, what gain is recognised in profit or loss?",
+   "a": 250000,
+   "unit": "$",
+   "why": "2,750,000 − 2,500,000.",
+   "video": "3.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Under the IAS 40 cost model, investment property is…",
+   "opts": [
+    "Not depreciated",
+    "Depreciated, with fair value disclosed",
+    "Revalued through OCI",
+    "Held at the lower of cost and NRV"
+   ],
+   "a": 1,
+   "why": "The cost model follows IAS 16, plus fair value disclosure.",
+   "video": "3.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each item to its treatment.",
+   "pairs": [
+    [
+     "Purchased brand",
+     "Recognise at cost"
+    ],
+    [
+     "Internally generated brand",
+     "Never recognise"
+    ],
+    [
+     "Research",
+     "Expense"
+    ],
+    [
+     "Purchased goodwill",
+     "Impairment test each year"
+    ]
+   ],
+   "why": "IAS 38 and IFRS 3 treatments.",
+   "video": "3.3"
+  },
+  {
+   "type": "num",
+   "q": "Malvern pays $3,400,000 for a business with identifiable net assets at fair value of $2,950,000. What is goodwill?",
+   "a": 450000,
+   "unit": "$",
+   "why": "3,400,000 − 2,950,000.",
+   "video": "3.4"
+  },
+  {
+   "type": "num",
+   "q": "Development spending was $40,000 a month for 12 months. The criteria were all met from 1 September. How much is capitalised for the year to 31 December?",
+   "a": 160000,
+   "unit": "$",
+   "why": "Four months (Sep–Dec) × 40,000.",
+   "video": "3.5"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT one of the criteria for capitalising development costs?",
+   "opts": [
+    "Technical feasibility",
+    "Adequate resources to complete",
+    "The project is already profitable",
+    "Costs can be measured reliably"
+   ],
+   "a": 2,
+   "why": "It must be probable that future benefits will flow, not already profitable.",
+   "video": "3.5"
+  },
+  {
+   "type": "num",
+   "q": "A patent costing $120,000 with an 8-year life is bought on 1 October. With a 31 December year end, what is the first year's amortisation?",
+   "a": 3750,
+   "unit": "$",
+   "why": "120,000 ÷ 8 = 15,000 × 3/12 = 3,750.",
+   "video": "3.6"
+  }
+ ]
+}

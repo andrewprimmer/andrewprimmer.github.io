@@ -1,0 +1,789 @@
+{
+ "meta": {
+  "n": 11,
+  "short": "Single-entity financial statements",
+  "title": "Preparing single-entity financial statements",
+  "week": 11,
+  "ch": "D1a–D1c",
+  "part": "Preparing financial statements",
+  "e2": "E2 area D1 (preparation of individual entity financial statements)",
+  "summary": "IAS 1 and IAS 7: the structure of the statement of financial position and the statement of profit or loss and other comprehensive income, the statement of changes in equity, a method for working from a trial balance with year-end adjustments, and the statement of cash flows using the indirect method."
+ },
+ "videos": [
+  {
+   "id": "11.1",
+   "title": "The statement of financial position",
+   "lecture": "Lecture 11 · Single-entity financial statements",
+   "take": "Assets and liabilities are split into current and non-current; equity shows share capital and reserves",
+   "read": "Syllabus D1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Grace has a trial balance and a page of adjustments. Where does everything go?"
+    },
+    {
+     "type": "compare",
+     "heading": "Current or non-current?",
+     "cols": [
+      "Current",
+      "Non-current"
+     ],
+     "rows": [
+      [
+       "Assets",
+       "Realised within 12 months",
+       "PPE, intangibles, IP"
+      ],
+      [
+       "",
+       "Inventory, receivables, cash",
+       "Long-term investments"
+      ],
+      [
+       "Liabilities",
+       "Due within 12 months",
+       "Loans, DTL, lease (later)"
+      ]
+     ],
+     "say": "IAS 1 requires a current and non-current split. Current assets are realised within twelve months or the normal operating cycle: inventory, receivables and cash. Current liabilities are due within twelve months: payables, current tax, overdrafts and the current part of loans and leases."
+    },
+    {
+     "type": "list",
+     "heading": "Malvern's SOFP: the layout",
+     "items": [
+      "Non-current assets",
+      "Current assets → Total assets",
+      "Equity: share capital, share premium, reserves",
+      "Non-current liabilities",
+      "Current liabilities → Total equity and liabilities"
+     ],
+     "say": "The usual layout lists non-current assets, then current assets, to total assets. Then equity: share capital, share premium, the revaluation surplus and retained earnings. Then non-current liabilities, then current liabilities. The two totals must agree."
+    },
+    {
+     "type": "key",
+     "big": "Watch the splits",
+     "sub": [
+      "Loans, leases, provisions:",
+      "split the current part out"
+     ],
+     "say": "Exam questions often hide splits. Loans, lease liabilities and some provisions must be split between current and non-current."
+    },
+    {
+     "type": "quiz",
+     "q": "A loan repayable in five equal annual instalments is…",
+     "opts": [
+      "All non-current",
+      "All current",
+      "Split: next instalment current, the rest non-current",
+      "Shown in equity"
+     ],
+     "answer": 2,
+     "say": "Quick check. A loan repayable in five equal annual instalments. How is it shown? Pause and pick.",
+     "reveal": "It's C. The next instalment is current; the rest is non-current."
+    }
+   ]
+  },
+  {
+   "id": "11.2",
+   "title": "Profit or loss and other comprehensive income",
+   "lecture": "Lecture 11 · Single-entity financial statements",
+   "take": "Expenses are shown by function; OCI holds revaluation gains and FVOCI equity gains, which are never reclassified to profit",
+   "read": "Syllabus D1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's warehouse went up in value. Why isn't that in profit?"
+    },
+    {
+     "type": "table",
+     "heading": "SPL by function ($000)",
+     "rows": [
+      [
+       "Revenue",
+       42000
+      ],
+      [
+       "Cost of sales",
+       -26500
+      ],
+      [
+       "Gross profit",
+       15500,
+       "total"
+      ],
+      [
+       "Distribution and admin costs",
+       -6400
+      ],
+      [
+       "Finance costs",
+       -630
+      ],
+      [
+       "Profit before tax",
+       8470,
+       "total"
+      ],
+      [
+       "Income tax",
+       -570
+      ]
+     ],
+     "say": "Most FR questions present expenses by function: cost of sales, then distribution costs and administrative expenses, then finance costs. Cost of sales includes production costs, depreciation of factory assets and inventory write-downs."
+    },
+    {
+     "type": "compare",
+     "heading": "Other comprehensive income",
+     "cols": [
+      "Not reclassified",
+      "May be reclassified"
+     ],
+     "rows": [
+      [
+       "",
+       "Revaluation gains (IAS 16)",
+       "Debt at FVOCI"
+      ],
+      [
+       "",
+       "FVOCI equity gains",
+       "(Beyond FR: hedges, FX)"
+      ],
+      [
+       "Later",
+       "Stay in reserves",
+       "Recycled to profit"
+      ]
+     ],
+     "say": "Other comprehensive income holds gains and losses that standards keep out of profit: revaluation gains, and gains on equity investments at FVOCI. Neither is ever reclassified to profit. OCI items are shown net of tax."
+    },
+    {
+     "type": "table",
+     "heading": "Total comprehensive income ($000)",
+     "rows": [
+      [
+       "Profit for the year",
+       7900
+      ],
+      [
+       "Revaluation gain, net of tax",
+       1125
+      ],
+      [
+       "Total comprehensive income",
+       9025,
+       "total"
+      ]
+     ],
+     "say": "Profit for the year plus other comprehensive income gives total comprehensive income: here, nine million and twenty-five thousand."
+    },
+    {
+     "type": "quiz",
+     "q": "Where does a gain on revaluing PPE appear?",
+     "opts": [
+      "Revenue",
+      "Profit or loss",
+      "Other comprehensive income",
+      "Only in the notes"
+     ],
+     "answer": 2,
+     "say": "Quick check. Where does a gain on revaluing PPE appear? Pause and pick.",
+     "reveal": "It's C, other comprehensive income."
+    }
+   ]
+  },
+  {
+   "id": "11.3",
+   "title": "The statement of changes in equity",
+   "lecture": "Lecture 11 · Single-entity financial statements",
+   "take": "The SOCIE reconciles each component of equity: comprehensive income, transactions with owners, and transfers between reserves",
+   "read": "Syllabus D1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Profit, a share issue, a dividend and a revaluation. One statement shows them all."
+    },
+    {
+     "type": "list",
+     "heading": "What goes in the SOCIE",
+     "items": [
+      "Opening balances (restated for errors, policy changes)",
+      "Share issues",
+      "Dividends paid",
+      "Total comprehensive income",
+      "Transfers between reserves"
+     ],
+     "say": "The statement of changes in equity shows the movement on each component of equity: opening balances, restated if needed, transactions with owners such as share issues and dividends, total comprehensive income, and transfers between reserves."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's SOCIE ($000)",
+     "rows": [
+      [
+       "Retained earnings b/f",
+       8000
+      ],
+      [
+       "Profit for the year",
+       7900
+      ],
+      [
+       "Dividends paid",
+       -400
+      ],
+      [
+       "Excess depreciation transfer",
+       50
+      ],
+      [
+       "Retained earnings c/f",
+       15550,
+       "total"
+      ]
+     ],
+     "say": "For retained earnings: eight million brought forward, plus profit of seven point nine million, less dividends of four hundred thousand, plus the fifty-thousand transfer from the revaluation surplus. Closing retained earnings: fifteen point five five million."
+    },
+    {
+     "type": "key",
+     "big": "Dividends are not expenses",
+     "sub": [
+      "They're distributions to owners:",
+      "SOCIE, not profit or loss"
+     ],
+     "say": "Remember: dividends on equity shares are distributions to owners, so they go in the SOCIE, never in profit or loss."
+    },
+    {
+     "type": "quiz",
+     "q": "Which item appears in the SOCIE but not in total comprehensive income?",
+     "opts": [
+      "A revaluation gain",
+      "Profit for the year",
+      "Dividends paid",
+      "Depreciation"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which item is in the SOCIE but not in total comprehensive income? Pause and pick.",
+     "reveal": "It's C, dividends paid."
+    }
+   ]
+  },
+  {
+   "id": "11.4",
+   "title": "From trial balance to statements",
+   "lecture": "Lecture 11 · Single-entity financial statements",
+   "take": "Work through each note, put every adjustment in a working, then build the statements from the workings",
+   "read": "Syllabus D1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The classic Section C question: a trial balance and ten notes. Here's how to tackle it."
+    },
+    {
+     "type": "flow",
+     "heading": "A method for accounts preparation",
+     "items": [
+      "Read the notes; mark each adjustment",
+      "Do the workings: PPE, cost of sales, tax",
+      "Post each adjustment twice",
+      "Build the SPL and OCI",
+      "Then the SOFP and SOCIE"
+     ],
+     "say": "Use a method. Read the notes first and mark each adjustment. Set up workings for PPE, cost of sales and the other expenses, and tax. Post each adjustment twice: both sides of the double entry. Then build the statements."
+    },
+    {
+     "type": "table",
+     "heading": "Typical adjustments",
+     "rows": [
+      [
+       "Depreciation",
+       "L2"
+      ],
+      [
+       "Closing inventory and NRV",
+       "L5"
+      ],
+      [
+       "Loan interest at effective rate",
+       "L6"
+      ],
+      [
+       "Lease interest and depreciation",
+       "L7"
+      ],
+      [
+       "Provisions and tax",
+       "L8, L9"
+      ]
+     ],
+     "say": "The typical adjustments use everything we've covered: depreciation and revaluation, inventory, effective interest on loans, leases, provisions, current and deferred tax, and revenue."
+    },
+    {
+     "type": "journal",
+     "heading": "Example: accruing loan interest",
+     "rows": [
+      [
+       "Finance costs",
+       74000,
+       ""
+      ],
+      [
+       "Loan notes (liability)",
+       "",
+       74000
+      ]
+     ],
+     "say": "For example, if the trial balance shows only the coupon paid, a hundred and sixty thousand, but effective interest is two hundred and thirty-four thousand, accrue seventy-four thousand: debit finance costs, credit the loan."
+    },
+    {
+     "type": "quiz",
+     "q": "Closing inventory is usually found…",
+     "opts": [
+      "In the trial balance only as opening inventory",
+      "In profit or loss only",
+      "In a note, adjusting cost of sales and current assets",
+      "In equity"
+     ],
+     "answer": 2,
+     "say": "Quick check. Where's closing inventory usually found? Pause and pick.",
+     "reveal": "It's C. It's in a note: deduct it in cost of sales and show it in current assets."
+    }
+   ]
+  },
+  {
+   "id": "11.5",
+   "title": "Cash flows from operating activities",
+   "lecture": "Lecture 11 · Single-entity financial statements",
+   "take": "The indirect method starts with profit before tax, adds back non-cash items and finance costs, and adjusts for working capital, then deducts interest and tax paid",
+   "read": "Syllabus D1c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern made a profit of $2.4 million. Why didn't its cash rise by $2.4 million?"
+    },
+    {
+     "type": "table",
+     "heading": "Operating activities ($000)",
+     "rows": [
+      [
+       "Profit before tax",
+       2400
+      ],
+      [
+       "Depreciation; loss on disposal",
+       620
+      ],
+      [
+       "Finance costs",
+       150
+      ],
+      [
+       "Inventory up; receivables up",
+       -210
+      ],
+      [
+       "Payables up",
+       60
+      ],
+      [
+       "Cash generated from operations",
+       3020,
+       "total"
+      ]
+     ],
+     "say": "The indirect method starts with profit before tax. Add back non-cash items like depreciation and the loss on disposal, and add back finance costs, to be shown separately. Then adjust for working capital: increases in inventory and receivables use cash, increases in payables save it. Cash generated from operations is three point zero two million."
+    },
+    {
+     "type": "table",
+     "heading": "Then interest and tax paid ($000)",
+     "rows": [
+      [
+       "Cash generated from operations",
+       3020
+      ],
+      [
+       "Interest paid",
+       -140
+      ],
+      [
+       "Income tax paid",
+       -480
+      ],
+      [
+       "Net cash from operating activities",
+       2400,
+       "total"
+      ]
+     ],
+     "say": "Then deduct interest paid and tax paid. Net cash from operating activities is two point four million."
+    },
+    {
+     "type": "table",
+     "heading": "Tax paid working ($000)",
+     "rows": [
+      [
+       "Opening: current 450 + deferred 300",
+       750
+      ],
+      [
+       "Charge in profit or loss",
+       520
+      ],
+      [
+       "Closing: current 470 + deferred 320",
+       -790
+      ],
+      [
+       "Tax paid (balancing figure)",
+       480,
+       "total"
+      ]
+     ],
+     "say": "Tax paid is a balancing figure. Opening liabilities, current and deferred, plus the charge, less closing liabilities: four hundred and eighty thousand."
+    },
+    {
+     "type": "quiz",
+     "q": "Receivables rose by $50,000 in the year. In the indirect method you…",
+     "opts": [
+      "Add $50,000",
+      "Deduct $50,000",
+      "Ignore it",
+      "Show it in investing"
+     ],
+     "answer": 1,
+     "say": "Quick check. Receivables rose by fifty thousand. What do you do? Pause and pick.",
+     "reveal": "It's B. Deduct it: sales weren't yet collected in cash."
+    }
+   ]
+  },
+  {
+   "id": "11.6",
+   "title": "Investing and financing cash flows",
+   "lecture": "Lecture 11 · Single-entity financial statements",
+   "take": "Investing covers buying and selling non-current assets; financing covers shares, loans, leases and, usually, dividends paid. Use workings to find the cash",
+   "read": "Syllabus D1c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's PPE went from $5 million to $6 million. How much did it actually spend?"
+    },
+    {
+     "type": "table",
+     "heading": "PPE working ($000)",
+     "rows": [
+      [
+       "Opening carrying amount",
+       5000
+      ],
+      [
+       "Revaluation",
+       300
+      ],
+      [
+       "Depreciation",
+       -600
+      ],
+      [
+       "Disposal at carrying amount",
+       -100
+      ],
+      [
+       "Purchases (balancing figure)",
+       1400
+      ],
+      [
+       "Closing carrying amount",
+       6000,
+       "total"
+      ]
+     ],
+     "say": "Use a PPE working. Opening five million, plus the revaluation, less depreciation and the disposal at carrying amount. To reach the closing six million, purchases must have been one point four million."
+    },
+    {
+     "type": "table",
+     "heading": "Investing and financing ($000)",
+     "rows": [
+      [
+       "Purchase of PPE",
+       -1400
+      ],
+      [
+       "Proceeds of disposal",
+       80
+      ],
+      [
+       "Net cash used in investing",
+       -1320,
+       "total"
+      ],
+      [
+       "Shares issued",
+       1000
+      ],
+      [
+       "Loan repaid",
+       -500
+      ],
+      [
+       "Dividends paid",
+       -400
+      ],
+      [
+       "Net cash from financing",
+       100,
+       "total"
+      ]
+     ],
+     "say": "Investing activities: purchases of one point four million, less disposal proceeds of eighty thousand. Financing: a share issue of one million, a loan repaid of five hundred thousand and dividends of four hundred thousand. Lease principal repayments go here too."
+    },
+    {
+     "type": "table",
+     "heading": "Net change in cash ($000)",
+     "rows": [
+      [
+       "Operating",
+       2400
+      ],
+      [
+       "Investing",
+       -1320
+      ],
+      [
+       "Financing",
+       100
+      ],
+      [
+       "Increase in cash",
+       1180,
+       "total"
+      ]
+     ],
+     "say": "Two point four million, less one point three two, plus a hundred thousand: cash rose by one million one hundred and eighty thousand, which must agree to the change in cash and cash equivalents."
+    },
+    {
+     "type": "quiz",
+     "q": "A revaluation of PPE is shown in the cash flow statement as…",
+     "opts": [
+      "An investing inflow",
+      "An operating adjustment",
+      "Nothing: it's not a cash flow",
+      "A financing inflow"
+     ],
+     "answer": 2,
+     "say": "Quick check. Where does a revaluation appear in the cash flow statement? Pause and pick.",
+     "reveal": "It's C. It's not a cash flow, but you need it in the PPE working."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern's trial balance shows an $800,000 'suspense' figure for a loan received, interest paid of $40,000 on it, and a dividend paid of $400,000 included in administrative expenses. What needs fixing before any statements are prepared?",
+   "The loan is a liability (split current/non-current) and interest may need accruing at the effective rate. The dividend is not an expense: remove it from admin and deduct it in the SOCIE from retained earnings."
+  ],
+  "acts": [
+   [
+    "Classify each balance for Malvern's SOFP: lease liability (total $331,244, of which $73,500 due within a year); 5% loan notes repayable in 20Y2; current tax $520,000; deferred tax $200,000; warranty provision (all within a year); bank overdraft.",
+    "Lease: current 73,500, non-current 257,744. Loan notes: non-current. Current tax: current. Deferred tax: non-current. Warranty provision: current. Overdraft: current liability."
+   ],
+   [
+    "From these items prepare Malvern's SPL down to profit for the year ($000): revenue 42,000; cost of sales 26,500; distribution 3,900; admin 2,500; finance costs 630; tax 570. Then add a revaluation gain of 1,500 with deferred tax at 25%.",
+    "Gross profit 15,500; PBT 15,500 − 6,400 − 630 = 8,470; profit 7,900. OCI 1,500 − 375 = 1,125; TCI 9,025."
+   ],
+   [
+    "Prepare the SOCIE columns for share capital, share premium and the revaluation surplus ($000): opening 10,000, 2,000 and 500; 1m $1 shares issued at $3 (costs 60); revaluation gain net of tax 1,125; excess depreciation transfer 50.",
+    "Share capital 11,000; share premium 2,000 + 1,940 = 3,940; revaluation surplus 500 + 1,125 − 50 = 1,575."
+   ],
+   [
+    "Post these adjustments: (a) closing inventory $1.8m, including goods costing $60,000 with NRV $45,000; (b) depreciation on plant (cost $4m, accumulated $1.2m) at 20% reducing balance, charged to cost of sales; (c) a $90,000 legal claim, probably lost, not yet recorded.",
+    "(a) Inventory 1,785,000 (−15,000 write-down); cost of sales reduced by closing inventory. (b) 20% × 2.8m = 560,000 to cost of sales; accumulated 1.76m. (c) Provision 90,000; admin expenses +90,000."
+   ],
+   [
+    "Calculate cash generated from operations ($000): PBT 3,100; depreciation 750; profit on disposal 40; finance costs 210; investment income 30; inventory fell 80; receivables rose 150; payables fell 60.",
+    "3,100 + 750 − 40 + 210 − 30 + 80 − 150 − 60 = 3,860."
+   ],
+   [
+    "Find the cash flows ($000): PPE opening 8,200, closing 9,100, depreciation 900, disposal at CA 300 (proceeds 260), revaluation 0. Retained earnings opening 4,000, closing 4,700, profit 1,500. Shares + premium opening 3,000, closing 3,800.",
+    "Purchases 9,100 − 8,200 + 900 + 300 = 2,100 (outflow); proceeds 260. Dividends 4,000 + 1,500 − 4,700 = 800 paid. Shares issued 800."
+   ]
+  ],
+  "case": [
+   "Malvern's 20X7 accounts",
+   "Grace has a trial balance for Malvern ($000): revenue 42,000; cost of sales 26,000; distribution 3,900; admin 2,900 (including a $400,000 dividend paid); loan notes interest paid 160 (effective interest 234); lease payments 100 (in admin; the lease is not yet recognised: liability 399.3, ROU asset 404.3 incl. fees 5 also in admin); closing inventory not yet recorded: 1,785 (opening 1,285 is in cost of sales). Tax 520 for the year; deferred tax rises by 30; prior year under-provision 20.",
+   [
+    "Correct the admin expenses.",
+    "Calculate finance costs.",
+    "Calculate cost of sales.",
+    "Calculate the tax charge and explain where the dividend goes."
+   ],
+   "Admin 2,900 − 400 dividend − 100 lease payment − 5 fees (to ROU) = 2,395, plus ROU depreciation 80.86 = 2,475.9. Finance costs 234 + lease interest 31.9 = 265.9. Cost of sales 26,000 − 1,785 = 24,215 (opening already in). Tax 520 + 20 + 30 = 570. Dividend: SOCIE, deducted from retained earnings."
+  ],
+  "exam": [
+   [
+    "Explain the purpose of the statement of changes in equity and list four items it would show.",
+    4,
+    "Purpose: reconciles opening to closing balance for each component of equity, showing owner transactions separately from performance (2). Items (½ each): TCI/profit, OCI (revaluation), dividends, share issues, transfers between reserves, prior period adjustments."
+   ],
+   [
+    "Prepare the 'cash generated from operations' section from: profit before tax $500,000; depreciation $80,000; finance costs $20,000; increase in inventory $30,000; decrease in receivables $15,000; increase in payables $10,000.",
+    4,
+    "500 + 80 + 20 (1) − 30 (1) + 15 (1) + 10 (1) = $595,000."
+   ]
+  ],
+  "outcomes": [
+   "Prepare a statement of financial position under IAS 1",
+   "Prepare a statement of profit or loss and other comprehensive income",
+   "Prepare and explain a statement of changes in equity",
+   "Work from a trial balance with year-end adjustments",
+   "Calculate cash flows from operating activities by the indirect method",
+   "Calculate investing and financing cash flows"
+  ],
+  "take": [
+   "Split assets and liabilities into current and non-current",
+   "OCI items stay out of profit and aren't reclassified",
+   "The SOCIE shows owner transactions and transfers",
+   "Use workings and post each adjustment twice",
+   "Indirect method: PBT + non-cash items ± working capital",
+   "Balancing figures give purchases, tax and dividends paid"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Current or non-current in Malvern's SOFP?",
+   "cats": [
+    "Current",
+    "Non-current"
+   ],
+   "items": [
+    [
+     "Trade receivables",
+     0
+    ],
+    [
+     "Deferred tax liability",
+     1
+    ],
+    [
+     "Lease liability due after 12 months",
+     1
+    ],
+    [
+     "Current tax payable",
+     0
+    ],
+    [
+     "Investment property",
+     1
+    ],
+    [
+     "Bank overdraft",
+     0
+    ]
+   ],
+   "why": "Current items are realised or due within 12 months; deferred tax is always non-current.",
+   "video": "11.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is presented in other comprehensive income?",
+   "opts": [
+    "Dividends paid",
+    "A gain on revaluation of property",
+    "A fair value gain on investment property",
+    "Depreciation"
+   ],
+   "a": 1,
+   "why": "IAS 16 revaluation gains go to OCI; IAS 40 gains go to profit.",
+   "video": "11.2"
+  },
+  {
+   "type": "num",
+   "q": "Retained earnings: opening $5,200,000; profit $1,100,000; dividends $300,000; transfer from revaluation surplus $40,000. What is the closing balance?",
+   "a": 6040000,
+   "unit": "$",
+   "why": "5,200 + 1,100 − 300 + 40 = 6,040 ($000).",
+   "video": "11.3"
+  },
+  {
+   "type": "match",
+   "q": "Match each item to where it appears.",
+   "pairs": [
+    [
+     "Dividend paid",
+     "SOCIE"
+    ],
+    [
+     "Revaluation gain",
+     "OCI"
+    ],
+    [
+     "Lease interest",
+     "Finance costs"
+    ],
+    [
+     "Inventory write-down",
+     "Cost of sales"
+    ]
+   ],
+   "why": "Each item follows its standard's presentation.",
+   "video": "11.4"
+  },
+  {
+   "type": "num",
+   "q": "Profit before tax $400,000; depreciation $60,000; finance costs $25,000; inventory rose $20,000; payables rose $15,000. What is cash generated from operations?",
+   "a": 480000,
+   "unit": "$",
+   "why": "400 + 60 + 25 − 20 + 15.",
+   "video": "11.5"
+  },
+  {
+   "type": "num",
+   "q": "Opening tax liabilities (current and deferred) $300,000; tax charge $250,000; closing liabilities $320,000. How much tax was paid?",
+   "a": 230000,
+   "unit": "$",
+   "why": "300 + 250 − 320.",
+   "video": "11.5"
+  },
+  {
+   "type": "num",
+   "q": "PPE: opening $2,000,000; closing $2,400,000; depreciation $300,000; disposals at carrying amount $50,000; no revaluation. What were purchases?",
+   "a": 750000,
+   "unit": "$",
+   "why": "2,400 − 2,000 + 300 + 50.",
+   "video": "11.6"
+  },
+  {
+   "type": "sort",
+   "q": "Which section of the cash flow statement?",
+   "cats": [
+    "Operating",
+    "Investing",
+    "Financing"
+   ],
+   "items": [
+    [
+     "Tax paid",
+     0
+    ],
+    [
+     "Purchase of machinery",
+     1
+    ],
+    [
+     "Proceeds of a share issue",
+     2
+    ],
+    [
+     "Repayment of lease principal",
+     2
+    ],
+    [
+     "Proceeds from selling a building",
+     1
+    ]
+   ],
+   "why": "IAS 7 classification; interest and dividends can vary by policy.",
+   "video": "11.6"
+  }
+ ]
+}

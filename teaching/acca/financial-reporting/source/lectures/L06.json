@@ -1,0 +1,675 @@
+{
+ "meta": {
+  "n": 6,
+  "short": "Financial instruments",
+  "title": "Financial instruments",
+  "week": 6,
+  "ch": "B5a–B5f",
+  "part": "Accounting for transactions",
+  "e2": "E2 area B6 (financial instruments)",
+  "summary": "IAS 32 and IFRS 9: why a standard is needed, financial assets and liabilities, debt or equity, liabilities at amortised cost using the effective interest method, convertible debt, classifying and measuring financial assets at amortised cost, FVOCI and FVTPL, and factoring of receivables."
+ },
+ "videos": [
+  {
+   "id": "6.1",
+   "title": "What is a financial instrument?",
+   "lecture": "Lecture 6 · Financial instruments",
+   "take": "A contract that gives rise to a financial asset of one entity and a financial liability or equity instrument of another",
+   "read": "Syllabus B5a–B5b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern holds shares, owes bonds, and sells on credit to supermarkets. All are financial instruments."
+    },
+    {
+     "type": "define",
+     "big": "Financial instrument",
+     "sub": [
+      "A contract creating a financial asset for one party",
+      "and a financial liability or equity for the other"
+     ],
+     "say": "IAS 32 defines a financial instrument as any contract that gives rise to a financial asset of one entity and a financial liability or equity instrument of another."
+    },
+    {
+     "type": "compare",
+     "heading": "Assets and liabilities",
+     "cols": [
+      "Financial asset",
+      "Financial liability"
+     ],
+     "rows": [
+      [
+       "Examples",
+       "Cash, receivables",
+       "Payables, loans"
+      ],
+      [
+       "",
+       "Shares held in others",
+       "Bonds issued"
+      ],
+      [
+       "Right or duty",
+       "Receive cash",
+       "Deliver cash"
+      ]
+     ],
+     "say": "A financial asset is cash, an equity instrument of another entity, or a contractual right to receive cash. A financial liability is a contractual obligation to deliver cash or another financial asset."
+    },
+    {
+     "type": "list",
+     "heading": "Why a standard was needed",
+     "items": [
+      "Huge growth in complex instruments",
+      "Off-balance-sheet risks hidden",
+      "Gains could be picked to suit profit",
+      "Users couldn't see the exposures"
+     ],
+     "say": "Why a standard? Financial instruments grew enormously in variety and complexity, risks were kept off balance sheet, and companies could choose when to recognise gains. Users couldn't see the exposure."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is NOT a financial instrument?",
+     "opts": [
+      "Trade receivables",
+      "A bank loan",
+      "Inventory",
+      "Shares held in another company"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which is not a financial instrument? Pause and pick.",
+     "reveal": "It's C, inventory. It's a physical asset, not a contractual right to cash."
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "Debt or equity?",
+   "lecture": "Lecture 6 · Financial instruments",
+   "take": "If the issuer has an obligation to pay cash it can't avoid, the instrument is a liability, whatever its legal name",
+   "read": "Syllabus B5e, B5f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern issues redeemable preference shares. They're called shares. Are they equity?"
+    },
+    {
+     "type": "key",
+     "big": "Substance over form",
+     "sub": [
+      "An unavoidable obligation to pay",
+      "makes it a liability"
+     ],
+     "say": "IAS 32 looks at substance. If the issuer has a contractual obligation to deliver cash that it can't avoid, the instrument is a financial liability, even if it's called a share."
+    },
+    {
+     "type": "compare",
+     "heading": "Classifying Malvern's instruments",
+     "cols": [
+      "Liability",
+      "Equity"
+     ],
+     "rows": [
+      [
+       "Shares",
+       "Redeemable preference",
+       "Ordinary shares"
+      ],
+      [
+       "Payments",
+       "Fixed, compulsory",
+       "Discretionary dividends"
+      ],
+      [
+       "Charge",
+       "Finance cost",
+       "Dividend from equity"
+      ]
+     ],
+     "say": "Redeemable preference shares with a fixed dividend must be paid back and paid their dividend, so they're a liability, and the dividend is a finance cost. Ordinary shares carry no obligation: they're equity, and dividends are a distribution."
+    },
+    {
+     "type": "table",
+     "heading": "Issuing equity: 1m shares of $1 at $3",
+     "rows": [
+      [
+       "Cash received",
+       3000000
+      ],
+      [
+       "Issue costs",
+       -60000
+      ],
+      [
+       "Share capital",
+       1000000
+      ],
+      [
+       "Share premium: 2m − 60,000",
+       1940000,
+       "total"
+      ]
+     ],
+     "say": "When Malvern issues a million one-dollar ordinary shares at three dollars, with issue costs of sixty thousand, share capital rises by a million and share premium by two million less the costs. Equity issue costs are deducted from equity, not expensed."
+    },
+    {
+     "type": "quiz",
+     "q": "Irredeemable preference shares with discretionary dividends are…",
+     "opts": [
+      "A liability",
+      "Equity",
+      "Part liability, part equity",
+      "An expense"
+     ],
+     "answer": 1,
+     "say": "Quick check. Irredeemable preference shares with discretionary dividends. What are they? Pause and pick.",
+     "reveal": "It's B, equity. There's no obligation to pay anything."
+    }
+   ]
+  },
+  {
+   "id": "6.3",
+   "title": "Financial liabilities at amortised cost",
+   "lecture": "Lecture 6 · Financial instruments",
+   "take": "Measure most liabilities at fair value less issue costs, then charge interest at the effective rate; the carrying amount rises by interest and falls by payments",
+   "read": "Syllabus B5d, B5f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern issues $4 million of loan notes paying 4%, but the effective cost is 6%. Why the difference?"
+    },
+    {
+     "type": "list",
+     "heading": "Amortised cost: the method",
+     "items": [
+      "Initial: proceeds less issue costs",
+      "Interest: opening × effective rate",
+      "Less: cash paid (coupon)",
+      "Closing balance carried forward"
+     ],
+     "say": "Most financial liabilities are measured at amortised cost. Start with the net proceeds after issue costs. Each year, add interest at the effective rate, which spreads the issue costs and any discount or premium, and deduct the cash paid."
+    },
+    {
+     "type": "table",
+     "heading": "Loan notes, year 1 ($)",
+     "rows": [
+      [
+       "Proceeds 4m less costs 0.1m",
+       3900000
+      ],
+      [
+       "Interest at 6%",
+       234000
+      ],
+      [
+       "Coupon paid: 4% × 4,000,000",
+       -160000
+      ],
+      [
+       "Carrying amount at year end",
+       3974000,
+       "total"
+      ]
+     ],
+     "say": "Malvern issues four million of loan notes with a four percent coupon. Issue costs are a hundred thousand, so the opening balance is three point nine million. Interest at the effective rate of six percent is two hundred and thirty-four thousand, charged to profit. Cash paid is a hundred and sixty thousand. The liability rises to three million nine hundred and seventy-four thousand."
+    },
+    {
+     "type": "key",
+     "big": "Finance cost ≠ cash paid",
+     "sub": [
+      "Profit: effective interest $234,000",
+      "Cash: coupon $160,000"
+     ],
+     "say": "The key point: the finance cost in profit is the effective interest, two hundred and thirty-four thousand, not the coupon. That's a common exam trap."
+    },
+    {
+     "type": "quiz",
+     "q": "Opening liability $2,000,000; effective rate 7%; coupon paid $100,000. Closing liability?",
+     "opts": [
+      "$2,040,000",
+      "$2,140,000",
+      "$1,900,000",
+      "$2,000,000"
+     ],
+     "answer": 0,
+     "say": "Quick check. Opening liability two million, effective rate seven percent, coupon paid a hundred thousand. Closing liability? Pause and pick.",
+     "reveal": "It's A. Two million plus a hundred and forty thousand, less a hundred thousand."
+    }
+   ]
+  },
+  {
+   "id": "6.4",
+   "title": "Convertible debt",
+   "lecture": "Lecture 6 · Financial instruments",
+   "take": "Split a convertible bond into a liability (the PV of its cash flows at the rate for similar non-convertible debt) and equity (the rest)",
+   "read": "Syllabus B5f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern issues $5 million of 5% bonds that holders can convert into shares in three years."
+    },
+    {
+     "type": "key",
+     "big": "A compound instrument",
+     "sub": [
+      "Liability: the bond",
+      "Equity: the option to convert"
+     ],
+     "say": "A convertible bond is a compound instrument: part liability, because Malvern must pay interest and possibly redeem it, and part equity, because holders have an option to convert into shares."
+    },
+    {
+     "type": "table",
+     "heading": "Splitting the convertible ($)",
+     "rows": [
+      [
+       "Interest: 250,000 × 2.577 (8%, 3 yrs)",
+       644250
+      ],
+      [
+       "Principal: 5,000,000 × 0.794",
+       3970000
+      ],
+      [
+       "Liability component",
+       4614250,
+       "total"
+      ],
+      [
+       "Equity component: 5m − 4,614,250",
+       385750,
+       "total"
+      ]
+     ],
+     "say": "Value the liability first: the present value of the cash flows at the rate for similar debt without a conversion option, eight percent. Interest of two hundred and fifty thousand a year, times the three-year annuity factor of two point five seven seven, plus the five million principal times point seven nine four. That's four million six hundred and fourteen thousand two hundred and fifty. The equity component is the rest: three hundred and eighty-five thousand seven hundred and fifty."
+    },
+    {
+     "type": "table",
+     "heading": "Year 1 ($)",
+     "rows": [
+      [
+       "Opening liability",
+       4614250
+      ],
+      [
+       "Interest at 8%",
+       369140
+      ],
+      [
+       "Coupon paid",
+       -250000
+      ],
+      [
+       "Closing liability",
+       4733390,
+       "total"
+      ]
+     ],
+     "say": "Then the liability is at amortised cost at eight percent. Year one's finance cost is three hundred and sixty-nine thousand one hundred and forty, higher than the coupon. The equity component stays in equity."
+    },
+    {
+     "type": "quiz",
+     "q": "To value the liability part of a convertible, discount at…",
+     "opts": [
+      "The coupon rate",
+      "The rate for similar non-convertible debt",
+      "The bank base rate",
+      "Zero"
+     ],
+     "answer": 1,
+     "say": "Quick check. What rate do you use to value the liability component? Pause and pick.",
+     "reveal": "It's B, the market rate for similar debt without the conversion option."
+    }
+   ]
+  },
+  {
+   "id": "6.5",
+   "title": "Classifying and measuring financial assets",
+   "lecture": "Lecture 6 · Financial instruments",
+   "take": "Debt held to collect contractual cash flows: amortised cost; held to collect and sell: FVOCI; everything else: FVTPL; equity can be designated FVOCI",
+   "read": "Syllabus B5d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern has spare cash invested in bonds and in shares of a supermarket chain. How is each measured?"
+    },
+    {
+     "type": "table",
+     "heading": "IFRS 9: three categories",
+     "rows": [
+      [
+       "Hold to collect, SPPI",
+       "Amortised cost"
+      ],
+      [
+       "Hold to collect and sell",
+       "FVOCI (debt)"
+      ],
+      [
+       "Everything else, e.g. shares",
+       "FVTPL"
+      ]
+     ],
+     "say": "IFRS 9 classifies financial assets by the business model and the cash flows. Debt held to collect contractual cash flows of principal and interest goes at amortised cost. Debt held to collect and sell goes at fair value through OCI. Everything else, including shares, is at fair value through profit or loss."
+    },
+    {
+     "type": "key",
+     "big": "The FVOCI election for equity",
+     "sub": [
+      "Irrevocable, at initial recognition",
+      "Gains to OCI, never recycled"
+     ],
+     "say": "But for equity investments not held for trading, a company can make an irrevocable election at the start to measure them at fair value through OCI. Gains and losses go to OCI and are never recycled to profit, even on sale. Dividends still go to profit."
+    },
+    {
+     "type": "compare",
+     "heading": "Supermarket shares: 10,000 at $5, costs $1,000; now $5.80",
+     "cols": [
+      "FVTPL",
+      "FVOCI election"
+     ],
+     "rows": [
+      [
+       "Initial",
+       "$50,000 (costs expensed)",
+       "$51,000"
+      ],
+      [
+       "Year end",
+       "$58,000",
+       "$58,000"
+      ],
+      [
+       "Gain",
+       "$8,000 to profit",
+       "$7,000 to OCI"
+      ]
+     ],
+     "say": "Malvern buys ten thousand shares at five dollars, with a thousand dollars of costs. Under FVTPL, transaction costs are expensed and the gain of eight thousand goes to profit. Under the FVOCI election, costs are included, so the gain is seven thousand, in OCI."
+    },
+    {
+     "type": "quiz",
+     "q": "Shares held for trading are measured at…",
+     "opts": [
+      "Amortised cost",
+      "FVOCI",
+      "FVTPL",
+      "Cost"
+     ],
+     "answer": 2,
+     "say": "Quick check. Shares held for trading: which measurement? Pause and pick.",
+     "reveal": "It's C, fair value through profit or loss. The FVOCI election isn't available for held-for-trading shares."
+    }
+   ]
+  },
+  {
+   "id": "6.6",
+   "title": "Factoring receivables",
+   "lecture": "Lecture 6 · Financial instruments",
+   "take": "If the risks and rewards of the receivables pass to the factor, derecognise them; if Malvern keeps the risk of bad debts, it's a secured loan",
+   "read": "Syllabus B5c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern needs cash quickly, so it sells $1 million of supermarket receivables to a factor for $900,000."
+    },
+    {
+     "type": "compare",
+     "heading": "Has Malvern really sold them?",
+     "cols": [
+      "Without recourse",
+      "With recourse"
+     ],
+     "rows": [
+      [
+       "Bad debt risk",
+       "Passes to the factor",
+       "Stays with Malvern"
+      ],
+      [
+       "Treatment",
+       "Derecognise receivables",
+       "Keep receivables"
+      ],
+      [
+       "Cash received",
+       "Sale proceeds",
+       "A loan"
+      ]
+     ],
+     "say": "The test is whether the risks and rewards pass to the factor. Without recourse, the factor bears the bad debts, so Malvern derecognises the receivables and books the hundred thousand difference as an expense. With recourse, Malvern still bears the risk."
+    },
+    {
+     "type": "journal",
+     "heading": "Factoring with recourse",
+     "rows": [
+      [
+       "Cash",
+       900000,
+       ""
+      ],
+      [
+       "Loan from factor",
+       "",
+       900000
+      ]
+     ],
+     "say": "With recourse, the receivables stay on Malvern's statement of financial position, and the nine hundred thousand is a loan. The difference is charged as finance cost over the period until the customers pay."
+    },
+    {
+     "type": "key",
+     "big": "Substance over form again",
+     "sub": [
+      "Legal form: a sale",
+      "Substance: borrowing"
+     ],
+     "say": "So, again, substance over form. A sale that leaves all the risk with Malvern is borrowing."
+    },
+    {
+     "type": "quiz",
+     "q": "Receivables factored with full recourse are…",
+     "opts": [
+      "Derecognised",
+      "Kept, with a liability for the cash received",
+      "Shown as investments",
+      "Written off"
+     ],
+     "answer": 1,
+     "say": "Quick check. Receivables factored with full recourse. What happens? Pause and pick.",
+     "reveal": "It's B. They stay on the statement of financial position, and the cash is a liability."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern issues $1m of 'preference shares' that must be redeemed in five years with a fixed 6% dividend each year. Owen Clarke wants them shown in equity because 'they're shares'. Is he right?",
+   "No. Malvern has a contractual obligation to pay the dividend and redeem the shares, which it cannot avoid. Under IAS 32 they're a financial liability, and the 6% 'dividend' is a finance cost in profit or loss. Substance over legal form."
+  ],
+  "acts": [
+   [
+    "Classify each as a financial asset, financial liability, equity or not a financial instrument: trade payables; prepaid rent; ordinary shares Malvern issued; shares Malvern holds in Ledbury Glass; a tax liability.",
+    "Trade payables: financial liability. Prepaid rent: not (right to services). Ordinary shares issued: equity. Shares held: financial asset. Tax liability: not (statutory, not contractual)."
+   ],
+   [
+    "Malvern issues 500,000 $1 ordinary shares at $2.40 (costs $20,000) and 200,000 $1 redeemable 7% preference shares at par. Show the effect on equity and liabilities, and the annual preference charge.",
+    "Share capital +500,000; share premium +700,000 − 20,000 = 680,000. Preference shares: liability $200,000; $14,000 a year finance cost."
+   ],
+   [
+    "A $2m bond with a 3% coupon is issued at a 5% discount, with issue costs of $40,000; it is redeemed at par after 4 years. The effective rate is 5.1%. Calculate the year 1 finance cost and closing liability.",
+    "Proceeds 1,900,000 − 40,000 = 1,860,000. Interest 5.1% = 94,860; paid 60,000. Closing 1,894,860."
+   ],
+   [
+    "A $2m 4% convertible bond, 3 years, is issued at par when similar non-convertible debt yields 9%. Factors at 9%: 0.917, 0.842, 0.772. Calculate the split and the year 1 finance cost.",
+    "Interest 80,000 × 2.531 = 202,480; principal 2m × 0.772 = 1,544,000; liability 1,746,480; equity 253,520. Year 1 finance cost 9% × 1,746,480 = 157,183."
+   ],
+   [
+    "Malvern buys a 5-year government bond to hold until maturity, and shares in a listed brewery that it intends to hold for the long term as a strategic stake. Classify each and say where gains go.",
+    "Bond: amortised cost (hold to collect, SPPI): interest at effective rate in profit. Brewery: FVTPL by default, or irrevocable FVOCI election: gains in OCI, not recycled; dividends in profit."
+   ],
+   [
+    "Malvern factors $500,000 of receivables for $460,000. The factor can claim back any amounts unpaid after 90 days. How should Malvern account for this?",
+    "With recourse: risks kept. Keep the receivables; recognise $460,000 cash and a $460,000 liability; the $40,000 difference is a finance cost."
+   ]
+  ],
+  "case": [
+   "Financing Malvern's expansion",
+   "On 1 January 20X7 Malvern raised finance: (1) $4m 4% loan notes, issue costs $100,000, effective rate 6%; (2) $5m 5% convertible bonds, 3 years, when non-convertible debt yields 8% (factors 0.926, 0.857, 0.794); (3) 1m $1 ordinary shares at $3, costs $60,000. It also put spare cash into 10,000 supermarket shares at $5 (costs $1,000), now $5.80, and wants gains kept out of profit.",
+   [
+    "Calculate the loan note finance cost and year-end liability.",
+    "Split the convertible and calculate the year 1 finance cost.",
+    "Show the share issue in equity.",
+    "How can the supermarket shares be kept out of profit?"
+   ],
+   "Loan notes: 3,900,000 × 6% = 234,000; closing 3,974,000. Convertible: liability 4,614,250, equity 385,750; finance cost 369,140; closing 4,733,390. Shares: capital +1m, premium +1,940,000. Supermarket shares: irrevocable FVOCI election at initial recognition: initial 51,000, gain 7,000 in OCI, never recycled; dividends in profit."
+  ],
+  "exam": [
+   [
+    "Explain how a convertible bond is accounted for on initial recognition, and why.",
+    4,
+    "Compound instrument: liability and equity components (1). Liability = PV of interest and principal at the market rate for similar non-convertible debt (1). Equity = proceeds less liability (1). Reason: the holder's conversion option is an equity instrument; the obligation to pay cash is a liability (1)."
+   ],
+   [
+    "Describe the three IFRS 9 measurement categories for financial assets and the treatment of gains and losses in each.",
+    4,
+    "Amortised cost: hold to collect, SPPI; interest at effective rate in profit (1). FVOCI debt: collect and sell; FV changes to OCI, recycled on derecognition (1). FVTPL: all other; FV changes to profit (1). Equity FVOCI election: irrevocable, gains in OCI never recycled (1)."
+   ]
+  ],
+  "outcomes": [
+   "Explain the need for a financial instruments standard",
+   "Define financial assets and financial liabilities",
+   "Distinguish debt from equity",
+   "Account for liabilities at amortised cost",
+   "Account for convertible debt",
+   "Classify and measure financial assets and account for factoring"
+  ],
+  "take": [
+   "A financial instrument is a contract creating a financial asset and a liability or equity",
+   "An unavoidable obligation to pay makes it a liability",
+   "Finance cost = opening balance × effective rate",
+   "Convertibles: liability at PV, equity is the rest",
+   "Amortised cost, FVOCI or FVTPL by business model and cash flows",
+   "Factoring with recourse is a secured loan"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Financial asset, financial liability or neither?",
+   "cats": [
+    "Financial asset",
+    "Financial liability",
+    "Neither"
+   ],
+   "items": [
+    [
+     "Trade receivables",
+     0
+    ],
+    [
+     "Bank overdraft",
+     1
+    ],
+    [
+     "Inventory",
+     2
+    ],
+    [
+     "Redeemable preference shares issued",
+     1
+    ],
+    [
+     "Prepayment for rent",
+     2
+    ],
+    [
+     "Shares held in a listed company",
+     0
+    ]
+   ],
+   "why": "Financial instruments are contractual rights or obligations to cash or financial assets.",
+   "video": "6.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Redeemable preference shares with a fixed dividend are presented as…",
+   "opts": [
+    "Equity",
+    "A financial liability",
+    "Share premium",
+    "Retained earnings"
+   ],
+   "a": 1,
+   "why": "There is an unavoidable obligation to pay cash.",
+   "video": "6.2"
+  },
+  {
+   "type": "num",
+   "q": "Malvern issues 2,000,000 $0.50 shares at $1.50 with issue costs of $80,000. By how much does share premium increase?",
+   "a": 1920000,
+   "unit": "$",
+   "why": "(1.50 − 0.50) × 2,000,000 = 2,000,000 − 80,000.",
+   "video": "6.2"
+  },
+  {
+   "type": "num",
+   "q": "A loan is recognised at $1,850,000. The effective rate is 8% and the annual coupon paid is $100,000. What is the carrying amount after one year?",
+   "a": 1898000,
+   "unit": "$",
+   "why": "1,850,000 + 148,000 − 100,000.",
+   "video": "6.3"
+  },
+  {
+   "type": "num",
+   "q": "A $1,000,000 convertible bond has a liability component of $910,000. What is the equity component?",
+   "a": 90000,
+   "unit": "$",
+   "why": "Proceeds less the liability component.",
+   "video": "6.4"
+  },
+  {
+   "type": "match",
+   "q": "Match each financial asset to its usual measurement.",
+   "pairs": [
+    [
+     "Bond held to collect interest and principal",
+     "Amortised cost"
+    ],
+    [
+     "Shares held for trading",
+     "FVTPL"
+    ],
+    [
+     "Strategic shares, election made",
+     "FVOCI, no recycling"
+    ],
+    [
+     "Bonds held to collect and sell",
+     "FVOCI, recycled"
+    ]
+   ],
+   "why": "IFRS 9 categories depend on business model and cash flow characteristics.",
+   "video": "6.5"
+  },
+  {
+   "type": "num",
+   "q": "Shares bought for $40,000 plus $800 costs are measured at FVTPL. At the year end they are worth $43,000. What gain goes to profit or loss?",
+   "a": 3000,
+   "unit": "$",
+   "why": "Under FVTPL transaction costs are expensed; gain 43,000 − 40,000.",
+   "video": "6.5"
+  },
+  {
+   "type": "mcq",
+   "q": "Receivables are factored without recourse for less than their face value. The difference is…",
+   "opts": [
+    "A loan",
+    "An expense on derecognition",
+    "Added to receivables",
+    "Shown in equity"
+   ],
+   "a": 1,
+   "why": "Risks and rewards pass to the factor, so derecognise and expense the difference.",
+   "video": "6.6"
+  }
+ ]
+}

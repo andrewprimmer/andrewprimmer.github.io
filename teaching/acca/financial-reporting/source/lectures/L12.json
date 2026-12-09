@@ -1,0 +1,709 @@
+{
+ "meta": {
+  "n": 12,
+  "short": "Groups and the consolidated SOFP",
+  "title": "Groups and the consolidated statement of financial position",
+  "week": 12,
+  "ch": "A4a–A4h, D2a, D2c, D2e–D2h",
+  "part": "Groups",
+  "e2": "E2 areas D2 (groups of companies) and D3 (business combinations)",
+  "summary": "IFRS 10 and IFRS 3: the group as a single economic unit, control and subsidiaries, when consolidated statements are needed, fair values in a business combination, goodwill with non-controlling interest at fair value or proportionate share, fair value adjustments, post-acquisition reserves, goodwill impairment and bargain purchases."
+ },
+ "videos": [
+  {
+   "id": "12.1",
+   "title": "Groups, control and subsidiaries",
+   "lecture": "Lecture 12 · Groups and the consolidated SOFP",
+   "take": "A subsidiary is an entity controlled by the parent; control means power, exposure to variable returns and the ability to use power to affect them",
+   "read": "Syllabus A4a–A4d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "On 1 January 20X7 Malvern Orchard bought 80% of Teme Valley Farms. They're now a group."
+    },
+    {
+     "type": "define",
+     "big": "Control (IFRS 10)",
+     "sub": [
+      "Power over the investee, exposure to variable returns,",
+      "and ability to use power to affect those returns"
+     ],
+     "say": "A subsidiary is an entity controlled by another. IFRS 10 says control has three elements: power over the investee, exposure or rights to variable returns, and the ability to use that power to affect the returns. Owning more than half the voting rights usually gives control."
+    },
+    {
+     "type": "list",
+     "heading": "Control without a majority",
+     "items": [
+      "Agreement with other shareholders",
+      "Power to appoint most of the board",
+      "Power to govern policies by contract",
+      "Large holding, others widely scattered"
+     ],
+     "say": "Control can exist with less than half the votes: through an agreement with other investors, the right to appoint or remove most of the board, power over financial and operating policies under a contract, or a large holding when the rest are widely dispersed."
+    },
+    {
+     "type": "list",
+     "heading": "When must a parent consolidate?",
+     "items": [
+      "A parent presents consolidated statements",
+      "Exemption: itself a wholly-owned subsidiary (or others agree)",
+      "And its shares aren't publicly traded",
+      "And its parent publishes IFRS group accounts"
+     ],
+     "say": "A parent must present consolidated financial statements, unless it's exempt: broadly, if it's itself a subsidiary whose other owners don't object, its shares aren't publicly traded, and its own parent publishes IFRS consolidated statements."
+    },
+    {
+     "type": "quiz",
+     "q": "Malvern owns 45% of a company and has the right to appoint 5 of its 8 directors. The company is…",
+     "opts": [
+      "An associate",
+      "A subsidiary",
+      "A simple investment",
+      "A joint venture"
+     ],
+     "answer": 1,
+     "say": "Quick check. Forty-five percent, plus the right to appoint five of eight directors. What is it? Pause and pick.",
+     "reveal": "It's B. Control of the board gives control, so it's a subsidiary."
+    }
+   ]
+  },
+  {
+   "id": "12.2",
+   "title": "Why consolidate, and the principles",
+   "lecture": "Lecture 12 · Groups and the consolidated SOFP",
+   "take": "Group accounts show the group as a single economic unit: add assets and liabilities line by line, cancel intra-group items, use uniform policies and fair values at acquisition",
+   "read": "Syllabus A4e–A4h",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's own accounts show 'Investment in Teme Valley: $6 million'. Why isn't that enough?"
+    },
+    {
+     "type": "key",
+     "big": "One economic unit",
+     "sub": [
+      "Show what the group controls",
+      "and owes, as if it were one company"
+     ],
+     "say": "Consolidated accounts present the parent and its subsidiaries as a single economic entity. The single investment line hides the subsidiary's assets, liabilities and performance, which the parent's shareholders effectively control."
+    },
+    {
+     "type": "list",
+     "heading": "Consolidation principles",
+     "items": [
+      "Add assets and liabilities 100%, line by line",
+      "Show the non-controlling interest separately",
+      "Eliminate intra-group balances and transactions",
+      "Uniform accounting policies",
+      "Same reporting date (or adjust)"
+     ],
+     "say": "The principles: add the parent's and subsidiaries' assets and liabilities in full, line by line, even if the parent owns less than a hundred percent, and show the non-controlling interest's share separately in equity. Eliminate intra-group items. Use uniform accounting policies and the same reporting date, or adjust for significant events."
+    },
+    {
+     "type": "compare",
+     "heading": "Why fair values at acquisition?",
+     "cols": [
+      "Consideration at fair value",
+      "Net assets at fair value"
+     ],
+     "rows": [
+      [
+       "Shows",
+       "What was really paid",
+       "What was really bought"
+      ],
+      [
+       "Includes",
+       "Shares, deferred, contingent",
+       "Unrecognised intangibles"
+      ],
+      [
+       "Gives",
+       "True cost",
+       "Correct goodwill"
+      ]
+     ],
+     "say": "Both the consideration and the subsidiary's identifiable net assets are measured at fair value at the acquisition date. That shows what the group really paid and what it really got, so goodwill is the true premium."
+    },
+    {
+     "type": "quiz",
+     "q": "Malvern owns 80% of Teme Valley. In the consolidated SOFP, Teme Valley's inventory is included at…",
+     "opts": [
+      "80%",
+      "100%",
+      "20%",
+      "Not included"
+     ],
+     "answer": 1,
+     "say": "Quick check. Eighty percent ownership. How much of Teme Valley's inventory is consolidated? Pause and pick.",
+     "reveal": "It's B, a hundred percent. The NCI's share is shown in equity."
+    }
+   ]
+  },
+  {
+   "id": "12.3",
+   "title": "Goodwill and non-controlling interest",
+   "lecture": "Lecture 12 · Groups and the consolidated SOFP",
+   "take": "Goodwill = consideration + NCI − fair value of net assets; NCI can be measured at fair value or at its share of net assets",
+   "read": "Syllabus D2a, D2g",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "What did Malvern pay for Teme Valley, and what was it worth?"
+    },
+    {
+     "type": "table",
+     "heading": "Consideration ($000)",
+     "rows": [
+      [
+       "Cash",
+       2000
+      ],
+      [
+       "1m Malvern shares at $3",
+       3000
+      ],
+      [
+       "Deferred $1.1m in 1 year: PV at 10%",
+       1000
+      ],
+      [
+       "Consideration",
+       6000,
+       "total"
+      ]
+     ],
+     "say": "Consideration is measured at fair value: two million cash, a million Malvern shares at their market price of three dollars, and a deferred payment of one point one million in a year, discounted at ten percent to a million. Total: six million."
+    },
+    {
+     "type": "formula",
+     "heading": "Goodwill",
+     "big": "Consideration + NCI − net assets",
+     "sub": [
+      "All at fair value at the acquisition date"
+     ],
+     "say": "Goodwill is consideration plus the non-controlling interest, less the fair value of the subsidiary's identifiable net assets at acquisition."
+    },
+    {
+     "type": "table",
+     "heading": "Goodwill: NCI at fair value ($000)",
+     "rows": [
+      [
+       "Consideration",
+       6000
+      ],
+      [
+       "NCI at fair value",
+       1300
+      ],
+      [
+       "Net assets at fair value",
+       -4700
+      ],
+      [
+       "Goodwill",
+       2600,
+       "total"
+      ]
+     ],
+     "say": "Teme Valley's identifiable net assets at fair value were four point seven million. The NCI's twenty percent stake had a fair value of one point three million. So goodwill is six million plus one point three million less four point seven: two point six million."
+    },
+    {
+     "type": "compare",
+     "heading": "Two ways to measure NCI",
+     "cols": [
+      "Fair value",
+      "Proportionate share"
+     ],
+     "rows": [
+      [
+       "NCI at acquisition",
+       "$1,300,000",
+       "20% × 4,700 = $940,000"
+      ],
+      [
+       "Goodwill",
+       "$2,600,000",
+       "$2,240,000"
+      ],
+      [
+       "Goodwill shown",
+       "Full (incl. NCI's)",
+       "Parent's only"
+      ]
+     ],
+     "say": "IFRS 3 allows NCI to be measured at fair value, giving full goodwill, or at its proportionate share of net assets, giving goodwill of two point two four million, just the parent's share. The choice is made for each acquisition."
+    },
+    {
+     "type": "quiz",
+     "q": "Consideration $5m; NCI at share of net assets $0.8m; net assets $4m. Goodwill?",
+     "opts": [
+      "$1.8m",
+      "$1.0m",
+      "$0.8m",
+      "$5.8m"
+     ],
+     "answer": 0,
+     "say": "Quick check. Consideration five million, NCI point eight million, net assets four million. Goodwill? Pause and pick.",
+     "reveal": "It's A. Five plus point eight minus four: one point eight million."
+    }
+   ]
+  },
+  {
+   "id": "12.4",
+   "title": "Fair value adjustments",
+   "lecture": "Lecture 12 · Groups and the consolidated SOFP",
+   "take": "Remeasure the subsidiary's assets and liabilities to fair value at acquisition, and adjust later depreciation; include intangibles and contingent liabilities it didn't recognise",
+   "read": "Syllabus D2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Teme Valley's books show its land at old cost. What's it really worth to Malvern?"
+    },
+    {
+     "type": "table",
+     "heading": "Teme Valley net assets at acquisition ($000)",
+     "rows": [
+      [
+       "Share capital",
+       1000
+      ],
+      [
+       "Retained earnings",
+       3000
+      ],
+      [
+       "FV adjustment: land",
+       500
+      ],
+      [
+       "FV adjustment: plant (5 years left)",
+       200
+      ],
+      [
+       "Net assets at fair value",
+       4700,
+       "total"
+      ]
+     ],
+     "say": "Teme Valley's books show share capital of a million and retained earnings of three million. But its land is worth five hundred thousand more, and its plant two hundred thousand more, with five years of life left. So net assets at fair value are four point seven million."
+    },
+    {
+     "type": "list",
+     "heading": "Common fair value adjustments",
+     "items": [
+      "Land, buildings, plant",
+      "Inventory (to selling price less costs)",
+      "Intangibles not recognised: brands, lists",
+      "Contingent liabilities: recognise if reliably measurable",
+      "Not: future losses or restructuring plans"
+     ],
+     "say": "Typical adjustments: property and plant; inventory; intangible assets the subsidiary never recognised, such as brands and customer lists; and contingent liabilities, which in a business combination are recognised if they're a present obligation and can be measured reliably. Future losses and restructuring plans aren't liabilities at acquisition."
+    },
+    {
+     "type": "table",
+     "heading": "Extra depreciation each year ($000)",
+     "rows": [
+      [
+       "Plant uplift",
+       200
+      ],
+      [
+       "Remaining life",
+       "5 years"
+      ],
+      [
+       "Extra depreciation a year",
+       40,
+       "total"
+      ],
+      [
+       "Land uplift",
+       "no depreciation"
+      ]
+     ],
+     "say": "After acquisition, the uplift on plant is depreciated: two hundred thousand over five years, forty thousand a year, which reduces post-acquisition profit. The land isn't depreciated."
+    },
+    {
+     "type": "quiz",
+     "q": "A subsidiary's contingent liability, fair value $150,000, at acquisition is…",
+     "opts": [
+      "Ignored",
+      "Disclosed only",
+      "Recognised, reducing net assets and increasing goodwill",
+      "Deducted from consideration"
+     ],
+     "answer": 2,
+     "say": "Quick check. A contingent liability with a fair value of a hundred and fifty thousand at acquisition. Pause and pick.",
+     "reveal": "It's C. In a business combination it's recognised, which reduces net assets and so increases goodwill."
+    }
+   ]
+  },
+  {
+   "id": "12.5",
+   "title": "Post-acquisition reserves and the consolidated SOFP",
+   "lecture": "Lecture 12 · Groups and the consolidated SOFP",
+   "take": "Group retained earnings = parent's + parent's share of the subsidiary's post-acquisition profits (after FV adjustments); NCI = NCI at acquisition + its share of post-acquisition profits",
+   "read": "Syllabus D2a, D2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A year on: Teme Valley's retained earnings have grown to $3.8 million. How much belongs to the group?"
+    },
+    {
+     "type": "table",
+     "heading": "Post-acquisition profit ($000)",
+     "rows": [
+      [
+       "Retained earnings now",
+       3800
+      ],
+      [
+       "Retained earnings at acquisition",
+       -3000
+      ],
+      [
+       "Extra depreciation on FV uplift",
+       -40
+      ],
+      [
+       "Post-acquisition profit",
+       760,
+       "total"
+      ],
+      [
+       "Group 80%",
+       608
+      ],
+      [
+       "NCI 20%",
+       152
+      ]
+     ],
+     "say": "Teme Valley's retained earnings rose from three million to three point eight. Less the extra depreciation of forty, post-acquisition profit is seven hundred and sixty thousand. The group's share is six hundred and eight, the NCI's a hundred and fifty-two."
+    },
+    {
+     "type": "table",
+     "heading": "NCI and group retained earnings ($000)",
+     "rows": [
+      [
+       "NCI at acquisition (fair value)",
+       1300
+      ],
+      [
+       "NCI share of post-acquisition profit",
+       152
+      ],
+      [
+       "NCI at year end",
+       1452,
+       "total"
+      ],
+      [
+       "Malvern's retained earnings",
+       15550
+      ],
+      [
+       "+ share of Teme Valley's",
+       608
+      ],
+      [
+       "− unwinding on deferred consideration",
+       -100
+      ],
+      [
+       "Group retained earnings",
+       16058,
+       "total"
+      ]
+     ],
+     "say": "NCI at the year end is one point three million plus a hundred and fifty-two thousand. Group retained earnings: Malvern's own fifteen point five five million, plus its share of Teme Valley's post-acquisition profit, less a hundred thousand of interest unwinding on the deferred consideration."
+    },
+    {
+     "type": "key",
+     "big": "Equity in the group SOFP",
+     "sub": [
+      "Parent's share capital and premium only",
+      "Group reserves + NCI"
+     ],
+     "say": "In the group SOFP, share capital and share premium are the parent's only. The subsidiary's share capital and pre-acquisition reserves are cancelled against the investment, through the goodwill calculation."
+    },
+    {
+     "type": "quiz",
+     "q": "Subsidiary's reserves rose by $500,000 since acquisition; parent owns 75%; no adjustments. The NCI's share is…",
+     "opts": [
+      "$500,000",
+      "$375,000",
+      "$125,000",
+      "Nil"
+     ],
+     "answer": 2,
+     "say": "Quick check. Post-acquisition reserves of five hundred thousand, seventy-five percent owned. NCI's share? Pause and pick.",
+     "reveal": "It's C. Twenty-five percent: a hundred and twenty-five thousand."
+    }
+   ]
+  },
+  {
+   "id": "12.6",
+   "title": "Goodwill impairment and bargain purchases",
+   "lecture": "Lecture 12 · Groups and the consolidated SOFP",
+   "take": "Goodwill impairment reduces group retained earnings, and, if NCI is at fair value, NCI shares it. A bargain purchase gain is recognised in profit after the figures are checked",
+   "read": "Syllabus D2f, D2h",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "At the year end, goodwill on Teme Valley is impaired by $200,000. Who bears the loss?"
+    },
+    {
+     "type": "compare",
+     "heading": "Impairment and the NCI method",
+     "cols": [
+      "NCI at fair value",
+      "Proportionate NCI"
+     ],
+     "rows": [
+      [
+       "Goodwill includes",
+       "NCI's share too",
+       "Parent's share only"
+      ],
+      [
+       "$200,000 loss",
+       "80% group, 20% NCI",
+       "All to group"
+      ],
+      [
+       "Group RE",
+       "−160",
+       "−200"
+      ]
+     ],
+     "say": "If NCI is measured at fair value, goodwill includes the NCI's share, so an impairment is shared in proportion to ownership: eighty percent to group retained earnings, twenty percent to the NCI. With proportionate NCI, all the loss goes to the group."
+    },
+    {
+     "type": "table",
+     "heading": "After impairment ($000)",
+     "rows": [
+      [
+       "Goodwill: 2,600 − 200",
+       2400
+      ],
+      [
+       "NCI: 1,452 − 40",
+       1412
+      ],
+      [
+       "Group retained earnings: 16,058 − 160",
+       15898
+      ]
+     ],
+     "say": "After the impairment, goodwill is two point four million, NCI one point four one two million, and group retained earnings fifteen point eight nine eight million."
+    },
+    {
+     "type": "table",
+     "heading": "A bargain purchase: Severn Cider ($000)",
+     "rows": [
+      [
+       "Consideration for 100%",
+       1800
+      ],
+      [
+       "Net assets at fair value",
+       -2000
+      ],
+      [
+       "Gain on bargain purchase",
+       -200,
+       "total"
+      ]
+     ],
+     "say": "Now a different acquisition. Suppose Malvern bought all of Severn Cider, a small rival, for one point eight million, when its net assets were worth two million. That's negative goodwill: a bargain purchase. IFRS 3 says check the figures, then recognise the gain of two hundred thousand immediately in profit."
+    },
+    {
+     "type": "quiz",
+     "q": "Why might consideration be less than net assets?",
+     "opts": [
+      "The seller was forced to sell quickly",
+      "The buyer overpaid",
+      "Goodwill is impaired",
+      "Net assets were understated by the seller"
+     ],
+     "answer": 0,
+     "say": "Quick check. Why might a buyer pay less than net assets are worth? Pause and pick.",
+     "reveal": "It's A. A forced sale is a typical cause, but first check the fair values for errors."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern's individual SOFP shows 'Investment in Teme Valley Farms $6m'. Teme Valley owns $9m of orchards and has $4m of bank loans. Why might Malvern's shareholders find the $6m line misleading?",
+   "It hides what the group really controls and owes: the orchards, the loans and Teme Valley's results. Consolidation replaces the investment with 100% of Teme Valley's assets and liabilities line by line, showing the NCI's share separately, so users see the single economic unit."
+  ],
+  "acts": [
+   [
+    "Classify each investment of Malvern: (a) 60% of the votes in Teme Valley; (b) 30% of Ledbury Glass with 2 of 7 board seats; (c) 40% of a cider shop chain where Malvern has a contract to set all operating policies; (d) 10% of a supermarket.",
+    "(a) Subsidiary (majority votes). (b) Associate (significant influence). (c) Subsidiary (control by contract). (d) Financial asset (IFRS 9)."
+   ],
+   [
+    "Why must Teme Valley use Malvern's accounting policies in the group accounts, and why are intra-group balances eliminated?",
+    "Uniform policies: so like items are measured alike in one set of statements (e.g. both revalue or both use cost). Intra-group balances: the group can't owe itself; leaving them in would overstate assets, liabilities, revenue and profit."
+   ],
+   [
+    "Malvern buys 75% of a company for cash $3m plus 500,000 shares worth $4 each; NCI fair value is $1.4m; net assets at fair value are $4.2m. Calculate goodwill using both NCI methods.",
+    "Consideration 5m. Fair value NCI: 5 + 1.4 − 4.2 = $2.2m. Proportionate: NCI 25% × 4.2 = 1.05 → 5 + 1.05 − 4.2 = $1.85m."
+   ],
+   [
+    "At acquisition, a subsidiary's book net assets were $3m. Its buildings were worth $400,000 more (20 years left), it had an unrecognised brand worth $250,000 (10 years) and a contingent liability with a fair value of $100,000. Calculate fair value net assets and the annual extra charge.",
+    "3,000 + 400 + 250 − 100 = $3,550,000. Extra charge: 20,000 + 25,000 = $45,000 a year."
+   ],
+   [
+    "Using the Teme Valley figures (NCI at acquisition $1.3m; retained earnings 3,000 → 3,800; extra depreciation 40; 80% owned), calculate post-acquisition profit, NCI at the year end and the group's share.",
+    "Post-acq 760; NCI 1,300 + 152 = 1,452; group share 608 (before goodwill impairment and the deferred consideration unwinding)."
+   ],
+   [
+    "Goodwill of $2.6m (NCI at fair value, 80/20) is impaired by $300,000. Show the effect. What would differ with proportionate NCI and goodwill of $2.24m?",
+    "FV method: goodwill 2.3m; group RE −240; NCI −60. Proportionate: goodwill 1.94m; group RE −300; NCI unaffected."
+   ]
+  ],
+  "case": [
+   "Malvern buys Teme Valley Farms",
+   "On 1 January 20X7 Malvern acquired 80% (800,000 shares) of Teme Valley Farms for $2m cash, 1m Malvern shares (market price $3) and $1.1m payable on 1 January 20X8 (discount rate 10%). Teme Valley's share capital is $1m; retained earnings were $3m at acquisition and $3.8m at 31 December 20X7. Land was worth $500,000 more than book value and plant $200,000 more (5 years left). NCI's fair value was $1.3m. Goodwill is impaired by $200,000 at the year end. Malvern's own retained earnings are $15.55m.",
+   [
+    "Calculate goodwill at acquisition.",
+    "Calculate NCI at 31 December 20X7.",
+    "Calculate consolidated retained earnings.",
+    "What would goodwill be with proportionate NCI, and why might Malvern prefer it?"
+   ],
+   "Consideration 6,000; net assets 4,700; goodwill 2,600, less impairment 200 = 2,400. NCI 1,300 + 152 − 40 = 1,412. Group RE 15,550 + 608 − 100 − 160 = 15,898. Proportionate: NCI 940; goodwill 2,240; lower goodwill and lower NCI; impairment hits the group only; less judgement than valuing the NCI."
+  ],
+  "exam": [
+   [
+    "Explain the concept of control in IFRS 10 and give two situations where control exists with less than 50% of the voting rights.",
+    4,
+    "Power over the investee, exposure to variable returns, ability to use power to affect returns (2). Examples (1 each): agreement with other investors; right to appoint/remove majority of the board; power to govern policies by statute or agreement; dominant holding with others dispersed."
+   ],
+   [
+    "A parent pays $8m for 90% of a subsidiary whose net assets at fair value are $7.5m. The fair value of the NCI is $0.85m. Calculate goodwill under both NCI methods and explain the difference.",
+    4,
+    "FV: 8 + 0.85 − 7.5 = 1.35m (1). Proportionate: 8 + 0.75 − 7.5 = 1.25m (1). Difference 0.1m is goodwill attributable to the NCI (1); FV method shows full goodwill; proportionate shows only the parent's (1)."
+   ]
+  ],
+  "outcomes": [
+   "Describe a group and apply the definition of a subsidiary",
+   "Explain why group accounts are needed and the principles of consolidation",
+   "Calculate goodwill and non-controlling interest",
+   "Make fair value adjustments at acquisition",
+   "Prepare a consolidated statement of financial position",
+   "Account for goodwill impairment and bargain purchases"
+  ],
+  "take": [
+   "Control: power, variable returns and the link between them",
+   "Group = one economic unit: add 100%, show NCI",
+   "Goodwill = consideration + NCI − FV net assets",
+   "Fair value adjustments change goodwill and later depreciation",
+   "Group RE = parent + share of post-acquisition profit",
+   "Impairment shared with NCI only under the fair value method"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Subsidiary or not?",
+   "cats": [
+    "Subsidiary",
+    "Not a subsidiary"
+   ],
+   "items": [
+    [
+     "60% of voting shares",
+     0
+    ],
+    [
+     "30% with no other rights",
+     1
+    ],
+    [
+     "40% plus power to appoint most directors",
+     0
+    ],
+    [
+     "15% held as an investment",
+     1
+    ],
+    [
+     "45% plus an agreement giving control",
+     0
+    ]
+   ],
+   "why": "Control can come from votes, board appointments or agreements.",
+   "video": "12.1"
+  },
+  {
+   "type": "mcq",
+   "q": "A parent owns 70% of a subsidiary. In the consolidated SOFP, the subsidiary's receivables are included at…",
+   "opts": [
+    "70%",
+    "100%",
+    "30%",
+    "Nil"
+   ],
+   "a": 1,
+   "why": "Assets are consolidated in full; the NCI's share is shown in equity.",
+   "video": "12.2"
+  },
+  {
+   "type": "num",
+   "q": "Consideration $4.5m; NCI at fair value $1.0m; fair value of net assets $4.8m. What is goodwill?",
+   "a": 700000,
+   "unit": "$",
+   "why": "4.5 + 1.0 − 4.8 = 0.7m.",
+   "video": "12.3"
+  },
+  {
+   "type": "num",
+   "q": "Deferred consideration of $2,200,000 is payable in one year. The discount rate is 10%. At what amount is it included in consideration?",
+   "a": 2000000,
+   "unit": "$",
+   "why": "2,200,000 ÷ 1.10.",
+   "video": "12.3"
+  },
+  {
+   "type": "num",
+   "q": "A subsidiary's plant had a fair value $300,000 above carrying amount with 6 years left. What extra depreciation is charged each year?",
+   "a": 50000,
+   "unit": "$",
+   "why": "300,000 ÷ 6.",
+   "video": "12.4"
+  },
+  {
+   "type": "num",
+   "q": "Parent owns 60%. NCI at acquisition $800,000. Subsidiary's post-acquisition profit (after adjustments) $500,000. What is NCI at the year end?",
+   "a": 1000000,
+   "unit": "$",
+   "why": "800,000 + 40% × 500,000.",
+   "video": "12.5"
+  },
+  {
+   "type": "num",
+   "q": "Goodwill (NCI at fair value) is impaired by $250,000. The parent owns 80%. By how much is group retained earnings reduced?",
+   "a": 200000,
+   "unit": "$",
+   "why": "80% × 250,000; the NCI bears 50,000.",
+   "video": "12.6"
+  },
+  {
+   "type": "mcq",
+   "q": "A bargain purchase gain is…",
+   "opts": [
+    "Deducted from goodwill on other acquisitions",
+    "Recognised in profit after reassessing the figures",
+    "Credited to OCI",
+    "Deferred over 5 years"
+   ],
+   "a": 1,
+   "why": "IFRS 3 requires a reassessment, then the gain goes to profit.",
+   "video": "12.6"
+  }
+ ]
+}

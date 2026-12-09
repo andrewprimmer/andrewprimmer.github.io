@@ -1,0 +1,701 @@
+{
+ "meta": {
+  "n": 5,
+  "short": "Inventories, agriculture and foreign currency",
+  "title": "Inventories, agriculture and foreign currency",
+  "week": 5,
+  "ch": "B4a–B4b, B12a–B12b",
+  "part": "Accounting for transactions",
+  "e2": "E2 areas B7 (inventories), B8 (agriculture) and B14 (foreign exchange)",
+  "summary": "IAS 2, IAS 41 and IAS 21: the cost of inventory and net realisable value, cost formulas, biological assets and agricultural produce at fair value less costs to sell, bearer plants, functional and presentation currency, and accounting for foreign currency transactions."
+ },
+ "videos": [
+  {
+   "id": "5.1",
+   "title": "The cost of inventory and net realisable value",
+   "lecture": "Lecture 5 · Inventories, agriculture and foreign currency",
+   "take": "Inventory is measured at the lower of cost and net realisable value; cost includes conversion costs and production overheads at normal capacity",
+   "read": "Syllabus B4a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's warehouse holds 10,000 cases of cider. What are they worth in the accounts?"
+    },
+    {
+     "type": "formula",
+     "heading": "IAS 2 measurement",
+     "big": "Lower of cost and NRV",
+     "sub": [
+      "Compare item by item, or for similar items"
+     ],
+     "say": "IAS 2 says inventory is measured at the lower of cost and net realisable value. Usually the comparison is made item by item, or for groups of similar items."
+    },
+    {
+     "type": "table",
+     "heading": "Cost of a case of Malvern cider",
+     "rows": [
+      [
+       "Apples and other materials",
+       6.0
+      ],
+      [
+       "Direct labour",
+       2.0
+      ],
+      [
+       "Production overheads at normal capacity",
+       1.5
+      ],
+      [
+       "Cost per case",
+       9.5,
+       "total"
+      ]
+     ],
+     "say": "Cost includes purchase costs, conversion costs and other costs to bring inventory to its present location and condition. A case of Malvern cider costs six dollars of materials, two of labour and one fifty of production overheads, absorbed on normal capacity: nine fifty."
+    },
+    {
+     "type": "list",
+     "heading": "Excluded from cost",
+     "items": [
+      "Abnormal waste",
+      "Storage, unless part of production",
+      "Admin overheads",
+      "Selling costs",
+      "Unabsorbed overheads from low output"
+     ],
+     "say": "Excluded: abnormal waste, storage unless it's part of the production process, such as maturing cider, admin overheads, selling costs, and unabsorbed fixed overheads when output is low. Those are expensed."
+    },
+    {
+     "type": "table",
+     "heading": "A mislabelled batch: 2,000 cases",
+     "rows": [
+      [
+       "Selling price",
+       10.0
+      ],
+      [
+       "Relabelling",
+       -1.2
+      ],
+      [
+       "Selling costs",
+       -0.5
+      ],
+      [
+       "NRV per case",
+       8.3,
+       "total"
+      ],
+      [
+       "Write-down: 2,000 × (9.50 − 8.30)",
+       2400
+      ]
+     ],
+     "say": "Net realisable value is the expected selling price less costs to complete and sell. A mislabelled batch sells for ten dollars, but needs relabelling at one twenty and selling costs of fifty cents. NRV is eight thirty, below cost, so write down by two thousand four hundred."
+    },
+    {
+     "type": "quiz",
+     "q": "Cost $12; selling price $14; costs to sell $3. Inventory is valued at…",
+     "opts": [
+      "$12",
+      "$11",
+      "$14",
+      "$9"
+     ],
+     "answer": 1,
+     "say": "Quick check. Cost twelve dollars, selling price fourteen, costs to sell three. What value? Pause and pick.",
+     "reveal": "It's B. NRV is eleven, lower than cost."
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "title": "Cost formulas",
+   "lecture": "Lecture 5 · Inventories, agriculture and foreign currency",
+   "take": "Use specific identification for unique items; otherwise FIFO or weighted average, applied consistently. LIFO is not allowed",
+   "read": "Syllabus B4a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern buys apple concentrate at different prices through the year. Which price goes into closing inventory?"
+    },
+    {
+     "type": "compare",
+     "heading": "Allowed cost formulas",
+     "cols": [
+      "Allowed",
+      "Not allowed"
+     ],
+     "rows": [
+      [
+       "Unique items",
+       "Specific identification",
+       ""
+      ],
+      [
+       "Interchangeable",
+       "FIFO, weighted average",
+       "LIFO"
+      ],
+      [
+       "Shortcut",
+       "Standard cost, retail",
+       "If not close to cost"
+      ]
+     ],
+     "say": "Unique items use specific identification. Interchangeable items use first in, first out or weighted average cost, applied consistently. LIFO isn't allowed under IFRS. Standard costs or the retail method can be used if the results approximate cost."
+    },
+    {
+     "type": "table",
+     "heading": "Concentrate: opening and purchases",
+     "rows": [
+      [
+       "Opening: 1,000 kg at $4",
+       4000
+      ],
+      [
+       "Bought: 3,000 kg at $5",
+       15000
+      ],
+      [
+       "Total: 4,000 kg",
+       19000,
+       "total"
+      ],
+      [
+       "Used in production",
+       "2,500 kg"
+      ]
+     ],
+     "say": "Malvern starts with a thousand kilos of concentrate at four dollars and buys three thousand at five. It uses two thousand five hundred."
+    },
+    {
+     "type": "compare",
+     "heading": "Closing inventory: 1,500 kg",
+     "cols": [
+      "FIFO",
+      "Weighted average"
+     ],
+     "rows": [
+      [
+       "Rate",
+       "Latest: $5",
+       "19,000 ÷ 4,000 = $4.75"
+      ],
+      [
+       "Closing",
+       "$7,500",
+       "$7,125"
+      ],
+      [
+       "Cost of sales",
+       "$11,500",
+       "$11,875"
+      ]
+     ],
+     "say": "Under FIFO, the oldest kilos are used first, so the closing fifteen hundred are at five dollars: seven thousand five hundred. Under weighted average, the average is four seventy-five, giving seven thousand one hundred and twenty-five."
+    },
+    {
+     "type": "quiz",
+     "q": "When prices are rising, FIFO gives…",
+     "opts": [
+      "Lower closing inventory than weighted average",
+      "Higher closing inventory and higher profit",
+      "The same profit",
+      "Lower profit"
+     ],
+     "answer": 1,
+     "say": "Quick check. When prices are rising, what does FIFO give? Pause and pick.",
+     "reveal": "It's B. Closing inventory is at the newest, higher prices, so profit is higher."
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "title": "Biological assets and bearer plants",
+   "lecture": "Lecture 5 · Inventories, agriculture and foreign currency",
+   "take": "Living animals and plants are biological assets at fair value less costs to sell; bearer plants such as fruit trees are PPE",
+   "read": "Syllabus B4b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's orchards are full of trees, apples and a flock of sheep that keeps the grass down. Which standard?"
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's orchard: three standards",
+     "rows": [
+      [
+       "Apple trees (bearer plants)",
+       "IAS 16"
+      ],
+      [
+       "Apples growing on the trees",
+       "IAS 41"
+      ],
+      [
+       "Sheep flock",
+       "IAS 41"
+      ],
+      [
+       "Picked apples",
+       "IAS 2"
+      ]
+     ],
+     "say": "IAS 41 covers biological assets: living animals and plants. The sheep are biological assets, and so are the apples while they grow. The apple trees are bearer plants, used only to grow produce, so they're PPE under IAS 16. Once picked, the apples are inventory."
+    },
+    {
+     "type": "formula",
+     "heading": "Measuring biological assets",
+     "big": "Fair value − costs to sell",
+     "sub": [
+      "At each reporting date; changes to profit or loss"
+     ],
+     "say": "Biological assets are measured at fair value less costs to sell, at initial recognition and at each reporting date. Gains and losses go to profit or loss."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's sheep ($)",
+     "rows": [
+      [
+       "FV less costs to sell: 1 January",
+       30000
+      ],
+      [
+       "Lambs born, growth, price change",
+       7000
+      ],
+      [
+       "Sheep sold",
+       -3000
+      ],
+      [
+       "FV less costs to sell: 31 December",
+       34000,
+       "total"
+      ]
+     ],
+     "say": "The flock was worth thirty thousand at the start of the year, net of costs to sell. Lambs, growth and price rises added seven thousand, and some sheep were sold. At the year end it's worth thirty-four thousand. The gain goes to profit."
+    },
+    {
+     "type": "quiz",
+     "q": "Under IAS 41, fruit trees used only to grow fruit are…",
+     "opts": [
+      "Biological assets at fair value",
+      "Bearer plants under IAS 16",
+      "Inventory",
+      "Investment property"
+     ],
+     "answer": 1,
+     "say": "Quick check. Fruit trees used only to grow fruit: which treatment? Pause and pick.",
+     "reveal": "It's B. They're bearer plants, accounted for as PPE."
+    }
+   ]
+  },
+  {
+   "id": "5.4",
+   "title": "Agricultural produce at harvest",
+   "lecture": "Lecture 5 · Inventories, agriculture and foreign currency",
+   "take": "Produce is measured at fair value less costs to sell at the point of harvest, which becomes its cost under IAS 2",
+   "read": "Syllabus B4b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Harvest time. Malvern picks 1,000 tonnes of apples. What's the accounting?"
+    },
+    {
+     "type": "flow",
+     "heading": "From tree to bottle",
+     "items": [
+      "Growing apples: IAS 41",
+      "Harvest: FV less costs to sell",
+      "Becomes cost for IAS 2",
+      "Pressed into juice: inventory"
+     ],
+     "say": "Agricultural produce is measured at fair value less costs to sell at the point of harvest. That figure becomes its cost under IAS 2. After harvest, IAS 41 stops applying."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's apple harvest",
+     "rows": [
+      [
+       "1,000 tonnes × $900 market price",
+       900000
+      ],
+      [
+       "Costs to sell: transport to market",
+       -50000
+      ],
+      [
+       "Cost of apples for IAS 2",
+       850000,
+       "total"
+      ]
+     ],
+     "say": "Malvern picks a thousand tonnes worth nine hundred dollars a tonne at market, less fifty thousand of costs to sell. So the apples go into inventory at eight hundred and fifty thousand, and a gain on initial recognition of produce is recognised in profit."
+    },
+    {
+     "type": "list",
+     "heading": "Government grants for agriculture",
+     "items": [
+      "Unconditional grant, asset at FV: income when receivable",
+      "Conditional grant: income when conditions met",
+      "Asset at cost: use IAS 20"
+     ],
+     "say": "IAS 41 also deals with grants related to biological assets at fair value less costs to sell. An unconditional grant is income when it becomes receivable. A conditional grant is income when the conditions are met."
+    },
+    {
+     "type": "quiz",
+     "q": "Harvested apples worth $60,000 at market, costs to sell $4,000. What is their cost for IAS 2?",
+     "opts": [
+      "$60,000",
+      "$64,000",
+      "$56,000",
+      "Their cost of growing"
+     ],
+     "answer": 2,
+     "say": "Quick check. Harvested apples worth sixty thousand, costs to sell four thousand. What's their cost for IAS 2? Pause and pick.",
+     "reveal": "It's C, fifty-six thousand, fair value less costs to sell at harvest."
+    }
+   ]
+  },
+  {
+   "id": "5.5",
+   "title": "Functional and presentation currency",
+   "lecture": "Lecture 5 · Inventories, agriculture and foreign currency",
+   "take": "Functional currency is the currency of the main economic environment; presentation currency is the one the statements are presented in",
+   "read": "Syllabus B12a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern buys French apple concentrate in euros and sells to US bars in dollars. Which currency are its accounts in?"
+    },
+    {
+     "type": "define",
+     "big": "Functional currency",
+     "sub": [
+      "The currency of the primary economic",
+      "environment in which the entity operates"
+     ],
+     "say": "IAS 21 says each entity has a functional currency: the currency of the primary economic environment in which it operates. Transactions in other currencies are foreign currency transactions."
+    },
+    {
+     "type": "list",
+     "heading": "Indicators of functional currency",
+     "items": [
+      "Currency that mainly drives selling prices",
+      "Country whose competition and rules set prices",
+      "Currency of labour, materials and costs",
+      "Currency of financing and retained receipts"
+     ],
+     "say": "The main indicators are the currency that drives sales prices, the country whose competitive forces and rules set prices, and the currency of costs. Secondary indicators are the currencies of financing and retained cash."
+    },
+    {
+     "type": "compare",
+     "heading": "Functional or presentation?",
+     "cols": [
+      "Functional",
+      "Presentation"
+     ],
+     "rows": [
+      [
+       "Chosen?",
+       "No: a matter of fact",
+       "Yes: any currency"
+      ],
+      [
+       "Used for",
+       "Recording transactions",
+       "Presenting statements"
+      ],
+      [
+       "Malvern",
+       "Dollars (exam)",
+       "Dollars"
+      ]
+     ],
+     "say": "Functional currency is a matter of fact, not choice. Presentation currency is the currency the statements are presented in, and can be anything. In this course, Malvern's functional and presentation currency is the dollar, as in the exam."
+    },
+    {
+     "type": "quiz",
+     "q": "Functional currency is determined by…",
+     "opts": [
+      "The directors' choice",
+      "Where the company is listed",
+      "The primary economic environment",
+      "The currency of the largest shareholder"
+     ],
+     "answer": 2,
+     "say": "Quick check. What determines functional currency? Pause and pick.",
+     "reveal": "It's C, the primary economic environment in which the entity operates."
+    }
+   ]
+  },
+  {
+   "id": "5.6",
+   "title": "Foreign currency transactions",
+   "lecture": "Lecture 5 · Inventories, agriculture and foreign currency",
+   "take": "Record at the spot rate; retranslate monetary items at the closing rate; leave non-monetary items at historical rates; exchange differences go to profit or loss",
+   "read": "Syllabus B12b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "On 1 November Malvern buys €200,000 of concentrate on credit. It pays on 31 January. The rate moves."
+    },
+    {
+     "type": "list",
+     "heading": "IAS 21 rules",
+     "items": [
+      "Initially: spot rate on the transaction date",
+      "Year end: monetary items at closing rate",
+      "Non-monetary items: stay at historical rate",
+      "Exchange differences: profit or loss"
+     ],
+     "say": "A foreign currency transaction is recorded at the spot rate on the date of the transaction. At the year end, monetary items, such as receivables, payables and loans, are retranslated at the closing rate. Non-monetary items, such as inventory and PPE at cost, stay at the historical rate. Differences go to profit or loss."
+    },
+    {
+     "type": "table",
+     "heading": "The concentrate purchase",
+     "rows": [
+      [
+       "1 Nov: €200,000 at €1.25 = $1",
+       160000
+      ],
+      [
+       "31 Dec: payable at €1.20 = $1",
+       166667
+      ],
+      [
+       "Exchange loss to 31 Dec",
+       6667,
+       "total"
+      ],
+      [
+       "31 Jan: paid at €1.22 = $1",
+       163934
+      ],
+      [
+       "Exchange gain in January",
+       2733,
+       "total"
+      ]
+     ],
+     "say": "On the first of November, at one twenty-five euros to the dollar, the purchase and payable are recorded at a hundred and sixty thousand. At the year end, the payable is retranslated at one twenty: a hundred and sixty-six thousand six hundred and sixty-seven, an exchange loss of six thousand six hundred and sixty-seven. When Malvern pays at one twenty-two, it gains two thousand seven hundred and thirty-three in the new year."
+    },
+    {
+     "type": "key",
+     "big": "Inventory stays at $160,000",
+     "sub": [
+      "Non-monetary: not retranslated"
+     ],
+     "say": "The concentrate in inventory stays at a hundred and sixty thousand. It's non-monetary, so it isn't retranslated."
+    },
+    {
+     "type": "quiz",
+     "q": "Which item is retranslated at the closing rate?",
+     "opts": [
+      "Machinery bought in euros",
+      "A loan in euros",
+      "Inventory bought in euros",
+      "Share capital"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which item is retranslated at the closing rate? Pause and pick.",
+     "reveal": "It's B, the loan. It's a monetary item."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern has 500 bottles of a limited-edition cider that cost $8 each to make. Its usual price is $15, but the label is misspelt and a retailer will only pay $6. What value should go into the accounts?",
+   "Lower of cost ($8) and NRV ($6 less any selling costs): $6 or less. The write-down of at least $1,000 is charged to cost of sales now, not when sold. Inventory should never be carried above what it will realise."
+  ],
+  "acts": [
+   [
+    "Fixed production overheads are $300,000 a year; normal capacity is 200,000 cases. This year Malvern made only 150,000 cases. Calculate the fixed overhead per case for inventory and the amount expensed.",
+    "Absorb at normal capacity: $1.50 a case; 150,000 × 1.50 = 225,000 absorbed; $75,000 unabsorbed is expensed. (If production were abnormally high, absorb at actual so inventory isn't above cost.)"
+   ],
+   [
+    "Opening: 2,000 bottles at $1.00. Purchases: 6,000 at $1.10, then 4,000 at $1.25. Sales: 9,000 bottles. Calculate closing inventory using FIFO and the periodic weighted average.",
+    "Closing 3,000. FIFO: 3,000 × 1.25 = $3,750. WA: (2,000 + 6,600 + 5,000) ÷ 12,000 = 1.1333 → $3,400."
+   ],
+   [
+    "Classify under IAS 16, IAS 41 or IAS 2: (a) Teme Valley's dairy cows; (b) milk in the tank; (c) cheese made from it; (d) the cows' barn; (e) young apple saplings to be planted as bearer plants.",
+    "(a) IAS 41; (b) IAS 41 produce at harvest then IAS 2; (c) IAS 2; (d) IAS 16; (e) IAS 16 (bearer plants before maturity, at accumulated cost)."
+   ],
+   [
+    "A herd's fair value less costs to sell was $120,000 at the start of the year and $138,000 at the end, after selling animals for $10,000 (carrying value $9,500). Calculate the fair value gain for the year.",
+    "138,000 − (120,000 − 9,500) = $27,500 fair value gain in profit (plus the 500 gain on sale)."
+   ],
+   [
+    "An Irish subsidiary sells cider in Ireland in euros, pays its staff in euros, but was funded by a dollar loan from Malvern. What is its functional currency?",
+    "The euro: primary indicators (sales prices, costs, competitive environment) point to Ireland; financing is only a secondary indicator."
+   ],
+   [
+    "Malvern sells cider to a Paris bar chain for €100,000 on 1 December when €1.30 = $1. At 31 December the rate is €1.25 = $1, and the customer pays on 15 January at €1.28 = $1. Calculate the exchange differences.",
+    "Initial receivable $76,923. Year end €100,000 ÷ 1.25 = $80,000: gain $3,077. Received $78,125 on 15 January: loss $1,875 in the next year."
+   ]
+  ],
+  "case": [
+   "Malvern's inventory and orchards",
+   "At 31 December 20X7 Malvern holds 10,000 cases of cider at a cost of $9.50 a case, including 2,000 mislabelled cases with an NRV of $8.30. It also holds 20 tonnes of French concentrate bought for €80,000 on 1 December at €1.25 = $1 and unpaid at the year end (€1.20 = $1). Teme Valley Farms harvested 1,000 tonnes of apples (market price $900 a tonne, costs to sell $50,000) and its flock rose from $30,000 to $34,000 (FV less costs to sell).",
+   [
+    "Value the cider inventory.",
+    "Account for the concentrate at the year end.",
+    "Account for the harvest and the flock.",
+    "Explain why IAS 41 uses fair value rather than cost."
+   ],
+   "Cider: 8,000 × 9.50 + 2,000 × 8.30 = 76,000 + 16,600 = $92,600. Concentrate: inventory $64,000 (non-monetary, historical rate); payable retranslated to $66,667, loss $2,667 to profit. Harvest: produce $850,000 to inventory, gain in profit; flock gain $4,000 to profit. Fair value: biological transformation creates value continuously; cost is hard to allocate and not relevant; markets exist for many products."
+  ],
+  "exam": [
+   [
+    "Explain what is included in the cost of inventories under IAS 2 and how net realisable value is determined.",
+    4,
+    "Cost: purchase costs, conversion costs including production overheads based on normal capacity, other costs to bring to present location/condition (2). Excludes abnormal waste, storage, admin, selling (½ + ½). NRV: estimated selling price less costs to complete and sell (1)."
+   ],
+   [
+    "A company bought machinery for €500,000 when €1 = $0.80 and has a €500,000 loan from that date. At the year end €1 = $0.85. Explain and calculate the effect on the financial statements.",
+    4,
+    "Machinery is non-monetary: stays at $400,000 (1). The loan is monetary: retranslated at closing rate to $425,000 (1); exchange loss $25,000 in profit or loss (1); explanation of monetary/non-monetary distinction (1)."
+   ]
+  ],
+  "outcomes": [
+   "Measure inventory at the lower of cost and net realisable value",
+   "Apply FIFO and weighted average cost formulas",
+   "Identify biological assets and bearer plants",
+   "Measure biological assets and agricultural produce",
+   "Explain functional and presentation currency",
+   "Account for foreign currency transactions"
+  ],
+  "take": [
+   "Inventory: lower of cost and NRV",
+   "Overheads at normal capacity; FIFO or weighted average, not LIFO",
+   "Biological assets at fair value less costs to sell",
+   "Produce at harvest becomes IAS 2 cost; bearer plants are PPE",
+   "Functional currency is a fact, not a choice",
+   "Retranslate monetary items; leave non-monetary at historical rates"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "Cost per unit is $20. Selling price is $24, with $3 to complete and $2 to sell. What is each unit valued at?",
+   "a": 19,
+   "unit": "$",
+   "why": "NRV = 24 − 3 − 2 = 19, lower than cost.",
+   "video": "5.1"
+  },
+  {
+   "type": "sort",
+   "q": "Include in the cost of inventory?",
+   "cats": [
+    "Include",
+    "Exclude"
+   ],
+   "items": [
+    [
+     "Direct labour",
+     0
+    ],
+    [
+     "Factory rent",
+     0
+    ],
+    [
+     "Abnormal waste",
+     1
+    ],
+    [
+     "Selling costs",
+     1
+    ],
+    [
+     "Head office admin",
+     1
+    ],
+    [
+     "Materials",
+     0
+    ]
+   ],
+   "why": "Production costs at normal levels are included; waste, admin and selling costs are not.",
+   "video": "5.1"
+  },
+  {
+   "type": "num",
+   "q": "Opening 400 units at $10; purchased 600 at $12; 700 units sold. What is closing inventory under FIFO?",
+   "a": 3600,
+   "unit": "$",
+   "why": "Closing 300 units from the latest purchase at $12.",
+   "video": "5.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Which cost formula is NOT permitted under IAS 2?",
+   "opts": [
+    "FIFO",
+    "Weighted average",
+    "LIFO",
+    "Specific identification"
+   ],
+   "a": 2,
+   "why": "LIFO is prohibited.",
+   "video": "5.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each item at Teme Valley Farms to its standard.",
+   "pairs": [
+    [
+     "Apple trees",
+     "IAS 16"
+    ],
+    [
+     "Sheep",
+     "IAS 41"
+    ],
+    [
+     "Picked apples in store",
+     "IAS 2"
+    ],
+    [
+     "Apples still on the tree",
+     "IAS 41"
+    ]
+   ],
+   "why": "Bearer plants are PPE; living animals and growing produce are biological assets; harvested produce is inventory.",
+   "video": "5.3"
+  },
+  {
+   "type": "num",
+   "q": "At harvest, produce has a market value of $75,000 and costs to sell of $5,000. At what cost does it enter inventory?",
+   "a": 70000,
+   "unit": "$",
+   "why": "Fair value less costs to sell at the point of harvest.",
+   "video": "5.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is the strongest indicator of an entity's functional currency?",
+   "opts": [
+    "The currency of its share capital",
+    "The currency that mainly influences its selling prices",
+    "Its parent's currency",
+    "The currency of its bank account"
+   ],
+   "a": 1,
+   "why": "Sales prices and costs are primary indicators; financing is secondary.",
+   "video": "5.5"
+  },
+  {
+   "type": "num",
+   "q": "A €50,000 payable was recorded when €1.25 = $1. At the year end €1.20 = $1. What exchange loss is recognised (to the nearest $)?",
+   "a": 1667,
+   "unit": "$",
+   "why": "50,000 ÷ 1.20 = 41,667 − 40,000 = 1,667.",
+   "video": "5.6"
+  }
+ ]
+}

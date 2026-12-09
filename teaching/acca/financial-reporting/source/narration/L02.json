@@ -1,0 +1,530 @@
+{
+ "intro": "Welcome to Lecture 2, on property, plant and equipment, syllabus areas B1a to B1e and B11. This is the first of the transaction standards, and one of the most examined, because almost every company has PPE and it touches every primary statement. We'll cover three standards: IAS 16 Property, Plant and Equipment, IAS 23 Borrowing Costs and IAS 20 on government grants. At Malvern Orchard, Grace Bennett is dealing with a new apple press, a new bottling hall built with borrowed money, fermentation tanks with parts that wear out at different speeds, a warehouse that's gone up in value, and a government grant for energy-saving machinery.",
+ "outcomes": "By the end of this lecture you'll be able to calculate the initial cost of PPE, capitalise borrowing costs on self-constructed assets, distinguish capital from revenue expenditure and depreciate significant parts, calculate depreciation and handle changes in estimates, account for revaluations and disposals, and apply IAS 20 to government grants.",
+ "warmup": [
+  "Here's the warm-up. Malvern buys a delivery van for forty thousand dollars, pays two thousand for signwriting with the Malvern logo, one thousand two hundred for the first year's insurance, and six hundred for road tax. What is the cost of the van? Pause and work it out.",
+  "The cost is forty-two thousand dollars: the price plus the signwriting, which is part of getting the van ready for the way Malvern intends to use it. Insurance and road tax are running costs. They're paid for a year of use, so they're expensed over that year, with any unexpired part shown as a prepayment. That's the key distinction in IAS 16: costs to get the asset ready are capitalised, costs of running it are expensed."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: the cost of property, plant and equipment. Learning outcome B1a.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Property, plant and equipment",
+     "sub": [
+      "Tangible items held for use in production,",
+      "supply, rental or admin,",
+      "expected to be used for more than one period"
+     ],
+     "say": "First, the definition. Property, plant and equipment are tangible items held for use in the production or supply of goods or services, for rental to others, or for administrative purposes, and expected to be used during more than one period. Malvern's orchards' land, its buildings, presses, tanks, bottling lines and vans are all PPE. The apples growing on the trees aren't: they're biological assets under IAS 41, which we'll meet in Lecture 5. And note that the fruit trees themselves are bearer plants, which are treated as PPE."
+    },
+    {
+     "type": "table",
+     "heading": "Dismantling costs: a worked example",
+     "rows": [
+      [
+       "Cost of a waste-water plant",
+       1000000
+      ],
+      [
+       "Must remove it in 10 years: $300,000",
+       ""
+      ],
+      [
+       "PV at 8%: 300,000 × 0.463",
+       138900
+      ],
+      [
+       "Cost of the asset",
+       1138900,
+       "total"
+      ],
+      [
+       "Provision recognised",
+       138900
+      ]
+     ],
+     "say": "Cost also includes the initial estimate of dismantling and restoring the site, where there's an obligation. Say Malvern builds a waste-water treatment plant for a million dollars, and its permit requires it to remove the plant and restore the site in ten years, at an estimated three hundred thousand dollars. At eight percent, the present value is a hundred and thirty-eight thousand nine hundred. That's added to the asset's cost and recognised as a provision. Each year the provision unwinds, with a finance cost of eight percent, and the larger asset cost is depreciated. We'll come back to this in Lecture 8."
+    },
+    {
+     "type": "list",
+     "heading": "Other initial measurement points",
+     "items": [
+      "Deferred payment: cost is the cash price equivalent",
+      "Exchange of assets: fair value of what's given up",
+      "Recognition stops when the asset is ready for use",
+      "Costs of relocating are expensed"
+     ],
+     "say": "A few more points. If payment is deferred beyond normal credit terms, cost is the cash price equivalent, and the difference is interest. If an asset is acquired in exchange for another asset, cost is normally the fair value of the asset given up. Capitalising costs stops when the asset is in the location and condition to operate as intended; the costs of relocating or reorganising later are expensed."
+    },
+    {
+     "type": "ask",
+     "q": "Capitalise or not?",
+     "a": "Capitalise: 30,000 import duty, 6,000 foundations, 4,000 engineer's fee. Expense: 2,500 VAT recoverable (not a cost), 9,000 losses in first month.",
+     "say": "Pause and classify these Malvern costs for a new imported bottling machine: import duty of thirty thousand; recoverable sales tax of two thousand five hundred; concrete foundations, six thousand; the installing engineer's fee, four thousand; and losses of nine thousand in the first month while the line ran below capacity.",
+     "reveal": "Capitalise the import duty, the foundations and the engineer's fee. They're all needed to get the machine working. The recoverable sales tax isn't a cost, because Malvern gets it back. And the first month's operating losses are expensed: the machine was already capable of operating; it was just running below capacity."
+    }
+   ],
+   "act": [
+    "Your turn. A machine has a list price of $800,000 with a 5% trade discount. Delivery $15,000, site preparation $25,000, operator training $12,000, and a $3,000 share of head office admin. Calculate its cost. Pause the video and work it through.",
+    "Here's the answer. 760,000 plus 15,000 plus 25,000 equals $800,000. Training and admin are expensed."
+   ]
+  },
+  {
+   "open": "Topic two: self-constructed assets and borrowing costs. Learning outcome B1a.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Self-constructed assets",
+     "items": [
+      "Same principles as a purchased asset",
+      "Materials, labour, directly attributable overheads",
+      "Exclude abnormal waste",
+      "Exclude internal profit",
+      "Add borrowing costs under IAS 23"
+     ],
+     "say": "When a company builds its own asset, the same principles apply. The cost includes materials, labour and overheads that are directly attributable to the construction. Abnormal amounts of wasted material or labour are excluded, and so is any internal profit. If Malvern used its own staff to build part of the hall, their wages for that time are capitalised. And under IAS 23, borrowing costs are added."
+    },
+    {
+     "type": "table",
+     "heading": "General borrowings: the weighted average rate",
+     "rows": [
+      [
+       "$5m bank loan at 8%",
+       400000
+      ],
+      [
+       "$3m bond at 10%",
+       300000
+      ],
+      [
+       "Total $8m: interest",
+       700000,
+       "total"
+      ],
+      [
+       "Capitalisation rate: 700 ÷ 8,000",
+       "8.75%"
+      ]
+     ],
+     "say": "If the asset is funded from general borrowings rather than a specific loan, we use a weighted average capitalisation rate. Suppose Malvern has a five-million-dollar bank loan at eight percent and a three-million-dollar bond at ten percent. Total interest is seven hundred thousand on eight million: a rate of eight point seven five percent. That rate is applied to the expenditure on the asset, weighted for how long it was outstanding."
+    },
+    {
+     "type": "table",
+     "heading": "Applying the rate",
+     "rows": [
+      [
+       "$2m spent 1 April: × 8.75% × 9/12",
+       131250
+      ],
+      [
+       "$1m spent 1 October: × 8.75% × 3/12",
+       21875
+      ],
+      [
+       "Borrowing costs capitalised",
+       153125,
+       "total"
+      ]
+     ],
+     "say": "Say Malvern spends two million on the first of April and another million on the first of October. Two million times eight point seven five percent times nine twelfths is a hundred and thirty-one thousand two hundred and fifty. One million times the same rate times three twelfths is twenty-one thousand eight hundred and seventy-five. Total capitalised: a hundred and fifty-three thousand one hundred and twenty-five dollars."
+    },
+    {
+     "type": "ask",
+     "q": "Suspension",
+     "a": "Capitalise 10 months (exclude 2-month suspension): 6m × 8% × 10/12 = 400,000.",
+     "say": "Pause and think. Malvern's six-million-dollar eight percent loan funds a hall built over the whole year, but work stopped for two months in the summer because of a planning dispute. How much is capitalised?",
+     "reveal": "Capitalisation is suspended during extended periods when active development stops, so only ten months qualify: six million times eight percent times ten twelfths, four hundred thousand dollars. The other two months' interest, a hundred thousand, is expensed. A short, temporary delay that's a normal part of the process, such as waiting for concrete to set, wouldn't cause suspension."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern borrows $4m at 9% on 1 April to build a warehouse. Work begins 1 May and the warehouse is ready on 31 December (year end). $30,000 is earned on idle funds during construction. Calculate the borrowing costs to capitalise. Pause the video and work it through.",
+    "Here's the answer. Interest 1 May–31 Dec: 4m times 9% times 8/12 equals 240,000 less 30,000 equals $210,000 capitalised. April's 30,000 is expensed."
+   ]
+  },
+  {
+   "open": "Topic three: subsequent expenditure and significant parts. Learning outcomes B1b and B1e.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Spending on the bottling line this year",
+     "rows": [
+      [
+       "New labelling unit: extra capacity",
+       "Capitalise"
+      ],
+      [
+       "Replacement conveyor belt (a part)",
+       "Capitalise"
+      ],
+      [
+       "Annual service",
+       "Expense"
+      ],
+      [
+       "Repainting",
+       "Expense"
+      ],
+      [
+       "Major safety inspection every 3 years",
+       "Capitalise"
+      ]
+     ],
+     "say": "Let's classify Malvern's spending on its bottling line. A new labelling unit adds capacity, so it's capitalised. A replacement conveyor belt is a part being replaced, so it's capitalised and the old belt derecognised. The annual service and repainting are day-to-day costs, expensed. And the major safety inspection every three years is capitalised as a separate component and depreciated over three years, until the next inspection."
+    },
+    {
+     "type": "journal",
+     "heading": "Replacing the tank lining after 4 years",
+     "rows": [
+      [
+       "Accumulated depreciation (old lining)",
+       120000,
+       ""
+      ],
+      [
+       "PPE: old lining cost",
+       "",
+       120000
+      ],
+      [
+       "PPE: new lining",
+       135000,
+       ""
+      ],
+      [
+       "Cash",
+       "",
+       135000
+      ]
+     ],
+     "say": "Here's the replacement of the fermentation tank lining after four years. The old lining is fully depreciated, so we remove its cost and accumulated depreciation of a hundred and twenty thousand. The new lining, costing a hundred and thirty-five thousand, is capitalised and depreciated over its four-year life."
+    },
+    {
+     "type": "text",
+     "heading": "Why depreciate parts separately?",
+     "paras": [
+      "Matches the charge to the way each part wears out",
+      "Avoids big repair expenses in some years",
+      "Makes replacement a capital item, not a cost spike",
+      "Gives a more faithful carrying amount"
+     ],
+     "say": "Why bother with significant parts? Because it matches depreciation to the way each part actually wears out. If Malvern depreciated the whole tank over twenty years, the lining would be under-depreciated, and every four years there'd be a big expense for its replacement. Componentisation smooths that out and gives a more faithful carrying amount."
+    },
+    {
+     "type": "ask",
+     "q": "Componentise a building",
+     "a": "Roof 400,000 ÷ 20 = 20,000; lift 150,000 ÷ 15 = 10,000; structure 1,450,000 ÷ 50 = 29,000; total 59,000.",
+     "say": "Pause and try this. Malvern's new office cost two million dollars: the roof, four hundred thousand, lasts twenty years; the lift, a hundred and fifty thousand, lasts fifteen; the rest lasts fifty years. What's the annual depreciation?",
+     "reveal": "Roof: four hundred thousand over twenty is twenty thousand. Lift: a hundred and fifty thousand over fifteen is ten thousand. The structure: one million four hundred and fifty thousand over fifty is twenty-nine thousand. Total fifty-nine thousand dollars a year."
+    }
+   ],
+   "act": [
+    "Your turn. A delivery truck costs $150,000, of which $30,000 is the engine (life 5 years). the body lasts 10 years with nil residual. Calculate annual depreciation. Pause the video and work it through.",
+    "Here's the answer. Engine 30,000 divided by 5 equals 6,000. body 120,000 divided by 10 equals 12,000. total $18,000."
+   ]
+  },
+  {
+   "open": "Topic four: depreciation and changes in estimates. Learning outcome B1e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Depreciation: the key points",
+     "items": [
+      "Starts when the asset is available for use",
+      "Land usually isn't depreciated",
+      "Review life, residual value and method each year",
+      "Continues even if fair value rises",
+      "Stops on derecognition or held for sale"
+     ],
+     "say": "Some key rules. Depreciation starts when the asset is available for use, even if it's not yet being used. Land usually has an unlimited life, so isn't depreciated, which is why we split land and buildings. The useful life, residual value and method are reviewed at least each year end. Depreciation continues even if the asset's fair value rises above its carrying amount. And it stops when the asset is derecognised or classified as held for sale."
+    },
+    {
+     "type": "table",
+     "heading": "Change in residual value: the vans",
+     "rows": [
+      [
+       "Cost $80,000, residual $8,000, 4 years",
+       ""
+      ],
+      [
+       "After 1 year: CA",
+       62000
+      ],
+      [
+       "Residual revised to $2,000",
+       ""
+      ],
+      [
+       "New charge: (62,000 − 2,000) ÷ 3",
+       20000,
+       "total"
+      ]
+     ],
+     "say": "Changes in residual value are handled the same way as changes in life. Malvern's vans cost eighty thousand with an eight thousand residual over four years. After one year, the carrying amount is sixty-two thousand. If the residual is revised to two thousand, the remaining depreciable amount is sixty thousand, spread over the remaining three years: twenty thousand a year, from now on."
+    },
+    {
+     "type": "compare",
+     "heading": "Estimate or policy?",
+     "cols": [
+      "Change in estimate",
+      "Change in policy"
+     ],
+     "rows": [
+      [
+       "",
+       "Useful life, residual value",
+       "Cost model to revaluation*"
+      ],
+      [
+       "",
+       "Depreciation method",
+       "Inventory: FIFO to weighted avg"
+      ],
+      [
+       "",
+       "Prospective",
+       "Retrospective"
+      ],
+      [
+       "",
+       "No restatement",
+       "Restate comparatives"
+      ]
+     ],
+     "say": "The exam often tests the difference between a change in estimate and a change in policy. Useful life, residual value and even the depreciation method are estimates, applied prospectively. A change in policy, such as changing the inventory cost formula, is applied retrospectively with restated comparatives. One quirk: switching from the cost model to the revaluation model is a change in policy, but IAS 8 lets it be treated as a revaluation under IAS 16, without restating the past."
+    },
+    {
+     "type": "ask",
+     "q": "Mid-year purchase",
+     "a": "Equipment 1 April: 120,000 ÷ 10 × 9/12 = 9,000 in year 1.",
+     "say": "Pause and try this. Malvern buys equipment for a hundred and twenty thousand on the first of April. It has a ten-year life, no residual, and Malvern charges depreciation on a monthly basis. Its year ends on the thirty-first of December. What's the charge for the first year?",
+     "reveal": "A hundred and twenty thousand over ten years is twelve thousand a year. For nine months, from April to December, it's nine thousand dollars. Always read the question for whether depreciation is time-apportioned or charged for a full year."
+    }
+   ],
+   "act": [
+    "Your turn. A bottling machine cost $240,000 on 1 January 20X3 with a 12-year life. On 1 January 20X7 its remaining life is revised to 5 years. Calculate the 20X7 charge. Pause the video and work it through.",
+    "Here's the answer. CA at 1 Jan 20X7: 240,000 minus 4 times 20,000 equals 160,000. divided by 5 equals $32,000 a year."
+   ]
+  },
+  {
+   "open": "Topic five: revaluation and disposal. Learning outcomes B1c to B1e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "IAS 16 revaluation requirements",
+     "items": [
+      "Fair value at the revaluation date",
+      "Revalue the whole class of assets",
+      "Revalue often enough to stay current",
+      "Depreciate the revalued amount",
+      "Disclose the carrying amount under the cost model"
+     ],
+     "say": "The IAS 16 requirements for revaluation: carry the asset at fair value at the revaluation date, less later depreciation and impairment. The whole class must be revalued, so a company can't cherry-pick the assets that have gone up. Revaluations must be frequent enough that the carrying amount doesn't differ materially from fair value: every year for volatile assets, every three to five years for stable ones. And depreciation is then based on the revalued amount."
+    },
+    {
+     "type": "table",
+     "heading": "A fall after a gain",
+     "rows": [
+      [
+       "Year 1: carrying amount",
+       500000
+      ],
+      [
+       "Revalued to",
+       600000
+      ],
+      [
+       "Gain to OCI",
+       100000
+      ],
+      [
+       "Year 3: revalued down to",
+       450000
+      ],
+      [
+       "Loss: 100,000 to surplus, rest to profit",
+       "see notes"
+      ]
+     ],
+     "say": "What if a revalued asset later falls in value? The loss is first set against any revaluation surplus on that same asset, through other comprehensive income, and only the excess is charged to profit or loss. The reverse applies too: a gain that reverses a loss previously charged to profit is credited to profit, up to the amount of that loss, and the rest goes to OCI."
+    },
+    {
+     "type": "journal",
+     "heading": "Transferring excess depreciation",
+     "rows": [
+      [
+       "Revaluation surplus",
+       50000,
+       ""
+      ],
+      [
+       "Retained earnings",
+       "",
+       50000
+      ]
+     ],
+     "say": "Each year, Malvern can transfer the excess depreciation from the revaluation surplus to retained earnings. On the warehouse it's fifty thousand a year: the new charge of a hundred thousand less the historical cost charge of fifty thousand. This goes through the statement of changes in equity, not through profit or loss, and it's optional. It means the surplus shrinks as the gain is realised through use."
+    },
+    {
+     "type": "table",
+     "heading": "Disposal of the warehouse",
+     "rows": [
+      [
+       "Proceeds",
+       3100000
+      ],
+      [
+       "Carrying amount: 3,000,000 − 200,000",
+       -2800000
+      ],
+      [
+       "Gain in profit or loss",
+       300000,
+       "total"
+      ],
+      [
+       "Surplus left: 1.5m − 100,000",
+       1400000
+      ],
+      [
+       "Moved to retained earnings",
+       "via SOCIE"
+      ]
+     ],
+     "say": "Now the disposal. Two years after revaluation, Malvern sells the warehouse for three point one million. Its carrying amount is three million less two years' depreciation: two point eight million. The gain of three hundred thousand goes to profit or loss. The remaining revaluation surplus, one point four million after two years' transfers, is moved to retained earnings in the statement of changes in equity. It is never recycled through profit or loss."
+    }
+   ],
+   "act": [
+    "Your turn. The warehouse (cost $2m, 40 years, revalued to $3m after 10 years) is sold two years later for $3.1m. Calculate the gain and explain what happens to the revaluation surplus. Pause the video and work it through.",
+    "Here's the answer. CA equals 3,000,000 minus 2 times 100,000 equals 2,800,000. gain 300,000 in profit. Remaining surplus (1.5m less transfers of 100,000 equals 1.4m) moves to retained earnings in the SOCIE, not through profit."
+   ]
+  },
+  {
+   "open": "Topic six: government grants. Learning outcome B11a.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Grants related to assets or income",
+     "cols": [
+      "Related to assets",
+      "Related to income"
+     ],
+     "rows": [
+      [
+       "",
+       "Buy or build long-term assets",
+       "Everything else"
+      ],
+      [
+       "",
+       "Deferred income",
+       "Credit income in the SPL"
+      ],
+      [
+       "",
+       "or deduct from cost",
+       "or deduct from the expense"
+      ],
+      [
+       "",
+       "Over the asset's life",
+       "When the costs are expensed"
+      ]
+     ],
+     "say": "IAS 20 distinguishes grants related to assets, whose main condition is that the company buys or builds long-term assets, from grants related to income, which is everything else. Asset grants are shown as deferred income or deducted from the asset's cost. Income grants are either shown as other income or deducted from the related expense, such as wages, in the period the cost is incurred."
+    },
+    {
+     "type": "table",
+     "heading": "The machinery grant: deferred income method",
+     "rows": [
+      [
+       "Machinery cost",
+       3000000
+      ],
+      [
+       "Depreciation: 3m ÷ 10",
+       300000
+      ],
+      [
+       "Grant income: 600,000 ÷ 10",
+       60000
+      ],
+      [
+       "Deferred income, end of year 1",
+       540000
+      ],
+      [
+       "Current: 60,000; non-current",
+       480000
+      ]
+     ],
+     "say": "Here's Malvern's grant with the deferred income method. Machinery is shown at three million and depreciated at three hundred thousand a year. The six hundred thousand grant is released at sixty thousand a year. At the end of year one, deferred income is five hundred and forty thousand: sixty thousand is current, because it'll be released next year, and four hundred and eighty thousand is non-current. Exam questions often test that split."
+    },
+    {
+     "type": "table",
+     "heading": "Repaying the grant after 3 years",
+     "rows": [
+      [
+       "Grant received",
+       600000
+      ],
+      [
+       "Released: 3 × 60,000",
+       -180000
+      ],
+      [
+       "Deferred income remaining",
+       420000
+      ],
+      [
+       "Repayment required",
+       600000
+      ],
+      [
+       "Charge to profit: 600 − 420",
+       180000,
+       "total"
+      ]
+     ],
+     "say": "If Malvern breaks the grant's conditions after three years, say by selling the machinery early, and must repay the full six hundred thousand: first use up the remaining deferred income of four hundred and twenty thousand, then charge the other hundred and eighty thousand straight to profit or loss. Under the deduct-from-cost method, you'd add the repayment back to the asset's carrying amount and charge the extra depreciation that would have been recognised to date."
+    },
+    {
+     "type": "ask",
+     "q": "Grant for jobs",
+     "a": "Grant related to income: recognise 50,000 a year as the wages are paid, over two years (or deduct from staff costs).",
+     "say": "Pause and think. Malvern receives a hundred thousand dollars to create ten new jobs and keep them for two years. How is it recognised?",
+     "reveal": "It's a grant related to income: it compensates wage costs. So it's recognised in profit or loss as those wages are expensed, fifty thousand in each of the two years, either as other income or deducted from staff costs. Any received in advance is deferred income. If Malvern doesn't keep the jobs, it becomes repayable."
+    }
+   ],
+   "act": [
+    "Your turn. A $900,000 grant is received for machinery costing $4.5m with a 15-year life. Show the effect on profit and the SOFP at the end of year 1 using the deferred income method. Pause the video and work it through.",
+    "Here's the answer. Depreciation 300,000. grant income 60,000. net 240,000. Machinery 4,200,000. deferred income 840,000 (60,000 current, 780,000 non-current)."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: The new bottling hall. Malvern built a new bottling hall during 20X7. Costs: land $1.2m. construction $4.8m. site manager's salary $90,000 for the 9-month build. a $6m 8% loan from 1 January, work began 1 April and finished 31 December. $25,000 earned on idle funds. an opening party $15,000. The building (excluding land) has a 40-year life from 1 January 20X8. A $500,000 government grant was received for the building's solar roof. There are 4 questions. Try each one before the answer.",
+  "Question 1. The cost is the land, one point two million, construction, four point eight million, the site manager's salary, ninety thousand, because it's directly attributable, and borrowing costs. Interest for nine months is six million times eight percent times nine twelfths, three hundred and sixty thousand, less twenty-five thousand of investment income: three hundred and thirty-five thousand. Total, six million four hundred and twenty-five thousand dollars. The party is expensed. The interest for January to March, a hundred and twenty thousand, is expensed too.",
+  "Question 2. Land isn't depreciated. The building is the total less land: five million two hundred and twenty-five thousand, over forty years: a hundred and thirty thousand six hundred and twenty-five dollars a year.",
+  "Question 3. It's a grant related to an asset. Either show it as deferred income and release twelve thousand five hundred a year over the building's forty-year life, or deduct it from the building's cost, which reduces depreciation by the same amount.",
+  "Question 4. IAS 16 doesn't allow a company to revalue just one asset. If Malvern revalues the bottling hall, it must revalue its whole class of land and buildings, and keep them up to date. That stops cherry-picking assets that have risen in value."
+ ],
+ "case_a": [
+  "$6,425,000: land, construction, salary, borrowing costs 335,000; party expensed",
+  "Building 5,225,000 ÷ 40 = $130,625; land not depreciated",
+  "Deferred income, $12,500 a year, or deduct from cost",
+  "Revaluation must cover the whole class of land and buildings"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Explain when borrowing costs must be capitalised under IAS 23 and calculate the amount for a $2m 10% loan used for a construction lasting six months, with $8,000 of investment income. Pause the video and plan your answer.",
+   "Here's how the marks go. Capitalise directly attributable borrowing costs on a qualifying asset, from when expenditure, borrowing and activities begin until substantially ready. 2m times 10% times 6/12 equals 100,000 minus 8,000 equals $92,000."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. A building cost $1,000,000 with a 50-year life. After 10 years it is revalued to $1,200,000. Calculate the revaluation gain, the new depreciation charge and the annual reserve transfer. Pause the video and plan your answer.",
+   "Here's how the marks go. CA 800,000. gain 400,000 to OCI. New depreciation 1,200,000 divided by 40 equals 30,000. HC depreciation 20,000. excess transfer 10,000 a year."
+  ]
+ ],
+ "close": "Here are the takeaways. One: the cost of PPE includes the purchase price and directly attributable costs, including dismantling, but not training, admin or launch costs. Two: capitalise borrowing costs on a qualifying asset only while active construction is under way, less investment income. Three: capitalise replacements and major inspections, expense servicing, and depreciate significant parts separately. Four: changes in useful life, residual value and method are changes in estimate, applied prospectively. Five: revaluation gains go to OCI; depreciate the revalued amount; disposal gains go to profit, and the surplus moves to retained earnings. And six: grants are matched to the costs they compensate. Do the Lecture 2 exercises next. In Lecture 3 we look at investment property and intangible assets. Thanks for watching."
+}

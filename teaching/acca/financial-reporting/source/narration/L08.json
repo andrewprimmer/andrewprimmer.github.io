@@ -1,0 +1,517 @@
+{
+ "intro": "Welcome to Lecture 8, on provisions, contingencies and events after the reporting period, syllabus area B7. These two standards, IAS 37 and IAS 10, are about uncertainty and timing: what to do about obligations whose amount or timing isn't known, and about events that happen after the year end but before the accounts are signed. Both are heavily examined, often in scenario-based objective test questions that ask you to classify a situation. Malvern Orchard has a busy year end: a café is suing it, it's suing a glass supplier, it's closing a plant, a customer has gone bust and there's been a fire.",
+ "outcomes": "By the end of this lecture you'll be able to explain why a provisions standard is needed, distinguish legal from constructive obligations, recognise and measure provisions, account for contingent liabilities and assets, apply IAS 37 to warranties, onerous contracts, decommissioning and restructuring, and distinguish adjusting from non-adjusting events.",
+ "warmup": [
+  "Here's the warm-up. Malvern's lawyer says there's a sixty percent chance it will lose a three-hundred-thousand-dollar claim from a café that says Malvern's cider made its customers ill. Owen wants to say nothing until the case is decided. What should go in the accounts? Pause and decide.",
+  "Malvern should recognise a provision. The past event is supplying the cider. Sixty percent means an outflow is more likely than not, so it's probable. And the amount can be reliably estimated: for a single obligation, the most likely outcome, three hundred thousand dollars. Saying nothing until the case is decided would overstate this year's profit and understate liabilities, which is exactly what IAS 37 is designed to stop."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why a standard, and when to recognise a provision. Learning outcomes B7a and B7c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "How 'big bath' accounting worked ($m)",
+     "rows": [
+      [
+       "Year 1 (bad year): profit before",
+       1.0
+      ],
+      [
+       "Big provision for 'restructuring'",
+       -3.0
+      ],
+      [
+       "Reported loss",
+       -2.0,
+       "total"
+      ],
+      [
+       "Year 2: release unused provision",
+       2.0
+      ],
+      [
+       "Year 2 profit boosted",
+       "yes"
+      ]
+     ],
+     "say": "Here's the trick IAS 37 was designed to stop. In a bad year, management announced a huge provision for vague future costs, making the loss bigger: a big bath. New managers liked this because it blamed their predecessors. In later years, the unused provision was released to profit, making results look better. Profit was moved between years, and users couldn't trust either year's figure."
+    },
+    {
+     "type": "table",
+     "heading": "Provisions versus other liabilities",
+     "rows": [
+      [
+       "Trade payables: invoiced",
+       "Certain"
+      ],
+      [
+       "Accruals: received, not invoiced",
+       "Small uncertainty"
+      ],
+      [
+       "Provisions",
+       "Uncertain timing or amount"
+      ]
+     ],
+     "say": "Provisions are distinguished from other liabilities by their uncertainty. Trade payables are for goods received and invoiced: amount and timing are certain. Accruals are for goods or services received but not yet invoiced: there's a little uncertainty. Provisions involve real uncertainty about timing or amount, which is why IAS 37 sets strict criteria."
+    },
+    {
+     "type": "list",
+     "heading": "The past obligating event",
+     "items": [
+      "An event that leaves no realistic alternative to settling",
+      "Legally enforceable, or",
+      "Creates valid expectations (constructive)",
+      "Only obligations existing at the year end",
+      "Independent of future actions"
+     ],
+     "say": "The key idea is the obligating event: a past event that leaves the entity no realistic alternative to settling the obligation. Only obligations that exist independently of the entity's future actions are provided for. A fine for pollution that's already happened is an obligation. The cost of fitting filters to stop future pollution isn't, because Malvern could avoid it by changing how it operates, or stopping."
+    },
+    {
+     "type": "ask",
+     "q": "Self-insurance",
+     "a": "No provision: no obligation until a fire happens; possible future losses are not liabilities.",
+     "say": "Pause and think. Malvern doesn't insure its warehouses. Instead, Owen wants to set aside a provision of two hundred thousand a year in case of fire. Is that a provision?",
+     "reveal": "No. Until a fire happens, there's no past event and no obligation to anyone. Possible future losses aren't liabilities. Malvern can keep cash aside, or transfer an amount within equity to a reserve, but it can't charge a provision against profit. If there is a fire, the loss is recognised then."
+    }
+   ],
+   "act": [
+    "Your turn. For each, decide whether Malvern needs a provision: (a) a $2m general 'rainy day' reserve. (b) a fine for a pollution leak in November, estimated at $50,000. (c) staff training planned for next year. (d) legal costs of a case it will probably lose. Pause the video and work it through.",
+    "Here's the answer. (a) No: no obligation. (b) Yes: past event, probable, estimable. (c) No: avoidable future cost. (d) Yes, if the obligating event has happened and the outflow is probable."
+   ]
+  },
+  {
+   "open": "Topic two: legal and constructive obligations. Learning outcome B7b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Malvern's orchard land",
+     "rows": [
+      [
+       "Law requires clean-up of contamination",
+       "Legal obligation"
+      ],
+      [
+       "No law; Malvern's published green policy",
+       "Constructive obligation"
+      ],
+      [
+       "No law; no policy; no practice",
+       "No obligation"
+      ]
+     ],
+     "say": "Here's a classic IAS 37 example, adapted to Malvern. Its orchards were contaminated by old pesticides. If the law requires clean-up, there's a legal obligation. If there's no law, but Malvern has a widely published policy of cleaning up any land it contaminates, and has always done so, there's a constructive obligation. If there's no law, no policy and no practice, there's no obligation and no provision."
+    },
+    {
+     "type": "text",
+     "heading": "Draft legislation",
+     "paras": [
+      "A law not yet passed is not an obligation",
+      "Unless it's virtually certain to be enacted as drafted",
+      "Then treat it as if already law",
+      "Example: a tax on single-use plastic bottles"
+     ],
+     "say": "What about a law that's still being debated? A future law isn't an obligation until it's enacted, unless it's virtually certain to be enacted as drafted. In that case, treat it as if it already exists. If the government announces a charge for past plastic pollution, and it's virtually certain to pass, Malvern may need a provision now."
+    },
+    {
+     "type": "compare",
+     "heading": "When does a board decision create an obligation?",
+     "cols": [
+      "No obligation yet",
+      "Obligation"
+     ],
+     "rows": [
+      [
+       "",
+       "Board decides privately",
+       "Announced to those affected"
+      ],
+      [
+       "",
+       "Plan still flexible",
+       "Detailed plan, started"
+      ],
+      [
+       "",
+       "Could change its mind",
+       "Valid expectation created"
+      ],
+      [
+       "",
+       "No provision",
+       "Provision"
+      ]
+     ],
+     "say": "A board decision alone doesn't create an obligation, because the board can reverse it. It becomes constructive when the decision is communicated to those affected in enough detail to create a valid expectation that it will be carried out, for example by announcing a closure to staff, or by starting to carry it out. That's the basis of the restructuring rules we'll see shortly."
+    },
+    {
+     "type": "ask",
+     "q": "Smoke filters",
+     "a": "No provision for fitting filters (avoidable). Provide for fines only once non-compliance has occurred and a fine is probable.",
+     "say": "Pause and think. A new law requires Malvern to fit smoke filters to its boilers by the thirtieth of June 20X8. At the year end of the thirty-first of December 20X7, no filters have been fitted. Should Malvern provide for the cost? What if, a year later, it still hasn't fitted them?",
+     "reveal": "At the thirty-first of December 20X7, no provision: there's no obligation to fit filters, because Malvern could avoid it, say by changing its boilers or closing the plant. A year later, still without filters, it has broken the law. There's still no provision for fitting them, but if a fine for non-compliance is probable, it should provide for the fine."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern has a long-standing, well-known practice of replacing any bottle of cider customers complain about, though the law doesn't require it. Is there an obligation? What about a new environmental law that will require filters to be fitted by next year? Pause the video and work it through.",
+    "Here's the answer. Refunds: constructive obligation from past practice, so provide (expected value). Filters: no present obligation until the law requires fitting and Malvern can avoid it by future actions (e.g. stopping production). provide only for fines on non-compliance once due."
+   ]
+  },
+  {
+   "open": "Topic three: measuring provisions. Learning outcome B7d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "A single obligation: the café claim",
+     "rows": [
+      [
+       "Lose and pay $300,000",
+       "60%"
+      ],
+      [
+       "Settle for $100,000",
+       "25%"
+      ],
+      [
+       "Win, pay nothing",
+       "15%"
+      ],
+      [
+       "Most likely outcome",
+       300000,
+       "total"
+      ]
+     ],
+     "say": "For a single obligation, the best estimate is usually the most likely outcome. For the café claim, a sixty percent chance of paying three hundred thousand makes that the provision. IAS 37 also says to consider other possible outcomes: if they were mostly much higher, the provision would be adjusted up. An expected value of two hundred and five thousand isn't appropriate here, because Malvern will never actually pay that amount."
+    },
+    {
+     "type": "table",
+     "heading": "Discounting: a provision paid in 3 years",
+     "rows": [
+      [
+       "Expected cost in 3 years",
+       500000
+      ],
+      [
+       "PV at 6%: × 0.840",
+       420000
+      ],
+      [
+       "Year 1 unwinding: 6% × 420,000",
+       25200
+      ],
+      [
+       "Provision at end of year 1",
+       445200,
+       "total"
+      ]
+     ],
+     "say": "Where the effect of the time value of money is material, a provision is discounted at a pre-tax rate. A five-hundred-thousand-dollar payment due in three years has a present value at six percent of four hundred and twenty thousand. Each year, the discount unwinds: twenty-five thousand two hundred in year one, charged as a finance cost, taking the provision to four hundred and forty-five thousand two hundred."
+    },
+    {
+     "type": "list",
+     "heading": "Other points",
+     "items": [
+      "Risks and uncertainties: consider, but don't overstate",
+      "Future events: e.g. expected new technology",
+      "Gains on expected disposals: ignored",
+      "Reimbursement: separate asset, net in SPL allowed",
+      "Use only for its original purpose"
+     ],
+     "say": "Some other rules. Uncertainty should be considered, but it doesn't justify excessive provisions. Future events, such as cheaper clean-up technology, are taken into account if there's sufficient evidence. Gains on expected asset disposals are ignored. A reimbursement is a separate asset, though the expense can be shown net. And a provision can only be used for the expenditure it was originally set up for."
+    },
+    {
+     "type": "ask",
+     "q": "Changing estimates",
+     "a": "Reduce provision to 220,000: credit 80,000 to profit. A change in estimate, not an error.",
+     "say": "Pause and think. Last year Malvern provided three hundred thousand for the café claim. This year the café offers to settle for two hundred and twenty thousand, and Malvern will accept. What happens?",
+     "reveal": "Provisions are reviewed at each year end and adjusted to the current best estimate. The provision is reduced to two hundred and twenty thousand, and the eighty thousand reduction is credited to profit or loss. It's a change in estimate, applied in the current year, not a prior period error."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern sold 2,000 juice presses with a 1-year warranty. 85% will need no repair, 10% minor repairs at $50, 5% major repairs at $400. Calculate the provision. Pause the video and work it through.",
+    "Here's the answer. 2,000 times (10% times 50 plus 5% times 400) equals 2,000 times (5 plus 20) equals $50,000."
+   ]
+  },
+  {
+   "open": "Topic four: contingent liabilities and assets. Learning outcome B7e.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "The full decision table",
+     "rows": [
+      [
+       "Outflow probable, measurable",
+       "Provision"
+      ],
+      [
+       "Outflow probable, not measurable",
+       "Disclose (rare)"
+      ],
+      [
+       "Outflow possible",
+       "Disclose"
+      ],
+      [
+       "Outflow remote",
+       "No disclosure"
+      ],
+      [
+       "Inflow virtually certain",
+       "Recognise asset"
+      ],
+      [
+       "Inflow probable",
+       "Disclose"
+      ]
+     ],
+     "say": "Here's the full picture. For obligations: probable and measurable, a provision; probable but genuinely not measurable, which is extremely rare, a disclosed contingent liability; possible, disclose; remote, nothing at all. For assets: virtually certain, recognise; probable, disclose a contingent asset; otherwise, nothing."
+    },
+    {
+     "type": "list",
+     "heading": "Disclosures for a contingent liability",
+     "items": [
+      "Brief description of its nature",
+      "Estimate of financial effect",
+      "Uncertainties about amount or timing",
+      "Possibility of any reimbursement"
+     ],
+     "say": "When a contingent liability is disclosed, the notes give a brief description of its nature and, where practicable, an estimate of its financial effect, an indication of the uncertainties, and the possibility of any reimbursement. In rare cases, if disclosure would seriously prejudice the company's position in a dispute, it can give just the general nature and the reason for not saying more."
+    },
+    {
+     "type": "text",
+     "heading": "Why the asymmetry?",
+     "paras": [
+      "Recognising uncertain gains could overstate profit",
+      "Prudence: caution under uncertainty",
+      "Liabilities: probable → recognise",
+      "Assets: virtually certain → recognise",
+      "Criticised as inconsistent but still the rule"
+     ],
+     "say": "Why are assets and liabilities treated differently? Mainly prudence: recognising an uncertain gain, such as a lawsuit Malvern expects to win, could overstate profit and assets. So contingent assets need virtual certainty, while provisions need only probability. Critics say it's inconsistent and leaves out useful information, but it's still the rule in IAS 37."
+    },
+    {
+     "type": "ask",
+     "q": "Guarantee",
+     "a": "Present obligation from the guarantee; outflow possible but not probable: disclose a contingent liability. If supplier fails: provide.",
+     "say": "Pause and think. Malvern has guaranteed a two-hundred-thousand-dollar bank loan for a struggling apple supplier. At the year end, the supplier is still paying the bank, but things are getting worse. What does Malvern show?",
+     "reveal": "Signing the guarantee is a past event, and Malvern has a present obligation to stand behind the loan. But at the year end an outflow is possible rather than probable, because the supplier is still paying. So Malvern discloses a contingent liability. If the supplier defaults, or default becomes probable, Malvern makes a provision for its best estimate of what it will pay."
+    }
+   ],
+   "act": [
+    "Your turn. Classify: (a) a claim against Malvern its lawyers think is possible but unlikely to succeed. (b) a claim against Malvern that will probably succeed. (c) Malvern's insurance claim that will probably succeed. (d) an insurance claim the insurer has agreed in writing to pay. Pause the video and work it through.",
+    "Here's the answer. (a) Contingent liability: disclose. (b) Provision. (c) Contingent asset: disclose. (d) Virtually certain: recognise the asset (receivable)."
+   ]
+  },
+  {
+   "open": "Topic five: warranties, onerous contracts, decommissioning and restructuring. Learning outcome B7f.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Decommissioning the waste-water plant ($)",
+     "rows": [
+      [
+       "Plant cost",
+       1000000
+      ],
+      [
+       "Decommissioning PV added",
+       138900
+      ],
+      [
+       "Total asset: depreciate over 10 years",
+       1138900
+      ],
+      [
+       "Year 1 depreciation",
+       113890
+      ],
+      [
+       "Year 1 unwinding: 8% × 138,900",
+       11112
+      ],
+      [
+       "Provision at end of year 1",
+       150012,
+       "total"
+      ]
+     ],
+     "say": "Decommissioning is where IAS 37 meets IAS 16. The obligation arises when the plant is built, so the present value of the clean-up, a hundred and thirty-eight thousand nine hundred, is recognised as a provision and added to the plant's cost. The total of one million one hundred and thirty-eight thousand nine hundred is depreciated over ten years, a hundred and thirteen thousand eight hundred and ninety a year. The discount unwinds at eight percent, eleven thousand one hundred and twelve in year one, as a finance cost. After ten years, the provision will have grown to three hundred thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Onerous lease of an empty warehouse",
+     "rows": [
+      [
+       "Unavoidable costs: 2 years' service charges",
+       60000
+      ],
+      [
+       "Sublet income expected",
+       -20000
+      ],
+      [
+       "Provision for onerous costs",
+       40000,
+       "total"
+      ],
+      [
+       "The lease itself",
+       "ROU asset: test impairment"
+      ]
+     ],
+     "say": "Onerous contracts also arise with leases. If Malvern has moved out of a leased warehouse, the right-of-use asset is tested for impairment under IAS 36. Any other unavoidable costs, such as service charges it must still pay, less expected sublet income, are an onerous contract provision. Here, sixty thousand of service charges less twenty thousand of sublet income gives a provision of forty thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Pear Cider closure: what's provided ($)",
+     "rows": [
+      [
+       "Redundancy pay",
+       400000
+      ],
+      [
+       "Lease termination penalty",
+       50000
+      ],
+      [
+       "Retraining staff who stay",
+       "exclude"
+      ],
+      [
+       "Relocating equipment",
+       "exclude"
+      ],
+      [
+       "Future operating losses",
+       "exclude"
+      ],
+      [
+       "Restructuring provision",
+       450000,
+       "total"
+      ]
+     ],
+     "say": "Here's the restructuring provision for the Pear Cider closure, with a lease termination penalty added. Redundancy and the penalty are direct costs of the restructuring, necessarily entailed by it and not associated with ongoing activities: four hundred and fifty thousand. Retraining and relocating relate to the continuing business, so they're excluded. Future operating losses are excluded too, unless they arise from an onerous contract."
+    },
+    {
+     "type": "ask",
+     "q": "Restructuring timing",
+     "a": "Board decision only on 20 Dec, announced 15 Jan: no provision at 31 Dec; disclose as a non-adjusting event.",
+     "say": "Pause and think. Suppose the board decided on the twentieth of December to close the Pear Cider plant, but didn't announce it until the fifteenth of January. Is there a provision at the thirty-first of December?",
+     "reveal": "No. At the year end there was only a board decision, which created no valid expectation in staff or customers, so there's no constructive obligation. The announcement in January is a non-adjusting event after the reporting period: if material, it's disclosed, but no provision is made in the 20X7 accounts."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern's waste-water plant (cost $1m) must be removed in 10 years at $300,000. PV at 8% is $138,900. Show the entries in year 1. Separately, Malvern announced on 1 December the closure of its Pear Cider plant: redundancy $400,000, retraining $80,000, expected operating losses $150,000. What is the provision? Pause the video and work it through.",
+    "Here's the answer. Plant: debit PPE 138,900, credit provision 138,900. depreciation (1,138,900 divided by 10) 113,890. unwinding 8% times 138,900 equals 11,112 finance cost, so provision 150,012. Restructuring: announced, so provide $400,000 redundancy only."
+   ]
+  },
+  {
+   "open": "Topic six: events after the reporting period. Learning outcome B7g.",
+   "deep": [
+    {
+     "type": "flow",
+     "heading": "The period IAS 10 covers",
+     "items": [
+      "31 Dec: reporting date",
+      "Jan–Feb: events happen",
+      "10 March: accounts authorised",
+      "April: AGM, after the period"
+     ],
+     "say": "IAS 10 covers events, favourable and unfavourable, between the end of the reporting period and the date the financial statements are authorised for issue, usually when the board approves them. Events after that date, even before the shareholders' meeting, are outside IAS 10. Companies must disclose the date of authorisation and who gave it."
+    },
+    {
+     "type": "table",
+     "heading": "Adjusting events: more examples",
+     "rows": [
+      [
+       "Settlement of a court case at year end",
+       "Adjust provision"
+      ],
+      [
+       "Customer insolvency",
+       "Adjust receivable"
+      ],
+      [
+       "Inventory sold below cost",
+       "Write down to NRV"
+      ],
+      [
+       "Cost of assets bought before year end",
+       "Adjust"
+      ],
+      [
+       "Fraud or errors discovered",
+       "Correct"
+      ]
+     ],
+     "say": "More adjusting events: settling a court case that was pending at the year end; a customer's insolvency, which shows its debt was already doubtful; selling inventory after the year end below cost, which gives evidence of NRV; finalising the cost of assets bought before the year end; and discovering fraud or errors that show the accounts were wrong."
+    },
+    {
+     "type": "table",
+     "heading": "Non-adjusting events: disclose",
+     "rows": [
+      [
+       "Major business combination",
+       "Disclose"
+      ],
+      [
+       "Plan to discontinue an operation",
+       "Disclose"
+      ],
+      [
+       "Destruction of assets by fire or flood",
+       "Disclose"
+      ],
+      [
+       "Share issues or buybacks",
+       "Disclose"
+      ],
+      [
+       "Big changes in prices or exchange rates",
+       "Disclose"
+      ]
+     ],
+     "say": "Non-adjusting events, disclosed if material: a major business combination, announcing a plan to discontinue an operation, destruction of assets by fire or flood, share issues, and abnormally large changes in prices or exchange rates. The disclosure gives the nature of the event and an estimate of its financial effect, or a statement that an estimate can't be made."
+    },
+    {
+     "type": "ask",
+     "q": "Going concern",
+     "a": "Not a going concern: accounts must not be prepared on a going concern basis, even though the event is after the year end.",
+     "say": "Pause and think. In February, Malvern's main bank withdraws its facilities, and the directors decide they have no realistic alternative but to put the company into liquidation. The year end was the thirty-first of December. What happens to the 20X7 accounts?",
+     "reveal": "This is the exception in IAS 10. If, after the year end, management determines that it intends to liquidate the entity or has no realistic alternative but to do so, the financial statements must not be prepared on a going concern basis. The whole basis of accounting changes, with assets typically measured at realisable values. It's not just a disclosure."
+    }
+   ],
+   "act": [
+    "Your turn. Classify these February events for a 31 December year end: (a) a December sale returned as faulty. (b) a fall in the value of investments. (c) the discovery of a fraud in November. (d) a major acquisition. (e) a strike that halts production. Pause the video and work it through.",
+    "Here's the answer. (a) Adjusting. (b) non-adjusting. (c) adjusting (condition at year end). (d) non-adjusting. (e) non-adjusting (unless it threatens going concern)."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Malvern's year-end items. At 31 December 20X7: a café claims $300,000. lawyers say Malvern will probably lose. Malvern is suing its glass supplier for $80,000 and will probably win. on 1 December the board announced the closure of the Pear Cider plant (redundancy $400,000, retraining $80,000, operating losses to closure $150,000). in January a supermarket owing $120,000 went into liquidation. (5) on 10 February a fire destroyed a warehouse holding $250,000 of cider. There are 4 questions. Try each one before the answer.",
+  "Question 1. The café claim is a present obligation from supplying the cider, with a probable outflow that can be estimated: provide three hundred thousand. The claim against the glass supplier is a contingent asset: probable, so it's disclosed, but not recognised until virtually certain.",
+  "Question 2. The closure was announced on the first of December, creating a constructive obligation, so a provision is needed. Only direct costs are included: redundancy of four hundred thousand. Retraining relates to the continuing business, and future operating losses aren't provided for.",
+  "Question 3. The supermarket's liquidation in January is evidence that the receivable was impaired at the year end: an adjusting event, so the hundred and twenty thousand is written off in 20X7. The fire in February arose after the year end: a non-adjusting event, disclosed with its nature and an estimate of the loss of two hundred and fifty thousand, assuming it doesn't threaten going concern.",
+  "Question 4. Under the accruals basis, profit reflects obligations arising from events in the year, not when cash is paid. The café was supplied, and the closure announced, in 20X7, so the obligations exist at the year end. Leaving them out would overstate profit and net assets, and wouldn't be a faithful representation."
+ ],
+ "case_a": [
+  "Café: provision $300,000. Glass: disclose contingent asset",
+  "$400,000 redundancy only",
+  "Supermarket: adjusting, write off $120,000. Fire: non-adjusting, disclose",
+  "Accruals: obligations from past events exist now, even if paid later"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Explain the criteria for recognising a provision under IAS 37 and distinguish a provision from a contingent liability. Pause the video and plan your answer.",
+   "Here's how the marks go. Present obligation (legal or constructive) from a past event. probable outflow of economic benefits. reliable estimate. Contingent liability: possible obligation, or present obligation not probable/measurable: disclosed, not recognised."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. Explain the difference between adjusting and non-adjusting events after the reporting period, with one example of each. Pause the video and plan your answer.",
+   "Here's how the marks go. Adjusting: evidence of conditions existing at the reporting date. amounts adjusted e.g. post year-end insolvency of a customer, NRV evidence. Non-adjusting: conditions arising after. disclosed if material e.g. fire, share issue, acquisition."
+  ]
+ ],
+ "close": "Here are the takeaways. One: recognise a provision only for a present obligation from a past event, with a probable outflow and a reliable estimate. Two: obligations can be legal or constructive, but never just intentions. Three: measure at the best estimate, expected value for many items, the most likely outcome for one, discounted if material. Four: disclose contingent liabilities unless remote; disclose contingent assets only if probable, and recognise them when virtually certain. Five: onerous contracts at the lower of the cost to fulfil and the cost to exit; decommissioning added to the asset; restructuring for direct costs once announced. And six: adjust for events that show conditions at the year end, and disclose material events that arise after it. Do the Lecture 8 exercises next. In Lecture 9 we cover tax, reporting performance and earnings per share. Thanks for watching."
+}

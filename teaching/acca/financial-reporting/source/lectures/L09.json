@@ -1,0 +1,665 @@
+{
+ "meta": {
+  "n": 9,
+  "short": "Tax, reporting performance and EPS",
+  "title": "Tax, reporting performance and earnings per share",
+  "week": 9,
+  "ch": "B8a–B8c, B9c–B9f",
+  "part": "Accounting for transactions",
+  "e2": "E2 areas B9 (income taxes), B16 (basis of preparation), B17 (EPS) and C1 (IFRS S1)",
+  "summary": "IAS 12, IAS 8, IAS 33 and IFRS S1: current tax and over- or under-provisions, temporary differences and deferred tax, material items, changes in policies and estimates and prior period errors, basic EPS with bonus, full price and rights issues, diluted EPS, and the core content of IFRS S1."
+ },
+ "videos": [
+  {
+   "id": "9.1",
+   "title": "Current tax",
+   "lecture": "Lecture 9 · Tax, reporting performance and EPS",
+   "take": "The tax charge is this year's estimate, plus any under-provision or less any over-provision from last year, plus the deferred tax movement",
+   "read": "Syllabus B8a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern estimated last year's tax at $400,000. The tax authority actually wants $420,000. What now?"
+    },
+    {
+     "type": "define",
+     "big": "Current tax",
+     "sub": [
+      "Tax payable on this year's taxable profit,",
+      "at the rates enacted by the year end"
+     ],
+     "say": "Current tax is the amount payable on the taxable profit for the period, using tax rates enacted or substantively enacted by the year end. It's a liability until paid."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's tax charge for 20X7 ($)",
+     "rows": [
+      [
+       "Current year estimate",
+       520000
+      ],
+      [
+       "Under-provision for 20X6: 420 − 400",
+       20000
+      ],
+      [
+       "Increase in deferred tax",
+       30000
+      ],
+      [
+       "Tax charge in profit or loss",
+       570000,
+       "total"
+      ]
+     ],
+     "say": "Last year's estimate of four hundred thousand was settled at four hundred and twenty: an under-provision of twenty thousand, added to this year's charge. It's a change in estimate, not an error. This year's estimate is five hundred and twenty thousand, and deferred tax rose by thirty. Total charge: five hundred and seventy thousand."
+    },
+    {
+     "type": "table",
+     "heading": "In the statement of financial position",
+     "rows": [
+      [
+       "Current tax payable",
+       520000
+      ],
+      [
+       "Deferred tax liability",
+       "non-current"
+      ]
+     ],
+     "say": "On the statement of financial position, the current tax liability is just this year's estimate: five hundred and twenty thousand. The under-provision has already been paid."
+    },
+    {
+     "type": "quiz",
+     "q": "Last year's estimate $90,000; settled $82,000; this year's estimate $110,000. The tax charge (ignoring deferred tax) is…",
+     "opts": [
+      "$110,000",
+      "$118,000",
+      "$102,000",
+      "$82,000"
+     ],
+     "answer": 2,
+     "say": "Quick check. Last year's estimate ninety thousand, settled at eighty-two. This year's estimate a hundred and ten. What's the charge? Pause and pick.",
+     "reveal": "It's C. An over-provision of eight thousand reduces it to a hundred and two thousand."
+    }
+   ]
+  },
+  {
+   "id": "9.2",
+   "title": "Deferred tax",
+   "lecture": "Lecture 9 · Tax, reporting performance and EPS",
+   "take": "Deferred tax arises on temporary differences between an asset's carrying amount and its tax base; taxable differences create a liability",
+   "read": "Syllabus B8b–B8c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The tax authority lets Malvern write off machinery much faster than the accounts do. Why does that create a liability?"
+    },
+    {
+     "type": "formula",
+     "heading": "Temporary difference",
+     "big": "Carrying amount − tax base",
+     "sub": [
+      "Tax base: the amount the tax authority recognises"
+     ],
+     "say": "A temporary difference is the difference between an asset's or liability's carrying amount and its tax base. With accelerated tax depreciation, the tax base falls faster than the carrying amount."
+    },
+    {
+     "type": "compare",
+     "heading": "Two kinds of difference",
+     "cols": [
+      "Taxable",
+      "Deductible"
+     ],
+     "rows": [
+      [
+       "Asset",
+       "CA > tax base",
+       "CA < tax base"
+      ],
+      [
+       "Gives",
+       "Deferred tax liability",
+       "Deferred tax asset"
+      ],
+      [
+       "Example",
+       "Fast tax allowances",
+       "Provisions taxed later"
+      ]
+     ],
+     "say": "If an asset's carrying amount exceeds its tax base, the difference is taxable: Malvern will pay more tax later, so there's a deferred tax liability. Deductible differences give a deferred tax asset."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's plant ($)",
+     "rows": [
+      [
+       "Carrying amount",
+       3000000
+      ],
+      [
+       "Tax base",
+       2200000
+      ],
+      [
+       "Temporary difference",
+       800000
+      ],
+      [
+       "DTL at 25%",
+       200000,
+       "total"
+      ],
+      [
+       "Opening DTL",
+       170000
+      ],
+      [
+       "Charge to profit",
+       30000,
+       "total"
+      ]
+     ],
+     "say": "Malvern's plant has a carrying amount of three million and a tax base of two point two million: a temporary difference of eight hundred thousand. At twenty-five percent, the deferred tax liability is two hundred thousand. It was a hundred and seventy last year, so thirty thousand is charged to profit."
+    },
+    {
+     "type": "quiz",
+     "q": "Carrying amount $500,000; tax base $380,000; tax rate 20%. Deferred tax liability?",
+     "opts": [
+      "$24,000",
+      "$120,000",
+      "$100,000",
+      "$76,000"
+     ],
+     "answer": 0,
+     "say": "Quick check. Carrying amount five hundred thousand, tax base three eighty, rate twenty percent. Deferred tax? Pause and pick.",
+     "reveal": "It's A. A hundred and twenty thousand times twenty percent: twenty-four thousand."
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "title": "Policies, estimates, errors and material items",
+   "lecture": "Lecture 9 · Tax, reporting performance and EPS",
+   "take": "Policy changes and prior period errors are applied retrospectively; estimate changes prospectively; material items are disclosed separately",
+   "read": "Syllabus B9c–B9d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Grace finds an error in last year's accounts, and wants to change the inventory policy. How are these handled?"
+    },
+    {
+     "type": "compare",
+     "heading": "IAS 8: three kinds of change",
+     "cols": [
+      "Retrospective",
+      "Prospective"
+     ],
+     "rows": [
+      [
+       "Applies to",
+       "Policy changes, errors",
+       "Estimate changes"
+      ],
+      [
+       "Comparatives",
+       "Restated",
+       "Not restated"
+      ],
+      [
+       "Example",
+       "FIFO to weighted average",
+       "Useful life revised"
+      ]
+     ],
+     "say": "IAS 8 treats policy changes and prior period errors retrospectively: restate the comparatives and opening retained earnings as if the new policy had always applied, or the error had never happened. Changes in estimates are prospective: they affect this year and future years."
+    },
+    {
+     "type": "table",
+     "heading": "Correcting a prior period error ($)",
+     "rows": [
+      [
+       "20X6 depreciation omitted",
+       60000
+      ],
+      [
+       "Restate 20X6: PPE and profit down",
+       -60000
+      ],
+      [
+       "Opening 20X7 RE adjusted",
+       -60000,
+       "total"
+      ]
+     ],
+     "say": "Malvern forgot sixty thousand of depreciation in 20X6. It doesn't just charge it this year. It restates the 20X6 comparatives and adjusts opening retained earnings in the statement of changes in equity."
+    },
+    {
+     "type": "list",
+     "heading": "Material items: disclose separately",
+     "items": [
+      "Large inventory write-downs",
+      "Restructuring costs",
+      "Disposals of PPE or investments",
+      "Litigation settlements",
+      "Reversals of provisions"
+     ],
+     "say": "Separately, IAS 1 requires material items of income and expense to be disclosed separately, by nature and amount: large write-downs, restructurings, disposals, settlements and reversals of provisions. Users need them to judge underlying performance."
+    },
+    {
+     "type": "quiz",
+     "q": "Changing the depreciation method from straight-line to reducing balance is…",
+     "opts": [
+      "A change in accounting policy",
+      "A change in estimate",
+      "A prior period error",
+      "Ignored"
+     ],
+     "answer": 1,
+     "say": "Quick check. Changing the depreciation method: which kind of change? Pause and pick.",
+     "reveal": "It's B, a change in estimate, applied prospectively."
+    }
+   ]
+  },
+  {
+   "id": "9.4",
+   "title": "Basic earnings per share",
+   "lecture": "Lecture 9 · Tax, reporting performance and EPS",
+   "take": "Basic EPS = profit attributable to ordinary shareholders ÷ weighted average shares; bonus issues are treated as if they'd always been there; rights issues have a bonus element",
+   "read": "Syllabus B9e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern made $6 million profit for its ordinary shareholders. How much per share?"
+    },
+    {
+     "type": "formula",
+     "heading": "Basic EPS",
+     "big": "Earnings ÷ weighted average shares",
+     "sub": [
+      "Earnings: after tax, NCI and preference dividends"
+     ],
+     "say": "Basic EPS is profit attributable to ordinary shareholders, after tax, non-controlling interests and irredeemable preference dividends, divided by the weighted average number of ordinary shares in issue."
+    },
+    {
+     "type": "table",
+     "heading": "Full price issue on 1 April (shares)",
+     "rows": [
+      [
+       "10m × 3/12",
+       2500000
+      ],
+      [
+       "12m × 9/12",
+       9000000
+      ],
+      [
+       "Weighted average",
+       11500000,
+       "total"
+      ],
+      [
+       "EPS: $6m ÷ 11.5m",
+       "52.2¢"
+      ]
+     ],
+     "say": "Malvern had ten million shares, and issued two million at full market price on the first of April. Weight each number by the time in issue: eleven point five million. EPS is fifty-two point two cents."
+    },
+    {
+     "type": "compare",
+     "heading": "Bonus issue or rights issue?",
+     "cols": [
+      "Bonus issue",
+      "Rights issue"
+     ],
+     "rows": [
+      [
+       "Cash raised",
+       "None",
+       "Yes, below market"
+      ],
+      [
+       "Treatment",
+       "As if from the start",
+       "Bonus fraction × time"
+      ],
+      [
+       "Comparatives",
+       "Restate",
+       "Restate by the fraction"
+      ]
+     ],
+     "say": "A bonus issue raises no cash, so it's treated as if the shares were always in issue, and last year's EPS is restated. A rights issue is below market price, so it contains a bonus element: apply the bonus fraction, market price over theoretical ex-rights price, to the shares before the issue."
+    },
+    {
+     "type": "quiz",
+     "q": "Profit $2m; 4m shares all year; a 1 for 4 bonus issue in October. EPS?",
+     "opts": [
+      "50¢",
+      "40¢",
+      "45¢",
+      "44¢"
+     ],
+     "answer": 1,
+     "say": "Quick check. Profit two million, four million shares, then a one-for-four bonus issue in October. What's EPS? Pause and pick.",
+     "reveal": "It's B. Treat five million shares as in issue all year: forty cents."
+    }
+   ]
+  },
+  {
+   "id": "9.5",
+   "title": "Diluted earnings per share",
+   "lecture": "Lecture 9 · Tax, reporting performance and EPS",
+   "take": "Diluted EPS assumes convertibles are converted and options exercised: add back the after-tax interest saved, and add the extra shares",
+   "read": "Syllabus B9e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's convertible bondholders could get 2 million new shares. What would EPS be then?"
+    },
+    {
+     "type": "key",
+     "big": "Why diluted EPS?",
+     "sub": [
+      "Warns shareholders how EPS",
+      "could fall if rights are used"
+     ],
+     "say": "Diluted EPS warns shareholders how much EPS could fall if holders of convertibles and options turn them into shares. It's a worst-case figure for today's earnings."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's convertible bonds",
+     "rows": [
+      [
+       "Basic earnings ($)",
+       6000000
+      ],
+      [
+       "Add back interest: 369,140 × 75%",
+       276855
+      ],
+      [
+       "Diluted earnings ($)",
+       6276855,
+       "total"
+      ],
+      [
+       "Shares: 10m + 2m",
+       12000000
+      ],
+      [
+       "Diluted EPS",
+       "52.3¢"
+      ]
+     ],
+     "say": "For the convertible, assume conversion at the start of the year. Add back the interest that wouldn't have been paid, net of tax at twenty-five percent: two hundred and seventy-six thousand eight hundred and fifty-five. Add two million shares. Diluted EPS is fifty-two point three cents, against basic EPS of sixty cents with ten million shares."
+    },
+    {
+     "type": "table",
+     "heading": "Share options: free shares",
+     "rows": [
+      [
+       "Options: 1m at $2.00",
+       ""
+      ],
+      [
+       "Average market price $2.50",
+       ""
+      ],
+      [
+       "Shares bought at fair value: 2m ÷ 2.50",
+       800000
+      ],
+      [
+       "Free shares: 1m − 800,000",
+       200000,
+       "total"
+      ]
+     ],
+     "say": "For options, only the free element dilutes. A million options at two dollars raise two million; at the average price of two fifty, that would buy eight hundred thousand shares. The other two hundred thousand are issued for nothing: add them to the denominator."
+    },
+    {
+     "type": "quiz",
+     "q": "Options over 500,000 shares at $4; average price $5. How many free shares?",
+     "opts": [
+      "500,000",
+      "100,000",
+      "400,000",
+      "125,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Options over five hundred thousand shares at four dollars, average price five dollars. How many free shares? Pause and pick.",
+     "reveal": "It's B. Two million raised buys four hundred thousand at five dollars, so a hundred thousand are free."
+    }
+   ]
+  },
+  {
+   "id": "9.6",
+   "title": "IFRS S1: sustainability-related disclosures",
+   "lecture": "Lecture 9 · Tax, reporting performance and EPS",
+   "take": "IFRS S1 requires disclosure of sustainability-related risks and opportunities that could affect cash flows, finance or the cost of capital, under four pillars",
+   "read": "Syllabus B9f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's investors want to know how drought or water shortages could hit future profits."
+    },
+    {
+     "type": "define",
+     "big": "IFRS S1 objective",
+     "sub": [
+      "Disclose sustainability-related risks and opportunities",
+      "useful to investors and lenders"
+     ],
+     "say": "IFRS S1's objective is that companies disclose information about sustainability-related risks and opportunities that's useful to investors and lenders in making decisions about providing resources."
+    },
+    {
+     "type": "list",
+     "heading": "Scope",
+     "items": [
+      "Risks and opportunities that could affect",
+      "cash flows, access to finance, or cost of capital",
+      "over the short, medium or long term",
+      "Published with the financial statements"
+     ],
+     "say": "Its scope is any sustainability-related risk or opportunity that could reasonably be expected to affect the company's cash flows, access to finance or cost of capital, over any time horizon. The disclosures are published at the same time as the financial statements."
+    },
+    {
+     "type": "flow",
+     "heading": "Core content: four pillars",
+     "items": [
+      "Governance",
+      "Strategy",
+      "Risk management",
+      "Metrics and targets"
+     ],
+     "say": "The core content has four pillars: governance, the oversight of these risks; strategy, their effect on the business model; risk management, how they're identified and managed; and metrics and targets, how performance is measured."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is NOT one of the four IFRS S1 pillars?",
+     "opts": [
+      "Governance",
+      "Strategy",
+      "Auditing",
+      "Metrics and targets"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which is not one of the four pillars? Pause and pick.",
+     "reveal": "It's C, auditing. The fourth pillar is risk management."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern's accounting profit is $2m, but its taxable profit is $1.6m because the tax authority gives faster allowances on new machinery. Tax is 25%. Should the tax charge be $400,000 or $500,000?",
+   "Current tax payable is $400,000 (25% × 1.6m). But Malvern will pay more tax later when the allowances run out. IAS 12 recognises a deferred tax liability for the $400,000 temporary difference (× 25% = $100,000), so the total charge is $500,000, matching tax to the accounting profit."
+  ],
+  "acts": [
+   [
+    "Malvern's 20X6 estimate was $350,000, settled at $335,000. The 20X7 estimate is $480,000. The deferred tax liability rose from $120,000 to $150,000. Calculate the tax charge and the liabilities.",
+    "Charge: 480,000 − 15,000 over-provision + 30,000 = $495,000. SOFP: current tax 480,000; DTL 150,000 (non-current)."
+   ],
+   [
+    "Malvern revalued land from $1m to $1.6m (tax base $1m) and its plant has CA $2.4m and tax base $1.8m. Tax rate 25%. Opening DTL $100,000. Calculate the closing DTL and how the movement is split.",
+    "Plant 600,000 × 25% = 150,000; land 600,000 × 25% = 150,000; closing DTL 300,000. Movement 200,000: 150,000 to OCI (revaluation), 50,000 to profit."
+   ],
+   [
+    "Classify and explain the treatment: (a) a change from FIFO to weighted average; (b) revising a warranty provision; (c) discovering that 20X6 revenue was overstated by $200,000; (d) a $1.2m restructuring cost.",
+    "(a) Policy: retrospective, restate. (b) Estimate: prospective, current year. (c) Prior period error: restate 20X6 and opening RE. (d) Material item: disclose separately by nature and amount."
+   ],
+   [
+    "Malvern: profit $6m; 10m shares at 1 January; 1 for 4 rights issue at $2 on 1 October when the market price was $3. Calculate the TERP, the weighted average and EPS.",
+    "TERP (4 × 3 + 2) ÷ 5 = 2.80. Factor 3 ÷ 2.80. Weighted: 10m × 9/12 × 3/2.8 = 8,035,714 + 12.5m × 3/12 = 3,125,000 → 11,160,714. EPS 53.8¢."
+   ],
+   [
+    "Basic earnings $6m, 10m shares. $5m convertible bonds (interest $369,140, tax 25%) convert into 2m shares; 1m options at $2 when the average price is $2.50. Calculate diluted EPS.",
+    "Earnings 6,276,855; shares 10m + 2m + 0.2m = 12.2m; diluted EPS 51.4¢."
+   ],
+   [
+    "Give one example for Malvern under each IFRS S1 pillar.",
+    "Governance: board committee overseeing water and climate risk. Strategy: shifting to drought-resistant apple varieties. Risk management: process for assessing harvest risk. Metrics and targets: water used per litre of cider; emissions target."
+   ]
+  ],
+  "case": [
+   "Malvern's performance reporting",
+   "For 20X7 Malvern's profit before tax is $8.57m. Current tax is estimated at $520,000; 20X6 tax was under-provided by $20,000; the DTL rose by $30,000. A $60,000 depreciation error in 20X6 has been found. Malvern had 10m shares at 1 January and made a 1 for 4 rights issue at $2 on 1 October (market price $3). Its $5m convertible bonds (interest $369,140) could convert into 2m shares. Assume tax at 25% and profit after tax of $6m attributable to ordinary shareholders.",
+   [
+    "Calculate the tax charge.",
+    "How is the error corrected?",
+    "Calculate basic EPS.",
+    "Calculate diluted EPS for the convertible and explain why it's disclosed."
+   ],
+   "Tax charge 520,000 + 20,000 + 30,000 = $570,000. Error: retrospective: restate 20X6 (PPE −60,000, profit −60,000) and adjust opening RE in SOCIE. Basic: 6m ÷ 11,160,714 = 53.8¢. Diluted: (6m + 276,855) ÷ (11,160,714 + 2m) = 47.7¢; warns of the potential fall if bonds convert."
+  ],
+  "exam": [
+   [
+    "Explain why deferred tax is recognised, and calculate the deferred tax liability for an asset with a carrying amount of $900,000 and a tax base of $600,000 at 20%.",
+    4,
+    "Accruals: matches tax to accounting profit; future tax consequences of recovering assets at carrying amount (2). TD 300,000 × 20% = $60,000 DTL (2)."
+   ],
+   [
+    "A company's profit is $3m and it had 6m shares at the start of the year. On 1 July it made a 1 for 3 bonus issue. Calculate EPS and the restated prior year EPS if last year's was 45¢.",
+    4,
+    "Shares 8m treated as in issue all year (1); EPS 3m ÷ 8m = 37.5¢ (1). Restate prior year × 3/4 (1) = 33.75¢ (1)."
+   ]
+  ],
+  "outcomes": [
+   "Account for current tax and over- or under-provisions",
+   "Explain temporary differences and calculate deferred tax",
+   "Account for policy changes, estimates, errors and material items",
+   "Calculate basic EPS with bonus, full price and rights issues",
+   "Calculate diluted EPS for convertibles and options",
+   "Describe the objective, scope and core content of IFRS S1"
+  ],
+  "take": [
+   "Tax charge = current estimate ± prior year adjustment + deferred tax movement",
+   "Deferred tax = temporary difference × tax rate",
+   "Policies and errors retrospective; estimates prospective",
+   "Basic EPS: weighted shares; bonus elements as if from the start",
+   "Diluted EPS adds back after-tax interest and free shares",
+   "IFRS S1: governance, strategy, risk management, metrics and targets"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "This year's tax estimate is $300,000. Last year was over-provided by $12,000. Deferred tax fell by $8,000. What is the tax charge?",
+   "a": 280000,
+   "unit": "$",
+   "why": "300,000 − 12,000 − 8,000.",
+   "video": "9.1"
+  },
+  {
+   "type": "num",
+   "q": "An asset has a carrying amount of $750,000 and a tax base of $450,000. The tax rate is 25%. What is the deferred tax liability?",
+   "a": 75000,
+   "unit": "$",
+   "why": "300,000 × 25%.",
+   "video": "9.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Deferred tax on a revaluation surplus is charged to…",
+   "opts": [
+    "Profit or loss",
+    "Other comprehensive income",
+    "Current tax",
+    "Share premium"
+   ],
+   "a": 1,
+   "why": "Deferred tax follows the item it relates to.",
+   "video": "9.2"
+  },
+  {
+   "type": "sort",
+   "q": "How is each change accounted for under IAS 8?",
+   "cats": [
+    "Retrospective",
+    "Prospective"
+   ],
+   "items": [
+    [
+     "Change from FIFO to weighted average",
+     0
+    ],
+    [
+     "Revised useful life",
+     1
+    ],
+    [
+     "Prior year error",
+     0
+    ],
+    [
+     "Revised bad debt allowance",
+     1
+    ],
+    [
+     "Revised warranty provision",
+     1
+    ]
+   ],
+   "why": "Policies and errors are retrospective; estimates prospective.",
+   "video": "9.3"
+  },
+  {
+   "type": "num",
+   "q": "A company had 8m shares and issued 2m at full price on 1 October. The year end is 31 December. What is the weighted average number of shares?",
+   "a": 8500000,
+   "unit": "",
+   "why": "8m + 2m × 3/12.",
+   "video": "9.4"
+  },
+  {
+   "type": "num",
+   "q": "Market price $5; 1 for 4 rights issue at $3. What is the theoretical ex-rights price (in $)?",
+   "a": 4.6,
+   "unit": "$",
+   "why": "(4 × 5 + 3) ÷ 5 = 4.60.",
+   "video": "9.4"
+  },
+  {
+   "type": "num",
+   "q": "Options over 600,000 shares at $3 are outstanding; the average market price is $4. How many free shares are added for diluted EPS?",
+   "a": 150000,
+   "unit": "",
+   "why": "600,000 × (4 − 3) ÷ 4.",
+   "video": "9.5"
+  },
+  {
+   "type": "order",
+   "q": "Put the four IFRS S1 core content pillars in the order the standard presents them.",
+   "items": [
+    "Governance",
+    "Strategy",
+    "Risk management",
+    "Metrics and targets"
+   ],
+   "why": "The same four pillars as the TCFD recommendations.",
+   "video": "9.6"
+  }
+ ]
+}

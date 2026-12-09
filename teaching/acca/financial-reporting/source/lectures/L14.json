@@ -1,0 +1,653 @@
+{
+ "meta": {
+  "n": 14,
+  "short": "Analysing and interpreting financial statements",
+  "title": "Analysing and interpreting financial statements",
+  "week": 14,
+  "ch": "C1a–C4a",
+  "part": "Interpretation",
+  "e2": "E2 area E (analysis of financial statements)",
+  "summary": "Profitability, liquidity, efficiency, gearing and investor ratios, interpreting them against prior years, competitors and industry averages, using cash flow and other information to advise stakeholders, the limitations of financial statements and of ratio analysis, and interpreting not-for-profit and public sector entities."
+ },
+ "videos": [
+  {
+   "id": "14.1",
+   "title": "Profitability ratios",
+   "lecture": "Lecture 14 · Analysing and interpreting financial statements",
+   "take": "Gross margin, operating margin, ROCE and asset turnover show how well the business earns profit from its sales and its capital",
+   "read": "Syllabus C2a–C2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern's revenue rose 23% this year. Is it really doing better?"
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's profitability",
+     "rows": [
+      [
+       "Gross margin: 17,600 ÷ 46,800",
+       "37.6% (40.0%)"
+      ],
+      [
+       "Op. margin: 10,300 ÷ 46,800",
+       "22.0% (23.0%)"
+      ],
+      [
+       "ROCE: 10,300 ÷ 47,000",
+       "21.9% (23.8%)"
+      ],
+      [
+       "Asset turnover: 46,800 ÷ 47,000",
+       "1.00 (1.03)"
+      ]
+     ],
+     "say": "Here are Malvern's profitability ratios for 20X7, with 20X6 in brackets. Gross margin has fallen from forty to thirty-seven point six percent; operating margin from twenty-three to twenty-two; return on capital employed from twenty-three point eight to twenty-one point nine; and asset turnover slightly."
+    },
+    {
+     "type": "formula",
+     "heading": "Return on capital employed",
+     "big": "PBIT ÷ capital employed",
+     "sub": [
+      "Capital employed = equity + NCI + non-current liabilities"
+     ],
+     "say": "ROCE is profit before interest and tax divided by capital employed: equity, including NCI, plus non-current liabilities. It's the key measure of how well management uses the capital entrusted to it."
+    },
+    {
+     "type": "key",
+     "big": "ROCE = margin × turnover",
+     "sub": [
+      "22.0% × 1.00 ≈ 21.9%"
+     ],
+     "say": "ROCE breaks down into operating margin times asset turnover. Malvern's fall comes mainly from lower margins."
+    },
+    {
+     "type": "quiz",
+     "q": "Revenue $5m; operating profit $600,000; capital employed $4m. ROCE?",
+     "opts": [
+      "12%",
+      "15%",
+      "8%",
+      "125%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Revenue five million, operating profit six hundred thousand, capital employed four million. ROCE? Pause and pick.",
+     "reveal": "It's B. Six hundred thousand over four million: fifteen percent."
+    }
+   ]
+  },
+  {
+   "id": "14.2",
+   "title": "Liquidity and efficiency ratios",
+   "lecture": "Lecture 14 · Analysing and interpreting financial statements",
+   "take": "Current and quick ratios show short-term liquidity; inventory, receivables and payables days show how working capital is managed",
+   "read": "Syllabus C2a–C2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Profit is good. But can Malvern pay its bills?"
+    },
+    {
+     "type": "table",
+     "heading": "Liquidity ($000)",
+     "rows": [
+      [
+       "Current ratio: 12,000 ÷ 8,000",
+       "1.50 (1.80)"
+      ],
+      [
+       "Quick ratio: (12,000 − 2,525) ÷ 8,000",
+       "1.18 (1.35)"
+      ]
+     ],
+     "say": "The current ratio, current assets over current liabilities, has fallen from one point eight to one point five. The quick ratio, which excludes inventory, has fallen from one point three five to one point one eight. Both are still comfortable, but falling."
+    },
+    {
+     "type": "table",
+     "heading": "Efficiency (days)",
+     "rows": [
+      [
+       "Inventory: 2,525 ÷ 29,200 × 365",
+       "32 (28)"
+      ],
+      [
+       "Receivables: 6,400 ÷ 46,800 × 365",
+       "50 (41)"
+      ],
+      [
+       "Payables: 4,200 ÷ 29,200 × 365",
+       "53 (45)"
+      ]
+     ],
+     "say": "Efficiency ratios measure working capital in days. Inventory days have risen from twenty-eight to thirty-two, receivables days from forty-one to fifty, and payables days from forty-five to fifty-three."
+    },
+    {
+     "type": "list",
+     "heading": "What might explain it?",
+     "items": [
+      "New subsidiary: farm debtors pay slowly",
+      "Bigger supermarket contracts, longer terms",
+      "Holding more stock after the harvest",
+      "Paying suppliers later to protect cash"
+     ],
+     "say": "Possible reasons: Teme Valley's customers pay more slowly; new supermarket contracts give longer credit; more inventory is held after the harvest; and Malvern may be paying suppliers later to protect cash. Always suggest reasons, not just numbers."
+    },
+    {
+     "type": "quiz",
+     "q": "Receivables $900,000; revenue $7.3m. Receivables days (to nearest day)?",
+     "opts": [
+      "45",
+      "30",
+      "90",
+      "12"
+     ],
+     "answer": 0,
+     "say": "Quick check. Receivables nine hundred thousand, revenue seven point three million. Receivables days? Pause and pick.",
+     "reveal": "It's A. Nine hundred over seven thousand three hundred, times three six five: forty-five days."
+    }
+   ]
+  },
+  {
+   "id": "14.3",
+   "title": "Gearing and investor ratios",
+   "lecture": "Lecture 14 · Analysing and interpreting financial statements",
+   "take": "Gearing and interest cover measure financial risk; EPS, P/E and dividend cover tell investors about returns and how the market values them",
+   "read": "Syllabus C2a–C2b, C3d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern borrowed heavily to buy Teme Valley. How risky is it now?"
+    },
+    {
+     "type": "table",
+     "heading": "Gearing and interest cover",
+     "rows": [
+      [
+       "Gearing: 12,000 ÷ 35,000",
+       "34% (18%)"
+      ],
+      [
+       "Interest cover: 10,300 ÷ 730",
+       "14.1 (29.1)"
+      ]
+     ],
+     "say": "Gearing, debt over equity, has risen from eighteen to thirty-four percent, because of the loan notes, the convertible bonds, the leases and the deferred consideration. Interest cover has halved, from twenty-nine to fourteen times, though it's still very safe."
+    },
+    {
+     "type": "table",
+     "heading": "Investor ratios",
+     "rows": [
+      [
+       "EPS",
+       "53.8¢ (48.0¢)"
+      ],
+      [
+       "P/E: $8.07 ÷ 53.8¢",
+       "15.0 (14.0)"
+      ],
+      [
+       "Dividend cover: EPS ÷ DPS",
+       "13.5"
+      ]
+     ],
+     "say": "Investor ratios: EPS has risen from forty-eight to fifty-three point eight cents. The price-earnings ratio, share price over EPS, is fifteen: the market pays fifteen times earnings, a sign of confidence in future growth."
+    },
+    {
+     "type": "compare",
+     "heading": "Why EPS can beat profit as a trend",
+     "cols": [
+      "Profit trend",
+      "EPS trend"
+     ],
+     "rows": [
+      [
+       "New shares",
+       "Ignored",
+       "Allowed for"
+      ],
+      [
+       "Acquisitions",
+       "Bought growth",
+       "Shows per-share benefit"
+      ],
+      [
+       "Market use",
+       "Less",
+       "Basis of P/E"
+      ]
+     ],
+     "say": "Why might the EPS trend say more than the profit trend? Because it allows for new shares issued to fund growth: profit can rise just because more capital went in. But EPS has limits: it's based on accounting profit, ignores risk and cash, and can't be compared between companies."
+    },
+    {
+     "type": "quiz",
+     "q": "Share price $6.00; EPS 40¢. P/E ratio?",
+     "opts": [
+      "24",
+      "15",
+      "2.4",
+      "6.7"
+     ],
+     "answer": 1,
+     "say": "Quick check. Share price six dollars, EPS forty cents. P/E? Pause and pick.",
+     "reveal": "It's B, fifteen."
+    }
+   ]
+  },
+  {
+   "id": "14.4",
+   "title": "Interpreting performance and advising stakeholders",
+   "lecture": "Lecture 14 · Analysing and interpreting financial statements",
+   "take": "Compare ratios with the past, competitors and industry averages; use cash flows and other information; tailor the advice to the user",
+   "read": "Syllabus C2c–C2f, C3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A bank, an investor and a supplier all read Malvern's accounts. What does each need to know?"
+    },
+    {
+     "type": "list",
+     "heading": "Comparing ratios",
+     "items": [
+      "With prior periods: trends",
+      "With similar entities: competitors",
+      "With industry averages",
+      "Always: explain the reasons"
+     ],
+     "say": "Ratios only mean something in comparison: with prior years, to see trends; with similar companies; and with industry averages. Then explain the reasons, using the information in the scenario."
+    },
+    {
+     "type": "compare",
+     "heading": "Who needs what?",
+     "cols": [
+      "User",
+      "Focus"
+     ],
+     "rows": [
+      [
+       "Bank",
+       "Lender",
+       "Gearing, interest cover, cash"
+      ],
+      [
+       "Investor",
+       "Shareholder",
+       "ROCE, EPS, P/E, growth"
+      ],
+      [
+       "Supplier",
+       "Creditor",
+       "Liquidity, payables days"
+      ]
+     ],
+     "say": "Tailor the analysis to the user. A bank focuses on gearing, interest cover and cash flow. An investor focuses on returns and growth. A supplier focuses on liquidity and how quickly it'll be paid."
+    },
+    {
+     "type": "compare",
+     "heading": "Cash flow versus profit",
+     "cols": [
+      "Profit statements",
+      "Cash flow statement"
+     ],
+     "rows": [
+      [
+       "Shows",
+       "Performance, accruals",
+       "Liquidity, solvency"
+      ],
+      [
+       "Judgement",
+       "A lot",
+       "Little"
+      ],
+      [
+       "Reveals",
+       "Margins",
+       "Where cash went"
+      ]
+     ],
+     "say": "The cash flow statement is less affected by judgement than profit. It shows whether profits turn into cash, and whether growth was funded by operations or by borrowing. Malvern's operating cash flow is healthy, but investing outflows were funded partly by new debt."
+    },
+    {
+     "type": "quiz",
+     "q": "A supplier deciding whether to give Malvern credit would focus most on…",
+     "opts": [
+      "P/E ratio",
+      "Liquidity and payables days",
+      "Dividend cover",
+      "Asset turnover"
+     ],
+     "answer": 1,
+     "say": "Quick check. A supplier deciding on credit would focus most on what? Pause and pick.",
+     "reveal": "It's B, liquidity and payables days."
+    }
+   ]
+  },
+  {
+   "id": "14.5",
+   "title": "Limitations of financial statements and ratios",
+   "lecture": "Lecture 14 · Analysing and interpreting financial statements",
+   "take": "Historical figures, manipulation, seasonal and year-end effects, acquisitions, group accounts and different policies all limit what ratios can tell you",
+   "read": "Syllabus C1a–C1d, C3a–C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ratios look precise. But how far can Grace's numbers be trusted?"
+    },
+    {
+     "type": "list",
+     "heading": "Limits of financial statements",
+     "items": [
+      "Historical: the past may not predict the future",
+      "Creative accounting and manipulation",
+      "Seasonal trading: year-end not typical",
+      "Late acquisitions distort year-end figures",
+      "Group accounts hide individual companies"
+     ],
+     "say": "Financial statements are historical, so they may not predict the future. They can be manipulated through policy choices and timing. A year-end position may not be typical if trade is seasonal, like cider in summer, or if a big acquisition happened just before the year end."
+    },
+    {
+     "type": "table",
+     "heading": "Teme Valley distorts the ratios",
+     "rows": [
+      [
+       "Revenue: a full year of Teme",
+       "+$6m"
+      ],
+      [
+       "Capital employed",
+       "+goodwill, +loans"
+      ],
+      [
+       "Margins",
+       "farm margins are lower"
+      ],
+      [
+       "Like-for-like",
+       "strip Teme out"
+      ]
+     ],
+     "say": "Malvern's ratios are distorted by the Teme Valley acquisition: a year of farm revenue at lower margins, and goodwill and new debt in capital employed. A like-for-like comparison would strip Teme Valley out."
+    },
+    {
+     "type": "list",
+     "heading": "Limits of ratio analysis",
+     "items": [
+      "Different accounting policies (cost v revaluation)",
+      "Different definitions of ratios",
+      "Historical cost v current values",
+      "Size and industry differences",
+      "Non-financial factors ignored"
+     ],
+     "say": "Ratio analysis has its own limits: companies use different policies, such as cost or revaluation, which change ROCE; ratios are defined differently; historical cost may understate assets; and non-financial factors, such as quality and customer satisfaction, are ignored."
+    },
+    {
+     "type": "quiz",
+     "q": "Malvern revalued its property upwards. Compared with a rival using cost, Malvern's ROCE will tend to be…",
+     "opts": [
+      "Higher",
+      "Lower",
+      "The same",
+      "Negative"
+     ],
+     "answer": 1,
+     "say": "Quick check. Malvern revalues upwards; its rival uses cost. Malvern's ROCE will tend to be what? Pause and pick.",
+     "reveal": "It's B, lower. Capital employed is higher, and depreciation is higher too."
+    }
+   ]
+  },
+  {
+   "id": "14.6",
+   "title": "Not-for-profit and public sector entities",
+   "lecture": "Lecture 14 · Analysing and interpreting financial statements",
+   "take": "NFP and public sector bodies aim to deliver services, not profit, so judge them on economy, efficiency and effectiveness and on how funds are used",
+   "read": "Syllabus C4a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern sponsors a local hospice charity. How would you judge the charity's accounts?"
+    },
+    {
+     "type": "compare",
+     "heading": "Different aims",
+     "cols": [
+      "Profit-oriented",
+      "Not-for-profit / public"
+     ],
+     "rows": [
+      [
+       "Aim",
+       "Return to owners",
+       "Deliver services"
+      ],
+      [
+       "Funding",
+       "Sales, shareholders",
+       "Donations, grants, taxes"
+      ],
+      [
+       "Users",
+       "Investors, lenders",
+       "Donors, taxpayers, regulators"
+      ]
+     ],
+     "say": "A not-for-profit entity, such as a charity, or a public sector body, such as a council, aims to provide services, not to make a profit for owners. Its funding comes from donations, grants or taxes, and its users are donors, funders, taxpayers and regulators."
+    },
+    {
+     "type": "list",
+     "heading": "What to look at instead",
+     "items": [
+      "Value for money: economy, efficiency, effectiveness",
+      "Spending on services v admin and fundraising",
+      "Restricted funds used as intended",
+      "Reserves: enough, but not hoarding"
+     ],
+     "say": "So interpretation focuses on value for money: economy, efficiency and effectiveness; how much is spent on services compared with administration and fundraising; whether restricted funds are used for their purpose; and whether reserves are adequate without being excessive."
+    },
+    {
+     "type": "key",
+     "big": "Different reporting rules",
+     "sub": [
+      "Charities and public bodies may follow",
+      "their own frameworks, e.g. IPSAS"
+     ],
+     "say": "Reporting rules differ too: charities and public bodies often follow their own frameworks, such as the International Public Sector Accounting Standards, with statements of financial activities rather than profit or loss."
+    },
+    {
+     "type": "quiz",
+     "q": "A charity's 'surplus' is best judged against…",
+     "opts": [
+      "Shareholders' expectations",
+      "Whether it delivered its services efficiently",
+      "Its P/E ratio",
+      "Its dividend cover"
+     ],
+     "answer": 1,
+     "say": "Quick check. How is a charity's surplus best judged? Pause and pick.",
+     "reveal": "It's B. Against whether it delivered its services efficiently and effectively."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Malvern's profit rose from $5.9m to $6.0m and its revenue by 23%. Owen says 'a record year'. What questions would you ask before agreeing?",
+   "Why did margins fall? How much growth came from buying Teme Valley rather than organic growth? How was the acquisition funded (debt? shares)? Did profit turn into cash? How do the ratios compare with competitors? Are there one-off items or policy changes?"
+  ],
+  "acts": [
+   [
+    "From Malvern's 20X6 figures (revenue 38,000; gross profit 15,200; PBIT 8,740; capital employed 36,800) and 20X7 figures (46,800; 17,600; 10,300; 47,000), calculate the margins, ROCE and asset turnover, and comment.",
+    "20X6: GP 40.0%, OP 23.0%, ROCE 23.8%, AT 1.03. 20X7: GP 37.6%, OP 22.0%, ROCE 21.9%, AT 1.00. Lower margins (lower-margin farm business, higher costs); capital employed up with the acquisition and new debt; profit not yet growing as fast as capital."
+   ],
+   [
+    "20X7 ($000): inventory 2,525; receivables 6,400; cash 3,075; current liabilities 8,000; trade payables 4,200; revenue 46,800; cost of sales 29,200. Calculate the liquidity and efficiency ratios and suggest reasons for the changes from 20X6 (current 1.80; quick 1.35; inventory 28 days; receivables 41; payables 45).",
+    "Current 1.50; quick 1.18; inventory 32 days; receivables 50; payables 53. Reasons: acquisition of a farm with seasonal stock and slower debtors; longer supermarket terms; deliberate stretching of suppliers; deferred consideration of 1,100 in current liabilities."
+   ],
+   [
+    "Debt is $12m, equity $35m, PBIT $10.3m, finance costs $730,000, EPS 53.8¢, share price $8.07, dividend per share 4¢. Calculate gearing, interest cover, P/E and dividend cover. Interpret them for a bank and for a shareholder.",
+    "Gearing 34% (debt/equity); interest cover 14.1; P/E 15.0; dividend cover 13.5. Bank: gearing up but cover strong; check covenants and cash flow. Shareholder: EPS growing; P/E shows confidence; low payout as cash reinvested."
+   ],
+   [
+    "Write two points of advice for each: (a) the bank considering a new loan; (b) a supermarket considering Malvern as a long-term supplier.",
+    "Bank: gearing doubled but interest cover 14×; operating cash flow strong; deferred consideration due next year; security in property. Supermarket: margins under pressure; liquidity adequate; vertical integration with Teme Valley secures apple supply; check quality, capacity and sustainability data."
+   ],
+   [
+    "Explain three reasons why Malvern's ratios may not be comparable with a rival cider maker's.",
+    "Malvern revalues property (higher CE, lower ROCE); Malvern has acquired a farm this year (lower margins, more goodwill); different year ends and seasonality; leases v ownership; different classification of costs (cost of sales v distribution)."
+   ],
+   [
+    "Rowan Hospice spent $2.1m: $1.6m on patient care, $0.3m on fundraising, $0.2m on admin. Its reserves equal 14 months of spending. Comment.",
+    "76% on charitable activities; fundraising 14% and admin 10%: reasonable. Reserves of 14 months may be high: donors may ask why funds aren't spent; check restricted v unrestricted reserves and plans."
+   ]
+  ],
+  "case": [
+   "Interpreting the Malvern group",
+   "Malvern's 20X7 results include Teme Valley Farms for the first time. Key ratios (20X6 in brackets): gross margin 37.6% (40.0%); operating margin 22.0% (23.0%); ROCE 21.9% (23.8%); current ratio 1.50 (1.80); receivables days 50 (41); payables days 53 (45); gearing 34% (18%); interest cover 14.1 (29.1); EPS 53.8¢ (48.0¢). Teme Valley's own gross margin is 36.7%. Malvern revalued its warehouse this year. A bank is considering a $5m loan for a new bottling line.",
+   [
+    "Analyse profitability.",
+    "Analyse liquidity and working capital.",
+    "Analyse gearing and the bank's risk.",
+    "Explain the limitations of this analysis."
+   ],
+   "Profitability: margins down partly because Teme's farm margins are lower; revaluation raises depreciation and CE; ROCE still strong. Liquidity: lower but comfortable; receivables slower (farm customers, supermarket terms); payables stretched; deferred consideration due. Gearing doubled to fund the acquisition; cover still 14×; operating cash flow good; property as security; bank risk acceptable with covenants. Limitations: acquisition distorts comparisons (no like-for-like); revaluation v rivals at cost; seasonality at 31 December; group accounts hide each company; historical data."
+  ],
+  "exam": [
+   [
+    "Explain why the trend in EPS may be a better indicator of performance than the trend in profit, and give two limitations of EPS.",
+    4,
+    "EPS allows for changes in share capital, e.g. shares issued to fund acquisitions, so shows growth per share (2). Limitations (1 each): based on accounting profit and policies; can't compare across companies; ignores risk/cash; manipulable through buybacks."
+   ],
+   [
+    "Describe four limitations of using ratio analysis to compare two companies.",
+    4,
+    "1 each: different accounting policies; different definitions of ratios; historical cost/inflation; year-end figures may not be representative (seasonality, window dressing); different sizes/industries/business models; non-financial factors ignored."
+   ]
+  ],
+  "outcomes": [
+   "Calculate and interpret profitability ratios",
+   "Calculate and interpret liquidity and efficiency ratios",
+   "Calculate and interpret gearing and investor ratios",
+   "Interpret financial statements and advise different stakeholders",
+   "Explain the limitations of financial statements and ratio analysis",
+   "Explain how not-for-profit and public sector entities are interpreted"
+  ],
+  "take": [
+   "ROCE = operating margin × asset turnover",
+   "Liquidity and working-capital days need reasons",
+   "Gearing and interest cover measure financial risk",
+   "Compare, explain and tailor to the user",
+   "Acquisitions, policies and seasonality limit comparisons",
+   "Judge NFP bodies on value for money"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "Revenue $8m; gross profit $3m. What is the gross margin (%)?",
+   "a": 37.5,
+   "unit": "%",
+   "why": "3 ÷ 8.",
+   "video": "14.1"
+  },
+  {
+   "type": "num",
+   "q": "PBIT $1.2m; equity $6m; non-current liabilities $2m. What is ROCE (%)?",
+   "a": 15,
+   "unit": "%",
+   "why": "1.2 ÷ 8.",
+   "video": "14.1"
+  },
+  {
+   "type": "num",
+   "q": "Current assets $900,000, of which inventory $300,000; current liabilities $500,000. What is the quick ratio?",
+   "a": 1.2,
+   "unit": "",
+   "why": "(900 − 300) ÷ 500.",
+   "video": "14.2"
+  },
+  {
+   "type": "num",
+   "q": "Inventory $450,000; cost of sales $3,285,000. Inventory days (to the nearest day)?",
+   "a": 50,
+   "unit": "",
+   "why": "450 ÷ 3,285 × 365.",
+   "video": "14.2"
+  },
+  {
+   "type": "num",
+   "q": "PBIT $2.4m; finance costs $300,000. What is interest cover (times)?",
+   "a": 8,
+   "unit": "",
+   "why": "2.4 ÷ 0.3.",
+   "video": "14.3"
+  },
+  {
+   "type": "match",
+   "q": "Match each user to the ratio they'd focus on most.",
+   "pairs": [
+    [
+     "Bank lender",
+     "Interest cover"
+    ],
+    [
+     "Shareholder",
+     "Earnings per share"
+    ],
+    [
+     "Supplier",
+     "Current ratio"
+    ],
+    [
+     "Charity donor",
+     "Share of spending on services"
+    ]
+   ],
+   "why": "Each user's interest shapes the analysis.",
+   "video": "14.4"
+  },
+  {
+   "type": "mcq",
+   "q": "A large acquisition just before the year end will tend to…",
+   "opts": [
+    "Increase ROCE",
+    "Reduce ROCE, as capital rises without a full year's profit",
+    "Have no effect",
+    "Reduce gearing"
+   ],
+   "a": 1,
+   "why": "Year-end capital includes the acquisition, but profit includes little of it.",
+   "video": "14.5"
+  },
+  {
+   "type": "sort",
+   "q": "A limitation of financial statements or of ratio analysis?",
+   "cats": [
+    "Financial statements",
+    "Ratio analysis"
+   ],
+   "items": [
+    [
+     "Figures are historical",
+     0
+    ],
+    [
+     "Ratios defined differently by analysts",
+     1
+    ],
+    [
+     "Seasonal year-end position",
+     0
+    ],
+    [
+     "Comparing firms with different policies",
+     1
+    ],
+    [
+     "Creative accounting",
+     0
+    ]
+   ],
+   "why": "Some limits lie in the statements, some in how ratios are used.",
+   "video": "14.5"
+  }
+ ]
+}

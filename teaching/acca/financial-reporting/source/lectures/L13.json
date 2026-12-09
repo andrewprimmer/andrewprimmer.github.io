@@ -1,0 +1,664 @@
+{
+ "meta": {
+  "n": 13,
+  "short": "Group profit or loss and associates",
+  "title": "Group profit or loss, intra-group items and associates",
+  "week": 13,
+  "ch": "A4i, D2b, D2d, D2i",
+  "part": "Groups",
+  "e2": "E2 areas D2 and D3 (consolidated statements, associates, disposals)",
+  "summary": "The consolidated statement of profit or loss and OCI, acquisitions part-way through the year, intra-group trading and unrealised profit in inventory, intra-group transfers of non-current assets and dividends, associates and the equity method, and disposing of a subsidiary."
+ },
+ "videos": [
+  {
+   "id": "13.1",
+   "title": "The consolidated statement of profit or loss",
+   "lecture": "Lecture 13 · Group profit or loss and associates",
+   "take": "Add the parent's and subsidiary's income and expenses in full from the acquisition date, then split profit between the group and the NCI",
+   "read": "Syllabus D2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Teme Valley has been part of the group all year. How does its profit appear?"
+    },
+    {
+     "type": "list",
+     "heading": "Building the consolidated SPL",
+     "items": [
+      "Add 100% of each line from acquisition date",
+      "Cancel intra-group sales and purchases",
+      "Adjust for URP, FV depreciation, impairment",
+      "Profit for the year, then split: group and NCI"
+     ],
+     "say": "The consolidated statement of profit or loss adds each line in full, from the date of acquisition. Cancel intra-group trading. Adjust for unrealised profit, extra depreciation on fair value uplifts and goodwill impairment. Then split profit for the year between owners of the parent and the NCI."
+    },
+    {
+     "type": "table",
+     "heading": "NCI share of profit ($000)",
+     "rows": [
+      [
+       "Teme Valley profit after tax",
+       800
+      ],
+      [
+       "Extra depreciation (FV)",
+       -40
+      ],
+      [
+       "URP on sales to Malvern",
+       -60
+      ],
+      [
+       "Adjusted profit",
+       700,
+       "total"
+      ],
+      [
+       "NCI: 20%",
+       140,
+       "total"
+      ]
+     ],
+     "say": "The NCI's share of profit is based on the subsidiary's profit after its own adjustments: eight hundred, less forty of extra depreciation and sixty of unrealised profit on its sales to Malvern: seven hundred. Twenty percent is a hundred and forty."
+    },
+    {
+     "type": "key",
+     "big": "Mid-year acquisition",
+     "sub": [
+      "Include the subsidiary's results",
+      "only from the acquisition date"
+     ],
+     "say": "If a subsidiary is bought part-way through the year, include only its post-acquisition income and expenses, usually time-apportioned."
+    },
+    {
+     "type": "quiz",
+     "q": "A subsidiary bought on 1 October (year end 31 Dec) has revenue of $1.2m for the year, earned evenly. How much is consolidated?",
+     "opts": [
+      "$1.2m",
+      "$300,000",
+      "$900,000",
+      "Nil"
+     ],
+     "answer": 1,
+     "say": "Quick check. A subsidiary bought on the first of October, with revenue of one point two million for the year. How much is consolidated? Pause and pick.",
+     "reveal": "It's B. Three months: three hundred thousand."
+    }
+   ]
+  },
+  {
+   "id": "13.2",
+   "title": "Intra-group trading and unrealised profit",
+   "lecture": "Lecture 13 · Group profit or loss and associates",
+   "take": "Cancel intra-group sales from revenue and cost of sales; remove the unrealised profit on goods still held, from inventory and from the seller's profit",
+   "read": "Syllabus D2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Teme Valley sells apples to Malvern at a profit. Some are still in Malvern's store at the year end."
+    },
+    {
+     "type": "key",
+     "big": "No sale to yourself",
+     "sub": [
+      "The group can't make a profit",
+      "selling to itself"
+     ],
+     "say": "From the group's point of view, an intra-group sale isn't a sale: the apples have just moved within the group. So the sale and purchase are cancelled, and any profit on goods still held is unrealised."
+    },
+    {
+     "type": "table",
+     "heading": "Apples: Teme Valley → Malvern ($000)",
+     "rows": [
+      [
+       "Intra-group sales",
+       1200
+      ],
+      [
+       "Cancel from revenue and cost of sales",
+       -1200
+      ],
+      [
+       "Still in Malvern's inventory",
+       300
+      ],
+      [
+       "URP: 300 × 25/125",
+       60,
+       "total"
+      ]
+     ],
+     "say": "Teme Valley sold apples to Malvern for one point two million, at a mark-up of twenty-five percent on cost. Cancel one point two million from both revenue and cost of sales. Three hundred thousand of apples are still in Malvern's inventory. The unrealised profit is three hundred times twenty-five over a hundred and twenty-five: sixty thousand."
+    },
+    {
+     "type": "journal",
+     "heading": "Removing the URP",
+     "rows": [
+      [
+       "Cost of sales (seller's profit)",
+       60,
+       ""
+      ],
+      [
+       "Inventory",
+       "",
+       60
+      ]
+     ],
+     "say": "Remove it by increasing cost of sales and reducing inventory by sixty thousand. Because Teme Valley, the subsidiary, made the profit, the NCI shares the adjustment."
+    },
+    {
+     "type": "quiz",
+     "q": "Goods sold for $240,000 at a margin of 25% are all still in the buyer's inventory. URP?",
+     "opts": [
+      "$48,000",
+      "$60,000",
+      "$240,000",
+      "$192,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Goods sold for two hundred and forty thousand at a twenty-five percent margin, all still held. URP? Pause and pick.",
+     "reveal": "It's B. A margin is on selling price: twenty-five percent of two forty is sixty thousand."
+    }
+   ]
+  },
+  {
+   "id": "13.3",
+   "title": "Intra-group assets and dividends",
+   "lecture": "Lecture 13 · Group profit or loss and associates",
+   "take": "Remove unrealised profit on intra-group asset transfers and adjust depreciation; cancel intra-group dividends and balances",
+   "read": "Syllabus D2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern sold a tractor to Teme Valley at a profit. And Teme Valley paid Malvern a dividend."
+    },
+    {
+     "type": "table",
+     "heading": "Tractor: Malvern → Teme Valley ($000)",
+     "rows": [
+      [
+       "Sale price",
+       50
+      ],
+      [
+       "Carrying amount",
+       -30
+      ],
+      [
+       "Unrealised profit",
+       20
+      ],
+      [
+       "Less excess depreciation: 20 ÷ 4",
+       -5
+      ],
+      [
+       "Adjustment at year end",
+       15,
+       "total"
+      ]
+     ],
+     "say": "On the first of January, Malvern sold a tractor to Teme Valley for fifty thousand. Its carrying amount was thirty, so Malvern made a profit of twenty. Teme Valley depreciates the higher cost over four years, so five thousand a year too much. At the year end, reduce PPE and group profit by fifteen."
+    },
+    {
+     "type": "table",
+     "heading": "Teme Valley's $100,000 dividend",
+     "rows": [
+      [
+       "Paid to Malvern (80%)",
+       "Cancel"
+      ],
+      [
+       "Paid to NCI (20%)",
+       "Reduces NCI"
+      ],
+      [
+       "Malvern's dividend income",
+       "Eliminate"
+      ]
+     ],
+     "say": "Teme Valley paid a dividend of a hundred thousand. Malvern's eighty thousand is cancelled against its dividend income: it's just cash moving within the group. The NCI's twenty thousand is a real payment outside the group, and reduces the NCI."
+    },
+    {
+     "type": "key",
+     "big": "Balances in transit",
+     "sub": [
+      "Adjust for cash or goods in transit",
+      "first, then cancel"
+     ],
+     "say": "When intra-group balances don't agree, look for cash or goods in transit. Record the item in transit first, then cancel the receivable against the payable."
+    },
+    {
+     "type": "quiz",
+     "q": "A parent sells an asset to its subsidiary for $80,000; carrying amount $60,000; 5 years left. Adjustment after one year?",
+     "opts": [
+      "$20,000",
+      "$16,000",
+      "$4,000",
+      "$80,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Sold for eighty thousand, carrying amount sixty, five years left. Adjustment after one year? Pause and pick.",
+     "reveal": "It's B. Twenty thousand profit less four thousand excess depreciation: sixteen thousand."
+    }
+   ]
+  },
+  {
+   "id": "13.4",
+   "title": "Associates and the equity method",
+   "lecture": "Lecture 13 · Group profit or loss and associates",
+   "take": "An associate is an entity over which the investor has significant influence; show it as one line: cost plus share of post-acquisition profits, less impairment",
+   "read": "Syllabus A4i",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Malvern owns 30% of Ledbury Glass, its bottle maker. It doesn't control it, but it has a say."
+    },
+    {
+     "type": "define",
+     "big": "Associate (IAS 28)",
+     "sub": [
+      "An entity over which the investor has",
+      "significant influence: power to participate in decisions"
+     ],
+     "say": "An associate is an entity over which the investor has significant influence: the power to participate in financial and operating policy decisions, but not control. A holding of twenty percent or more usually gives it."
+    },
+    {
+     "type": "list",
+     "heading": "Signs of significant influence",
+     "items": [
+      "Seat on the board",
+      "Taking part in policy-making",
+      "Material transactions between them",
+      "Swapping managers",
+      "Essential technical information"
+     ],
+     "say": "Signs include a seat on the board, taking part in policy decisions, material transactions between the two, interchange of managers, and providing essential technical information."
+    },
+    {
+     "type": "table",
+     "heading": "Investment in Ledbury Glass ($000)",
+     "rows": [
+      [
+       "Cost (1 January 20X6)",
+       900
+      ],
+      [
+       "30% × post-acquisition profits 500",
+       150
+      ],
+      [
+       "Less impairment",
+       -30
+      ],
+      [
+       "Investment in associate",
+       1020,
+       "total"
+      ]
+     ],
+     "say": "Under the equity method, the investment is one line in non-current assets: cost, plus Malvern's share of Ledbury's post-acquisition profits, less any impairment. Nine hundred plus a hundred and fifty less thirty: one point zero two million. Ledbury's assets and liabilities are not added in."
+    },
+    {
+     "type": "quiz",
+     "q": "Under the equity method, dividends received from an associate…",
+     "opts": [
+      "Are income in profit or loss",
+      "Reduce the investment",
+      "Increase the investment",
+      "Go to OCI"
+     ],
+     "answer": 1,
+     "say": "Quick check. Under the equity method, what do dividends from an associate do? Pause and pick.",
+     "reveal": "It's B. They reduce the investment: the share of profit is already included."
+    }
+   ]
+  },
+  {
+   "id": "13.5",
+   "title": "Associates in profit or loss",
+   "lecture": "Lecture 13 · Group profit or loss and associates",
+   "take": "Show the share of the associate's profit after tax as one line; remove the group's share of any unrealised profit on trading with it",
+   "read": "Syllabus A4i, D2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ledbury Glass made a profit of $300,000 this year. What does Malvern show?"
+    },
+    {
+     "type": "table",
+     "heading": "Share of profit of associate ($000)",
+     "rows": [
+      [
+       "Ledbury profit after tax",
+       300
+      ],
+      [
+       "Malvern's share: 30%",
+       90
+      ],
+      [
+       "Impairment this year",
+       -10
+      ],
+      [
+       "Share of profit of associate",
+       80,
+       "total"
+      ]
+     ],
+     "say": "In the consolidated statement of profit or loss, the group's share of the associate's profit after tax is a single line, just before group profit before tax: thirty percent of three hundred, ninety thousand. Less any impairment for the year."
+    },
+    {
+     "type": "table",
+     "heading": "URP with an associate ($000)",
+     "rows": [
+      [
+       "Bottles bought from Ledbury, still held",
+       100
+      ],
+      [
+       "Margin 20%: profit in them",
+       20
+      ],
+      [
+       "Malvern's share: 30% × 20",
+       6,
+       "total"
+      ]
+     ],
+     "say": "Trading with an associate isn't cancelled, because the associate is outside the group. But the group's share of unrealised profit is removed. Bottles bought from Ledbury for a hundred thousand, at a twenty percent margin, still held: thirty percent of twenty, six thousand."
+    },
+    {
+     "type": "journal",
+     "heading": "Removing the associate URP",
+     "rows": [
+      [
+       "Share of profit of associate",
+       6,
+       ""
+      ],
+      [
+       "Investment in associate",
+       "",
+       6
+      ]
+     ],
+     "say": "When the associate is the seller, reduce the share of profit and the investment by six thousand."
+    },
+    {
+     "type": "quiz",
+     "q": "Which line is NOT added in when equity accounting an associate?",
+     "opts": [
+      "Share of profit after tax",
+      "Investment at cost plus post-acquisition share",
+      "The associate's revenue",
+      "Share of OCI"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which is not included when equity accounting? Pause and pick.",
+     "reveal": "It's C. The associate's revenue isn't added in; only a share of profit."
+    }
+   ]
+  },
+  {
+   "id": "13.6",
+   "title": "Disposing of a subsidiary",
+   "lecture": "Lecture 13 · Group profit or loss and associates",
+   "take": "In the parent's own accounts the gain is proceeds less cost; in the group accounts it's proceeds less net assets, goodwill and plus NCI at disposal",
+   "read": "Syllabus D2i",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "On 30 September 20X8, Malvern sells all of Wyvern Drinks for $2 million."
+    },
+    {
+     "type": "compare",
+     "heading": "Two different gains",
+     "cols": [
+      "Parent's own accounts",
+      "Group accounts"
+     ],
+     "rows": [
+      [
+       "Proceeds",
+       "$2,000,000",
+       "$2,000,000"
+      ],
+      [
+       "Less",
+       "Cost of investment",
+       "Net assets + goodwill − NCI"
+      ],
+      [
+       "Gain",
+       "Proceeds − cost",
+       "Proceeds − group CA"
+      ]
+     ],
+     "say": "A disposal gives two different gains. In Malvern's own accounts, the gain is proceeds less the cost of the investment. In the group accounts, it's proceeds less the group's carrying amount of what's sold: net assets at disposal, plus remaining goodwill, less any NCI."
+    },
+    {
+     "type": "table",
+     "heading": "Wyvern Drinks: the two gains ($000)",
+     "rows": [
+      [
+       "Parent: proceeds 2,000 − cost 1,700",
+       300,
+       "total"
+      ],
+      [
+       "Group: proceeds",
+       2000
+      ],
+      [
+       "Net assets at disposal",
+       -1500
+      ],
+      [
+       "Goodwill remaining",
+       0
+      ],
+      [
+       "Group gain",
+       500,
+       "total"
+      ]
+     ],
+     "say": "Malvern paid one point seven million for Wyvern, so its own gain is three hundred thousand. In the group, Wyvern's net assets at disposal are one point five million, and its goodwill was fully written off. The group gain is five hundred thousand."
+    },
+    {
+     "type": "list",
+     "heading": "In the consolidated statements",
+     "items": [
+      "Consolidate results to the disposal date",
+      "Gain on disposal in profit",
+      "Discontinued operation if a major line",
+      "No subsidiary in the closing SOFP"
+     ],
+     "say": "In the group statement of profit or loss, Wyvern's results are consolidated up to the disposal date, and the gain is in profit. If Wyvern is a separate major line of business, its results and gain are shown as a discontinued operation. It's not in the closing statement of financial position."
+    },
+    {
+     "type": "quiz",
+     "q": "Proceeds $3m; subsidiary's net assets $2.2m; goodwill $0.5m; 100% owned. Group gain?",
+     "opts": [
+      "$800,000",
+      "$300,000",
+      "$3m",
+      "$500,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Proceeds three million, net assets two point two, goodwill half a million, wholly owned. Group gain? Pause and pick.",
+     "reveal": "It's B. Three million less two point seven: three hundred thousand."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "During the year, Teme Valley sold apples to Malvern for $1.2m and Malvern sold cider to Teme Valley's farm shop for $200,000. If you simply added the two companies' revenue, what would be wrong?",
+   "Group revenue would include $1.4m of sales the group made to itself. From the group's view, goods only moved within it. Intra-group revenue and cost of sales must be cancelled, and unrealised profit on goods still held removed."
+  ],
+  "acts": [
+   [
+    "Malvern acquired 75% of Severn Cider on 1 April 20X7. Severn's revenue for the year was $2.4m and profit after tax $400,000, both accruing evenly. Calculate the amounts consolidated and the NCI share of profit.",
+    "Revenue 2.4m × 9/12 = 1.8m. Profit 400 × 9/12 = 300; NCI 25% × 300 = $75,000."
+   ],
+   [
+    "Malvern sold cider to Teme Valley for $200,000 at a 40% mark-up on cost; a quarter is unsold at the year end. Calculate the URP and say who bears it.",
+    "Unsold 50,000; URP 50,000 × 40/140 = $14,286. Parent is the seller: all to group (increase cost of sales, reduce inventory); NCI unaffected."
+   ],
+   [
+    "Teme Valley sold a press to Malvern on 1 July for $120,000; its carrying amount was $90,000 and remaining life 5 years. Calculate the adjustment at 31 December and the NCI effect.",
+    "Unrealised profit 30,000; excess depreciation 30,000 ÷ 5 × 6/12 = 3,000; net 27,000 reduce PPE. Sub is seller: NCI bears 20% × 27,000 = 5,400."
+   ],
+   [
+    "Malvern bought 25% of a cider bottler for $600,000 when its retained earnings were $1m. They are now $1.8m. The investment is impaired by $50,000. Calculate the investment in the group SOFP.",
+    "600 + 25% × (1,800 − 1,000) − 50 = $750,000."
+   ],
+   [
+    "Ledbury Glass (30% associate) made profit after tax of $300,000 and sold Malvern bottles for $150,000 at a 25% margin; $80,000 are still in Malvern's inventory. Calculate the share of profit.",
+    "Share 90,000; URP 80,000 × 25% × 30% = 6,000; share of profit $84,000 (also reduce the investment by 6,000)."
+   ],
+   [
+    "Malvern sells its 80% holding in a subsidiary for $5m. Cost of investment $3.5m; net assets at disposal $4m; goodwill (full method) $1m; NCI at disposal $1.0m. Calculate both gains.",
+    "Parent: 5.0 − 3.5 = $1.5m. Group: 5.0 − (4.0 + 1.0 − 1.0) = $1.0m."
+   ]
+  ],
+  "case": [
+   "The Malvern group's 20X7 results",
+   "Malvern owns 80% of Teme Valley (acquired 1 January 20X7) and 30% of Ledbury Glass (acquired 1 January 20X6 for $900,000). In 20X7 ($000): revenue Malvern 42,000, Teme 6,000; cost of sales 26,500 and 3,800. Teme sold apples to Malvern for 1,200 at a 25% mark-up; 300 remain in Malvern's inventory. FV depreciation on Teme's plant is 40. Goodwill impairment (NCI at fair value) is 200. Teme's profit after tax is 800 and Ledbury's 300. Malvern received a dividend of 80 from Teme.",
+   [
+    "Calculate consolidated revenue and cost of sales.",
+    "Calculate the NCI share of profit.",
+    "Calculate the share of profit of the associate.",
+    "What happens to the dividend of 80?"
+   ],
+   "Revenue 42,000 + 6,000 − 1,200 = 46,800. Cost of sales 26,500 + 3,800 − 1,200 + 60 + 40 = 29,200. NCI 20% × (800 − 40 − 60 − 200) = 100. Associate 30% × 300 = 90. Dividend: cancelled against Malvern's investment income; not group income."
+  ],
+  "exam": [
+   [
+    "Explain why unrealised profit on intra-group inventory is eliminated on consolidation, and how the adjustment differs if the subsidiary is the seller.",
+    4,
+    "Group is a single entity; profit isn't realised until sold outside the group (1); eliminate from inventory and profit (1). If the subsidiary sells, reduce the subsidiary's profit, so the NCI bears its share (1); if the parent sells, all to group (1)."
+   ],
+   [
+    "Define an associate and explain how it is accounted for in the consolidated statement of financial position and statement of profit or loss.",
+    4,
+    "Significant influence: power to participate in policy decisions, not control; usually 20%+ (1). SOFP: one line, cost + share of post-acquisition retained earnings − impairment (1½). SPL: share of profit after tax as one line (1); not consolidated line by line (½)."
+   ]
+  ],
+  "outcomes": [
+   "Prepare a consolidated statement of profit or loss and OCI",
+   "Account for acquisitions part-way through the year",
+   "Eliminate intra-group trading and unrealised profit in inventory",
+   "Account for intra-group asset transfers and dividends",
+   "Account for associates using the equity method",
+   "Account for the disposal of a subsidiary"
+  ],
+  "take": [
+   "Add 100% from acquisition; split profit between group and NCI",
+   "Time-apportion a subsidiary acquired mid-year",
+   "Cancel intra-group sales; remove URP from inventory",
+   "Remove URP on asset transfers, net of excess depreciation",
+   "Associates: one line in the SOFP and one in profit",
+   "Group disposal gain = proceeds − group carrying amount"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "Parent revenue $10m; subsidiary revenue $4m; intra-group sales $0.6m. What is consolidated revenue?",
+   "a": 13400000,
+   "unit": "$",
+   "why": "10 + 4 − 0.6.",
+   "video": "13.1"
+  },
+  {
+   "type": "num",
+   "q": "Goods were sold intra-group for $90,000 at a mark-up of 50% on cost; all are still held. What is the URP?",
+   "a": 30000,
+   "unit": "$",
+   "why": "90,000 × 50/150.",
+   "video": "13.2"
+  },
+  {
+   "type": "mcq",
+   "q": "When a subsidiary sells goods to its parent at a profit and they're still held, the URP adjustment…",
+   "opts": [
+    "Affects the parent only",
+    "Is shared with the NCI",
+    "Is ignored",
+    "Increases inventory"
+   ],
+   "a": 1,
+   "why": "The subsidiary made the profit, so the NCI shares the adjustment.",
+   "video": "13.2"
+  },
+  {
+   "type": "num",
+   "q": "A parent sold a machine to its subsidiary for $100,000 (carrying amount $70,000) at the start of the year; remaining life 3 years. What is the net adjustment to PPE at the year end?",
+   "a": 20000,
+   "unit": "$",
+   "why": "30,000 profit − 10,000 excess depreciation.",
+   "video": "13.3"
+  },
+  {
+   "type": "sort",
+   "q": "Subsidiary, associate or investment?",
+   "cats": [
+    "Subsidiary",
+    "Associate",
+    "Investment"
+   ],
+   "items": [
+    [
+     "70% of votes",
+     0
+    ],
+    [
+     "30% with a board seat",
+     1
+    ],
+    [
+     "8% passive holding",
+     2
+    ],
+    [
+     "25%, major supplier, shares managers",
+     1
+    ],
+    [
+     "40% plus control of the board",
+     0
+    ]
+   ],
+   "why": "Control → subsidiary; significant influence → associate.",
+   "video": "13.4"
+  },
+  {
+   "type": "num",
+   "q": "Cost of 30% of an associate $500,000; the associate's post-acquisition profits are $400,000; impairment $20,000. What is the investment in associate?",
+   "a": 600000,
+   "unit": "$",
+   "why": "500 + 120 − 20.",
+   "video": "13.4"
+  },
+  {
+   "type": "num",
+   "q": "A 25% associate made profit after tax of $640,000. It sold goods to the investor, leaving $40,000 of unrealised profit in the investor's inventory. What is the share of profit of associate?",
+   "a": 150000,
+   "unit": "$",
+   "why": "160,000 − 25% × 40,000.",
+   "video": "13.5"
+  },
+  {
+   "type": "num",
+   "q": "A wholly owned subsidiary is sold for $4.5m. Its net assets at disposal are $3.6m and goodwill is $0.4m. What is the group gain?",
+   "a": 500000,
+   "unit": "$",
+   "why": "4.5 − (3.6 + 0.4).",
+   "video": "13.6"
+  }
+ ]
+}

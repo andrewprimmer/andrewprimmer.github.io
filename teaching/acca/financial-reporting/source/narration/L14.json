@@ -1,0 +1,586 @@
+{
+ "intro": "Welcome to Lecture 14, the last lecture in the course, on analysing and interpreting financial statements, syllabus area C. One of the two twenty-mark questions in Section C is usually an interpretation question, often about a group, and it's where many marks are won and lost. The calculations are easy; the marks are for interpretation: explaining what the ratios mean, using the information in the scenario, and giving advice that fits the user. We'll calculate profitability, liquidity, efficiency, gearing and investor ratios for the Malvern group, interpret them against last year, consider how the Teme Valley acquisition distorts them, look at the limitations, and finish with not-for-profit and public sector entities.",
+ "outcomes": "By the end of this lecture you'll be able to calculate and interpret profitability, liquidity, efficiency, gearing and investor ratios, interpret financial statements to advise different stakeholders, explain the limitations of financial statements and of ratio analysis, and explain how not-for-profit and public sector entities are interpreted.",
+ "warmup": [
+  "Here's the warm-up. Malvern's profit rose from five point nine million to six million dollars, and its revenue grew by twenty-three percent. Owen calls it a record year. What questions would you ask before agreeing? Pause and write down three.",
+  "Some good questions. Why did profit grow so much less than revenue: what's happened to margins? How much of the growth came from buying Teme Valley, rather than from Malvern's own business? How was the acquisition paid for: with debt or with shares, and what has that done to risk? Has the profit turned into cash? How do the ratios compare with other cider makers and the industry? And are there one-off items or changes in accounting policy? Asking these questions is what interpretation is about."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: profitability ratios. Learning outcomes C2a and C2b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Profitability: 20X7 and 20X6",
+     "rows": [
+      [
+       "Gross margin",
+       "37.6%",
+       "40.0%"
+      ],
+      [
+       "Operating margin",
+       "22.0%",
+       "23.0%"
+      ],
+      [
+       "ROCE",
+       "21.9%",
+       "23.8%"
+      ],
+      [
+       "Asset turnover",
+       "1.00",
+       "1.03"
+      ]
+     ],
+     "say": "Here are the profitability ratios side by side. Every one has worsened slightly. In an exam answer, don't just say gross margin fell. Say by how much, then explain why, using the scenario, and say what it means.",
+     "cols": [
+      "20X7",
+      "20X6"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "Explaining the fall in gross margin",
+     "paras": [
+      "Teme Valley's farm margin is 36.7%: lower than Malvern's",
+      "Group now includes lower-margin farming",
+      "Intra-group apples now at cost, not market price",
+      "Possibly: supermarket price pressure, higher bottle costs"
+     ],
+     "say": "Why has gross margin fallen? The scenario tells us Teme Valley's own gross margin is thirty-six point seven percent, below Malvern's forty, so consolidating a full year of farming pulls the group margin down. On the other hand, the group now gets apples at cost, which should help. Other possible causes include price pressure from supermarkets or higher glass costs. A good answer weighs these, and notes what further information would help, such as Malvern's own margin excluding Teme Valley."
+    },
+    {
+     "type": "list",
+     "heading": "Explaining the fall in ROCE",
+     "items": [
+      "Capital employed up 28%: goodwill, PPE, new debt",
+      "Full benefit of the acquisition not yet seen",
+      "Revaluation increased capital employed",
+      "Revaluation increases depreciation",
+      "Profit up only 18%"
+     ],
+     "say": "ROCE fell from twenty-three point eight to twenty-one point nine percent. Capital employed rose by twenty-eight percent, because of the goodwill, Teme Valley's assets and the new borrowings, and because the warehouse revaluation increased equity. The revaluation also increased depreciation. Operating profit rose by only eighteen percent. It may be too early for the acquisition's synergies to show. And twenty-two percent is still a strong return."
+    },
+    {
+     "type": "ask",
+     "q": "Revaluation effect",
+     "a": "Removing the revaluation: CE 47,000 − 1,500 = 45,500; PBIT +50 = 10,350; ROCE 22.7%.",
+     "say": "Pause and try this. If the warehouse hadn't been revalued, capital employed would be one point five million lower, and depreciation fifty thousand lower. What would ROCE be?",
+     "reveal": "Capital employed would be forty-five point five million, and operating profit ten point three five million. ROCE would be twenty-two point seven percent, instead of twenty-one point nine. So part of the fall in ROCE is the accounting policy, not performance. This kind of adjustment is exactly what examiners reward."
+    }
+   ],
+   "act": [
+    "Your turn. From Malvern's 20X6 figures (revenue 38,000. gross profit 15,200. PBIT 8,740. capital employed 36,800) and 20X7 figures (46,800. 17,600. 10,300. 47,000), calculate the margins, ROCE and asset turnover, and comment. Pause the video and work it through.",
+    "Here's the answer. 20X6: GP 40.0%, OP 23.0%, ROCE 23.8%, AT 1.03. 20X7: GP 37.6%, OP 22.0%, ROCE 21.9%, AT 1.00. Lower margins (lower-margin farm business, higher costs). capital employed up with the acquisition and new debt. profit not yet growing as fast as capital."
+   ]
+  },
+  {
+   "open": "Topic two: liquidity and efficiency ratios. Learning outcomes C2a and C2b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Working capital cycle (days)",
+     "rows": [
+      [
+       "Inventory days",
+       32,
+       28
+      ],
+      [
+       "+ Receivables days",
+       50,
+       41
+      ],
+      [
+       "− Payables days",
+       -53,
+       -45
+      ],
+      [
+       "Cash operating cycle",
+       29,
+       24,
+       "total"
+      ]
+     ],
+     "say": "Putting the efficiency ratios together gives the cash operating cycle: inventory days plus receivables days, less payables days. Malvern's cycle has lengthened from twenty-four to twenty-nine days: cash is tied up for longer, which is why the current ratio has fallen and the bank balance has grown more slowly than profit.",
+     "cols": [
+      "20X7",
+      "20X6"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Is a lower current ratio bad?",
+     "cols": [
+      "Possibly bad",
+      "Possibly good"
+     ],
+     "rows": [
+      [
+       "",
+       "Less cover for liabilities",
+       "Less idle cash"
+      ],
+      [
+       "",
+       "Risk if trade slows",
+       "Tighter stock control"
+      ],
+      [
+       "",
+       "Stretched suppliers",
+       "Using cheap supplier credit"
+      ],
+      [
+       "",
+       "Deferred payment due",
+       "Industry norm may be lower"
+      ]
+     ],
+     "say": "Is the fall in the current ratio bad? Not necessarily. A ratio of one point five is still healthy for a manufacturer. A very high ratio can mean idle cash or slow-moving stock. But the reasons here are mixed: slower collection from customers and stretched payments to suppliers can damage relationships, and the deferred consideration of one point one million to Teme Valley's former owners is due in a week."
+    },
+    {
+     "type": "list",
+     "heading": "Year-end and seasonal effects",
+     "items": [
+      "31 December: after harvest, before peak sales",
+      "Apples and juice in stock: high inventory",
+      "Christmas sales not yet collected",
+      "So year-end ratios may not be typical",
+      "Average balances would be better"
+     ],
+     "say": "Seasonality matters for a cider maker. The thirty-first of December is after the harvest and after Christmas sales, so inventory and receivables are probably higher than average. Year-end ratios may not represent the whole year. If the question gives figures for the start of the year, using average balances gives a better measure."
+    },
+    {
+     "type": "ask",
+     "q": "Supplier advice",
+     "a": "Liquidity adequate (quick 1.18) but payables days 53 and rising: expect slower payment; ask for terms, credit insurance.",
+     "say": "Pause and think. A glass supplier is deciding whether to give Malvern more credit. What would you tell it, in two points?",
+     "reveal": "First, Malvern's liquidity is adequate: a quick ratio of one point one eight means it can meet its short-term liabilities without selling inventory, and it has three million of cash. Second, Malvern is taking longer to pay its suppliers, fifty-three days against forty-five, so the supplier should expect slower payment and agree clear terms. The supplier might also note that Malvern's long-term prospects look good."
+    }
+   ],
+   "act": [
+    "Your turn. 20X7 ($000): inventory 2,525. receivables 6,400. cash 3,075. current liabilities 8,000. trade payables 4,200. revenue 46,800. cost of sales 29,200. Calculate the liquidity and efficiency ratios and suggest reasons for the changes from 20X6 (current 1.80. quick 1.35. inventory 28 days. receivables 41. payables 45). Pause the video and work it through.",
+    "Here's the answer. Current 1.50. quick 1.18. inventory 32 days. receivables 50. payables 53. Reasons: acquisition of a farm with seasonal stock and slower debtors. longer supermarket terms. deliberate stretching of suppliers. deferred consideration of 1,100 in current liabilities."
+   ]
+  },
+  {
+   "open": "Topic three: gearing and investor ratios. Learning outcomes C2a, C2b and C3d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "What counts as debt? ($000)",
+     "rows": [
+      [
+       "Loan notes (amortised cost)",
+       3974
+      ],
+      [
+       "Convertible bonds: liability part",
+       4733
+      ],
+      [
+       "Lease liabilities",
+       2193
+      ],
+      [
+       "Deferred consideration",
+       1100
+      ],
+      [
+       "Total debt",
+       12000,
+       "total"
+      ],
+      [
+       "Gearing: 12,000 ÷ 35,000",
+       "34%"
+      ]
+     ],
+     "say": "First, what counts as debt? Interest-bearing borrowings: the loan notes, the liability component of the convertible bonds, and lease liabilities. Here we've also included the deferred consideration, which is a financing liability. Total debt is twelve million. Gearing can be measured as debt over equity, thirty-four percent, or debt over debt plus equity, twenty-five and a half percent. Use the definition the question gives, and be consistent."
+    },
+    {
+     "type": "compare",
+     "heading": "Gearing: risk and return",
+     "cols": [
+      "Higher gearing",
+      "Lower gearing"
+     ],
+     "rows": [
+      [
+       "",
+       "Fixed interest must be paid",
+       "Flexible dividends"
+      ],
+      [
+       "",
+       "Boosts EPS if ROCE > cost of debt",
+       "Less boost to EPS"
+      ],
+      [
+       "",
+       "Covenant risk",
+       "Spare borrowing capacity"
+      ],
+      [
+       "",
+       "Riskier for shareholders",
+       "Safer"
+      ]
+     ],
+     "say": "Higher gearing increases risk, because interest must be paid whatever profits are, and loans have covenants. But it also boosts returns to shareholders when the business earns more on its capital than the debt costs. Malvern earns twenty-two percent on capital and pays well under ten percent on its debt, so borrowing to buy Teme Valley should boost EPS, which is what's happened."
+    },
+    {
+     "type": "table",
+     "heading": "Investor ratios in detail",
+     "rows": [
+      [
+       "EPS (from L9)",
+       "53.8¢"
+      ],
+      [
+       "Share price",
+       "$8.07"
+      ],
+      [
+       "P/E ratio",
+       15.0
+      ],
+      [
+       "Dividend per share",
+       "4.0¢"
+      ],
+      [
+       "Dividend cover: 53.8 ÷ 4",
+       13.5
+      ],
+      [
+       "Dividend yield: 4 ÷ 807",
+       "0.5%"
+      ]
+     ],
+     "say": "The investor ratios. EPS of fifty-three point eight cents and a share price of eight dollars and seven cents give a P/E of fifteen: investors are paying fifteen times this year's earnings, a sign that they expect growth. Dividend cover is thirteen and a half times, and the dividend yield only half a percent. Malvern is retaining almost all its profit to reinvest, which suits growth investors but not those wanting income."
+    },
+    {
+     "type": "ask",
+     "q": "Limits of EPS",
+     "a": "Accounting-based (policies), ignores cash and risk, not comparable across firms, affected by buybacks; doesn't measure returns on new capital.",
+     "say": "Pause and think. EPS rose by twelve percent. Give three reasons why that alone doesn't prove Malvern is performing better.",
+     "reveal": "First, EPS is based on accounting profit, which depends on policies and estimates. Second, it ignores risk: EPS rose partly because Malvern borrowed more, which made shareholders' returns riskier. Third, it doesn't tell you the return on the extra capital invested: ROCE actually fell. And EPS can't be compared between companies, because share numbers and prices differ."
+    }
+   ],
+   "act": [
+    "Your turn. Debt is $12m, equity $35m, PBIT $10.3m, finance costs $730,000, EPS 53.8¢, share price $8.07, dividend per share 4¢. Calculate gearing, interest cover, P/E and dividend cover. Interpret them for a bank and for a shareholder. Pause the video and work it through.",
+    "Here's the answer. Gearing 34% (debt/equity). interest cover 14.1. P/E 15.0. dividend cover 13.5. Bank: gearing up but cover strong. check covenants and cash flow. Shareholder: EPS growing. P/E shows confidence. low payout as cash reinvested."
+   ]
+  },
+  {
+   "open": "Topic four: interpreting performance and advising stakeholders. Learning outcomes C2c to C2f and C3c.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Structure for an interpretation answer",
+     "items": [
+      "Headings: performance, position, cash",
+      "Each point: ratio, change, reason, implication",
+      "Use the scenario's information",
+      "Conclude with advice to the user",
+      "Note further information needed"
+     ],
+     "say": "A good structure for an interpretation answer. Use headings: performance, position, cash flow. For each point, give the ratio and its change, a reason based on the scenario, and the implication for the user. Don't spend all your time calculating: most marks are for comments. Finish with a conclusion that answers the question asked, such as whether the bank should lend, and note what further information would help."
+    },
+    {
+     "type": "table",
+     "heading": "Other useful information",
+     "rows": [
+      [
+       "Malvern's results excluding Teme Valley",
+       "like-for-like"
+      ],
+      [
+       "Industry averages, competitors' ratios",
+       "benchmark"
+      ],
+      [
+       "Budgets and forecasts",
+       "future"
+      ],
+      [
+       "Non-financial: quality, market share, staff",
+       "context"
+      ],
+      [
+       "Sustainability: water, carbon (IFRS S1/S2)",
+       "risk"
+      ]
+     ],
+     "say": "What other information would help? Malvern's results excluding Teme Valley, to give like-for-like growth. Industry averages and competitors' figures. Budgets and forecasts. Non-financial information, such as market share, product quality, customer complaints and staff turnover. And sustainability information, such as water use and exposure to drought, which matters a lot for an orchard business."
+    },
+    {
+     "type": "table",
+     "heading": "Cash flow analysis ($000)",
+     "rows": [
+      [
+       "Cash from operations",
+       11200
+      ],
+      [
+       "Interest and tax paid",
+       -3100
+      ],
+      [
+       "Net operating cash flow",
+       8100,
+       "total"
+      ],
+      [
+       "Acquisition (net of cash), PPE",
+       -9500
+      ],
+      [
+       "New debt and shares",
+       3200
+      ],
+      [
+       "Dividends",
+       -400
+      ]
+     ],
+     "say": "The cash flow statement completes the picture. Malvern generated eight point one million from operations after interest and tax, which is more than its profit, a sign of good-quality earnings. Investing outflows of nine and a half million, mainly the acquisition and new PPE, were partly funded by new debt and shares. A lender would be reassured by the strong operating cash flow, but would note that growth has relied on external finance."
+    },
+    {
+     "type": "ask",
+     "q": "Bank's decision",
+     "a": "Lend, with covenants: strong ROCE and cash; gearing 34% → ~45% with new loan; cover still ~10×; security over property; watch deferred payment.",
+     "say": "Pause and think. Should the bank lend Malvern five million dollars for the new bottling line? Give your recommendation and two conditions.",
+     "reveal": "On these figures, yes. ROCE is strong, operating cash flow is healthy, and interest cover is fourteen times. With another five million, gearing would rise to around forty-five percent, and interest cover would still be around ten times. Conditions might include security over the property, covenants on gearing and interest cover, and evidence that the deferred consideration can be paid. The bank should also ask for cash flow forecasts for the new line."
+    }
+   ],
+   "act": [
+    "Your turn. Write two points of advice for each: (a) the bank considering a new loan. (b) a supermarket considering Malvern as a long-term supplier. Pause the video and work it through.",
+    "Here's the answer. Bank: gearing doubled but interest cover 14×. operating cash flow strong. deferred consideration due next year. security in property. Supermarket: margins under pressure. liquidity adequate. vertical integration with Teme Valley secures apple supply. check quality, capacity and sustainability data."
+   ]
+  },
+  {
+   "open": "Topic five: limitations of financial statements and ratios. Learning outcomes C1a to C1d, C3a and C3b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Ways financial statements can be manipulated",
+     "rows": [
+      [
+       "Revenue timing: bill-and-hold, early recognition",
+       "L10"
+      ],
+      [
+       "Provisions: big bath, releases",
+       "L8"
+      ],
+      [
+       "Capitalising costs: development, interest",
+       "L2, L3"
+      ],
+      [
+       "Off-balance-sheet: sale and repurchase",
+       "L10"
+      ],
+      [
+       "Window dressing: year-end cash",
+       "here"
+      ]
+     ],
+     "say": "Financial statements can be manipulated, and FR standards try to stop most of these. Revenue can be recognised too early. Provisions can be made in good years and released in bad ones. Costs can be capitalised to boost profit. Borrowing can be dressed up as sales. And year-end figures can be window dressed, for example by delaying payments to suppliers until just after the year end, to make cash look higher. Each of the standards we've studied limits one of these."
+    },
+    {
+     "type": "compare",
+     "heading": "Group accounts: what they hide",
+     "cols": [
+      "Shown",
+      "Hidden"
+     ],
+     "rows": [
+      [
+       "",
+       "Group as one unit",
+       "Each company's performance"
+      ],
+      [
+       "",
+       "Total debt",
+       "Which company owes it"
+      ],
+      [
+       "",
+       "Group cash",
+       "Cash trapped in subsidiaries"
+      ],
+      [
+       "",
+       "Group margins",
+       "Loss-making parts"
+      ]
+     ],
+     "say": "Consolidated statements have their own limitations. They show the group as one unit, but hide each company's performance: a loss-making subsidiary can be masked by a profitable parent. Lenders lend to individual companies, not the group, so group gearing may mislead. Cash in a subsidiary may not be available to the parent. And acquisitions and disposals during the year distort comparisons."
+    },
+    {
+     "type": "list",
+     "heading": "Late acquisition: the effect",
+     "items": [
+      "Capital employed: full year-end amount",
+      "Profit: only a few months included",
+      "ROCE and asset turnover: depressed",
+      "Revenue growth: overstated as 'organic'",
+      "Fix: pro forma or like-for-like figures"
+     ],
+     "say": "Here's a classic exam point. If a subsidiary is bought late in the year, the year-end statement of financial position includes all its assets and the goodwill, but the statement of profit or loss includes only a few months of its profit. So ROCE and asset turnover look worse, while revenue growth looks better than Malvern's own business achieved. The fix is to use pro forma figures, as if the subsidiary had been owned all year, or like-for-like figures without it."
+    },
+    {
+     "type": "ask",
+     "q": "Different policies",
+     "a": "Rival using cost: lower CE, lower depreciation → higher ROCE; Malvern's leases on balance sheet like everyone's (IFRS 16); FIFO v weighted average affects margins.",
+     "say": "Pause and think. Malvern revalues its land and buildings, while its main rival, Clee Hill Cider, uses the cost model. How does that affect a comparison of their ROCE, and how could you adjust?",
+     "reveal": "Malvern's capital employed is higher because of the revaluation surplus, and its depreciation is higher, so its ROCE will be lower than Clee Hill's, even if the businesses perform identically. To compare fairly, you could remove the revaluation from Malvern's figures, or estimate current values for Clee Hill's property. Either way, mention the policy difference in your answer."
+    }
+   ],
+   "act": [
+    "Your turn. Explain three reasons why Malvern's ratios may not be comparable with a rival cider maker's. Pause the video and work it through.",
+    "Here's the answer. Malvern revalues property (higher CE, lower ROCE). Malvern has acquired a farm this year (lower margins, more goodwill). different year ends and seasonality. leases against ownership. different classification of costs (cost of sales against distribution)."
+   ]
+  },
+  {
+   "open": "Topic six: not-for-profit and public sector entities. Learning outcome C4a.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Rowan Hospice: key figures ($000)",
+     "rows": [
+      [
+       "Income: donations, legacies, grants",
+       2300
+      ],
+      [
+       "Spending on patient care",
+       1600
+      ],
+      [
+       "Fundraising",
+       300
+      ],
+      [
+       "Administration",
+       200
+      ],
+      [
+       "Surplus",
+       200,
+       "total"
+      ],
+      [
+       "Reserves",
+       2450
+      ]
+     ],
+     "say": "Let's look at Rowan Hospice, the charity Malvern sponsors. It received two point three million in donations, legacies and grants, and spent one point six million on patient care, three hundred thousand on fundraising and two hundred thousand on administration, leaving a surplus of two hundred thousand. Its reserves are two point four five million."
+    },
+    {
+     "type": "table",
+     "heading": "Interpreting the hospice",
+     "rows": [
+      [
+       "Charitable spend ÷ total spend",
+       "76%"
+      ],
+      [
+       "Fundraising cost per $ raised",
+       "13¢"
+      ],
+      [
+       "Reserves in months of spending",
+       14
+      ],
+      [
+       "Cost per patient day",
+       "compare"
+      ],
+      [
+       "Restricted funds used properly?",
+       "check"
+      ]
+     ],
+     "say": "The useful measures are different. Seventy-six percent of spending goes on patient care. Fundraising costs thirteen cents per dollar raised. Reserves cover fourteen months of spending, which may be more than donors would expect. Cost per patient day and outcome measures, such as patient satisfaction, compared with similar hospices, show economy, efficiency and effectiveness. And restricted funds, given for specific purposes, must be shown to have been used for them."
+    },
+    {
+     "type": "compare",
+     "heading": "The three Es",
+     "cols": [
+      "Measure",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Economy",
+       "Inputs at lowest cost",
+       "Price paid for drugs"
+      ],
+      [
+       "Efficiency",
+       "Output per input",
+       "Patients per nurse"
+      ],
+      [
+       "Effectiveness",
+       "Achieving objectives",
+       "Patient outcomes"
+      ],
+      [
+       "",
+       "Together: value for money",
+       ""
+      ]
+     ],
+     "say": "Value for money brings together the three Es. Economy: buying inputs at the lowest cost for the quality needed. Efficiency: getting the most output from the inputs, such as patients cared for per nurse. Effectiveness: achieving the objectives, such as good patient outcomes. A council or a hospital trust is judged in the same way, often against targets set by government."
+    },
+    {
+     "type": "key",
+     "big": "Course complete",
+     "sub": [
+      "Practise past FR exams under timed conditions;",
+      "from September 2027, see E2"
+     ],
+     "say": "That's the end of the FR course. The best preparation now is ACCA's past exam questions, under timed conditions, especially Section C. If you're sitting after June 2027, the content carries over to E2 Financial Reporting, which adds employee benefits, more sustainability reporting, and ethics. Good luck."
+    }
+   ],
+   "act": [
+    "Your turn. Rowan Hospice spent $2.1m: $1.6m on patient care, $0.3m on fundraising, $0.2m on admin. Its reserves equal 14 months of spending. Comment. Pause the video and work it through.",
+    "Here's the answer. 76% on charitable activities. fundraising 14% and admin 10%: reasonable. Reserves of 14 months may be high: donors may ask why funds aren't spent. check restricted against unrestricted reserves and plans."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Interpreting the Malvern group. Malvern's 20X7 results include Teme Valley Farms for the first time. Key ratios (20X6 in brackets): gross margin 37.6% (40.0%). operating margin 22.0% (23.0%). ROCE 21.9% (23.8%). current ratio 1.50 (1.80). receivables days 50 (41). payables days 53 (45). gearing 34% (18%). interest cover 14.1 (29.1). EPS 53.8¢ (48.0¢). Teme Valley's own gross margin is 36.7%. Malvern revalued its warehouse this year. A bank is considering a $5m loan for a new bottling line. There are 4 questions. Try each one before the answer.",
+  "Question 1. Gross margin fell from forty to thirty-seven point six percent, largely because Teme Valley's own margin is only thirty-six point seven percent, so consolidating it dilutes the group margin. Operating margin fell less. ROCE fell to twenty-one point nine percent, because capital employed rose with goodwill, Teme Valley's assets, new debt and the revaluation, while the acquisition's benefits are still to come. Without the revaluation, ROCE would be about twenty-two point seven percent. Returns are still strong.",
+  "Question 2. The current ratio fell from one point eight to one point five and the quick ratio is one point one eight: lower but still comfortable. Receivables days rose from forty-one to fifty, perhaps because of farm customers or longer supermarket terms. Payables days rose to fifty-three, suggesting Malvern is stretching suppliers to protect cash. The deferred consideration of one point one million is due shortly, which will use cash.",
+  "Question 3. Gearing nearly doubled to thirty-four percent to fund the acquisition, and interest cover halved to fourteen times, which is still very safe. Operating cash flow is strong and property provides security. The bank's risk looks acceptable, with covenants on gearing and interest cover, and a cash flow forecast for the new line.",
+  "Question 4. The analysis is limited because the acquisition makes the two years non-comparable without like-for-like figures. The revaluation makes comparisons with rivals using cost unfair. Year-end figures may not be typical because of seasonality. Group figures hide each company's performance and where the debt sits. And the figures are historical, so forecasts, industry data and non-financial information would help."
+ ],
+ "case_a": [
+  "Margins down: lower-margin farm; revaluation; ROCE still strong",
+  "Lower but comfortable; slower collection; stretched payables; deferred payment due",
+  "Gearing doubled to 34%; cover 14×; strong cash; acceptable with covenants",
+  "Acquisition distorts; revaluation v rivals; seasonality; group hides parts; historical"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Explain why the trend in EPS may be a better indicator of performance than the trend in profit, and give two limitations of EPS. Pause the video and plan your answer.",
+   "Here's how the marks go. EPS allows for changes in share capital, e.g. shares issued to fund acquisitions, so shows growth per share. Limitations (1 each): based on accounting profit and policies. can't compare across companies. ignores risk/cash. manipulable through buybacks."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. Describe four limitations of using ratio analysis to compare two companies. Pause the video and plan your answer.",
+   "Here's how the marks go. 1 each: different accounting policies. different definitions of ratios. historical cost/inflation. year-end figures may not be representative (seasonality, window dressing). different sizes/industries/business models. non-financial factors ignored."
+  ]
+ ],
+ "close": "Here are the takeaways, for the lecture and the course. One: ROCE equals operating margin times asset turnover, so explain changes through both. Two: liquidity and working-capital ratios need reasons from the scenario, not just numbers. Three: gearing and interest cover measure financial risk, and EPS and P/E show what investors receive and expect. Four: compare with prior years, competitors and industry averages, use cash flow and other information, and tailor advice to the user. Five: acquisitions, accounting policies, seasonality and group structures all limit comparisons. And six: judge not-for-profit and public sector bodies on value for money. Do the Lecture 14 exercises, then work through ACCA's past FR exams. Thank you for studying with me, and good luck in the exam."
+}

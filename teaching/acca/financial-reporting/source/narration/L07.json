@@ -1,0 +1,555 @@
+{
+ "intro": "Welcome to Lecture 7, on leases, syllabus area B6. IFRS 16 Leases changed financial reporting a great deal when it arrived in 2019, because it brought almost every lease onto the lessee's statement of financial position. For airlines and retailers, that meant billions of dollars of new liabilities. In FR, you need to account for leases from the lessee's point of view: identify a lease, measure the asset and liability, account for interest and depreciation, split the liability, use the exemptions, and deal with sale and leaseback. Lease calculations appear regularly in the accounts preparation questions. At Malvern Orchard, Grace has a fleet of leased lorries, a forklift rented for harvest, staff tablets, and a sale and leaseback of the new bottling hall.",
+ "outcomes": "By the end of this lecture you'll be able to identify a lease, measure the lease liability and right-of-use asset, account for interest and depreciation, split the liability into current and non-current, apply the short-term and low-value exemptions, and account for a sale and leaseback at fair value.",
+ "warmup": [
+  "Here's the warm-up. Two cider makers are identical, except that one bought its lorries with a four-hundred-thousand-dollar bank loan, and the other leases them for five years. Under the old rules, the lessee showed neither the lorries nor any debt. Why was that a problem? Pause and think.",
+  "Users comparing the two would see lower assets, lower debt and lower gearing at the lessee, even though both have exactly the same obligation to pay for five years of lorries. Return on capital would look better at the lessee too. It made leasing attractive for its accounting, not its economics. IFRS 16 fixes this by putting a right-of-use asset and a lease liability on the lessee's balance sheet, so the two companies now look alike."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: what is a lease? Learning outcome B6a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Identified asset and substitution",
+     "paras": [
+      "The asset is specified, explicitly or implicitly",
+      "A physically distinct portion can count (a floor of a building)",
+      "No identified asset if the supplier has a substantive right to substitute",
+      "Substantive: practical ability and economic benefit from swapping"
+     ],
+     "say": "The first test is an identified asset. It can be specified in the contract or implicitly, and a physically distinct portion counts, such as one floor of a building. But if the supplier has a substantive right to substitute a different asset throughout the period, there's no identified asset. Substantive means the supplier can practically swap the asset and would benefit from doing so. A right to swap a lorry only for repairs isn't substantive."
+    },
+    {
+     "type": "compare",
+     "heading": "Lease or service?",
+     "cols": [
+      "Lease",
+      "Service"
+     ],
+     "rows": [
+      [
+       "",
+       "Malvern drives leased lorries",
+       "Haulier delivers cider"
+      ],
+      [
+       "",
+       "Malvern decides routes",
+       "Haulier decides"
+      ],
+      [
+       "",
+       "Specific lorries",
+       "Any lorry from the fleet"
+      ],
+      [
+       "",
+       "ROU asset, liability",
+       "Expense as incurred"
+      ]
+     ],
+     "say": "This is the distinction between a lease and a service. If Malvern has specific lorries, drives them itself and decides where they go, it's a lease. If a haulier delivers Malvern's cider using whichever of its lorries it chooses and decides the routes, Malvern is buying a service and simply expenses it. Many contracts contain both: a lease of the lorries with a separate maintenance service. The service part is separated and expensed."
+    },
+    {
+     "type": "table",
+     "heading": "The lessee model in one picture",
+     "rows": [
+      [
+       "SOFP: right-of-use asset",
+       "non-current assets"
+      ],
+      [
+       "SOFP: lease liability",
+       "current + non-current"
+      ],
+      [
+       "SPL: depreciation",
+       "operating costs"
+      ],
+      [
+       "SPL: interest",
+       "finance costs"
+      ],
+      [
+       "Cash flow: interest + principal",
+       "financing (or operating)"
+      ]
+     ],
+     "say": "Here's the lessee model in one picture. On the statement of financial position, a right-of-use asset in non-current assets and a lease liability, split between current and non-current. In profit or loss, depreciation in operating costs and interest in finance costs, rather than a single rent expense. And in the cash flow statement, the principal repaid is a financing cash flow, with interest in operating or financing according to the entity's policy."
+    },
+    {
+     "type": "ask",
+     "q": "Lessors",
+     "a": "Lessors still classify leases as finance or operating; a finance lease is a receivable; operating lease income is rent. Not examined in detail in FR.",
+     "say": "Pause and think. IFRS 16 changed lessee accounting completely. Did it change the lessor's accounting too?",
+     "reveal": "Not much. Lessors still classify each lease as either a finance lease, where substantially all the risks and rewards pass to the lessee, so the lessor shows a receivable, or an operating lease, where the lessor keeps the asset and recognises rent income. FR's syllabus focuses on lessees."
+    }
+   ],
+   "act": [
+    "Your turn. Which are leases? (a) Malvern hires a specified bottling machine for 3 years and decides when to run it. (b) a haulier delivers Malvern's cider using any of its 200 lorries. (c) Malvern rents 'any 10 pallet spaces' in a warehouse, which the owner can move at will. Pause the video and work it through.",
+    "Here's the answer. (a) Lease: identified asset, Malvern gets the benefits and directs use. (b) Not a lease: a service. no identified asset, haulier directs use. (c) Not a lease: supplier has a substantive right to substitute."
+   ]
+  },
+  {
+   "open": "Topic two: initial measurement. Learning outcome B6a.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "What goes into lease payments?",
+     "items": [
+      "Fixed payments, less incentives receivable",
+      "Variable payments linked to an index or rate",
+      "Residual value guarantees expected to be paid",
+      "Purchase option price if reasonably certain",
+      "Termination penalties if expected"
+     ],
+     "say": "Lease payments in the liability include fixed payments, less incentives receivable; variable payments that depend on an index or rate, such as inflation, measured at today's index; amounts expected to be paid under residual value guarantees; the exercise price of a purchase option if Malvern is reasonably certain to use it; and termination penalties if the lease term reflects ending early. Variable payments based on usage or sales, like a charge per mile, are excluded and expensed as incurred."
+    },
+    {
+     "type": "table",
+     "heading": "Lorry liability: year by year PV at 8%",
+     "rows": [
+      [
+       "Year 1: 100,000 × 0.926",
+       92600
+      ],
+      [
+       "Year 2: 100,000 × 0.857",
+       85700
+      ],
+      [
+       "Year 3: 100,000 × 0.794",
+       79400
+      ],
+      [
+       "Year 4: 100,000 × 0.735",
+       73500
+      ],
+      [
+       "Year 5: 100,000 × 0.681",
+       68100
+      ],
+      [
+       "Lease liability",
+       399300,
+       "total"
+      ]
+     ],
+     "say": "Here's where the lorry liability comes from. Each of the five payments of a hundred thousand is discounted at eight percent: point nine two six, point eight five seven, point seven nine four, point seven three five and point six eight one. Added up, that's three hundred and ninety-nine thousand three hundred, the same as using the annuity factor of three point nine nine three."
+    },
+    {
+     "type": "table",
+     "heading": "Payments in advance ($)",
+     "rows": [
+      [
+       "First payment at commencement",
+       100000
+      ],
+      [
+       "PV of 4 remaining: 100,000 × 3.312",
+       331200
+      ],
+      [
+       "Lease liability",
+       331200
+      ],
+      [
+       "Right-of-use asset: 331,200 + 100,000",
+       431200,
+       "total"
+      ]
+     ],
+     "say": "If the payments were in advance, the first hundred thousand is paid at the start. It isn't part of the liability, because it's already been paid, but it is part of the right-of-use asset. The liability is the present value of the four remaining payments, using the four-year annuity factor of three point three one two: three hundred and thirty-one thousand two hundred. The asset is four hundred and thirty-one thousand two hundred."
+    },
+    {
+     "type": "ask",
+     "q": "Lease term",
+     "a": "Term includes extension periods if reasonably certain to be exercised: 5 + 3 = 8 years.",
+     "say": "Pause and think. Malvern leases a warehouse for five years, with an option to extend for three more at a below-market rent. Malvern has fitted it out at great expense. What's the lease term?",
+     "reveal": "The lease term is the non-cancellable period plus periods covered by an extension option that the lessee is reasonably certain to exercise. Here, a below-market rent and expensive fit-out make extension reasonably certain, so the lease term is eight years, and the liability includes the extension payments."
+    }
+   ],
+   "act": [
+    "Your turn. A 4-year lease of a press: payments $60,000 a year in arrears. rate 7% (4-year annuity factor 3.387). initial direct costs $3,000. incentive received $5,000. Calculate the initial liability and right-of-use asset. Pause the video and work it through.",
+    "Here's the answer. Liability 60,000 times 3.387 equals 203,220. ROU 203,220 plus 3,000 minus 5,000 equals $201,220."
+   ]
+  },
+  {
+   "open": "Topic three: subsequent measurement. Learning outcome B6a.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Lorry lease: the full schedule ($)",
+     "rows": [
+      [
+       "Year 1",
+       399300,
+       31944,
+       -100000,
+       331244
+      ],
+      [
+       "Year 2",
+       331244,
+       26500,
+       -100000,
+       257744
+      ],
+      [
+       "Year 3",
+       257744,
+       20620,
+       -100000,
+       178364
+      ],
+      [
+       "Year 4",
+       178364,
+       14269,
+       -100000,
+       92633
+      ],
+      [
+       "Year 5",
+       92633,
+       7367,
+       -100000,
+       0
+      ]
+     ],
+     "say": "Here's the lorry lease over its whole life. Interest is highest in year one, thirty-one thousand nine hundred and forty-four, and falls each year as the liability is paid down, reaching about seven thousand four hundred in year five, when the liability reaches zero. Year five's interest, seven thousand three hundred and sixty-seven, is a balancing figure, because the discount factors are rounded. Total interest over the lease is a hundred thousand seven hundred, the difference between total payments of five hundred thousand and the opening liability.",
+     "cols": [
+      "Open",
+      "Interest",
+      "Paid",
+      "Close"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Front-loading of expense",
+     "cols": [
+      "Early years",
+      "Later years"
+     ],
+     "rows": [
+      [
+       "",
+       "Interest high",
+       "Interest low"
+      ],
+      [
+       "",
+       "Total charge > cash paid",
+       "Total charge < cash paid"
+      ],
+      [
+       "",
+       "Year 1: 112,804",
+       "Year 5: 88,227"
+      ],
+      [
+       "",
+       "Profit lower",
+       "Profit higher"
+      ]
+     ],
+     "say": "Because interest falls over time while depreciation is straight-line, the total charge is front-loaded: higher in early years than the cash paid, and lower later. In year one the total charge is a hundred and twelve thousand eight hundred and four; in year five it's eighty-eight thousand two hundred and twenty-seven. Over the whole lease, though, the total expense equals the total payments plus initial direct costs."
+    },
+    {
+     "type": "list",
+     "heading": "Remeasuring the liability",
+     "items": [
+      "Change in lease term or purchase option assessment",
+      "Change in index-linked payments",
+      "Change in residual value guarantee",
+      "Adjust the liability; adjust the ROU asset by the same amount"
+     ],
+     "say": "The liability is remeasured if the lease term changes, the assessment of a purchase option changes, index-linked payments change, or the amount expected under a residual value guarantee changes. The right-of-use asset is adjusted by the same amount. For FR, the key point is that remeasurements don't go to profit unless the asset has been reduced to zero."
+    },
+    {
+     "type": "ask",
+     "q": "Ownership transfers",
+     "a": "Depreciate over useful life (8 years): 404,300 ÷ 8 = 50,538 a year.",
+     "say": "Pause and think. Suppose the lorry lease gave Malvern the right to buy the lorries for one dollar at the end of the five years, and the lorries have an eight-year useful life. What's the depreciation charge?",
+     "reveal": "If ownership is reasonably certain to transfer, which it is with a one-dollar purchase option, the right-of-use asset is depreciated over the useful life of the lorries, eight years. That's four hundred and four thousand three hundred over eight, about fifty thousand five hundred and thirty-eight a year. The option price is also included in the lease liability."
+    }
+   ],
+   "act": [
+    "Your turn. For the press above, calculate the year 1 finance cost, closing liability and depreciation (no transfer of ownership). Pause the video and work it through.",
+    "Here's the answer. Interest 7% times 203,220 equals 14,225. closing 203,220 plus 14,225 minus 60,000 equals 157,445. Depreciation 201,220 divided by 4 equals 50,305."
+   ]
+  },
+  {
+   "open": "Topic four: current and non-current liability. Learning outcome B6a.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "SOFP extract at 31 December 20X7 ($)",
+     "rows": [
+      [
+       "Non-current assets: right-of-use",
+       323440
+      ],
+      [
+       "Non-current liabilities: lease",
+       257744
+      ],
+      [
+       "Current liabilities: lease",
+       73500
+      ]
+     ],
+     "say": "Here's the extract from Malvern's statement of financial position at the end of year one. The right-of-use asset is four hundred and four thousand three hundred less one year's depreciation, eighty thousand eight hundred and sixty: three hundred and twenty-three thousand four hundred and forty. The lease liability of three hundred and thirty-one thousand two hundred and forty-four is split into seventy-three thousand five hundred current and two hundred and fifty-seven thousand seven hundred and forty-four non-current."
+    },
+    {
+     "type": "table",
+     "heading": "Payments in advance at 31 December 20X7 ($)",
+     "rows": [
+      [
+       "Liability 1 Jan (after first payment)",
+       331200
+      ],
+      [
+       "Interest at 8%",
+       26496
+      ],
+      [
+       "Closing liability",
+       357696
+      ],
+      [
+       "Paid 1 Jan 20X8: current",
+       100000
+      ],
+      [
+       "Non-current: 357,696 − 100,000",
+       257696,
+       "total"
+      ]
+     ],
+     "say": "Now the advance version. The liability starts at three hundred and thirty-one thousand two hundred. Interest for the year at eight percent is twenty-six thousand four hundred and ninety-six, and no payment is made during the year, because the next one is due on the first of January. So the closing liability is three hundred and fifty-seven thousand six hundred and ninety-six. The whole of the next payment, a hundred thousand, is current: it includes the accrued interest. The non-current liability is two hundred and fifty-seven thousand six hundred and ninety-six."
+    },
+    {
+     "type": "list",
+     "heading": "Exam technique",
+     "items": [
+      "Draw up the schedule: open, interest, payment, close",
+      "Arrears: payment after interest",
+      "Advance: payment before interest",
+      "Roll forward one year to find the non-current part",
+      "Current = closing − non-current"
+     ],
+     "say": "A technique that works every time: draw up the schedule with columns for opening balance, interest and payment. For payments in arrears, add interest then deduct the payment. For payments in advance, deduct the payment first, then add interest. Then roll the schedule forward one more year: the closing balance a year from now is the non-current liability, and the rest is current."
+    },
+    {
+     "type": "ask",
+     "q": "Interest accrued",
+     "a": "Interest 26,496 accrued at year end is part of the current liability (paid in the January payment).",
+     "say": "Pause and think. In the advance example, where is the twenty-six thousand four hundred and ninety-six of interest at the year end shown?",
+     "reveal": "It's part of the current liability. It's been charged to profit in 20X7 and will be paid on the first of January 20X8 as part of the hundred thousand payment. So the current liability of a hundred thousand is made up of interest of twenty-six thousand four hundred and ninety-six and a capital repayment of seventy-three thousand five hundred and four."
+    }
+   ],
+   "act": [
+    "Your turn. A lease has 5 annual payments of $100,000 in advance, starting 1 January 20X7. rate 8% (4-year annuity 3.312). Calculate the liability at 31 December 20X7 and split it into current and non-current. Pause the video and work it through.",
+    "Here's the answer. Initial liability equals PV of 4 remaining payments 331,200 (first payment adds to ROU). Interest 20X7 26,496, so closing 357,696. Current: 100,000 payment on 1 Jan 20X8 (incl. interest accrued 26,496 and 73,504 principal). non-current 257,696."
+   ]
+  },
+  {
+   "open": "Topic five: short-term and low-value leases. Learning outcome B6b.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Why the exemptions exist",
+     "items": [
+      "Cost of applying IFRS 16 to tiny leases",
+      "Little benefit to users",
+      "Many companies have thousands of small leases",
+      "Keeps IFRS 16 practical"
+     ],
+     "say": "Why have exemptions at all? Because applying IFRS 16 to every laptop or short equipment hire would cost far more than it's worth. The liabilities involved are tiny relative to most companies' balance sheets, so users gain little. The exemptions keep the standard practical."
+    },
+    {
+     "type": "table",
+     "heading": "Low value: the IASB's guide",
+     "rows": [
+      [
+       "Laptops, tablets, phones",
+       "Low value"
+      ],
+      [
+       "Small office furniture",
+       "Low value"
+      ],
+      [
+       "Water coolers",
+       "Low value"
+      ],
+      [
+       "Cars, lorries",
+       "Not low value"
+      ],
+      [
+       "Buildings, machinery",
+       "Not low value"
+      ]
+     ],
+     "say": "IFRS 16 doesn't set a number, but the IASB had in mind assets worth around five thousand US dollars or less when new. Laptops, tablets, phones, small furniture and water coolers qualify. Cars and lorries don't, even second-hand, because the test is the value of the asset when new. And the exemption can't be used for an asset the lessee subleases, or one that's highly dependent on other assets."
+    },
+    {
+     "type": "compare",
+     "heading": "Short-term: watch the details",
+     "cols": [
+      "Short-term",
+      "Not short-term"
+     ],
+     "rows": [
+      [
+       "",
+       "6-month rental, no option",
+       "11 months + likely renewal"
+      ],
+      [
+       "",
+       "Term ≤ 12 months",
+       "Purchase option included"
+      ],
+      [
+       "",
+       "Choice by class of asset",
+       "Must recognise"
+      ],
+      [
+       "",
+       "Expense straight-line",
+       "ROU and liability"
+      ]
+     ],
+     "say": "The short-term test looks at the lease term, including likely extensions. A six-month rental with no option qualifies. An eleven-month lease that Malvern is reasonably certain to renew doesn't, and any lease with a purchase option doesn't. The short-term election is made by class of underlying asset, so Malvern would apply it to all its forklifts, say, not cherry-pick."
+    },
+    {
+     "type": "ask",
+     "q": "Expensing on a straight-line basis",
+     "a": "Total 5,500 over 10 months = 550 a month; expense to 31 Dec: 5 × 550 = 2,750; accrual or prepayment against cash paid.",
+     "say": "Pause and try this. Malvern hires a marquee for its cider festival from the first of August for ten months. The first two months are free, then it pays six hundred and eighty-seven dollars fifty a month for eight months: five thousand five hundred in total. What's the expense to the thirty-first of December?",
+     "reveal": "Under the exemption, lease payments are expensed on a straight-line basis over the lease term, including rent-free periods. Total payments of five thousand five hundred over ten months is five hundred and fifty a month. Five months to December gives an expense of two thousand seven hundred and fifty. Malvern has paid three months by then, two thousand and sixty-two fifty, so there's an accrual of six hundred and eighty-seven fifty."
+    }
+   ],
+   "act": [
+    "Your turn. Malvern rents (a) a marquee for a 4-month cider festival. (b) staff phones for 3 years at $20 a month each. (c) a 2-year lease of a fermentation tank. Which exemptions could apply? Pause the video and work it through.",
+    "Here's the answer. (a) Short-term exemption (≤12 months, no purchase option). (b) Low-value exemption. (c) Neither: recognise ROU asset and liability."
+   ]
+  },
+  {
+   "open": "Topic six: sale and leaseback. Learning outcome B6c.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Why companies sell and lease back",
+     "paras": [
+      "Release cash tied up in property",
+      "Keep using the asset",
+      "Pension funds want long-term rental income",
+      "But: commits the seller to long-term payments"
+     ],
+     "say": "Why would Malvern sell its brand-new bottling hall and lease it back? To release cash tied up in property, perhaps to fund expansion, while continuing to use the building. Pension funds and insurers like the long-term rental income. But it commits Malvern to ten years of payments, and IFRS 16 makes sure that commitment is visible."
+    },
+    {
+     "type": "compare",
+     "heading": "Sale or not a sale?",
+     "cols": [
+      "Sale (IFRS 15 control passes)",
+      "Not a sale"
+     ],
+     "rows": [
+      [
+       "",
+       "Derecognise the asset",
+       "Keep the asset"
+      ],
+      [
+       "",
+       "ROU asset, lease liability",
+       "Cash is a financial liability"
+      ],
+      [
+       "",
+       "Partial gain recognised",
+       "No gain"
+      ],
+      [
+       "",
+       "e.g. no repurchase option",
+       "e.g. right to buy it back"
+      ]
+     ],
+     "say": "Whether there's a sale depends on IFRS 15's control test. If Malvern has an option or obligation to buy the hall back, control hasn't passed. Then Malvern keeps the hall in PPE, carries on depreciating it, and treats the six million as a loan under IFRS 9. No gain is recognised. If control has passed, it's a sale, and the IFRS 16 sale and leaseback rules apply."
+    },
+    {
+     "type": "table",
+     "heading": "Why only a partial gain?",
+     "rows": [
+      [
+       "Total gain: 6m − 4m",
+       2000000
+      ],
+      [
+       "Rights retained: 3.68 ÷ 6",
+       "61.3%"
+      ],
+      [
+       "Rights transferred: 2.32 ÷ 6",
+       "38.7%"
+      ],
+      [
+       "Gain recognised: 38.7% × 2m",
+       773333,
+       "total"
+      ],
+      [
+       "Gain deferred via lower ROU asset",
+       1226667
+      ]
+     ],
+     "say": "Why only a partial gain? Malvern has sold the whole hall, but it's kept the right to use it for ten years, which is worth sixty-one point three percent of the hall's value. So it's only really given up thirty-eight point seven percent, and only that part of the two million gain, seven hundred and seventy-three thousand, is recognised. The rest is effectively deferred, because the right-of-use asset is measured at the old carrying amount proportion, so depreciation over the lease term is lower."
+    },
+    {
+     "type": "ask",
+     "q": "After the sale and leaseback",
+     "a": "ROU 2,453,333 ÷ 10 = 245,333 depreciation; interest 6% × 3.68m = 220,800; liability after first payment 3,400,800.",
+     "say": "Pause and try this. In 20X8, the first year of the leaseback, what are the depreciation, the finance cost and the closing liability, if the payments are five hundred thousand a year in arrears at six percent?",
+     "reveal": "Depreciation is the right-of-use asset over the ten-year lease term: two hundred and forty-five thousand three hundred and thirty-three. The finance cost is six percent of three point six eight million: two hundred and twenty thousand eight hundred. The closing liability is three point six eight million plus interest less the payment of five hundred thousand: three million four hundred thousand eight hundred."
+    }
+   ],
+   "act": [
+    "Your turn. A building with CA $1.8m is sold at its fair value of $3m and leased back. PV of lease payments $1.5m. Calculate the ROU asset and the gain recognised. Pause the video and work it through.",
+    "Here's the answer. ROU equals 1.8m times 1.5 divided by 3 equals $900,000. Total gain 1.2m. recognised 1.2m times (3 minus 1.5) divided by 3 equals $600,000."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Malvern's leases. On 1 January 20X7 Malvern leased a lorry fleet: five annual payments of $100,000 in arrears, implicit rate 8% (5-year annuity 3.993), legal fees $5,000. It also rents a forklift for six months each harvest, and staff tablets. On 31 December 20X7 it sold its bottling hall (CA $4m) to a pension fund for its fair value of $6m and leased it back for 10 years. PV of payments $3.68m. Owen Clarke says, 'leasing keeps debt off our books'. There are 4 questions. Try each one before the answer.",
+  "Question 1. The liability is a hundred thousand times three point nine nine three, three hundred and ninety-nine thousand three hundred. Adding legal fees of five thousand, the right-of-use asset is four hundred and four thousand three hundred. 20X7 depreciation over five years is eighty thousand eight hundred and sixty. The finance cost at eight percent is thirty-one thousand nine hundred and forty-four, and after the payment the liability closes at three hundred and thirty-one thousand two hundred and forty-four.",
+  "Question 2. Rolling forward a year, 20X8 interest is twenty-six thousand five hundred, and after the payment the liability will be two hundred and fifty-seven thousand seven hundred and forty-four: that's the non-current part. The current liability is the difference, seventy-three thousand five hundred.",
+  "Question 3. Assuming control passes, it's a sale. Malvern derecognises the hall, four million, receives six million in cash, recognises a lease liability of three point six eight million and a right-of-use asset of four million times three point six eight over six, two million four hundred and fifty-three thousand three hundred and thirty-three. The gain recognised is only on the rights transferred: seven hundred and seventy-three thousand three hundred and thirty-three.",
+  "Question 4. Owen is out of date. Since IFRS 16, a lessee recognises a right-of-use asset and a lease liability for almost all leases, so leasing doesn't keep debt off the books. Only short-term leases, like the harvest forklift, and low-value leases, like the tablets, can be expensed. The sale and leaseback adds a liability of three point six eight million."
+ ],
+ "case_a": [
+  "Liability 399,300; ROU 404,300; depreciation 80,860; interest 31,944; closing 331,244",
+  "Current 73,500; non-current 257,744",
+  "Derecognise hall 4m; ROU 2,453,333; liability 3.68m; gain 773,333",
+  "IFRS 16 puts almost all leases on balance sheet; only short-term and low-value are exempt"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Explain how a lessee initially measures a right-of-use asset and a lease liability under IFRS 16. Pause the video and plan your answer.",
+   "Here's how the marks go. Liability: PV of lease payments not paid at commencement, discounted at the rate implicit in the lease or incremental borrowing rate. ROU: liability plus payments at/before commencement plus initial direct costs plus dismantling/restoration, less incentives received."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. A 3-year lease has payments of $50,000 a year in arrears. the implicit rate is 10% and the PV is $124,350. Calculate the finance cost for year 1, the closing liability, and the current liability at the end of year 1. Pause the video and plan your answer.",
+   "Here's how the marks go. Interest 12,435. closing 124,350 plus 12,435 minus 50,000 equals 86,785. Year 2: 86,785 plus 8,679 minus 50,000 equals 45,464. Current 86,785 minus 45,464 equals 41,321."
+  ]
+ ],
+ "close": "Here are the takeaways. One: a lease conveys the right to control the use of an identified asset for a period in exchange for payments. Two: the lease liability is the present value of the payments not yet made, and the right-of-use asset adds payments at the start, direct costs and restoration costs, less incentives. Three: charge interest at the implicit rate and depreciate the asset over the shorter of the lease term and useful life. Four: the current liability is this year's closing balance less next year's. Five: short-term and low-value leases can simply be expensed. And six: in a sale and leaseback that's a sale, recognise only the gain on the rights transferred. Do the Lecture 7 exercises next. In Lecture 8 we turn to provisions and events after the reporting period. Thanks for watching."
+}

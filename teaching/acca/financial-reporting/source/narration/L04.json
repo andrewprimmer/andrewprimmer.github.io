@@ -1,0 +1,509 @@
+{
+ "intro": "Welcome to Lecture 4, on impairment and assets held for sale, syllabus areas B3 and B9a to B9b. In Lectures 2 and 3 we put assets on the statement of financial position at cost or at a revalued amount. This lecture is about making sure they aren't overstated. IAS 36 Impairment of Assets makes sure no asset is carried above what it can recover. And IFRS 5 deals with assets and businesses that a company has decided to sell, including how to show discontinued operations so that users can forecast the future. It's a tough year at Malvern Orchard: canned cider is out of fashion, the Wyvern Drinks business is underperforming, and the board has decided to sell the Pear Cider division.",
+ "outcomes": "By the end of this lecture you'll be able to identify indicators of impairment, calculate recoverable amount and account for impairment losses, explain cash-generating units and allocate losses within them, account for reversals, classify and measure assets held for sale, and present discontinued operations.",
+ "warmup": [
+  "Here's the warm-up. A machine is carried at three hundred thousand dollars. Malvern could sell it today for a hundred and eighty thousand, or keep using it to generate cash flows with a present value of two hundred and forty thousand. What would you do, and what should the machine be carried at? Pause and decide.",
+  "You'd keep using it, because two hundred and forty thousand beats a hundred and eighty thousand. That's exactly how IAS 36 thinks: recoverable amount is the higher of the two, two hundred and forty thousand. The machine is carried at three hundred thousand, which is more than it can recover, so it's impaired by sixty thousand dollars, charged to profit or loss."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: indicators of impairment. Learning outcome B3c.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Scope of IAS 36",
+     "items": [
+      "PPE, investment property at cost, intangibles, goodwill",
+      "Investments in subsidiaries, associates",
+      "Not: inventory (IAS 2), financial assets (IFRS 9)",
+      "Not: IP at fair value, biological assets at FV",
+      "Not: deferred tax assets, held for sale"
+     ],
+     "say": "IAS 36 applies to most non-current assets: property, plant and equipment, investment property under the cost model, intangibles, goodwill and investments in subsidiaries and associates. It doesn't apply to assets with their own measurement rules: inventory, which is at the lower of cost and net realisable value; financial assets under IFRS 9; assets already at fair value, such as investment property under the fair value model and biological assets; deferred tax assets; and assets held for sale under IFRS 5."
+    },
+    {
+     "type": "table",
+     "heading": "Malvern's indicators this year",
+     "rows": [
+      [
+       "Canned cider sales down 40%",
+       "external, market"
+      ],
+      [
+       "Canning line idle 3 days a week",
+       "internal, use"
+      ],
+      [
+       "Bank base rate up 1.5%",
+       "external, rates"
+      ],
+      [
+       "Wyvern Drinks below budget",
+       "internal, performance"
+      ],
+      [
+       "Market cap below net assets",
+       "external, market"
+      ]
+     ],
+     "say": "Let's look at Malvern. Canned cider sales are down forty percent: an external market indicator. The canning line now runs only two days a week: an internal indicator. Interest rates are up, which raises the discount rate in value-in-use calculations and so lowers recoverable amounts. Wyvern Drinks is behind budget. And if Malvern's market capitalisation falls below its net assets, that's a strong signal the assets are overstated."
+    },
+    {
+     "type": "key",
+     "big": "Indicators trigger a test; they aren't the test",
+     "sub": [
+      "Indicator found → estimate recoverable amount",
+      "No indicator → no test (except the annual ones)"
+     ],
+     "say": "Remember the logic. An indicator triggers a test; it doesn't prove impairment. If there's an indicator, estimate the recoverable amount. If there isn't, there's no need to test, except for goodwill, indefinite-life intangibles and intangibles not yet in use, which are tested annually whether or not there's an indicator."
+    },
+    {
+     "type": "ask",
+     "q": "Indicator and its effect",
+     "a": "Yes: it's an indicator; test. Also review useful life, method and residual value even if no impairment.",
+     "say": "Pause and think. The engineers report that Malvern's apple press is wearing out faster than expected. Is that an impairment indicator, and what else should Grace review?",
+     "reveal": "Yes, physical wear beyond expectations is an internal indicator, so Grace should estimate the press's recoverable amount. IAS 36 also says that even if there's no impairment, an indicator may mean the useful life, depreciation method or residual value should be reviewed under IAS 16. A shorter life would increase depreciation from now on."
+    }
+   ],
+   "act": [
+    "Your turn. List three external and three internal indicators that Malvern's canning line might be impaired. Pause the video and work it through.",
+    "Here's the answer. External: fall in demand/market value for canned cider. new technology (cheaper cans elsewhere). higher interest rates. Internal: line idle or underused. plans to dispose of it. physical damage or obsolescence. worse cash flows than budgeted."
+   ]
+  },
+  {
+   "open": "Topic two: recoverable amount and the impairment loss. Learning outcome B3a.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Fair value less costs of disposal",
+     "items": [
+      "Fair value: IFRS 13 exit price",
+      "Costs of disposal: legal costs, removal",
+      "Not: finance costs, tax",
+      "No market? Estimate from recent deals"
+     ],
+     "say": "Fair value less costs of disposal is the price that would be received in an orderly sale under IFRS 13, less the incremental costs of disposing of the asset, such as legal costs, stamp duty and the cost of removing it. Finance costs and income tax aren't costs of disposal."
+    },
+    {
+     "type": "list",
+     "heading": "Value in use: the cash flows",
+     "items": [
+      "Based on reasonable, supportable budgets",
+      "Usually five years at most, then extrapolate",
+      "Asset in its current condition",
+      "Exclude: future restructuring, improvements",
+      "Exclude: financing, tax",
+      "Pre-tax discount rate"
+     ],
+     "say": "Value in use is the present value of future cash flows from the asset in its current condition. The forecasts must be reasonable and supportable, normally covering at most five years, then extrapolated. They exclude cash flows from restructurings the company isn't yet committed to, and from improving the asset. They exclude financing and tax. And they're discounted at a pre-tax rate reflecting the time value of money and the asset's risks."
+    },
+    {
+     "type": "table",
+     "heading": "Canning line value in use ($000)",
+     "rows": [
+      [
+       "Year 1: 180 × 0.909",
+       163.6
+      ],
+      [
+       "Year 2: 160 × 0.826",
+       132.2
+      ],
+      [
+       "Year 3: 140 × 0.751",
+       105.1
+      ],
+      [
+       "Year 4: 130 × 0.683",
+       88.8
+      ],
+      [
+       "Year 4 sale proceeds: 15 × 0.683",
+       10.2
+      ],
+      [
+       "Value in use",
+       499.9,
+       "total"
+      ]
+     ],
+     "say": "Here's how Malvern's value in use of five hundred thousand was built. Cash flows of a hundred and eighty, a hundred and sixty, a hundred and forty and a hundred and thirty thousand over four years, discounted at ten percent, plus the expected scrap proceeds of fifteen thousand at the end of year four. The total is about five hundred thousand."
+    },
+    {
+     "type": "table",
+     "heading": "A revalued asset: impairment ($000)",
+     "rows": [
+      [
+       "Carrying amount (revalued)",
+       1200
+      ],
+      [
+       "Revaluation surplus on this asset",
+       150
+      ],
+      [
+       "Recoverable amount",
+       950
+      ],
+      [
+       "Loss 250: OCI (against surplus)",
+       150
+      ],
+      [
+       "Loss 250: profit or loss",
+       100,
+       "total"
+      ]
+     ],
+     "say": "Now a revalued asset. Malvern's Hereford warehouse is carried at one point two million after revaluation, with a hundred and fifty thousand in its revaluation surplus. Its recoverable amount is nine hundred and fifty thousand, so the loss is two hundred and fifty. The first hundred and fifty is set against the surplus, through OCI. The other hundred goes to profit or loss."
+    }
+   ],
+   "act": [
+    "Your turn. A press has a carrying amount of $420,000. Its fair value is $300,000 and costs of disposal $15,000. Expected net cash flows are $100,000 a year for 4 years. discount factors at 10%: 0.909, 0.826, 0.751, 0.683. Calculate the impairment loss. Pause the video and work it through.",
+    "Here's the answer. VIU equals 100,000 times 3.169 equals 316,900. FVLCD 285,000. RA 316,900. Loss equals 420,000 minus 316,900 equals $103,100 to profit."
+   ]
+  },
+  {
+   "open": "Topic three: cash-generating units and allocating losses. Learning outcomes B3d and B3e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Identifying CGUs",
+     "items": [
+      "An active market for the output → a CGU",
+      "Look at how management monitors operations",
+      "Shops, product lines, factories, routes",
+      "Goodwill allocated to the CGUs that benefit"
+     ],
+     "say": "How do we identify a CGU? If there's an active market for the output of a group of assets, that group is a CGU, even if the output is used internally. Otherwise, look at how management monitors the business: by product line, by site, by region. A retailer's individual shops are often CGUs. Goodwill doesn't generate cash on its own, so it's allocated to the CGUs that benefit from the acquisition."
+    },
+    {
+     "type": "table",
+     "heading": "Wyvern Drinks: before and after ($000)",
+     "rows": [
+      [
+       "Goodwill",
+       200,
+       0
+      ],
+      [
+       "Brand",
+       300,
+       225
+      ],
+      [
+       "PPE",
+       900,
+       675
+      ],
+      [
+       "Inventory and receivables",
+       200,
+       200
+      ],
+      [
+       "Total",
+       1600,
+       1100,
+       "total"
+      ]
+     ],
+     "say": "Here's Wyvern Drinks before and after. Goodwill goes from two hundred to nil. The brand from three hundred to two twenty-five, and PPE from nine hundred to six seventy-five, sharing the remaining three hundred pro rata: three hundred over twelve hundred is a quarter of each. Inventory and receivables are unchanged, because they're outside IAS 36 and already at recoverable amounts. The total is now the recoverable amount, one point one million.",
+     "cols": [
+      "Before",
+      "After"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "The floor: no asset below its own recoverable amount",
+     "rows": [
+      [
+       "Pro rata share would make PPE",
+       600
+      ],
+      [
+       "PPE fair value less costs of disposal",
+       650
+      ],
+      [
+       "So PPE written down to",
+       650
+      ],
+      [
+       "Shortfall of 50 reallocated to brand",
+       50,
+       "total"
+      ]
+     ],
+     "say": "There's a floor. If an individual asset's own fair value less costs of disposal is known, it can't be written below that. Suppose the pro rata share would take Wyvern's PPE to six hundred, but the PPE could be sold for six hundred and fifty. Then PPE stops at six fifty, and the extra fifty thousand is reallocated to the other assets, here the brand."
+    },
+    {
+     "type": "ask",
+     "q": "Specific damage first",
+     "a": "Damaged van: write down by 30 first. Remaining 270: goodwill 200, then 70 pro rata.",
+     "say": "Pause and think. Suppose the loss for the unit is three hundred thousand, and one delivery van, carried at forty thousand, was wrecked in a crash and is now worth ten thousand. How do you allocate?",
+     "reveal": "First write down the wrecked van by thirty thousand, to its own recoverable amount of ten thousand. That leaves two hundred and seventy thousand. Goodwill of two hundred thousand goes next. The final seventy thousand is spread over the other assets pro rata to their carrying amounts."
+    }
+   ],
+   "act": [
+    "Your turn. A CGU contains goodwill $50,000, PPE $600,000, a patent $150,000 and inventory $100,000 (at NRV). Recoverable amount is $650,000. Allocate the loss. Pause the video and work it through.",
+    "Here's the answer. CA 900,000. loss 250,000. Goodwill 50,000 first. remaining 200,000 pro rata PPE 600/750 equals 160,000, patent 40,000. Inventory unchanged."
+   ]
+  },
+  {
+   "open": "Topic four: reversing an impairment. Learning outcome B3b.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Reversal indicators",
+     "items": [
+      "Market value has risen significantly",
+      "Favourable changes in technology, markets, law",
+      "Interest rates have fallen",
+      "Asset performance better than expected"
+     ],
+     "say": "Each year, a company looks for indicators that a past impairment has reduced: a significant rise in market value, favourable changes in the market, lower interest rates, or better performance than expected. If they exist, recoverable amount is estimated again."
+    },
+    {
+     "type": "compare",
+     "heading": "Reversing on a CGU",
+     "cols": [
+      "Goodwill",
+      "Other assets"
+     ],
+     "rows": [
+      [
+       "",
+       "Never reversed",
+       "Reversed pro rata"
+      ],
+      [
+       "",
+       "Even if CGU recovers",
+       "Up to CA without impairment"
+      ],
+      [
+       "",
+       "Avoids internal goodwill",
+       "Excess unallocated"
+      ],
+      [
+       "",
+       "",
+       "Profit or loss (or OCI)"
+      ]
+     ],
+     "say": "When a CGU's impairment reverses, the reversal goes to the assets other than goodwill, pro rata, but each only up to the carrying amount it would have had without the impairment. Goodwill is never reversed. A reversal on an asset at cost is credited to profit or loss; on a revalued asset it's credited to OCI, except to the extent that it reverses a loss previously charged to profit."
+    },
+    {
+     "type": "table",
+     "heading": "Depreciation after reversal",
+     "rows": [
+      [
+       "Canning line CA after reversal (year 4)",
+       600
+      ],
+      [
+       "Remaining life",
+       "6 years"
+      ],
+      [
+       "New annual depreciation",
+       100,
+       "total"
+      ]
+     ],
+     "say": "After a reversal, depreciation is based on the new carrying amount over the remaining life. The canning line, written back to six hundred thousand at the end of year four with six years left, is now depreciated at a hundred thousand a year, which is exactly what it would have been if it had never been impaired."
+    },
+    {
+     "type": "ask",
+     "q": "Why the cap?",
+     "a": "The cap stops a reversal becoming a revaluation: any rise above the no-impairment CA is a revaluation, allowed only under the IAS 16 model.",
+     "say": "Pause and think. Why is a reversal capped at the carrying amount the asset would have had without the impairment, even if its recoverable amount is higher?",
+     "reveal": "Because a reversal isn't a revaluation. Its purpose is to undo a write-down that's no longer needed. Any increase above the no-impairment carrying amount would be a revaluation gain, which is only allowed if the company uses the revaluation model under IAS 16, applied to the whole class of assets."
+    }
+   ],
+   "act": [
+    "Your turn. Why can an impairment of a building be reversed, but not of goodwill? What is the cap on a reversal? Pause the video and work it through.",
+    "Here's the answer. Reverse when the reasons for the loss have improved. cap: the CA it would have had without the impairment (after depreciation). Goodwill reversals would recognise internally generated goodwill, which IAS 38 bans."
+   ]
+  },
+  {
+   "open": "Topic five: non-current assets held for sale. Learning outcome B9b.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Why IFRS 5?",
+     "paras": [
+      "Recovery is through sale, not use",
+      "Users want to see what will soon become cash",
+      "Depreciation no longer reflects consumption",
+      "So: separate, at lower of CA and FV less costs to sell"
+     ],
+     "say": "Why does IFRS 5 exist? Once a company has decided to sell an asset, its carrying amount will be recovered by selling it, not by using it. Users want to see which assets will soon turn into cash, and depreciation no longer makes sense. So IFRS 5 presents these assets separately and measures them at the lower of carrying amount and fair value less costs to sell."
+    },
+    {
+     "type": "list",
+     "heading": "Classification steps",
+     "items": [
+      "Remeasure under the normal standard first",
+      "Then classify: lower of CA and FVLCS",
+      "Impairment loss to profit or loss",
+      "Later increases: gain, up to past losses",
+      "If the plan changes: back to the lower of adjusted CA and recoverable amount"
+     ],
+     "say": "The steps are important. Just before classification, measure the asset under its normal standard, which means depreciating it up to that date, and revaluing if it uses the revaluation model. Then classify it and measure at the lower of carrying amount and fair value less costs to sell. Any write-down is an impairment loss in profit. Later increases are recognised as gains, but only up to cumulative losses already recognised. If the plan to sell is abandoned, the asset goes back to the lower of what its carrying amount would have been, with depreciation, and its recoverable amount."
+    },
+    {
+     "type": "table",
+     "heading": "Ledbury depot in the SOFP",
+     "rows": [
+      [
+       "Non-current assets: PPE",
+       "excluding the depot"
+      ],
+      [
+       "Current assets: inventory, receivables",
+       ""
+      ],
+      [
+       "Non-current assets held for sale",
+       620000
+      ],
+      [
+       "Total assets",
+       "include 620,000"
+      ]
+     ],
+     "say": "On Malvern's statement of financial position, the depot moves out of property, plant and equipment and appears on a separate line, non-current assets held for sale, usually shown after current assets. Comparatives aren't restated for this."
+    },
+    {
+     "type": "ask",
+     "q": "Not yet available",
+     "a": "Not held for sale: needs repairs first, so not available for immediate sale in present condition. Keep in PPE and depreciate.",
+     "say": "Pause and think. Malvern decides to sell its old bottling plant, but it needs major repairs before any buyer will take it, and the repairs will take six months. Can it be classified as held for sale now?",
+     "reveal": "No. It isn't available for immediate sale in its present condition, so it stays in PPE and is still depreciated. Once the repairs are done, and the other criteria are met, it can be classified as held for sale. Assets being abandoned also aren't held for sale, because they'll be recovered through use, not sale."
+    }
+   ],
+   "act": [
+    "Your turn. On 1 October Malvern classified a depot as held for sale (CA $900,000 after depreciation to that date. FV $860,000. costs to sell $25,000). At 31 December FV less costs to sell is $850,000. Show the effects. Pause the video and work it through.",
+    "Here's the answer. At classification: lower of 900,000 and 835,000, so impairment 65,000. No further depreciation. At year end: 850,000 > 835,000, so gain 15,000 (within past losses). carried at 850,000."
+   ]
+  },
+  {
+   "open": "Topic six: discontinued operations. Learning outcome B9a.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Disposal groups",
+     "items": [
+      "A group of assets and liabilities sold together",
+      "Measured as a whole: lower of CA and FVLCS",
+      "Loss allocated as in IAS 36",
+      "Assets and liabilities shown separately in the SOFP"
+     ],
+     "say": "When a whole business is being sold, IFRS 5 treats it as a disposal group: assets and the directly associated liabilities, sold together in one transaction. The group is measured as a whole at the lower of carrying amount and fair value less costs to sell. An impairment is allocated using the IAS 36 order, to goodwill first. In the statement of financial position, the group's assets and its liabilities are each shown on a separate line, without offset."
+    },
+    {
+     "type": "table",
+     "heading": "Discontinued operations note ($000)",
+     "rows": [
+      [
+       "Revenue",
+       3000
+      ],
+      [
+       "Expenses",
+       -3400
+      ],
+      [
+       "Loss before tax",
+       -400
+      ],
+      [
+       "Tax credit",
+       80
+      ],
+      [
+       "Remeasurement loss",
+       -380
+      ],
+      [
+       "Loss from discontinued operations",
+       -700,
+       "total"
+      ]
+     ],
+     "say": "Here's the Pear Cider note behind the single line of seven hundred thousand. Revenue of three million, expenses of three point four million, so a loss before tax of four hundred thousand. A tax credit of eighty thousand. And a remeasurement loss of three hundred and eighty thousand writing the disposal group down to fair value less costs to sell. IFRS 5 requires this analysis either on the face of the statement or in the notes, along with the operation's cash flows."
+    },
+    {
+     "type": "compare",
+     "heading": "Discontinued: what qualifies?",
+     "cols": [
+      "Discontinued",
+      "Not discontinued"
+     ],
+     "rows": [
+      [
+       "",
+       "Selling Pear Cider division",
+       "Closing one of 40 shops"
+      ],
+      [
+       "",
+       "Leaving the French market",
+       "Selling one machine"
+      ],
+      [
+       "",
+       "Sold or held for sale",
+       "Planned but not committed"
+      ],
+      [
+       "",
+       "Abandoned at year end",
+       "Abandoned next year"
+      ]
+     ],
+     "say": "Classification needs care. Selling a whole division, or leaving a geographical market, qualifies. Closing one of forty shops, or selling one machine, doesn't: it isn't a major line or area. The operation must already be sold or held for sale. A business that will be abandoned, rather than sold, is discontinued only when it actually stops operating."
+    },
+    {
+     "type": "ask",
+     "q": "Why restate comparatives?",
+     "a": "So both years show the same continuing operations; users can compare and forecast.",
+     "say": "Pause and think. When the Pear Cider division is classified as discontinued in 20X7, Malvern also re-presents its 20X6 statement of profit or loss. Why?",
+     "reveal": "So that both years show the same continuing operations. Users can compare like with like, and forecast 20X8 from the continuing business. If only 20X7 were split, the comparison with 20X6 would mix in a business that's going. Note this is re-presentation in the statement of profit or loss; the statement of financial position isn't restated."
+    }
+   ],
+   "act": [
+    "Your turn. The Pear Cider division made revenue $3m, expenses $3.4m and tax credit $80,000 this year, and its net assets will be impaired by $380,000 on remeasurement. Calculate the figure for discontinued operations. Pause the video and work it through.",
+    "Here's the answer. Loss after tax (3.0 minus 3.4 plus 0.08) equals minus 320,000. plus impairment 380,000, so loss from discontinued operations $700,000."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Malvern's tough year. During 20X7 sales of canned cider fell by 40%. Malvern's canning line (CA $800,000) has FVLCD $350,000 and VIU $500,000. The Wyvern Drinks unit (goodwill $200,000. brand $300,000. PPE $900,000. inventory and receivables $200,000) has recoverable amount $1.1m. At 30 November the board decided to sell the Pear Cider division, a separate major line of business. a buyer is being sought and a sale is expected by mid-20X8. There are 4 questions. Try each one before the answer.",
+  "Question 1. Recoverable amount is the higher of fair value less costs of disposal, three hundred and fifty thousand, and value in use, five hundred thousand: so five hundred thousand. The canning line is impaired by three hundred thousand, charged to profit or loss. Future depreciation is based on five hundred thousand.",
+  "Question 2. The unit's carrying amount is one point six million and its recoverable amount one point one million, so the loss is five hundred thousand. Goodwill of two hundred thousand is written off first. The other three hundred thousand is allocated pro rata to the brand and PPE: seventy-five thousand and two hundred and twenty-five thousand. Inventory and receivables aren't affected.",
+  "Question 3. Yes. The board is committed, a buyer is being sought, a sale is expected within twelve months, and it's a separate major line of business. So the division is a disposal group held for sale, measured at the lower of carrying amount and fair value less costs to sell, and its results are presented as a single line of discontinued operations, with 20X6 re-presented.",
+  "Question 4. Owen can't do that. IAS 36 prohibits reversing goodwill impairments, because any recovery would be internally generated goodwill. If Wyvern recovers, impairments on the brand and PPE could be reversed, capped at their no-impairment carrying amounts."
+ ],
+ "case_a": [
+  "RA $500,000 (higher of 350 and 500); loss $300,000 to profit",
+  "Loss $500k: goodwill 200, brand 75, PPE 225; inventory unchanged",
+  "Yes: criteria met; disposal group held for sale; one line in SPL",
+  "No: IAS 36 never allows reversal of goodwill impairment"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question 1, 4 marks. Define a cash-generating unit and explain how an impairment loss in a CGU containing goodwill is allocated. Pause the video and plan your answer.",
+   "Here's how the marks go. CGU: smallest identifiable group of assets generating largely independent cash inflows. Allocate first to any specifically impaired asset, then goodwill, then other assets pro rata to carrying amount, not below the higher of FVLCD/VIU or nil."
+  ],
+  [
+   "Exam practice. Question 2, 4 marks. State the IFRS 5 criteria for classifying an asset as held for sale and how it is measured. Pause the video and plan your answer.",
+   "Here's how the marks go. Available for immediate sale in present condition. sale highly probable: management committed, active programme, reasonable price, within 12 months. Measured at lower of CA and FV less costs to sell, not depreciated."
+  ]
+ ],
+ "close": "Here are the takeaways. One: an asset is impaired when its carrying amount exceeds its recoverable amount; look for indicators each year, and test goodwill annually. Two: recoverable amount is the higher of fair value less costs of disposal and value in use. Three: test assets that don't generate independent cash flows as part of a CGU, and allocate losses to goodwill first, then pro rata. Four: reverse impairments when things improve, but only to the no-impairment carrying amount, and never for goodwill. Five: assets held for sale are measured at the lower of carrying amount and fair value less costs to sell, and not depreciated. And six: discontinued operations are shown as a single amount after continuing operations. Do the Lecture 4 exercises next. In Lecture 5 we move on to inventories, agriculture and foreign currency. Thanks for watching."
+}
