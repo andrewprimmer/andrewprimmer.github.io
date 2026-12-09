@@ -1,10 +1,11 @@
+import os as _o; ROOT = _o.environ.get("LW_ROOT", _o.path.dirname(_o.path.dirname(_o.path.abspath(__file__))))
 import json, glob, sys
-sys.path.insert(0, "/home/claude/lw/src")
+sys.path.insert(0, ROOT + "/src")
 from render import F, money, W
 from PIL import Image, ImageDraw
 d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
 bad = 0
-for f in sorted(glob.glob("/home/claude/lw/scripts/L*.json")):
+for f in sorted(glob.glob(ROOT + "/scripts/L*.json")):
     for v in json.load(open(f))["videos"]:
         for sc in v["scenes"]:
             t = sc["type"]
@@ -30,7 +31,7 @@ for f in sorted(glob.glob("/home/claude/lw/scripts/L*.json")):
 print("issues", bad)
 # journal width check
 bad2 = 0
-for f in sorted(glob.glob(sys.argv[1] if len(sys.argv) > 1 else "/home/claude/lw/scripts/L*.json")):
+for f in sorted(glob.glob(sys.argv[1] if len(sys.argv) > 1 else ROOT + "/scripts/L*.json")):
     for v in json.load(open(f))["videos"]:
         for sc in v["scenes"]:
             if sc["type"] != "journal": continue

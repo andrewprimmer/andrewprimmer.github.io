@@ -188,7 +188,7 @@ def n_reveal(sc):
 def timeline(L):
     """Build the list of (chapter, header, scene, [(kind, text)]) for the whole lecture."""
     m = L["meta"]; K = L["content"]; n = m["n"]
-    X = L.get("lecture") or json.load(open(f"/home/claude/lw/narration/L{n:02d}.json"))
+    X = L.get("lecture") or json.load(open(f"{R.ROOT}/narration/L{n:02d}.json"))
     head = f"ACCA LW · Lecture {n}"
     out = []
     def add(ch, sc, parts): out.append((ch, head, sc, parts))

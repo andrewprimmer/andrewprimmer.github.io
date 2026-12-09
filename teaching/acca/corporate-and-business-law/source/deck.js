@@ -1,3 +1,4 @@
+const ROOT = process.env.LW_ROOT || require("path").resolve(__dirname, "..");
 // Build the ACCA LW lecture decks (one .pptx per lecture) in the ACCT 360 house style.
 // Usage: node deck.js OUTDIR [lectureNumbers...]
 const pptxgen = require("pptxgenjs");
@@ -10,9 +11,9 @@ const { applyTheme } = require(SK + "/scripts/apply_theme.js");
 const OUT = process.argv[2];
 const ONLY = process.argv.slice(3).map(Number);
 const SCRIPTS = {};
-for (const f of fs.readdirSync("/home/claude/lw/scripts")) for (const v of JSON.parse(fs.readFileSync("/home/claude/lw/scripts/" + f)).videos) SCRIPTS[v.id] = v;
-const DUR = fs.existsSync("/home/claude/lw/out/durations.json") ? JSON.parse(fs.readFileSync("/home/claude/lw/out/durations.json")) : {};
-const CONTENT = {}; for (const f of fs.readdirSync("/home/claude/lw/lectures")) { const L = JSON.parse(fs.readFileSync("/home/claude/lw/lectures/" + f)); CONTENT[String(L.meta.n)] = L.content; CONTENT[String(L.meta.n)].meta = L.meta; }
+for (const f of fs.readdirSync(ROOT + "/scripts")) for (const v of JSON.parse(fs.readFileSync(ROOT + "/scripts/" + f)).videos) SCRIPTS[v.id] = v;
+const DUR = fs.existsSync(ROOT + "/out/durations.json") ? JSON.parse(fs.readFileSync(ROOT + "/out/durations.json")) : {};
+const CONTENT = {}; for (const f of fs.readdirSync(ROOT + "/lectures")) { const L = JSON.parse(fs.readFileSync(ROOT + "/lectures/" + f)); CONTENT[String(L.meta.n)] = L.content; CONTENT[String(L.meta.n)].meta = L.meta; }
 const SITE = "andrewprimmer.com/teaching/acca/corporate-and-business-law/";
 const LECT = [""]; for (let i = 1; i <= 14; i++) LECT.push(CONTENT[String(i)] ? CONTENT[String(i)].meta.title : "");
 const READ = [""]; for (let i = 1; i <= 14; i++) READ.push(CONTENT[String(i)] ? CONTENT[String(i)].meta.ch : "");

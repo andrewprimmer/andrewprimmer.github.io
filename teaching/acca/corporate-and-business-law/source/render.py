@@ -11,7 +11,11 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS, SR = 1080, 1920, 30, 24000
 BG = (12, 25, 44); GOLD = (242, 183, 66); TEAL = (63, 201, 172); CARD = (25, 41, 66)
 WHITE = (244, 246, 250); SOFT = (150, 166, 190); CAPBG = (5, 10, 20); DIM = (70, 84, 108); NAVY = (12, 25, 44)
-FD = "/usr/share/fonts/truetype/google-fonts/ofl/firasans/FiraSans-"
+import os as _os
+ROOT = _os.environ.get("LW_ROOT", _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+TTS = _os.environ.get("TTS_DIR", "/home/claude/tts")
+FONTS = _os.environ.get("FONT_DIR", "/usr/share/fonts/truetype/google-fonts/ofl/firasans")
+FD = FONTS + "/FiraSans-"
 _fc = {}
 def F(size, w="Bold"):
     k = (size, w)
@@ -25,17 +29,17 @@ _k = None; _style = None
 def tts(text):
     import hashlib, os
     h = hashlib.sha1(f"{text}|{VOICE}|{SPEED}".encode()).hexdigest()
-    cp = f"/home/claude/lw/ttscache/{h}.npy"
+    cp = f"{ROOT}/ttscache/{h}.npy"
     if os.path.exists(cp): return np.load(cp)
     y = _tts(text)
-    os.makedirs("/home/claude/lw/ttscache", exist_ok=True); np.save(cp + ".tmp.npy", y); os.replace(cp + ".tmp.npy", cp)
+    os.makedirs(f"{ROOT}/ttscache", exist_ok=True); np.save(cp + ".tmp.npy", y); os.replace(cp + ".tmp.npy", cp)
     return y
 
 def _tts(text):
     global _k, _style
     if _k is None:
         from kokoro_onnx import Kokoro
-        _k = Kokoro("/home/claude/tts/kokoro-v1.0.onnx", "/home/claude/tts/voices-v1.0.bin")
+        _k = Kokoro(TTS + "/kokoro-v1.0.onnx", TTS + "/voices-v1.0.bin")
         _style = sum(w * _k.get_voice_style(v) for v, w in VOICE)
     y, sr = _k.create(text, voice=_style, speed=SPEED, lang="en-us")
     assert sr == SR

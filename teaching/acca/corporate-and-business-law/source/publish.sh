@@ -1,7 +1,7 @@
 #!/bin/bash
 # publish.sh N : build site for lectures 1..N and copy into the repo
 set -e
-N=$1; PM=/home/claude/lw; SITE=$PM/site; REPO=/home/user/andrewprimmer.github.io/teaching/acca/corporate-and-business-law
+N=${1:-14}; PM=${LW_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}; SITE=$PM/site; REPO=${SITE_REPO:-/home/user/andrewprimmer.github.io}/teaching/acca/corporate-and-business-law
 mkdir -p $SITE/videos $SITE/posters $SITE/slides $SITE/source
 shopt -s nullglob
 # copy finished microteach videos only (skip any written in the last 60 seconds)
@@ -15,6 +15,7 @@ cp $PM/src/{render.py,lecture_render.py,split.py,lint.py,deck.js,lwbuild.py,cour
 mkdir -p $SITE/source/lectures $SITE/source/narration
 for i in $(seq -f %02g 1 $N); do cp $PM/lectures/L$i.json $SITE/source/lectures/; cp $PM/narration/L$i.json $SITE/source/narration/; done
 cp $PM/out/durations.json $SITE/source/ 2>/dev/null || true
-cp $PM/BUILD_NOTES.md $SITE/source/ 2>/dev/null || true
+cp $PM/BUILD_NOTES.md $PM/README.md $SITE/source/ 2>/dev/null || true
+mkdir -p $SITE/source/gen $SITE/source/tools && cp $PM/gen/*.py $SITE/source/gen/ && cp $PM/tools/*.py $SITE/source/tools/ && cp $PM/src/ncheck.py $SITE/source/
 rm -rf $REPO && mkdir -p $REPO && cp -r $SITE/. $REPO/
 echo published $N
