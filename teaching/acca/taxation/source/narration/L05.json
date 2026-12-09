@@ -1,0 +1,481 @@
+{
+ "intro": "Welcome to Lecture 5: capital allowances. In Lecture 4 we added back Ellie's depreciation, because tax doesn't allow it. Capital allowances are tax's replacement: a standard system of relief for capital spending on plant and machinery, and a separate allowance for commercial buildings. They're tested in almost every exam, usually inside a trading profit or corporation tax question. We'll work through what qualifies, the annual investment allowance, the pools and writing down allowances, cars and private use, short periods, the structures and buildings allowance, and full expensing for companies.",
+ "outcomes": "By the end of this lecture you'll be able to identify plant and machinery and special rate items, apply the annual investment allowance and writing down allowances, calculate balancing allowances and charges, deal with cars and private use assets, apply short-life asset elections and adjust for periods that aren't twelve months, and calculate the structures and buildings allowance and explain full expensing for companies.",
+ "warmup": [
+  "Here's the warm-up. Ellie's accounts charge four thousand eight hundred pounds of depreciation, but tax ignores it. Why might Parliament prefer its own system of capital allowances? Pause the video.",
+  "Depreciation depends on each business's own accounting estimates of useful lives and residual values, so a business could manipulate its taxable profit by changing them. Capital allowances use fixed rules and rates for everyone. They're also a policy lever: the government can make them generous, as with the one million pound annual investment allowance and full expensing for companies, to encourage businesses to invest."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: what qualifies, and the annual investment allowance. Syllabus area B3h.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Plant: the case law",
+     "paras": [
+      "Yarmouth v France: plant is the apparatus a business uses, not its stock or premises.",
+      "Function test: does it perform a function in the trade, or is it the setting?",
+      "Plant: restaurant ambience lighting (IRC v Scottish & Newcastle), a dry dock.",
+      "Not plant: a canopy over petrol pumps (Dixon v Fitch's Garage), a ship used as a restaurant."
+     ],
+     "say": "The definition of plant comes from case law. In Yarmouth versus France, plant was the apparatus a businessman uses to carry on his business, but not his stock in trade or the premises. Later cases developed the function test: an item is plant if it performs a function in the trade, but not if it's merely the setting in which the trade is carried on. So decorative lighting in a pub, designed to create atmosphere, was plant. But a canopy over petrol pumps was just shelter, part of the setting, so it wasn't."
+    },
+    {
+     "type": "compare",
+     "heading": "Main or special rate",
+     "cols": [
+      "Item",
+      "Pool"
+     ],
+     "rows": [
+      [
+       "Machinery, vans, computers",
+       "Main: 18%"
+      ],
+      [
+       "Furniture, fixtures",
+       "Main: 18%"
+      ],
+      [
+       "Electrical, lighting, heating, lifts",
+       "Special rate: 6%"
+      ],
+      [
+       "Long-life (25+ years), insulation",
+       "Special rate: 6%"
+      ],
+      [
+       "Cars over 50 g/km",
+       "Special rate: 6%"
+      ]
+     ],
+     "say": "Most plant goes in the main pool at eighteen percent: machinery, vans, computers, furniture. The special rate pool, at six percent, takes integral features, which are electrical and lighting systems, cold water, heating and air conditioning, and lifts and escalators; long-life assets, expected to last twenty-five years or more, where a business spends over a hundred thousand a year on them; thermal insulation; and cars emitting over fifty grams."
+    },
+    {
+     "type": "text",
+     "heading": "Using the AIA well",
+     "paras": [
+      "£1,000,000 a year, shared across all plant except cars.",
+      "Allocate it first to special rate additions (6% otherwise), then to main pool additions.",
+      "Not available in the period the trade ends.",
+      "Related businesses under common control share one AIA."
+     ],
+     "say": "The annual investment allowance is a hundred percent relief for up to one million pounds a year. Because any expenditure not covered falls into a pool, allocate the AIA first to special rate items, which would otherwise get only six percent, and then to main pool items. It isn't available in the final period of a business, and companies in a group share a single allowance."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each of these: a cider press; the barn it sits in; lighting in the farm shop designed to create ambience; a heating system for the shop; and a car emitting forty grams. Pause the video.",
+    "The press is plant in the main pool and qualifies for the AIA. The barn is a building: no plant allowances, though the structures and buildings allowance could apply to new construction. The ambience lighting is plant, because it performs a function in the trade. The heating system is an integral feature: special rate, but it can take the AIA. The car goes in the main pool at eighteen percent, but cars never get the AIA."
+   ]
+  },
+  {
+   "open": "Topic two: pools and writing down allowances. Syllabus area B3h.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Main pool with a van and disposal: £",
+     "rows": [
+      [
+       "TWDV b/f",
+       20000
+      ],
+      [
+       "Disposal: lower of 2,500 and 4,000",
+       -2500
+      ],
+      [
+       "Balance",
+       17500,
+       "total"
+      ],
+      [
+       "WDA 18%",
+       -3150
+      ],
+      [
+       "Van: AIA 15,000",
+       0
+      ],
+      [
+       "TWDV c/f",
+       14350,
+       "total"
+      ],
+      [
+       "Allowances: 3,150 + 15,000",
+       18150,
+       "total"
+      ]
+     ],
+     "say": "Let's work an example. The main pool brought forward is twenty thousand. A machine that cost four thousand is sold for two thousand five hundred: deduct the lower of proceeds and cost, two thousand five hundred. That leaves seventeen thousand five hundred, and the writing down allowance at eighteen percent is three thousand one hundred and fifty. A new van of fifteen thousand gets the AIA in full, so nothing is left to add to the pool. The pool carries forward fourteen thousand three hundred and fifty, and total allowances are eighteen thousand one hundred and fifty."
+    },
+    {
+     "type": "key",
+     "big": "Why 'lower of proceeds and cost'?",
+     "sub": [
+      "Any profit over original cost",
+      "is a capital gain, not clawed back here"
+     ],
+     "say": "Why deduct the lower of proceeds and cost? If an asset sells for more than it cost, capital allowances only need to claw back the relief already given, which is at most the cost. Any profit above cost is a capital gain, though most plant is exempt from capital gains tax as a wasting chattel."
+    },
+    {
+     "type": "list",
+     "heading": "Claiming less",
+     "items": [
+      "A business can claim less than the full WDA",
+      "Useful to save personal allowance or stop a loss",
+      "Unclaimed balance stays in the pool"
+     ],
+     "say": "Allowances don't have to be claimed in full. A sole trader with low profits might claim less, so as not to waste their personal allowance, and the unclaimed amount stays in the pool for later years."
+    }
+   ],
+   "act": [
+    "Activity time. The main pool brought forward is twenty thousand. The business buys a van for fifteen thousand and sells a machine that cost four thousand for two thousand five hundred. Calculate the allowances for a twelve-month period. Pause the video.",
+    "The van gets the AIA of fifteen thousand. The pool is twenty thousand less two thousand five hundred, seventeen thousand five hundred, and the WDA at eighteen percent is three thousand one hundred and fifty. Total allowances are eighteen thousand one hundred and fifty, and the pool carries forward fourteen thousand three hundred and fifty."
+   ]
+  },
+  {
+   "open": "Topic three: cars and private use. Syllabus area B3h.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Who uses it privately?",
+     "cols": [
+      "User",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Sole trader or partner",
+       "Own column; claim business %"
+      ],
+      [
+       "Employee",
+       "Full allowance; benefit for employee"
+      ],
+      [
+       "Company director",
+       "Full allowance; benefit for director"
+      ]
+     ],
+     "say": "Private use only restricts allowances when it's by the owner of an unincorporated business: a sole trader or partner. Their asset goes in its own column and only the business proportion of each allowance is claimed. When an employee or a company director uses an asset privately, the business gets full allowances, and the individual is taxed on a benefit instead, as we saw for Sam's car in Lecture 3."
+    },
+    {
+     "type": "table",
+     "heading": "Ellie sells the car: £",
+     "rows": [
+      [
+       "TWDV b/f",
+       9840
+      ],
+      [
+       "Proceeds",
+       -8000
+      ],
+      [
+       "Balancing allowance",
+       1840,
+       "total"
+      ],
+      [
+       "Claim: 1,840 × 70%",
+       1288,
+       "total"
+      ]
+     ],
+     "say": "When Ellie sells her car in a later year for eight thousand, its column closes. The written down value of nine thousand eight hundred and forty less proceeds of eight thousand leaves a balancing allowance of one thousand eight hundred and forty, of which she claims seventy percent, one thousand two hundred and eighty-eight. If she'd sold it for more than its written down value, there'd be a balancing charge, also restricted to seventy percent."
+    },
+    {
+     "type": "text",
+     "heading": "Cars: the full rules",
+     "paras": [
+      "New and unused, zero emission: 100% FYA (not second-hand).",
+      "Second-hand zero emission, and CO2 1–50 g/km: main pool, 18%.",
+      "CO2 over 50 g/km: special rate pool, 6%.",
+      "No AIA; no full expensing.",
+      "Leased cars: lessee gets no allowances; 15% lease disallowance if over 50 g/km."
+     ],
+     "say": "Here are all the car rules together. New and unused zero-emission cars get a one hundred percent first-year allowance; second-hand ones go in the main pool. Cars emitting up to fifty grams go in the main pool at eighteen percent; above fifty, the special rate pool at six percent. No car ever gets the AIA or full expensing. And remember the link with Lecture 4: a leased car gets no capital allowances for the lessee, but fifteen percent of the lease cost is disallowed if it emits over fifty grams."
+    }
+   ],
+   "act": [
+    "Activity time. Ellie sells her car in a later year for eight thousand pounds. Its written down value is nine thousand eight hundred and forty, and business use is still seventy percent. Calculate the balancing adjustment and the amount she claims. Pause the video.",
+    "There's a balancing allowance of nine thousand eight hundred and forty less eight thousand: one thousand eight hundred and forty. She claims seventy percent of it: one thousand two hundred and eighty-eight pounds."
+   ]
+  },
+  {
+   "open": "Topic four: Teme Valley Cider's computation. Syllabus area B3h.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Ellie: year to 31 March 2026, £",
+     "rows": [
+      [
+       "TWDV b/f",
+       9000,
+       12000,
+       ""
+      ],
+      [
+       "AIA addition: bottling machine",
+       2500,
+       "",
+       ""
+      ],
+      [
+       "AIA",
+       -2500,
+       "",
+       2500
+      ],
+      [
+       "WDA 18%",
+       -1620,
+       -2160,
+       ""
+      ],
+      [
+       "Car: 2,160 × 70%",
+       "",
+       "",
+       1512
+      ],
+      [
+       "SBA: 25,600 × 3%",
+       "",
+       "",
+       768
+      ],
+      [
+       "TWDV c/f / total",
+       7380,
+       9840,
+       6400,
+       "total"
+      ]
+     ],
+     "say": "Here's the full computation in columns: main pool, Ellie's car, and allowances. The main pool and car bring forward nine thousand and twelve thousand. The bottling machine gets the AIA of two thousand five hundred. The main pool WDA is one thousand six hundred and twenty. The car's WDA is two thousand one hundred and sixty, of which seventy percent, one thousand five hundred and twelve, is claimed. The SBA on the shed is seven hundred and sixty-eight. Total allowances: six thousand four hundred pounds. Carried forward: seven thousand three hundred and eighty in the main pool, and nine thousand eight hundred and forty for the car.",
+     "cols": [
+      "Main pool",
+      "Car (70%)",
+      "Allowances"
+     ]
+    },
+    {
+     "type": "key",
+     "big": "If the machine cost £12,000",
+     "sub": [
+      "AIA 12,000; allowances 15,900",
+      "Trading profit 42,400 − 15,900 = 26,500"
+     ],
+     "say": "What if the bottling machine had cost twelve thousand? It's still within the AIA, so allowances rise to fifteen thousand nine hundred, and Ellie's trading profit falls to twenty-six thousand five hundred. Capital allowances can move taxable profit a long way, which is why businesses time their spending."
+    },
+    {
+     "type": "list",
+     "heading": "Common errors",
+     "items": [
+      "Giving the AIA to a car",
+      "Restricting allowances for employee use",
+      "Deducting proceeds above cost",
+      "Forgetting to scale for a short period"
+     ],
+     "say": "Here are the errors examiners see most: giving the AIA to a car; restricting allowances for an employee's private use; deducting proceeds above original cost; and forgetting to scale the AIA and WDAs for a short period."
+    }
+   ],
+   "act": [
+    "Activity time. Rework Ellie's computation if the bottling machine had cost twelve thousand pounds. What are her total allowances and her adjusted trading profit? Pause the video.",
+    "The AIA becomes twelve thousand. With the main pool WDA of one thousand six hundred and twenty, the car's one thousand five hundred and twelve and the SBA of seven hundred and sixty-eight, total allowances are fifteen thousand nine hundred. Her profit before allowances was forty-two thousand four hundred, so her adjusted trading profit is twenty-six thousand five hundred pounds."
+   ]
+  },
+  {
+   "open": "Topic five: short-life assets and short periods. Syllabus area B3h.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "8-month first period: £",
+     "rows": [
+      [
+       "AIA limit: 1,000,000 × 8/12",
+       666667
+      ],
+      [
+       "Machinery bought",
+       900000
+      ],
+      [
+       "AIA",
+       666667
+      ],
+      [
+       "Balance to main pool",
+       233333
+      ],
+      [
+       "WDA: 233,333 × 18% × 8/12",
+       28000
+      ],
+      [
+       "Total allowances",
+       694667,
+       "total"
+      ]
+     ],
+     "say": "Here's a short period in numbers. A sole trader's first period is eight months, and she buys nine hundred thousand of machinery. The AIA limit is one million times eight twelfths, six hundred and sixty-six thousand six hundred and sixty-seven. The balance of two hundred and thirty-three thousand three hundred and thirty-three goes into the main pool and gets a WDA of eighteen percent times eight twelfths: twenty-eight thousand. Total allowances, six hundred and ninety-four thousand six hundred and sixty-seven."
+    },
+    {
+     "type": "compare",
+     "heading": "Short-life asset election",
+     "cols": [
+      "Point",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Deadline",
+       "Within 1 year of 31 Jan after the tax year"
+      ],
+      [
+       "Not for",
+       "Cars; special rate assets"
+      ],
+      [
+       "Sold within 8 years",
+       "Balancing allowance or charge"
+      ],
+      [
+       "Still held after 8 years",
+       "Transferred to the main pool"
+      ]
+     ],
+     "say": "The short-life asset election must be made within a year of the thirty-first of January after the tax year of purchase, for an individual. It isn't available for cars or special rate assets. If the asset is sold within eight years of the end of the period it was bought in, there's a balancing adjustment. If it's still held, its written down value moves into the main pool. It's useful for assets like computers that lose value quickly, where the AIA has already been used."
+    },
+    {
+     "type": "text",
+     "heading": "Cessation",
+     "paras": [
+      "Final period: no AIA, no WDA, no FYA.",
+      "Additions in the final period go into the pools.",
+      "Disposals: actual proceeds; assets kept by the owner at market value.",
+      "Each pool's remaining balance is a balancing allowance (or charge)."
+     ],
+     "say": "When a trade ends, the final period of account gets no AIA, no WDAs and no first-year allowances. Additions in the final period go into the pools, and every asset comes out at its sale proceeds, or at market value if the owner keeps it. Whatever remains in each pool is a balancing allowance; if a pool is negative, a balancing charge."
+    }
+   ],
+   "act": [
+    "Activity time. A sole trader's first period runs for eight months, and she buys nine hundred thousand pounds of machinery. Calculate the AIA and the writing down allowance on the balance. Pause the video.",
+    "The AIA is one million times eight twelfths: six hundred and sixty-six thousand six hundred and sixty-seven pounds. The remaining two hundred and thirty-three thousand three hundred and thirty-three goes into the main pool, with a WDA of eighteen percent times eight twelfths, twenty-eight thousand pounds."
+   ]
+  },
+  {
+   "open": "Topic six: buildings and full expensing. Syllabus areas B3h and E2c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "SBA: what qualifies",
+     "cols": [
+      "Qualifies",
+      "Doesn't"
+     ],
+     "rows": [
+      [
+       "Buildings",
+       "Offices, shops, factories, barns",
+       "Houses, flats"
+      ],
+      [
+       "Costs",
+       "Construction, renovation",
+       "Land, planning, legal on land"
+      ],
+      [
+       "Start",
+       "When brought into use",
+       "Before use"
+      ]
+     ],
+     "say": "The structures and buildings allowance applies to the construction, renovation or conversion of non-residential buildings and structures, like offices, shops, factories, farm buildings and roads. Residential property doesn't qualify, nor does the cost of land or the legal fees and stamp duty on buying it. It starts when the building is first brought into non-residential use."
+    },
+    {
+     "type": "table",
+     "heading": "SBA on a sale",
+     "rows": [
+      [
+       "Ellie's shed: 768 a year",
+       768
+      ],
+      [
+       "She sells after 4 years",
+       ""
+      ],
+      [
+       "SBA claimed: 4 × 768",
+       3072
+      ],
+      [
+       "Added to her CGT proceeds",
+       3072,
+       "total"
+      ],
+      [
+       "Buyer claims 768 a year",
+       ""
+      ]
+     ],
+     "say": "If Ellie sold the shed after four years, she'd have claimed three thousand and seventy-two pounds of allowance. There's no balancing adjustment. Instead, the buyer carries on claiming seven hundred and sixty-eight a year until thirty-three and a third years from first use, and Ellie adds the three thousand and seventy-two to her sale proceeds for capital gains tax."
+    },
+    {
+     "type": "table",
+     "heading": "Company: AIA used, then: £",
+     "rows": [
+      [
+       "Machinery: full expensing 100%",
+       300000
+      ],
+      [
+       "Lift: 50% special rate FYA",
+       50000
+      ],
+      [
+       "Lift balance to special rate pool",
+       50000
+      ],
+      [
+       "Allowances this period",
+       350000,
+       "total"
+      ]
+     ],
+     "say": "Now companies. Suppose Marsh Fruit Farms has used its AIA and buys new machinery for three hundred thousand and a new lift for its cold store for a hundred thousand. Full expensing gives a hundred percent on the machinery, three hundred thousand. The lift, a special rate integral feature, gets a fifty percent first-year allowance, fifty thousand, and the other fifty thousand goes into the special rate pool, getting six percent from the next period. Total allowances: three hundred and fifty thousand."
+    }
+   ],
+   "act": [
+    "Activity time. A company buys new machinery for three hundred thousand pounds and a new lift for a hundred thousand in a year when it has already used its AIA. What allowances can it claim? Pause the video.",
+    "Full expensing gives a hundred percent on the machinery, three hundred thousand. The lift gets the fifty percent special rate first-year allowance, fifty thousand, with the remaining fifty thousand going to the special rate pool for six percent writing down allowances from the next period. In total, three hundred and fifty thousand pounds this period."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Ellie's capital allowances for the year to the thirty-first of March 2026. The main pool brought forward is nine thousand. Ellie's car, emitting forty-five grams with thirty percent private use, has a written down value of twelve thousand. She buys a bottling machine for two thousand five hundred. And a new storage shed that cost twenty-five thousand six hundred to build, excluding land, was brought into use on the first of April 2025. There are no disposals. Four questions.",
+  "Question one. The main pool writing down allowance is nine thousand times eighteen percent: one thousand six hundred and twenty. The bottling machine gets the AIA of two thousand five hundred.",
+  "Question two. Ellie uses the car privately, and she's the owner of the business, so it goes in its own column. The full writing down allowance of two thousand one hundred and sixty is deducted from the column, but she claims only the seventy percent business proportion, one thousand five hundred and twelve.",
+  "Question three. The SBA is three percent of twenty-five thousand six hundred: seven hundred and sixty-eight pounds, for the full year, because the shed was in use from the start of the period.",
+  "Question four. Total allowances are one thousand six hundred and twenty plus two thousand five hundred plus one thousand five hundred and twelve plus seven hundred and sixty-eight: six thousand four hundred pounds. The main pool carries forward seven thousand three hundred and eighty, and the car nine thousand eight hundred and forty."
+ ],
+ "case_a": [
+  "9,000 × 18% = £1,620 (plus AIA £2,500)",
+  "Owner's private use: 2,160 × 70% = £1,512",
+  "25,600 × 3% = £768",
+  "Total £6,400; c/f £7,380 and £9,840"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, three marks: explain the difference between a balancing allowance and a balancing charge, and when each arises. Pause and plan your answer.",
+   "One mark: a balancing charge arises when disposal proceeds exceed the balance on the pool, and it's taxed as an addition to profit. One mark: a balancing allowance arises when there's a balance left on a pool after the last asset has gone, which for the main pool only happens when the trade ceases. One mark: single-asset pools, such as a private use asset or a short-life asset, can give a balancing allowance or charge whenever the asset is sold."
+  ],
+  [
+   "Question two, four marks. Ruth's trade began on the first of August 2025, and her first accounts run to the thirty-first of March 2026, eight months. She has elected for the accruals basis. She bought an oven for four thousand two hundred, a van for sixteen thousand, and a car emitting sixty grams, with twenty percent private use, for twenty thousand. Calculate her capital allowances. Pause the video.",
+   "The oven and the van get the AIA, twenty thousand two hundred, well within the scaled limit of six hundred and sixty-six thousand six hundred and sixty-seven. The car emits over fifty grams, so it gets six percent, and with private use by Ruth it has its own column. Twenty thousand times six percent times eight twelfths is eight hundred, of which she claims eighty percent, six hundred and forty. Total allowances: twenty thousand eight hundred and forty pounds."
+  ]
+ ],
+ "close": "Here are the takeaways. One: plant performs a function in the trade; the setting doesn't qualify. Two: the annual investment allowance gives a hundred percent on up to one million pounds a year, so use it first on special rate items. Three: writing down allowances are eighteen percent on the main pool and six percent on the special rate pool, and small pools of a thousand pounds or less can be written off. Four: cars never get the AIA, and an owner's private use means a separate column with only the business proportion claimed. Five: scale the AIA and WDAs for periods that aren't twelve months, but never first-year allowances. And six: the structures and buildings allowance is three percent a year straight line, while companies can claim full expensing on new plant. Do the Lecture 5 exercises next. In Lecture 6, we look at basis periods, partnerships and trading losses. Thanks for watching."
+}

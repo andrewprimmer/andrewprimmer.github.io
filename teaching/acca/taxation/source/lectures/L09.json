@@ -1,0 +1,743 @@
+{
+ "meta": {
+  "n": 9,
+  "short": "Shares and CGT reliefs",
+  "title": "shares and capital gains tax reliefs",
+  "week": 9,
+  "ch": "C4a–C4e, C5b–C5c, C6a–C6b",
+  "part": "Capital gains tax and inheritance tax",
+  "summary": "Valuing quoted shares, the share matching rules and the share pool, bonus and rights issues, takeovers and reorganisations, business asset disposal relief and investors' relief, gift holdover relief, rollover relief, and basic CGT planning."
+ },
+ "videos": [
+  {
+   "id": "9.1",
+   "title": "Matching rules for shares",
+   "lecture": "Lecture 9 · Shares and CGT reliefs",
+   "take": "Shares sold are matched with same-day purchases, then purchases in the next 30 days, then the share pool",
+   "read": "Syllabus C4a–C4b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret sells 8,000 shares in Severn Foods plc, then buys 1,000 back three weeks later. Which shares did she sell?"
+    },
+    {
+     "type": "flow",
+     "heading": "Matching order for individuals",
+     "items": [
+      "1. Shares bought the same day",
+      "2. Shares bought in the next 30 days",
+      "3. The share pool"
+     ],
+     "say": "When shares of the same company are bought at different times, a sale is matched first with shares bought on the same day, then with shares bought in the following thirty days, earliest first, then with the share pool, which holds everything bought before."
+    },
+    {
+     "type": "key",
+     "big": "Why the 30-day rule?",
+     "sub": [
+      "Stops 'bed and breakfasting':",
+      "selling to bank a gain or loss, then buying back"
+     ],
+     "say": "The thirty-day rule stops bed and breakfasting: selling shares on the fifth of April to use the annual exempt amount or crystallise a loss, then buying them back the next day."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret's Severn Foods shares",
+     "rows": [
+      [
+       "1 May 2012: buy 10,000",
+       "£15,000"
+      ],
+      [
+       "1 June 2018: buy 5,000",
+       "£12,000"
+      ],
+      [
+       "1 March 2026: sell 8,000",
+       "£24,000"
+      ],
+      [
+       "20 March 2026: buy 1,000",
+       "£2,900"
+      ]
+     ],
+     "say": "Margaret bought ten thousand shares in 2012 for fifteen thousand and five thousand in 2018 for twelve thousand. On the first of March 2026 she sells eight thousand for twenty-four thousand, and on the twentieth of March she buys a thousand for two thousand nine hundred."
+    },
+    {
+     "type": "key",
+     "big": "Valuing quoted shares on a gift",
+     "sub": [
+      "Midpoint of the two prices",
+      "quoted on the Stock Exchange"
+     ],
+     "say": "If quoted shares are given away, their market value is the midpoint of the two prices quoted on the Stock Exchange that day."
+    },
+    {
+     "type": "quiz",
+     "q": "Shares sold on 10 June are first matched with…",
+     "opts": [
+      "The share pool",
+      "Shares bought on 1 June",
+      "Shares bought on 10 June",
+      "Shares bought on 5 July"
+     ],
+     "answer": 2,
+     "say": "Quick check. Shares sold on the tenth of June are first matched with which shares? Pause and pick.",
+     "reveal": "It's C. Same-day purchases come first."
+    }
+   ]
+  },
+  {
+   "id": "9.2",
+   "title": "The share pool",
+   "lecture": "Lecture 9 · Shares and CGT reliefs",
+   "take": "The pool averages cost; a disposal takes the pool's average cost per share",
+   "read": "Syllabus C4c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Now we match Margaret's sale and work out her gain."
+    },
+    {
+     "type": "table",
+     "heading": "Match 1: next 30 days",
+     "rows": [
+      [
+       "Proceeds: 24,000 × 1,000/8,000",
+       3000
+      ],
+      [
+       "Cost: 20 March purchase",
+       -2900
+      ],
+      [
+       "Gain",
+       100,
+       "total"
+      ]
+     ],
+     "say": "First, one thousand of the eight thousand shares are matched with the purchase on the twentieth of March, within thirty days. Proceeds for those are three thousand; the cost is two thousand nine hundred. A gain of a hundred."
+    },
+    {
+     "type": "table",
+     "heading": "Share pool",
+     "rows": [
+      [
+       "2012: 10,000 shares",
+       15000
+      ],
+      [
+       "2018: 5,000 shares",
+       12000
+      ],
+      [
+       "Pool: 15,000 shares",
+       27000,
+       "total"
+      ],
+      [
+       "Sold 7,000: 27,000 × 7/15",
+       -12600
+      ],
+      [
+       "Pool c/f: 8,000 shares",
+       14400,
+       "total"
+      ]
+     ],
+     "say": "The other seven thousand come from the pool, which holds fifteen thousand shares costing twenty-seven thousand. Seven fifteenths of the cost is twelve thousand six hundred. Eight thousand shares, costing fourteen thousand four hundred, stay in the pool."
+    },
+    {
+     "type": "table",
+     "heading": "Match 2: the pool",
+     "rows": [
+      [
+       "Proceeds: 24,000 × 7,000/8,000",
+       21000
+      ],
+      [
+       "Cost from the pool",
+       -12600
+      ],
+      [
+       "Gain",
+       8400,
+       "total"
+      ],
+      [
+       "Total gain: 100 + 8,400",
+       8500,
+       "total"
+      ]
+     ],
+     "say": "Proceeds for the seven thousand pool shares are twenty-one thousand; cost twelve thousand six hundred; gain eight thousand four hundred. The total gain is eight thousand five hundred pounds."
+    },
+    {
+     "type": "quiz",
+     "q": "A pool holds 6,000 shares costing £9,000. 2,000 are sold for £5,000. The gain?",
+     "opts": [
+      "£1,000",
+      "£2,000",
+      "£3,000",
+      "£5,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. A pool holds six thousand shares costing nine thousand. Two thousand are sold for five thousand. What's the gain? Pause and pick.",
+     "reveal": "It's B. The cost is a third of nine thousand, three thousand: a gain of two thousand."
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "title": "Bonus issues, rights issues and takeovers",
+   "lecture": "Lecture 9 · Shares and CGT reliefs",
+   "take": "Bonus shares join the pool at no cost; rights shares at the price paid; a share-for-share takeover isn't a disposal",
+   "read": "Syllabus C4d–C4e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Severn Foods makes a rights issue, and another of Margaret's companies is taken over."
+    },
+    {
+     "type": "compare",
+     "heading": "Bonus or rights?",
+     "cols": [
+      "Bonus issue",
+      "Rights issue"
+     ],
+     "rows": [
+      [
+       "Cost",
+       "Nothing paid",
+       "Price paid"
+      ],
+      [
+       "Pool",
+       "Add shares, no cost",
+       "Add shares and cost"
+      ],
+      [
+       "Date",
+       "Treated as original",
+       "Treated as original"
+      ]
+     ],
+     "say": "A bonus issue gives free shares in proportion to a holding: add the shares to the pool at no cost. A rights issue offers shares for payment: add the shares and the amount paid. Either way, the new shares are treated as bought when the original shares were."
+    },
+    {
+     "type": "table",
+     "heading": "1 for 4 rights at £2.50",
+     "rows": [
+      [
+       "Pool: 8,000 shares",
+       14400
+      ],
+      [
+       "Rights: 2,000 × £2.50",
+       5000
+      ],
+      [
+       "Pool: 10,000 shares",
+       19400,
+       "total"
+      ]
+     ],
+     "say": "Margaret's pool of eight thousand shares cost fourteen thousand four hundred. A one for four rights issue at two pounds fifty gives two thousand new shares for five thousand pounds. The pool becomes ten thousand shares costing nineteen thousand four hundred."
+    },
+    {
+     "type": "list",
+     "heading": "Takeovers and reorganisations",
+     "items": [
+      "Paper for paper: no disposal",
+      "New shares take over the old cost",
+      "Cash element: a part disposal",
+      "Gilts and QCBs: exempt"
+     ],
+     "say": "In a takeover where shareholders get shares in the buying company, there's no disposal: the new shares take over the old shares' cost and date. If part of the payment is cash, that part is a disposal, with cost apportioned by market values. Gilts and qualifying corporate bonds are exempt."
+    },
+    {
+     "type": "table",
+     "heading": "Takeover with cash: 4,000 shares",
+     "rows": [
+      [
+       "Hereford shares: 8,000 × £3",
+       24000
+      ],
+      [
+       "Cash: 4,000 × £1",
+       4000
+      ],
+      [
+       "Cost to cash: 10,000 × 4/28",
+       -1429
+      ],
+      [
+       "Gain on cash now",
+       2571,
+       "total"
+      ]
+     ],
+     "say": "Margaret's four thousand shares in Wye Ltd cost ten thousand. Hereford plc offers two of its shares, worth three pounds each, plus one pound cash, for each Wye share. She gets shares worth twenty-four thousand and four thousand cash. The cost apportioned to the cash is ten thousand times four over twenty-eight: one thousand four hundred and twenty-nine. Her gain now is two thousand five hundred and seventy-one."
+    },
+    {
+     "type": "quiz",
+     "q": "A 1 for 2 bonus issue on a pool of 4,000 shares costing £6,000 gives…",
+     "opts": [
+      "6,000 shares, £6,000",
+      "6,000 shares, £9,000",
+      "4,000 shares, £6,000",
+      "2,000 shares, nil"
+     ],
+     "answer": 0,
+     "say": "Quick check. A one for two bonus issue on a pool of four thousand shares costing six thousand gives what? Pause and pick.",
+     "reveal": "It's A. Six thousand shares, still costing six thousand."
+    }
+   ]
+  },
+  {
+   "id": "9.4",
+   "title": "Business asset disposal relief",
+   "lecture": "Lecture 9 · Shares and CGT reliefs",
+   "take": "Qualifying business disposals are taxed at 14%, up to £1 million of gains in a lifetime",
+   "read": "Syllabus C5b–C5c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret sells some of her Marsh Fruit Farms shares to a new investor. Can she pay less CGT?"
+    },
+    {
+     "type": "key",
+     "big": "BADR: 14% in 2025/26",
+     "sub": [
+      "Lifetime limit £1,000,000",
+      "of qualifying gains"
+     ],
+     "say": "Business asset disposal relief taxes qualifying gains at fourteen percent in 2025/26, up to a lifetime limit of one million pounds of gains."
+    },
+    {
+     "type": "compare",
+     "heading": "Qualifying disposals",
+     "cols": [
+      "Disposal",
+      "Conditions for 2 years"
+     ],
+     "rows": [
+      [
+       "Whole or part of a business",
+       "Owned the business"
+      ],
+      [
+       "Assets after it ceases",
+       "Sold within 3 years"
+      ],
+      [
+       "Personal company shares",
+       "5%+ shares and votes"
+      ],
+      [
+       "",
+       "And an officer or employee"
+      ]
+     ],
+     "say": "It covers the disposal of the whole or part of a business by a sole trader or partner, owned for two years; assets of a business sold within three years of it ceasing; and shares in a personal trading company, where the individual has held at least five percent of the shares and votes, and been an officer or employee, for two years."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret sells 15,000 shares",
+     "rows": [
+      [
+       "Proceeds",
+       450000
+      ],
+      [
+       "Cost",
+       -30000
+      ],
+      [
+       "Gain qualifying for BADR",
+       420000,
+       "total"
+      ],
+      [
+       "CGT at 14%",
+       58800,
+       "total"
+      ]
+     ],
+     "say": "Margaret has held sixty percent of Marsh Fruit Farms, a trading company, for decades, and she's its chair. She sells fifteen thousand shares for four hundred and fifty thousand; their cost was thirty thousand. The gain of four hundred and twenty thousand qualifies, so tax is fourteen percent: fifty-eight thousand eight hundred, if her annual exempt amount is used elsewhere."
+    },
+    {
+     "type": "list",
+     "heading": "Points to remember",
+     "items": [
+      "Set AEA and losses against non-BADR gains",
+      "BADR gains use up the basic rate band",
+      "Investors' relief: also 14%, £1m limit",
+      "Investors: new unlisted shares, held 3 years"
+     ],
+     "say": "Set the annual exempt amount and losses against other gains first, which are taxed at higher rates. BADR gains still use up the basic rate band, so other gains may be pushed into twenty-four percent. Investors' relief also gives fourteen percent, with its own one million pound limit, for outside investors who subscribe for new unlisted trading company shares and hold them three years."
+    },
+    {
+     "type": "quiz",
+     "q": "Which disposal can qualify for BADR?",
+     "opts": [
+      "Sale of 3% of a trading company by a director",
+      "Sale of a whole sole trade owned 5 years",
+      "Sale of an investment property",
+      "Sale of quoted shares held as an investor"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which disposal can qualify for business asset disposal relief? Pause and pick.",
+     "reveal": "It's B. The whole business, owned for at least two years."
+    }
+   ]
+  },
+  {
+   "id": "9.5",
+   "title": "Gift holdover relief",
+   "lecture": "Lecture 9 · Shares and CGT reliefs",
+   "take": "A gift of business assets can be made without immediate CGT: the gain is held over and reduces the recipient's cost",
+   "read": "Syllabus C6a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret wants to give Marsh Fruit Farms shares to Ellie. Without relief, she'd pay CGT on a gift."
+    },
+    {
+     "type": "define",
+     "big": "Gift holdover relief",
+     "sub": [
+      "Gain on a gift of business assets",
+      "deducted from the donee's cost"
+     ],
+     "say": "Gift holdover relief lets the donor and recipient jointly elect to hold over the gain on a gift of business assets. The donor pays no CGT; instead, the gain is deducted from the recipient's base cost, so it's taxed when the recipient sells."
+    },
+    {
+     "type": "list",
+     "heading": "Qualifying assets",
+     "items": [
+      "Assets used in the donor's trade",
+      "Unquoted trading company shares",
+      "Quoted trading company shares: 5% holding",
+      "Election: donor and donee jointly"
+     ],
+     "say": "Qualifying assets are assets used in the donor's trade or their personal company's trade, shares in unquoted trading companies, and shares in a quoted trading company if the donor holds at least five percent."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret gives Ellie shares",
+     "rows": [
+      [
+       "Market value",
+       180000
+      ],
+      [
+       "Cost",
+       -12000
+      ],
+      [
+       "Gain",
+       168000,
+       "total"
+      ],
+      [
+       "Restriction: × 1.0m ÷ 1.2m",
+       ""
+      ],
+      [
+       "Held over",
+       140000
+      ],
+      [
+       "Chargeable now",
+       28000,
+       "total"
+      ]
+     ],
+     "say": "Margaret gives Ellie six thousand shares worth a hundred and eighty thousand, with a cost of twelve thousand. The gain is a hundred and sixty-eight thousand. But the company owns some investment property: its chargeable business assets are one million out of one point two million of chargeable assets. So only a hundred and forty thousand can be held over, and twenty-eight thousand is chargeable now."
+    },
+    {
+     "type": "key",
+     "big": "Ellie's base cost",
+     "sub": [
+      "180,000 − 140,000 held over",
+      "= £40,000"
+     ],
+     "say": "Ellie's base cost is the market value of a hundred and eighty thousand less the hundred and forty thousand held over: forty thousand. If Ellie had paid something, the amount paid above Margaret's cost would be chargeable now."
+    },
+    {
+     "type": "quiz",
+     "q": "MV £50,000, cost £20,000, no restriction, gift. Donee's base cost?",
+     "opts": [
+      "£50,000",
+      "£30,000",
+      "£20,000",
+      "Nil"
+     ],
+     "answer": 2,
+     "say": "Quick check. Market value fifty thousand, cost twenty thousand, no restriction, a gift. What's the donee's base cost after holdover? Pause and pick.",
+     "reveal": "It's C. Fifty thousand less the held-over gain of thirty thousand: twenty thousand."
+    }
+   ]
+  },
+  {
+   "id": "9.6",
+   "title": "Rollover relief and CGT planning",
+   "lecture": "Lecture 9 · Shares and CGT reliefs",
+   "take": "Gains on qualifying business assets can be rolled into replacements bought from 1 year before to 3 years after; plan disposals to use allowances and lower rates",
+   "read": "Syllabus C6a–C6b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ellie sells an old barn used in her trade and builds a new cidery. Can she defer the gain?"
+    },
+    {
+     "type": "list",
+     "heading": "Rollover relief: conditions",
+     "items": [
+      "Old and new assets used in the trade",
+      "Land and buildings, fixed plant, goodwill",
+      "New asset: 1 year before to 3 years after",
+      "Gain deducted from the new asset's cost"
+     ],
+     "say": "Rollover relief lets a trader defer a gain on a qualifying business asset by reinvesting in another. Both must be used in the trade, and be land and buildings, fixed plant and machinery, or goodwill. The new asset must be bought between one year before and three years after the sale."
+    },
+    {
+     "type": "table",
+     "heading": "Ellie's barn",
+     "rows": [
+      [
+       "Proceeds",
+       120000
+      ],
+      [
+       "Cost",
+       -70000
+      ],
+      [
+       "Gain",
+       50000,
+       "total"
+      ],
+      [
+       "Not reinvested",
+       10000
+      ],
+      [
+       "Rolled over",
+       40000
+      ],
+      [
+       "Cidery base cost",
+       70000,
+       "total"
+      ]
+     ],
+     "say": "Ellie sells the old barn for a hundred and twenty thousand; it cost seventy thousand, so the gain is fifty thousand. She spends a hundred and ten thousand on the new cidery. Ten thousand of the proceeds wasn't reinvested, so ten thousand of the gain is chargeable now. The other forty thousand is rolled over, so the cidery's base cost is seventy thousand."
+    },
+    {
+     "type": "key",
+     "big": "Depreciating assets",
+     "sub": [
+      "Life of 60 years or less:",
+      "gain frozen for up to 10 years"
+     ],
+     "say": "If the replacement is a depreciating asset, with a life of sixty years or less, such as fixed plant, the gain isn't deducted from its cost. It's frozen and becomes chargeable after ten years, or earlier if the asset is sold or stops being used in the trade."
+    },
+    {
+     "type": "list",
+     "heading": "Basic CGT planning",
+     "items": [
+      "Use the £3,000 AEA every year",
+      "Transfer assets to a spouse first",
+      "Spread disposals across tax years",
+      "Use losses; claim BADR, holdover, rollover"
+     ],
+     "say": "For planning: use the annual exempt amount every year; transfer assets to a spouse or civil partner before sale to use their allowance and basic rate band; time disposals either side of the fifth of April; and claim the reliefs available."
+    },
+    {
+     "type": "quiz",
+     "q": "Proceeds £200,000, gain £60,000, reinvested £170,000. Gain chargeable now?",
+     "opts": [
+      "Nil",
+      "£30,000",
+      "£60,000",
+      "£170,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Proceeds are two hundred thousand, the gain sixty thousand, and a hundred and seventy thousand is reinvested. How much gain is chargeable now? Pause and pick.",
+     "reveal": "It's B. Thirty thousand wasn't reinvested, so thirty thousand is chargeable."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Margaret sells some shares on 5 April to use her annual exempt amount and buys them back on 6 April. Has she crystallised her gain?",
+   "No. The 30-day matching rule matches the sale with the repurchase on 6 April, not the old pool shares. The gain is tiny and her pool's cost is unchanged. To 'bed and breakfast' she'd need to wait 31 days, buy through an ISA (bed and ISA), or have her spouse buy them."
+  ],
+  "acts": [
+   [
+    "Margaret sells 3,000 shares on 15 March 2026. She bought 1,000 on 15 March 2026, and 500 on 2 April 2026. The rest come from her pool. List the matching.",
+    "1,000 same day; 500 from 2 April (within 30 days); 1,500 from the pool."
+   ],
+   [
+    "A pool holds 12,000 shares costing £30,000. 5,000 are sold for £20,000. Calculate the gain and the pool carried forward.",
+    "Cost 30,000 × 5/12 = 12,500; gain £7,500; pool 7,000 shares, £17,500."
+   ],
+   [
+    "Before selling, Margaret takes up a 1 for 5 rights issue at £3 on a pool of 10,000 shares costing £19,400. Then she sells 6,000 shares for £21,000. Calculate the gain.",
+    "Pool 12,000 shares, cost 19,400 + 6,000 = 25,400. Cost of 6,000 = 12,700; gain £8,300."
+   ],
+   [
+    "Margaret (taxable income £61,700) has a BADR gain of £420,000 and a gain on quoted shares of £28,000. Calculate her CGT.",
+    "AEA against the share gain: 25,000 × 24% = 6,000. BADR 420,000 × 14% = 58,800. Total £64,800."
+   ],
+   [
+    "Margaret gives Ellie farm machinery used in her business: MV £40,000, cost £15,000. Ellie pays her £20,000. Calculate the gain chargeable now and Ellie's base cost.",
+    "Gain 25,000; chargeable now 20,000 − 15,000 = 5,000; held over 20,000; Ellie's cost 40,000 − 20,000 = £20,000."
+   ],
+   [
+    "Ellie sells the barn for £120,000 (gain £50,000) and buys fixed plant (a depreciating asset) for £125,000. What happens to the gain?",
+    "All proceeds reinvested: whole £50,000 gain frozen (not deducted from cost) until the earliest of sale of the plant, ceasing use, or 10 years."
+   ]
+  ],
+  "case": [
+   "Margaret starts passing on the business",
+   "Margaret (taxable income £61,700, chair of Marsh Fruit Farms Ltd, holding 60% since 1998) in 2025/26: sells 15,000 shares to an investor for £450,000 (cost £30,000); gives Ellie 6,000 shares worth £180,000 (cost £12,000); the company's chargeable assets are £1.2m, of which £1.0m are business assets. She also sells 8,000 Severn Foods plc shares (gain £8,500). Treat this as separate from her Lecture 8 disposals.",
+   [
+    "Does the sale to the investor qualify for BADR?",
+    "Calculate the gain on the gift that can be held over.",
+    "What is Ellie's base cost?",
+    "Calculate Margaret's CGT for 2025/26.",
+    "Suggest one planning point."
+   ],
+   "BADR: yes, 5%+ shares and votes, officer, trading company, 2 years: 14%. Holdover: 168,000 × 1.0/1.2 = £140,000; £28,000 chargeable. Ellie's cost 180,000 − 140,000 = £40,000. CGT: non-BADR 8,500 − 3,000 = 5,500 × 24% = 1,320; BADR (420,000 + 28,000) × 14% = 62,720; total £64,040. Planning: gift instead of sale defers tax; think about inheritance tax on lifetime gifts (next lecture)."
+  ],
+  "exam": [
+   [
+    "State the conditions for business asset disposal relief on a disposal of shares.",
+    3,
+    "Personal company: at least 5% of ordinary shares and votes (1); individual is an officer or employee (1); trading company; conditions met throughout the 2 years before disposal (1)."
+   ],
+   [
+    "Ola holds a pool of 9,000 shares in Kite plc costing £13,500. On 1 July 2025 there's a 1 for 3 bonus issue. On 1 December 2025 she sells 8,000 shares for £20,000; on 20 December 2025 she buys 2,000 shares for £5,200. Calculate her gain.",
+    4,
+    "Match 2,000 with 20 December: proceeds 5,000, cost 5,200, loss (200) (1½). Pool after bonus: 12,000 shares, £13,500. 6,000 from pool: cost 6,750; proceeds 15,000; gain 8,250 (2). Net gain £8,050 (½)."
+   ]
+  ],
+  "outcomes": [
+   "Value quoted shares and apply the matching rules",
+   "Calculate gains using the share pool",
+   "Deal with bonus issues, rights issues and takeovers",
+   "Apply business asset disposal relief and investors' relief",
+   "Calculate gift holdover relief, including the restriction for non-business assets",
+   "Apply rollover relief and suggest basic CGT planning"
+  ],
+  "take": [
+   "Match: same day, next 30 days, then the pool",
+   "Pool cost is averaged across all shares",
+   "Bonus: no cost; rights: price paid; paper-for-paper: no disposal",
+   "BADR: 14%, £1m lifetime; 5% + officer for 2 years",
+   "Holdover: gain reduces donee's cost; restrict for investments",
+   "Rollover: 1 year before to 3 years after; depreciating: frozen 10 years"
+  ]
+ },
+ "ex": [
+  {
+   "type": "order",
+   "q": "Put the matching rules for an individual's share disposal in order.",
+   "items": [
+    "Same-day acquisitions",
+    "Acquisitions in the next 30 days",
+    "The share pool"
+   ],
+   "why": "Same day, next 30 days (earliest first), then the pool.",
+   "video": "9.1"
+  },
+  {
+   "type": "num",
+   "q": "A pool holds 20,000 shares costing £50,000. 8,000 are sold for £30,000. What is the gain?",
+   "a": 10000,
+   "unit": "£",
+   "why": "Cost 50,000 × 8/20 = 20,000; 30,000 − 20,000 = 10,000.",
+   "video": "9.2"
+  },
+  {
+   "type": "num",
+   "q": "A pool of 6,000 shares cost £9,000. A 1 for 3 rights issue at £2 is taken up. What is the pool's cost afterwards?",
+   "a": 13000,
+   "unit": "£",
+   "why": "2,000 new shares × £2 = 4,000; 9,000 + 4,000 = 13,000.",
+   "video": "9.3"
+  },
+  {
+   "type": "mcq",
+   "q": "In a takeover, Kim receives only shares in the acquiring company. What is the CGT effect?",
+   "opts": [
+    "A disposal at market value",
+    "No disposal: new shares take the old cost",
+    "A part disposal",
+    "An exempt disposal with a new base cost at MV"
+   ],
+   "a": 1,
+   "why": "Paper-for-paper exchanges are not disposals.",
+   "video": "9.3"
+  },
+  {
+   "type": "num",
+   "q": "A gain of £200,000 qualifies for business asset disposal relief. The AEA has been used elsewhere. What is the CGT?",
+   "a": 28000,
+   "unit": "£",
+   "why": "200,000 × 14% = 28,000.",
+   "video": "9.4"
+  },
+  {
+   "type": "num",
+   "q": "Gift of unquoted trading shares: gain £90,000. Company's chargeable business assets £600,000; total chargeable assets £800,000. How much gain can be held over?",
+   "a": 67500,
+   "unit": "£",
+   "why": "90,000 × 600/800 = 67,500.",
+   "video": "9.5"
+  },
+  {
+   "type": "num",
+   "q": "A building used in the trade is sold for £300,000 (gain £80,000). A replacement costing £260,000 is bought a year later. How much gain is chargeable now?",
+   "a": 40000,
+   "unit": "£",
+   "why": "Proceeds not reinvested 40,000 are chargeable; the other 40,000 is rolled over.",
+   "video": "9.6"
+  },
+  {
+   "type": "sort",
+   "q": "Qualifying asset for rollover relief?",
+   "cats": [
+    "Qualifies",
+    "Doesn't"
+   ],
+   "items": [
+    [
+     "Factory used in the trade",
+     0
+    ],
+    [
+     "Goodwill of a sole trade",
+     0
+    ],
+    [
+     "Shares in a trading company",
+     1
+    ],
+    [
+     "Fixed plant",
+     0
+    ],
+    [
+     "A let investment flat",
+     1
+    ]
+   ],
+   "why": "Land and buildings, fixed plant and goodwill used in the trade qualify; shares and investments don't.",
+   "video": "9.6"
+  }
+ ]
+}

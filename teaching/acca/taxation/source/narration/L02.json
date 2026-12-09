@@ -1,0 +1,485 @@
+{
+ "intro": "Welcome to Lecture 2: savings, dividend and property income. In Lecture 1 we taxed earnings and trading profits, which are non-savings income. Now we add the other two columns of the computation, savings and dividends, each with its own allowances and rates, and property income, which has rules of its own. We'll build a full three-column computation for Margaret Marsh, Ellie's mother, who lives on pensions, rent from a cottage on the farm, bank interest and dividends from the family company. We'll finish with the reliefs that change the computation: ISAs, qualifying interest, Gift Aid, and the high income child benefit charge.",
+ "outcomes": "By the end of this lecture you'll be able to apply the starting rate and the savings allowance, tax dividends using the dividend allowance and rates, prepare a three-column income tax computation, calculate property business profits and apply rent-a-room relief and the property allowance, apply the finance costs restriction and tax lease premiums, and explain ISAs, qualifying interest, Gift Aid, the child benefit charge and jointly owned property.",
+ "warmup": [
+  "Here's the warm-up. Margaret says, I'm retired, so surely I don't pay much tax. She has pensions, rent from a cottage, bank interest and large dividends. Guess which part of her income is taxed at the highest rate. Pause the video.",
+  "It's her dividends. Dividends are always the top slice of income, and most of Margaret's fall in the higher rate band, taxed at thirty-three point seven five percent. Being retired doesn't change the rules at all. What matters is how much income you have and what type it is."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: savings income. Syllabus areas B4g and B5a.",
+   "deep": [
+    {
+     "type": "flow",
+     "heading": "Taxing savings, step by step",
+     "items": [
+      "1. Starting rate band: £5,000 less taxable NSI",
+      "2. Savings allowance: £1,000, £500 or nil",
+      "3. Remaining basic rate band at 20%",
+      "4. Then 40%, then 45%"
+     ],
+     "say": "Here's the method for savings. Step one: the starting rate band of five thousand pounds, reduced by any taxable non-savings income. Step two: the savings allowance, which depends on the taxpayer's highest band: a thousand for basic rate, five hundred for higher rate, none for additional rate. To decide which, look at total taxable income including dividends. Step three: what's left in the basic rate band at twenty percent. And step four: forty and then forty-five percent."
+    },
+    {
+     "type": "table",
+     "heading": "Starting rate example: £",
+     "rows": [
+      [
+       "Taxable NSI",
+       3000
+      ],
+      [
+       "Starting band left: 5,000 − 3,000",
+       2000
+      ],
+      [
+       "Savings at 0% starting rate",
+       2000
+      ],
+      [
+       "Savings at 0% allowance",
+       1000
+      ],
+      [
+       "Savings at 20%: 9,000 − 3,000",
+       6000
+      ],
+      [
+       "Tax on savings",
+       1200,
+       "total"
+      ]
+     ],
+     "say": "Let's work the example from the microteach in detail. A taxpayer has three thousand of taxable non-savings income, after the personal allowance, and nine thousand of interest. Two thousand of the starting band is left, taxed at zero. The next thousand is covered by the basic rate savings allowance. The remaining six thousand are taxed at twenty percent: one thousand two hundred pounds. All nine thousand still use up the basic rate band."
+    },
+    {
+     "type": "text",
+     "heading": "Savings: points to remember",
+     "paras": [
+      "Interest is received gross: no tax deducted.",
+      "Savings income includes bank, building society and gilt interest, and interest from loans to companies.",
+      "The accrued income scheme: when gilts are sold with accrued interest, the seller is taxed on interest accrued to the sale date (only where holdings exceed £5,000 nominal)."
+     ],
+     "say": "A few more points. Interest is now received gross, so there's no tax to deduct later. Savings income includes interest on bank and building society accounts, government gilts and corporate bonds. And one oddity, the accrued income scheme: when someone sells gilts or bonds between interest dates, the price includes interest built up so far. Under the scheme, the seller is taxed on that accrued interest as savings income, and the buyer gets a matching deduction, though only where the holding exceeds five thousand pounds nominal."
+    }
+   ],
+   "act": [
+    "Activity time. A taxpayer has taxable non-savings income of two thousand pounds and bank interest of eight thousand five hundred. Calculate the tax on the interest. Pause the video.",
+    "The starting band left is five thousand less two thousand: three thousand, at zero. The savings allowance is a thousand, because the taxpayer is basic rate. That leaves four thousand five hundred at twenty percent: nine hundred pounds."
+   ]
+  },
+  {
+   "open": "Topic two: dividend income. Syllabus area B4g.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Ellie's dividends: £",
+     "rows": [
+      [
+       "Taxable NSI",
+       23430
+      ],
+      [
+       "Band left: 37,700 − 23,430",
+       14270
+      ],
+      [
+       "500 × 0%",
+       0
+      ],
+      [
+       "13,770 × 8.75%",
+       1204.88
+      ],
+      [
+       "1,730 × 33.75%",
+       583.88
+      ],
+      [
+       "Tax on dividends",
+       1788.76,
+       "total"
+      ]
+     ],
+     "say": "Suppose Ellie's taxable non-savings income is twenty-three thousand four hundred and thirty, and she receives sixteen thousand pounds of dividends on shares her mother gave her. Fourteen thousand two hundred and seventy of the basic rate band is left. The first five hundred of dividends are at zero. The next thirteen thousand seven hundred and seventy are at eight point seven five percent: one thousand two hundred and four pounds eighty-eight. The remaining one thousand seven hundred and thirty are at thirty-three point seven five percent: five hundred and eighty-three pounds eighty-eight. Total: one thousand seven hundred and eighty-eight pounds seventy-six."
+    },
+    {
+     "type": "compare",
+     "heading": "Rates by band",
+     "cols": [
+      "Band",
+      "Non-savings and savings / dividends"
+     ],
+     "rows": [
+      [
+       "Basic",
+       "20% / 8.75%"
+      ],
+      [
+       "Higher",
+       "40% / 33.75%"
+      ],
+      [
+       "Additional",
+       "45% / 39.35%"
+      ]
+     ],
+     "say": "Compare the rates. Non-savings and savings income share the twenty, forty and forty-five percent rates. Dividends have lower rates, eight point seven five, thirty-three point seven five and thirty-nine point three five percent, because the company has already paid corporation tax on the profits behind them. That matters for owner-managers, as you'll see in Lecture 7 when we compare salary and dividends."
+    },
+    {
+     "type": "key",
+     "big": "Allowances aren't deductions",
+     "sub": [
+      "The £500 dividend and savings allowances",
+      "are 0% bands, not reductions in income"
+     ],
+     "say": "A common mistake is to deduct the dividend allowance from income, like the personal allowance. Don't. It's a nil rate band: the income is still taxable income, taxed at zero, and it still uses up the basic rate band. That affects the rate on whatever comes after."
+    }
+   ],
+   "act": [
+    "Activity time. Using Ellie's figures, work through the tax on sixteen thousand pounds of dividends, with taxable non-savings income of twenty-three thousand four hundred and thirty. Pause the video.",
+    "As we saw: five hundred at zero, thirteen thousand seven hundred and seventy at eight point seven five percent, one thousand two hundred and four pounds eighty-eight, and one thousand seven hundred and thirty at thirty-three point seven five percent, five hundred and eighty-three pounds eighty-eight. In total, one thousand seven hundred and eighty-eight pounds seventy-six."
+   ]
+  },
+  {
+   "open": "Topic three: Margaret's three-column computation. Syllabus areas B5a to B5d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Margaret: by column, £",
+     "rows": [
+      [
+       "Pensions",
+       17570,
+       "",
+       ""
+      ],
+      [
+       "Property income",
+       9000,
+       "",
+       ""
+      ],
+      [
+       "Bank interest",
+       "",
+       6000,
+       ""
+      ],
+      [
+       "Dividends",
+       "",
+       "",
+       41700
+      ],
+      [
+       "Net income",
+       26570,
+       6000,
+       41700,
+       "total"
+      ],
+      [
+       "Less personal allowance",
+       -12570,
+       "",
+       ""
+      ],
+      [
+       "Taxable income",
+       14000,
+       6000,
+       41700,
+       "total"
+      ]
+     ],
+     "say": "Here's Margaret's computation in three columns. Non-savings: pensions of seventeen thousand five hundred and seventy and property income of nine thousand, twenty-six thousand five hundred and seventy. Savings: six thousand. Dividends: forty-one thousand seven hundred. Her net income is seventy-four thousand two hundred and seventy, well under a hundred thousand, so she gets the full personal allowance, deducted from non-savings income. Taxable income: fourteen thousand, six thousand and forty-one thousand seven hundred.",
+     "cols": [
+      "Non-savings",
+      "Savings",
+      "Dividends"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Decisions before the tax",
+     "items": [
+      "Total taxable £61,700: higher rate taxpayer",
+      "So savings allowance £500",
+      "Taxable NSI £14,000 > £5,000: no starting rate",
+      "Dividend allowance £500 regardless"
+     ],
+     "say": "Before calculating, make three decisions. Her total taxable income of sixty-one thousand seven hundred goes over thirty-seven thousand seven hundred, so she's a higher rate taxpayer and her savings allowance is five hundred. Her taxable non-savings income is over five thousand, so there's no starting rate. And the dividend allowance of five hundred applies to everyone."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret: liability £",
+     "rows": [
+      [
+       "NSI 14,000 × 20%",
+       2800
+      ],
+      [
+       "Savings 500 × 0%, 5,500 × 20%",
+       1100
+      ],
+      [
+       "Dividends 500 × 0%",
+       0
+      ],
+      [
+       "17,200 × 8.75%",
+       1505
+      ],
+      [
+       "24,000 × 33.75%",
+       8100
+      ],
+      [
+       "Less finance costs 4,000 × 20%",
+       -800
+      ],
+      [
+       "Income tax liability",
+       12705,
+       "total"
+      ]
+     ],
+     "say": "Now the tax. Non-savings, two thousand eight hundred. Savings, one thousand one hundred. Dividends: zero on the first five hundred, one thousand five hundred and five on the next seventeen thousand two hundred, and eight thousand one hundred on twenty-four thousand. That's thirteen thousand five hundred and five. Then deduct the tax reducer for finance costs on Orchard Cottage, twenty percent of four thousand, eight hundred pounds. Her liability is twelve thousand seven hundred and five pounds. Her pension provider will have taxed some of her pension under PAYE, which she'd then deduct to find the amount payable."
+    }
+   ],
+   "act": [
+    "Activity time. Recalculate Margaret's tax, before the finance cost reducer, if her bank interest were only one thousand pounds instead of six thousand. Everything else is unchanged. Pause the video.",
+    "Her taxable income becomes fourteen thousand non-savings, one thousand savings and forty-one thousand seven hundred dividends: fifty-six thousand seven hundred, still higher rate. Non-savings tax is two thousand eight hundred. Savings: five hundred at zero and five hundred at twenty percent, a hundred pounds. Fifteen thousand of the band is used. Dividends: five hundred at zero, leaving twenty-two thousand two hundred of band at eight point seven five percent, one thousand nine hundred and forty-two pounds fifty, and nineteen thousand at thirty-three point seven five percent, six thousand four hundred and twelve pounds fifty. Total: eleven thousand two hundred and fifty-five pounds."
+   ]
+  },
+  {
+   "open": "Topic four: property income. Syllabus areas B4a to B4c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Cash basis or accruals?",
+     "cols": [
+      "Cash basis",
+      "Accruals basis"
+     ],
+     "rows": [
+      [
+       "When",
+       "Default: receipts ≤ £150,000",
+       "By election, or above £150,000"
+      ],
+      [
+       "Income",
+       "Rent actually received",
+       "Rent for the period"
+      ],
+      [
+       "Expenses",
+       "When paid",
+       "When incurred"
+      ],
+      [
+       "Capital",
+       "Some allowed, not land",
+       "Capital allowances rules"
+      ]
+     ],
+     "say": "For individuals, the cash basis is the default for property income where receipts are no more than a hundred and fifty thousand pounds. Income and expenses are recognised when cash moves. A landlord can elect for the accruals basis instead, where rent and expenses are matched to the period. Companies always use accruals."
+    },
+    {
+     "type": "list",
+     "heading": "Allowable or not?",
+     "items": [
+      "Allowable: repairs, insurance, agents, utilities paid",
+      "Allowable: replacement of domestic items",
+      "Not: improvements, extensions, first furnishing",
+      "Not: residential finance costs (20% reducer instead)",
+      "Furnished holiday lets: special regime ended April 2025"
+     ],
+     "say": "Allowable expenses are revenue costs incurred wholly and exclusively for the letting: repairs that restore the property, insurance, agents' fees, and utilities the landlord pays. Replacement domestic items relief covers the cost of replacing furniture, appliances and kitchenware, but not the first purchase. Improvements and extensions are capital. And from sixth April 2025, the old furnished holiday lettings regime has been abolished, so holiday lets are now taxed like any other residential let."
+    },
+    {
+     "type": "table",
+     "heading": "Rent-a-room: receipts £9,000",
+     "rows": [
+      [
+       "Normal basis: rent 9,000 less costs 1,200",
+       7800
+      ],
+      [
+       "Alternative: 9,000 − 7,500",
+       1500
+      ],
+      [
+       "Choose the lower",
+       1500,
+       "total"
+      ]
+     ],
+     "say": "Rent-a-room in more detail. If Ellie charged her lodger nine thousand pounds a year, over the limit, with expenses of one thousand two hundred, she could be taxed on the normal profit of seven thousand eight hundred, or elect for the alternative basis: rent less seven thousand five hundred, just one thousand five hundred. She'd choose the alternative. The limit is halved if two people let rooms in the same house."
+    }
+   ],
+   "act": [
+    "Activity time. In addition to the costs we saw, Margaret buys a washing machine for Orchard Cottage, the first one it has ever had, for four hundred pounds, and pays one thousand two hundred pounds towards a small extension. Are these deductible? Pause the video.",
+    "Neither is deductible. The washing machine is a first purchase, not a replacement, so replacement domestic items relief doesn't apply; it would only apply when she later replaces it. The extension improves the property, so it's capital expenditure, which would be added to the cost of the cottage for capital gains tax when she sells it."
+   ]
+  },
+  {
+   "open": "Topic five: finance costs, premiums and losses. Syllabus areas B4d to B4f.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The finance costs restriction",
+     "paras": [
+      "Applies to residential lettings by individuals (not companies, not commercial property).",
+      "Finance costs: mortgage interest and loan arrangement fees.",
+      "Tax reducer = 20% × lowest of: finance costs, property profits, adjusted total income above the PA.",
+      "Unrelieved costs are carried forward."
+     ],
+     "say": "The finance costs restriction applies to individuals letting residential property. Commercial lettings, and companies, still deduct interest in full. Finance costs include mortgage interest and loan fees. They're not deducted from property income; instead, they give a basic rate tax reduction of twenty percent of the lowest of three amounts: the finance costs, the property profits, and adjusted total income above the personal allowance. Any unrelieved finance costs are carried forward to the next year."
+    },
+    {
+     "type": "table",
+     "heading": "Premium: 20-year lease, £30,000",
+     "rows": [
+      [
+       "Premium received",
+       30000
+      ],
+      [
+       "Less 2% × 30,000 × (20 − 1)",
+       -11400
+      ],
+      [
+       "Taxable as property income",
+       18600,
+       "total"
+      ],
+      [
+       "Rest: capital, part disposal",
+       11400
+      ]
+     ],
+     "say": "Now premiums. Margaret grants a twenty-year lease on the barn for a premium of thirty thousand. The taxable part is thirty thousand less two percent times thirty thousand times nineteen: eighteen thousand six hundred, added to her property income in the year the lease is granted. The other eleven thousand four hundred is treated as a capital receipt, a part disposal of the barn for capital gains tax. The longer the lease, the less is treated as income."
+    },
+    {
+     "type": "list",
+     "heading": "Property losses",
+     "items": [
+      "Set against other property profits of the same year",
+      "Excess carried forward",
+      "Only against future property profits",
+      "Not against other income (TX)"
+     ],
+     "say": "Property losses are simple at TX. Because all lettings are one business, a loss on one property automatically reduces profits on others in the same year. Any overall loss is carried forward and set against the first available future property profits. It can't be set against other income."
+    }
+   ],
+   "act": [
+    "Activity time. A twenty-five-year lease is granted for a premium of forty thousand pounds. Calculate the property income. And if the landlord's other lettings make an overall loss, how is it relieved? Pause the video.",
+    "The taxable amount is forty thousand less two percent times forty thousand times twenty-four, nineteen thousand two hundred: twenty thousand eight hundred pounds. Because the landlord has one property business, the premium income and the losses on other lettings are combined in the same year. If there's still an overall loss, it's carried forward against future property profits."
+   ]
+  },
+  {
+   "open": "Topic six: reliefs, ISAs and the child benefit charge. Syllabus areas B4h, B4i and B5e to B5h.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Reliefs and where they go",
+     "cols": [
+      "Item",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Qualifying interest",
+       "Deducted from total income"
+      ],
+      [
+       "Gift Aid",
+       "Extend basic and higher bands"
+      ],
+      [
+       "Personal pension",
+       "Extend bands (Lecture 7)"
+      ],
+      [
+       "ISA income",
+       "Exempt"
+      ],
+      [
+       "Child benefit charge",
+       "Added to tax liability"
+      ]
+     ],
+     "say": "Here's where each relief goes in the computation. Interest paid on a qualifying loan is deducted from total income to get net income: qualifying loans include those to buy plant or machinery for use in a partnership or employment, to invest in a partnership, or to buy shares in a close company. Gift Aid donations and personal pension contributions are paid net of basic rate tax, and give higher rate relief by extending the basic and higher rate bands by the gross amount. ISA income is exempt. And the child benefit charge is added to the tax liability."
+    },
+    {
+     "type": "table",
+     "heading": "Gift Aid: higher-rate donor",
+     "rows": [
+      [
+       "Cash paid to charity",
+       4000
+      ],
+      [
+       "Gross: 4,000 × 100/80",
+       5000
+      ],
+      [
+       "Basic rate band extended to",
+       42700
+      ],
+      [
+       "Extra relief: 5,000 × 20%",
+       1000,
+       "total"
+      ]
+     ],
+     "say": "Gift Aid in numbers. A higher rate taxpayer pays four thousand pounds to a charity. The charity claims back basic rate tax, so the gross gift is five thousand. The donor's basic rate band is extended from thirty-seven thousand seven hundred to forty-two thousand seven hundred. Five thousand pounds of income moves from forty percent to twenty percent, saving the donor another one thousand pounds. The gross gift also reduces adjusted net income, which can help with the personal allowance taper and the child benefit charge."
+    },
+    {
+     "type": "text",
+     "heading": "Jointly owned property",
+     "paras": [
+      "Married couples and civil partners: income split 50:50 by default.",
+      "If actual ownership is unequal, they can jointly declare the real shares (Form 17).",
+      "Not available for joint bank accounts' interest: always 50:50.",
+      "Planning: transfer assets to the spouse with lower rates."
+     ],
+     "say": "Finally, jointly owned property. When spouses or civil partners own an asset jointly, the income is split fifty-fifty, whatever their actual shares. If they own it unequally, they can make a joint declaration to be taxed on their real shares. This creates planning opportunities, because transfers between spouses are free of capital gains tax: moving income-producing assets to the spouse with the lower tax rate can save tax for the family."
+    }
+   ],
+   "act": [
+    "Activity time. Sam's adjusted net income is seventy-four thousand pounds, and the family's child benefit is two thousand two hundred and fifty-two pounds. Calculate his charge, and the gross personal pension contribution that would remove it. Pause the video.",
+    "He's fourteen thousand over sixty thousand. Divided by two hundred, that's seventy percent of two thousand two hundred and fifty-two: one thousand five hundred and seventy-six pounds forty. A gross personal pension contribution of fourteen thousand would reduce his adjusted net income to sixty thousand and remove the charge entirely, as well as building his pension with higher rate relief."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Margaret's investment income. Margaret has pensions of seventeen thousand five hundred and seventy, rent from Orchard Cottage of fourteen thousand four hundred with expenses of five thousand four hundred and mortgage interest of four thousand, bank interest of six thousand and dividends from Marsh Fruit Farms of forty-one thousand seven hundred. She also has sixty thousand in a stocks and shares ISA, which paid two thousand one hundred of dividends. And next year she may grant a twenty-year lease on a barn for a thirty thousand pound premium. Five questions.",
+  "Question one. Her property income is the rent of fourteen thousand four hundred less allowable expenses of five thousand four hundred: nine thousand pounds. The mortgage interest isn't deducted, because the cottage is a residential let.",
+  "Question two. Taxable income is fourteen thousand non-savings, six thousand savings and forty-one thousand seven hundred dividends. Tax: two thousand eight hundred, plus one thousand one hundred on savings after a five hundred pound allowance, plus one thousand five hundred and five and eight thousand one hundred on dividends after a five hundred pound allowance: thirteen thousand five hundred and five. Less the finance cost reducer of eight hundred, her liability is twelve thousand seven hundred and five pounds.",
+  "Question three. The ISA dividend of two thousand one hundred is exempt, and it's left out of the computation completely.",
+  "Question four. Thirty thousand less two percent times thirty thousand times nineteen, which is eleven thousand four hundred, gives eighteen thousand six hundred of property income in the year the lease is granted.",
+  "Question five. She could move more of her investments into ISAs, up to twenty thousand pounds a year, so the income becomes exempt. She could also make Gift Aid donations or personal pension contributions, which extend her basic rate band and move dividends from thirty-three point seven five to eight point seven five percent."
+ ],
+ "case_a": [
+  "14,400 − 5,400 = £9,000",
+  "Tax 13,505 − finance cost reducer 800 = £12,705",
+  "Exempt: excluded",
+  "30,000 − 11,400 = £18,600",
+  "ISAs; Gift Aid or pension contributions to extend the band"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, three marks: explain the high income child benefit charge and how a pension contribution can reduce it. Pause and plan your answer.",
+   "One mark: the charge applies where the partner with the higher adjusted net income has more than sixty thousand pounds. One mark: it's one percent of the child benefit for every two hundred pounds over sixty thousand, so the full benefit is clawed back at eighty thousand. One mark: adjusted net income is reduced by gross personal pension contributions and Gift Aid donations, so a contribution can reduce or remove the charge."
+  ],
+  [
+   "Question two, four marks. Ivan has taxable non-savings income of thirty-one thousand, bank interest of three thousand and dividends of eight thousand. Calculate his income tax liability. Pause the video.",
+   "First decide his band: total taxable income is forty-two thousand, over thirty-seven thousand seven hundred, so he's a higher rate taxpayer and his savings allowance is five hundred. Non-savings: thirty-one thousand at twenty percent, six thousand two hundred. Savings: five hundred at zero and two thousand five hundred at twenty percent, five hundred. That uses thirty-four thousand of the band. Dividends: five hundred at zero, leaving three thousand two hundred of band at eight point seven five percent, two hundred and eighty, and four thousand three hundred at thirty-three point seven five percent, one thousand four hundred and fifty-one pounds twenty-five. Total: eight thousand four hundred and thirty-one pounds twenty-five."
+  ]
+ ],
+ "close": "Here are the takeaways. One: savings income sits on top of non-savings income, with a five thousand pound starting band only when taxable non-savings income is low. Two: the savings allowance is a thousand for basic rate, five hundred for higher rate and nothing for additional rate taxpayers. Three: dividends are the top slice, with five hundred at zero and then eight point seven five, thirty-three point seven five and thirty-nine point three five percent. Four: property lettings are one business, usually on the cash basis, with rent-a-room relief up to seven thousand five hundred. Five: residential finance costs give a twenty percent tax reducer, and a short lease premium is taxed as income after deducting two percent for each year after the first. And six: the child benefit charge is one percent for every two hundred pounds over sixty thousand. Do the Lecture 2 exercises next. In Lecture 3, we look at Sam's employment income and his benefits. Thanks for watching."
+}

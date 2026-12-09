@@ -1,0 +1,819 @@
+{
+ "meta": {
+  "n": 13,
+  "short": "VAT",
+  "title": "value added tax",
+  "week": 13,
+  "ch": "F1a–F3a",
+  "part": "VAT and tax administration",
+  "summary": "Compulsory and voluntary registration and deregistration, pre-registration input VAT, the tax point and VAT invoices, standard, reduced, zero-rated and exempt supplies, recoverable and irrecoverable input VAT, impairment loss relief, returns, Making Tax Digital and penalties, imports, exports and services from abroad, transfers of a going concern, VAT groups, and the cash accounting, annual accounting and flat rate schemes."
+ },
+ "videos": [
+  {
+   "id": "13.1",
+   "title": "Registering for VAT",
+   "lecture": "Lecture 13 · VAT",
+   "take": "Register when taxable supplies in the last 12 months exceed £90,000, or are expected to in the next 30 days alone",
+   "read": "Syllabus F1a–F1c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ellie's cider sales are growing fast. When does Teme Valley Cider have to register for VAT?"
+    },
+    {
+     "type": "compare",
+     "heading": "Two compulsory tests",
+     "cols": [
+      "Test",
+      "Notify and register"
+     ],
+     "rows": [
+      [
+       "Historic: last 12 months > £90,000",
+       "Notify within 30 days of month end"
+      ],
+      [
+       "",
+       "Registered from 1st of next month but one"
+      ],
+      [
+       "Future: next 30 days alone > £90,000",
+       "Notify by end of the 30 days"
+      ],
+      [
+       "",
+       "Registered from start of the 30 days"
+      ]
+     ],
+     "say": "There are two tests for compulsory registration. The historic test looks back: at the end of each month, if taxable supplies in the last twelve months exceed ninety thousand pounds, the trader must notify HMRC within thirty days, and is registered from the first day of the month after that. The future test looks forward: if taxable supplies in the next thirty days alone are expected to exceed ninety thousand, notify by the end of those thirty days, and registration runs from the start of them."
+    },
+    {
+     "type": "table",
+     "heading": "Teme Valley Cider",
+     "rows": [
+      [
+       "12 months to 31 July 2026",
+       87600
+      ],
+      [
+       "12 months to 31 August 2026",
+       91400
+      ],
+      [
+       "Exceeds £90,000 at",
+       "31 August 2026"
+      ],
+      [
+       "Notify HMRC by",
+       "30 September 2026"
+      ],
+      [
+       "Registered from",
+       "1 October 2026"
+      ]
+     ],
+     "say": "Ellie's taxable supplies for the twelve months to thirty-first July 2026 are eighty-seven thousand six hundred, below the threshold. By thirty-first August they're ninety-one thousand four hundred. So she must notify HMRC by thirtieth September 2026, and she's registered from first October."
+    },
+    {
+     "type": "list",
+     "heading": "Voluntary registration",
+     "items": [
+      "Recover input VAT, including pre-registration VAT",
+      "Looks like a bigger business",
+      "But: prices rise 20% for non-registered customers",
+      "And: admin under Making Tax Digital"
+     ],
+     "say": "A trader below the threshold can register voluntarily. That lets it recover input VAT, and can make it look more established. But if its customers are the public, or other unregistered businesses, it must add twenty percent to its prices or absorb the VAT. Ellie sells mainly to pubs and shops, which are registered and reclaim the VAT, so registration costs them nothing."
+    },
+    {
+     "type": "key",
+     "big": "Deregistration: £88,000",
+     "sub": [
+      "Expected taxable supplies in the next",
+      "12 months at or below £88,000"
+     ],
+     "say": "A registered trader can deregister if taxable supplies in the next twelve months are expected to be eighty-eight thousand or less. It must deregister if it stops making taxable supplies, within thirty days."
+    },
+    {
+     "type": "quiz",
+     "q": "Taxable supplies first exceed £90,000 over the 12 months to 31 May. From when is the trader registered?",
+     "opts": [
+      "31 May",
+      "1 June",
+      "30 June",
+      "1 July"
+     ],
+     "answer": 3,
+     "say": "Quick check. Taxable supplies first exceed ninety thousand over the twelve months to thirty-first May. From when is the trader registered? Pause and pick.",
+     "reveal": "It's D. Notify by thirtieth June, and registration starts from first July."
+    }
+   ]
+  },
+  {
+   "id": "13.2",
+   "title": "Pre-registration VAT and the tax point",
+   "lecture": "Lecture 13 · VAT",
+   "take": "Recover VAT on goods still held (bought within 4 years) and services within 6 months; the tax point fixes the VAT period",
+   "read": "Syllabus F1d, F2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ellie paid VAT on her cider press before she registered. Can she get it back?"
+    },
+    {
+     "type": "compare",
+     "heading": "Pre-registration input VAT",
+     "cols": [
+      "Item",
+      "Recoverable if"
+     ],
+     "rows": [
+      [
+       "Goods",
+       "Bought in last 4 years, still held"
+      ],
+      [
+       "Services",
+       "Supplied in last 6 months"
+      ]
+     ],
+     "say": "VAT on goods bought before registration can be recovered if they were bought for the business in the four years before registration and are still held at the registration date. VAT on services can be recovered if they were supplied in the six months before registration."
+    },
+    {
+     "type": "table",
+     "heading": "Ellie: pre-registration VAT",
+     "rows": [
+      [
+       "Press, March 2025 (still held)",
+       2400
+      ],
+      [
+       "Accountant, June 2026",
+       240
+      ],
+      [
+       "Advert, January 2026",
+       "Too early"
+      ],
+      [
+       "Recoverable",
+       2640,
+       "total"
+      ]
+     ],
+     "say": "Ellie bought a cider press in March 2025, with VAT of two thousand four hundred, and still uses it, so that's recoverable. Her accountant's fees in June 2026 carried VAT of two hundred and forty: within six months, so that's recoverable too. An advertising campaign in January 2026 is a service more than six months before first October, so it's lost. She recovers two thousand six hundred and forty on her first return."
+    },
+    {
+     "type": "flow",
+     "heading": "The tax point",
+     "items": [
+      "Basic: delivery or completion date",
+      "Earlier invoice or payment: that date",
+      "Invoice within 14 days after: invoice date"
+     ],
+     "say": "The tax point decides which VAT return a supply goes into. The basic tax point is the date goods are delivered or made available, or services are completed. If the trader issues an invoice or receives payment before that, the earlier date is the actual tax point. And if an invoice is issued within fourteen days after the basic tax point, the invoice date becomes the tax point."
+    },
+    {
+     "type": "list",
+     "heading": "VAT invoices",
+     "items": [
+      "Issue within 30 days of the tax point",
+      "Show VAT number, date, rate and VAT",
+      "Simplified invoice if up to £250",
+      "Needed to reclaim input VAT"
+     ],
+     "say": "A registered trader supplying another registered business must issue a VAT invoice within thirty days, showing its VAT number, the date, the rate and the VAT charged. Retailers can issue a simplified invoice for supplies up to two hundred and fifty pounds. The customer needs a valid invoice to reclaim input VAT."
+    },
+    {
+     "type": "quiz",
+     "q": "Goods delivered 10 March; invoice 20 March; paid 15 April. What is the tax point?",
+     "opts": [
+      "10 March",
+      "20 March",
+      "15 April",
+      "31 March"
+     ],
+     "answer": 1,
+     "say": "Quick check. Goods are delivered on tenth March, invoiced on twentieth March and paid on fifteenth April. What's the tax point? Pause and pick.",
+     "reveal": "It's B. The invoice is within fourteen days of delivery, so the invoice date wins."
+    }
+   ]
+  },
+  {
+   "id": "13.3",
+   "title": "Rates of VAT and input tax",
+   "lecture": "Lecture 13 · VAT",
+   "take": "Standard 20%, reduced 5%, zero-rated and exempt supplies; some input VAT can never be recovered",
+   "read": "Syllabus F2b–F2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Apples are zero-rated, but cider and apple juice are standard-rated. Why does it matter?"
+    },
+    {
+     "type": "compare",
+     "heading": "Types of supply",
+     "cols": [
+      "Supply",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Standard 20%: cider, juice",
+       "Charge VAT; reclaim input VAT"
+      ],
+      [
+       "Reduced 5%: domestic fuel",
+       "Charge 5%; reclaim input VAT"
+      ],
+      [
+       "Zero-rated: apples, books",
+       "Charge 0%; reclaim input VAT"
+      ],
+      [
+       "Exempt: insurance, finance",
+       "No VAT; no input VAT recovery"
+      ]
+     ],
+     "say": "Taxable supplies are standard-rated at twenty percent, reduced-rated at five percent, or zero-rated. Most food, including Marsh Fruit Farms' apples, is zero-rated, but alcoholic drinks and fruit juices are standard-rated. A zero-rated trader still reclaims input VAT. Exempt supplies, such as insurance and finance, are outside VAT altogether, and the trader can't reclaim the related input VAT."
+    },
+    {
+     "type": "list",
+     "heading": "Input VAT you can't recover",
+     "items": [
+      "Business entertaining (except staff)",
+      "Cars with any private use: 50% on leases",
+      "Goods for private use",
+      "No valid VAT invoice"
+     ],
+     "say": "Some input VAT is never recoverable. Business entertaining of customers is blocked, though staff entertaining is fine. VAT on buying a car is blocked unless it's used wholly for business, and only half the VAT on leasing such a car is recoverable. Vans are fine. And VAT on private purchases, or without a valid invoice, can't be reclaimed."
+    },
+    {
+     "type": "list",
+     "heading": "Impairment loss relief",
+     "items": [
+      "Debt over 6 months overdue",
+      "Written off in the accounts",
+      "Claim within 4 years and 6 months",
+      "Recover the output VAT paid"
+     ],
+     "say": "If a customer doesn't pay, the trader can reclaim the output VAT it has already paid, once the debt is more than six months overdue from the payment date and has been written off in its accounts."
+    },
+    {
+     "type": "key",
+     "big": "Fuel for private use",
+     "sub": [
+      "Private fuel: add the fuel scale charge",
+      "or reclaim business fuel only"
+     ],
+     "say": "If a business pays for an employee's private fuel, it either adds a fuel scale charge, based on the car's emissions, to its output VAT, or only reclaims VAT on business fuel."
+    },
+    {
+     "type": "quiz",
+     "q": "Which input VAT can a trader recover?",
+     "opts": [
+      "Entertaining a customer",
+      "Buying a car for sales staff with private use",
+      "Buying a delivery van",
+      "Leasing a car with private use: 100%"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which input VAT can a trader recover in full? Pause and pick.",
+     "reveal": "It's C. Vans are fine; the others are blocked or restricted."
+    }
+   ]
+  },
+  {
+   "id": "13.4",
+   "title": "VAT returns and penalties",
+   "lecture": "Lecture 13 · VAT",
+   "take": "Quarterly returns under MTD are due one month and seven days after the quarter; late returns earn points and late payments earn penalties",
+   "read": "Syllabus F2f–F2h",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ellie's first VAT quarter ends on 31 December 2026. What does she owe, and when?"
+    },
+    {
+     "type": "table",
+     "heading": "Ellie: quarter to 31.12.26",
+     "rows": [
+      [
+       "Output VAT: cider £32,000",
+       6400
+      ],
+      [
+       "Output VAT: apples £3,000",
+       0
+      ],
+      [
+       "Input VAT: bottles £6,000",
+       -1200
+      ],
+      [
+       "Input VAT: van £18,000",
+       -3600
+      ],
+      [
+       "Entertaining (blocked)",
+       0
+      ],
+      [
+       "VAT payable",
+       1600,
+       "total"
+      ]
+     ],
+     "say": "Ellie's cider sales of thirty-two thousand pounds carry output VAT of six thousand four hundred. Her surplus apples are zero-rated. She reclaims twelve hundred on bottles and three thousand six hundred on a new van, but not the VAT on entertaining customers. She owes one thousand six hundred pounds, plus her pre-registration VAT recovery."
+    },
+    {
+     "type": "key",
+     "big": "Due: 1 month and 7 days",
+     "sub": [
+      "Return and payment for quarter to",
+      "31 December: by 7 February"
+     ],
+     "say": "VAT returns are usually quarterly, and both the return and the payment are due one month and seven days after the end of the quarter, so Ellie's return is due by seventh February 2027. All businesses keep digital records and file through Making Tax Digital software."
+    },
+    {
+     "type": "compare",
+     "heading": "Penalties",
+     "cols": [
+      "Problem",
+      "Penalty"
+     ],
+     "rows": [
+      [
+       "Late return",
+       "1 point each; £200 at 4 points"
+      ],
+      [
+       "Late payment: day 15",
+       "3% of tax unpaid"
+      ],
+      [
+       "Late payment: day 30",
+       "Further 3%"
+      ],
+      [
+       "From day 31",
+       "10% a year, plus interest"
+      ]
+     ],
+     "say": "Late returns earn a point each, and for quarterly filers, reaching four points brings a two hundred pound penalty. Late payment is penalised too: nothing if paid within fifteen days, then three percent of the tax unpaid at day fifteen, a further three percent at day thirty, and from day thirty-one a daily penalty at ten percent a year, on top of late payment interest."
+    },
+    {
+     "type": "list",
+     "heading": "Correcting errors",
+     "items": [
+      "Net errors up to £10,000: next return",
+      "Or up to £50,000 if ≤ 1% of turnover",
+      "Larger or deliberate: tell HMRC separately",
+      "Penalties as for income tax errors"
+     ],
+     "say": "Small errors can be corrected on the next return: net errors up to ten thousand pounds, or up to fifty thousand if they're no more than one percent of turnover. Bigger errors must be disclosed to HMRC separately, and penalties for careless or deliberate errors follow the same rules as for income tax."
+    },
+    {
+     "type": "quiz",
+     "q": "A quarterly VAT return for the quarter to 30 June is due by…",
+     "opts": [
+      "30 July",
+      "31 July",
+      "7 August",
+      "30 September"
+     ],
+     "answer": 2,
+     "say": "Quick check. When is the VAT return for the quarter to thirtieth June due? Pause and pick.",
+     "reveal": "It's C. One month and seven days: seventh August."
+    }
+   ]
+  },
+  {
+   "id": "13.5",
+   "title": "Overseas, going concerns and groups",
+   "lecture": "Lecture 13 · VAT",
+   "take": "Postponed accounting for imports, zero-rated exports, the reverse charge for services, TOGCs and VAT groups",
+   "read": "Syllabus F2i–F2k",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Marsh Fruit Farms imports French apple trees and exports apples to Ireland. How is VAT handled?"
+    },
+    {
+     "type": "compare",
+     "heading": "Overseas transactions",
+     "cols": [
+      "Transaction",
+      "VAT treatment"
+     ],
+     "rows": [
+      [
+       "Imports of goods",
+       "Postponed accounting: out and in"
+      ],
+      [
+       "Exports of goods",
+       "Zero-rated"
+      ],
+      [
+       "B2B services from abroad",
+       "Reverse charge: out and in"
+      ],
+      [
+       "B2B services supplied abroad",
+       "Outside UK VAT"
+      ]
+     ],
+     "say": "For imports of goods, postponed VAT accounting lets the importer declare output VAT and reclaim it as input VAT on the same return, so there's no cash cost. Exports of goods are zero-rated. Business services bought from overseas suppliers use the reverse charge: the UK customer accounts for output VAT and reclaims it. Business services supplied to overseas business customers are outside the scope of UK VAT."
+    },
+    {
+     "type": "list",
+     "heading": "Transfer of a going concern",
+     "items": [
+      "Sale of a business as a going concern",
+      "Buyer carries on the same trade",
+      "Buyer registered or required to register",
+      "No VAT charged on the sale"
+     ],
+     "say": "When a business is sold as a going concern, and the buyer carries on the same kind of trade and is or becomes VAT registered, the sale is not a supply for VAT. No VAT is charged, which saves the buyer a big cash flow cost."
+    },
+    {
+     "type": "compare",
+     "heading": "VAT groups",
+     "cols": [
+      "Point",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Who",
+       "UK companies under common control"
+      ],
+      [
+       "Returns",
+       "One, by the representative member"
+      ],
+      [
+       "Intra-group supplies",
+       "Ignored for VAT"
+      ],
+      [
+       "Liability",
+       "Joint and several"
+      ],
+      [
+       "Exempt member",
+       "May restrict input VAT"
+      ]
+     ],
+     "say": "Companies under common control can form a VAT group. One representative member files a single return for the group, supplies between members are ignored, and all members are jointly and severally liable for the group's VAT. It saves admin, but including a member making exempt supplies can restrict input VAT recovery."
+    },
+    {
+     "type": "key",
+     "big": "Marsh group",
+     "sub": [
+      "Fruit Farms and Cold Store",
+      "could form a VAT group"
+     ],
+     "say": "Marsh Fruit Farms and Marsh Cold Store are under common control, so they could form a VAT group, and the storage charges between them would be ignored."
+    },
+    {
+     "type": "quiz",
+     "q": "A UK business buys consultancy from a US firm. Who accounts for the VAT?",
+     "opts": [
+      "The US firm",
+      "The UK business, by reverse charge",
+      "Nobody: it's exempt",
+      "HMRC at the border"
+     ],
+     "answer": 1,
+     "say": "Quick check. A UK business buys consultancy from a US firm. Who accounts for the VAT? Pause and pick.",
+     "reveal": "It's B. The UK customer applies the reverse charge."
+    }
+   ]
+  },
+  {
+   "id": "13.6",
+   "title": "VAT special schemes",
+   "lecture": "Lecture 13 · VAT",
+   "take": "Cash accounting and annual accounting help cash flow and admin; the flat rate scheme applies one percentage to gross turnover",
+   "read": "Syllabus F3a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ellie's pub customers pay on 60 days' credit. Can a VAT scheme help her cash flow?"
+    },
+    {
+     "type": "compare",
+     "heading": "Cash accounting",
+     "cols": [
+      "Point",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Join",
+       "Taxable turnover up to £1.35m"
+      ],
+      [
+       "Leave",
+       "Turnover over £1.6m"
+      ],
+      [
+       "VAT due",
+       "When cash received or paid"
+      ],
+      [
+       "Bad debts",
+       "Automatic relief"
+      ]
+     ],
+     "say": "Under cash accounting, VAT is accounted for on the date cash is received from customers and paid to suppliers, rather than on the tax point. It's open to traders with taxable turnover up to one point three five million, who must leave above one point six million. It helps traders who give credit, and gives automatic relief for bad debts."
+    },
+    {
+     "type": "compare",
+     "heading": "Annual accounting",
+     "cols": [
+      "Point",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Join",
+       "Taxable turnover up to £1.35m"
+      ],
+      [
+       "Returns",
+       "One a year, 2 months after"
+      ],
+      [
+       "Payments",
+       "9 monthly at 10%, or 3 at 25%"
+      ],
+      [
+       "Benefit",
+       "Less admin; budget payments"
+      ]
+     ],
+     "say": "Under annual accounting, the trader files one return a year, two months after the year end, and pays interim instalments based on the previous year's liability: nine monthly payments of ten percent, or three quarterly payments of twenty-five percent, with a balancing payment with the return."
+    },
+    {
+     "type": "compare",
+     "heading": "Flat rate scheme",
+     "cols": [
+      "Point",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Join",
+       "Taxable turnover up to £150,000"
+      ],
+      [
+       "Leave",
+       "Total income over £230,000"
+      ],
+      [
+       "VAT due",
+       "Flat % × VAT-inclusive turnover"
+      ],
+      [
+       "Input VAT",
+       "Not reclaimed (except > £2,000 capital)"
+      ],
+      [
+       "Limited cost trader",
+       "16.5%"
+      ]
+     ],
+     "say": "The flat rate scheme lets small businesses, with taxable turnover up to a hundred and fifty thousand excluding VAT, pay a flat percentage of their VAT-inclusive turnover. They don't reclaim input VAT, except on capital items over two thousand pounds. Traders spending very little on goods use the limited cost trader rate of sixteen and a half percent."
+    },
+    {
+     "type": "key",
+     "big": "Ellie: cash accounting",
+     "sub": [
+      "Output VAT only when pubs pay:",
+      "60 days' cash flow gain"
+     ],
+     "say": "For Ellie, cash accounting is the obvious choice. She'd pay output VAT only when the pubs pay her, so she's never out of pocket for VAT on unpaid invoices."
+    },
+    {
+     "type": "quiz",
+     "q": "What is the joining limit for the flat rate scheme?",
+     "opts": [
+      "£90,000",
+      "£150,000",
+      "£230,000",
+      "£1.35m"
+     ],
+     "answer": 1,
+     "say": "Quick check. What's the joining limit for the flat rate scheme? Pause and pick.",
+     "reveal": "It's B. A hundred and fifty thousand pounds of taxable turnover, excluding VAT."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Teme Valley Cider sells to pubs and farm shops, all VAT registered. Ellie's turnover is about to pass £90,000. Should she worry that VAT will make her cider 20% dearer?",
+   "Not for registered customers: they reclaim the VAT she charges, so their net cost doesn't change, and Ellie can reclaim VAT on her own costs. Registration matters most for traders selling to the public or to unregistered businesses."
+  ],
+  "acts": [
+   [
+    "Ellie's taxable supplies for the 12 months to 31 August 2026 are £91,400 (to 31 July: £87,600). When must she notify HMRC, and from when is she registered?",
+    "Notify by 30 September 2026; registered from 1 October 2026."
+   ],
+   [
+    "Ellie's pre-registration costs: press March 2025 VAT £2,400 (still held); accountant June 2026 VAT £240; advert January 2026 VAT £120. How much can she recover?",
+    "£2,640: goods within 4 years and still held; services within 6 months. The advert is too early."
+   ],
+   [
+    "Which input VAT can Ellie recover: van £3,600, customer lunch £100, staff party £150, car with private use £4,000?",
+    "Van £3,600 and staff party £150 (£3,750). Customer entertaining and the car are blocked."
+   ],
+   [
+    "Ellie's quarter to 31 December 2026: cider sales £32,000, apples £3,000, bottles £6,000 and van £18,000 (all excluding VAT), customer entertaining £500. VAT payable and due date?",
+    "Output 6,400; input 1,200 + 3,600; payable £1,600 by 7 February 2027."
+   ],
+   [
+    "Marsh Fruit Farms imports apple trees for £10,000 under postponed accounting. What is the net VAT cost?",
+    "Nil: output VAT £2,000 and input VAT £2,000 on the same return."
+   ],
+   [
+    "Ellie's customers take 60 days to pay. Which scheme helps most, and is she eligible?",
+    "Cash accounting: output VAT only when paid; turnover well under £1.35m; automatic bad debt relief."
+   ]
+  ],
+  "case": [
+   "Teme Valley Cider registers for VAT",
+   "Ellie Marsh's taxable supplies for the 12 months to 31 July 2026 were £87,600, and to 31 August 2026 £91,400, mainly standard-rated cider sold to VAT-registered pubs and farm shops. Before registering she bought a cider press in March 2025 (VAT £2,400, still in use), paid accountancy fees in June 2026 (VAT £240) and an advertising campaign in January 2026 (VAT £120). In the quarter to 31 December 2026 she sells cider for £32,000 and surplus apples for £3,000, and buys bottles for £6,000, a van for £18,000 and customer entertaining for £500 (all excluding VAT). Her customers pay on 60 days' credit.",
+   [
+    "When must Ellie notify HMRC and from when is she registered?",
+    "How much pre-registration input VAT can she recover?",
+    "Calculate the VAT payable for the quarter to 31 December 2026 and state the due date.",
+    "Advise Ellie on a VAT scheme to help her cash flow."
+   ],
+   "Exceeds £90,000 at 31 August 2026: notify by 30 September; registered 1 October 2026. Pre-registration: £2,400 press (goods held, within 4 years) + £240 accountant (within 6 months) = £2,640; the advert is over 6 months before. Quarter: output 6,400 (apples zero-rated); input 1,200 + 3,600 = 4,800 (entertaining blocked); payable £1,600, less the £2,640 pre-registration VAT on the first return: repayment £1,040. Return and payment due 7 February 2027. Cash accounting (turnover < £1.35m): output VAT only when pubs pay, automatic bad debt relief."
+  ],
+  "exam": [
+   [
+    "Fern started trading on 1 January 2026, making standard-rated supplies of £8,000 a month. State when Fern must notify HMRC and from when it is registered.",
+    3,
+    "Cumulative supplies: £88,000 to 30 November, £96,000 to 31 December 2026 (1). Notify by 30 January 2027 (1). Registered from 1 February 2027 (1)."
+   ],
+   [
+    "Hollin Ltd's quarter to 30 June 2026: standard-rated sales £60,000, zero-rated sales £10,000, standard-rated purchases £30,000, customer entertaining £1,200, a salesman's car with private use £20,000 (all excluding VAT), and a debt of £2,400 (including VAT) due on 30 September 2025, written off. Calculate the VAT payable.",
+    4,
+    "Output 12,000 (1); input 6,000 (½); entertaining and car blocked (1); impairment relief 2,400 × 1/6 = 400 (1); payable £5,600, due 7 August 2026 (½)."
+   ]
+  ],
+  "outcomes": [
+   "Apply the compulsory registration tests and decide on voluntary registration",
+   "Recover pre-registration input VAT and fix the tax point",
+   "Distinguish standard, reduced, zero-rated and exempt supplies and blocked input VAT",
+   "Calculate a VAT return and apply the penalty regime",
+   "Treat imports, exports, overseas services, TOGCs and VAT groups",
+   "Explain the cash, annual accounting and flat rate schemes"
+  ],
+  "take": [
+   "Register: last 12 months > £90,000, or next 30 days alone",
+   "Pre-registration: goods 4 years and held; services 6 months",
+   "Zero-rated recovers input VAT; exempt doesn't",
+   "Blocked: entertaining customers, cars with private use",
+   "Returns: 1 month and 7 days; points and 3%/3%/10%",
+   "Schemes: cash and annual £1.35m; flat rate £150,000"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "A trader's taxable supplies first exceed £90,000 over the 12 months to 30 April 2026. By what day in May 2026 must it notify HMRC? (enter the day number)",
+   "a": 30,
+   "unit": "",
+   "why": "Within 30 days of the end of the month: 30 May 2026, registered from 1 June.",
+   "video": "13.1"
+  },
+  {
+   "type": "num",
+   "q": "Pre-registration VAT: machinery bought 3 years ago and still held £1,800; legal fees 4 months ago £300; consultancy 9 months ago £500. How much is recoverable?",
+   "a": 2100,
+   "unit": "£",
+   "why": "Goods within 4 years and still held, services within 6 months: 1,800 + 300.",
+   "video": "13.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Goods are delivered on 1 June, invoiced on 25 June and paid on 5 June. What is the tax point?",
+   "opts": [
+    "1 June",
+    "5 June",
+    "25 June",
+    "30 June"
+   ],
+   "a": 1,
+   "why": "Payment before the basic tax point creates an actual tax point on 5 June.",
+   "video": "13.2"
+  },
+  {
+   "type": "sort",
+   "q": "Sort each supply.",
+   "cats": [
+    "Taxable (any rate)",
+    "Exempt"
+   ],
+   "items": [
+    [
+     "Fresh apples",
+     0
+    ],
+    [
+     "Cider",
+     0
+    ],
+    [
+     "Insurance",
+     1
+    ],
+    [
+     "Domestic fuel",
+     0
+    ],
+    [
+     "Lending money",
+     1
+    ]
+   ],
+   "why": "Zero-rated and reduced-rated supplies are still taxable; insurance and finance are exempt.",
+   "video": "13.3"
+  },
+  {
+   "type": "num",
+   "q": "Standard-rated sales £50,000; standard-rated purchases £20,000; customer entertaining £1,000 (all excluding VAT). What is the VAT payable?",
+   "a": 6000,
+   "unit": "£",
+   "why": "10,000 − 4,000; entertaining VAT is blocked.",
+   "video": "13.4"
+  },
+  {
+   "type": "match",
+   "q": "Match each penalty trigger to its result.",
+   "pairs": [
+    [
+     "4th late quarterly return",
+     "£200 penalty"
+    ],
+    [
+     "VAT unpaid at day 15",
+     "3% of tax unpaid"
+    ],
+    [
+     "VAT still unpaid at day 30",
+     "Further 3%"
+    ],
+    [
+     "From day 31",
+     "10% a year"
+    ]
+   ],
+   "why": "The points-based and late payment rules for VAT.",
+   "video": "13.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is true of a VAT group?",
+   "opts": [
+    "Each member files its own return",
+    "Intra-group supplies are ignored",
+    "Members are not liable for each other's VAT",
+    "Only 100% subsidiaries can join"
+   ],
+   "a": 1,
+   "why": "One return, intra-group supplies ignored, joint and several liability, common control.",
+   "video": "13.5"
+  },
+  {
+   "type": "match",
+   "q": "Match each scheme to its joining limit.",
+   "pairs": [
+    [
+     "Cash accounting",
+     "£1.35m"
+    ],
+    [
+     "Annual accounting",
+     "£1.35m (same)"
+    ],
+    [
+     "Flat rate scheme",
+     "£150,000"
+    ],
+    [
+     "Compulsory registration",
+     "£90,000"
+    ]
+   ],
+   "why": "Learn these limits for the exam.",
+   "video": "13.6"
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "intro": "Welcome to the ACCA Taxation course, and Lecture 1: the UK tax system and the income tax computation. This course follows the TX-UK syllabus for the June 2026 to June 2027 exams, which are based on Finance Act 2025 and the tax year 2025/26. In this lecture we lay the foundations: why governments tax, where UK tax law comes from, the line between avoidance and evasion and what an adviser must do about it, the statutory residence test, and the income tax computation itself. Throughout the course you'll follow one Shropshire family. Ellie Marsh makes cider near Ludlow as a sole trader. Her husband, Sam Okafor, is finance director of Marsh Fruit Farms, the family's apple-growing company. And Ellie's mother, Margaret Marsh, chairs that company and owns most of its shares. Between them, they'll meet almost every tax in the syllabus.",
+ "outcomes": "By the end of this lecture you'll be able to explain why governments tax and tell direct from indirect taxes, describe the sources of UK tax law and the role of HMRC, distinguish avoidance from evasion and explain the GAAR and an adviser's ethical duties, apply the statutory residence test, lay out an income tax computation with its three types of income, and calculate the personal allowance and the income tax payable.",
+ "warmup": [
+  "Here's the warm-up. Make a list of every tax you or your family paid in the last month. Which of them did you actually see, and which were collected without you really noticing? Pause the video and make your list.",
+  "Most people list income tax and national insurance from their payslip, VAT built into the price of almost everything they buy, and council tax. Fuel duty, insurance premium tax and stamp duty are often missed. Notice that much of it is collected by someone else on HMRC's behalf: your employer deducts income tax and NIC through PAYE, and businesses collect VAT. That's deliberate. Taxes collected at source are cheap to collect and hard to evade. This course covers six of them: income tax, national insurance, capital gains tax, inheritance tax, corporation tax and VAT."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why we tax and how the UK system works. Syllabus areas A1 and A2.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Functions of tax",
+     "items": [
+      "Raise revenue: health, education, defence",
+      "Redistribute: progressive income tax",
+      "Social policy: pension relief, tobacco duty",
+      "Economic policy: demand, investment",
+      "Environmental: car benefit bands, fuel duty"
+     ],
+     "say": "The syllabus asks you to explain the function and purpose of taxation in a modern economy. First, raising revenue to pay for public services. Second, redistribution: a progressive tax like income tax takes a larger share from higher incomes. Third, social policy: tax relief on pension contributions encourages saving, while high duties on tobacco discourage smoking. Fourth, economic policy: governments change taxes to stimulate or cool demand, or to encourage investment, which is why capital allowances can be so generous. And fifth, environmental policy: you'll see that the benefit charge on a company car depends on its carbon dioxide emissions."
+    },
+    {
+     "type": "compare",
+     "heading": "The taxes in your syllabus",
+     "cols": [
+      "Tax",
+      "Charged on"
+     ],
+     "rows": [
+      [
+       "Income tax",
+       "Individuals' income"
+      ],
+      [
+       "National insurance",
+       "Earnings and profits"
+      ],
+      [
+       "Capital gains tax",
+       "Individuals' gains"
+      ],
+      [
+       "Inheritance tax",
+       "Gifts and estates"
+      ],
+      [
+       "Corporation tax",
+       "Company profits and gains"
+      ]
+     ],
+     "say": "Here are the direct taxes in your syllabus. Income tax and national insurance are revenue taxes on individuals' income. Capital gains tax and inheritance tax are capital taxes: one on gains when assets are sold or given away, the other on transfers of wealth, mainly on death. Corporation tax is charged on a company's income and gains together. The sixth tax, VAT, is indirect."
+    },
+    {
+     "type": "text",
+     "heading": "Sources of law and the role of HMRC",
+     "paras": [
+      "Statute: Income Tax Acts, TCGA 1992, IHTA 1984, CTA 2009 and 2010, VATA 1994, and an annual Finance Act.",
+      "Case law: the courts interpret statute, e.g. the badges of trade.",
+      "HMRC: collects and administers; publishes manuals, statements of practice and extra-statutory concessions, which are not law.",
+      "HM Treasury: sets tax policy."
+     ],
+     "say": "UK tax law is mainly statute: a set of consolidating Acts, one for each tax, updated each year by a Finance Act that puts the Budget into law. Where statute is unclear, the courts interpret it, and that case law matters: the badges of trade you'll meet in Lecture 4 come from cases. HM Revenue and Customs administers and collects tax. It publishes a great deal of guidance, including manuals, statements of practice and concessions, but guidance is HMRC's interpretation and is not law. HM Treasury sets tax policy. Disputes go to the tax tribunals, which we'll cover in Lecture 14."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each of the Marsh family's taxes as direct or indirect, and as a revenue or capital tax: income tax on Sam's salary, VAT on Ellie's cider, capital gains tax on Margaret's shares, inheritance tax on Margaret's estate, and corporation tax on Marsh Fruit Farms. Pause the video.",
+    "Income tax and corporation tax are direct revenue taxes, charged on income and profits. Capital gains tax and inheritance tax are direct capital taxes, charged when capital is disposed of or transferred. VAT is the only indirect tax: Ellie collects it from her customers and pays it over to HMRC, but it's the customer who bears it."
+   ]
+  },
+  {
+   "open": "Topic two: avoidance, evasion and ethics. Syllabus areas A2d to A2g.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Avoidance, evasion and the GAAR",
+     "cols": [
+      "Type",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Evasion",
+       "Illegal: concealment or lies"
+      ],
+      [
+       "Ordinary planning",
+       "Legal: using reliefs as intended"
+      ],
+      [
+       "Aggressive avoidance",
+       "Legal but contrived"
+      ],
+      [
+       "The GAAR",
+       "Counteracts abusive arrangements"
+      ]
+     ],
+     "say": "Think of a spectrum. At one end is tax evasion: deliberately paying less tax than is due by concealing income or giving false information. It's a criminal offence. At the other end is ordinary tax planning: using allowances and reliefs the way Parliament intended, like using your ISA allowance or paying into a pension. In between sits aggressive avoidance: technically legal but contrived arrangements. The general anti-abuse rule allows HMRC to counteract tax advantages from arrangements that are abusive, which means they can't reasonably be regarded as a reasonable course of action. It's a double reasonableness test, and HMRC needs the opinion of an independent advisory panel."
+    },
+    {
+     "type": "flow",
+     "heading": "When a client won't disclose an error",
+     "items": [
+      "Advise the client to disclose",
+      "Explain the consequences: penalties, interest",
+      "Refuses? Cease to act",
+      "Tell HMRC you've ceased (no reasons)",
+      "Report to the firm's MLRO"
+     ],
+     "say": "The syllabus also expects you to know the ethical approach of an ACCA member. Suppose you find an error in a client's return that means too little tax was paid. First, advise the client to disclose it to HMRC, explaining the penalties and interest if they don't. If the client refuses, you must stop acting for them. You tell HMRC that you no longer act, but you don't say why, because that would breach confidentiality. Because keeping tax that's due is the proceeds of crime, you must also make a money laundering report to your firm's money laundering reporting officer, and you must not tip off the client that you've done so."
+    },
+    {
+     "type": "list",
+     "heading": "Fundamental principles",
+     "items": [
+      "Integrity",
+      "Objectivity",
+      "Professional competence and due care",
+      "Confidentiality",
+      "Professional behaviour"
+     ],
+     "say": "These duties follow from ACCA's five fundamental principles: integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. In tax, they mean your client's interests come first, but never at the expense of the law, and you must never knowingly make false statements to HMRC."
+    },
+    {
+     "type": "text",
+     "heading": "Interaction with other countries",
+     "paras": [
+      "Double taxation agreements allocate taxing rights between countries.",
+      "Unilateral relief: the UK gives credit for foreign tax up to the UK tax on that income.",
+      "The OECD model treaty underlies most agreements; agreements also allow information exchange."
+     ],
+     "say": "Finally, A2e and f: tax across borders. If Ellie sells cider in France, could France and the UK both tax the same profit? Double taxation agreements decide which country has the right to tax each kind of income, and the UK also gives unilateral credit relief: foreign tax is deducted from UK tax on the same income, but only up to the UK tax. Treaties also let tax authorities exchange information, which makes evasion harder."
+    }
+   ],
+   "act": [
+    "Activity time. Ellie keeps about four thousand pounds a year of cash sales from farmers' markets out of her accounts. Is this avoidance or evasion? And what should her accountant do? Pause the video.",
+    "It's evasion, and a criminal offence. The accountant should explain that and advise Ellie to tell HMRC, pointing out that penalties are much lower for unprompted disclosure. If Ellie refuses, the firm must stop acting for her, tell HMRC it no longer acts without giving reasons, and the accountant must report to the firm's money laundering reporting officer, without tipping Ellie off."
+   ]
+  },
+  {
+   "open": "Topic three: residence. Syllabus area B1a.",
+   "deep": [
+    {
+     "type": "flow",
+     "heading": "Applying the statutory residence test",
+     "items": [
+      "Count days: present at midnight",
+      "1. Any automatic overseas test? Not resident",
+      "2. Any automatic UK test? Resident",
+      "3. Otherwise: ties v days table"
+     ],
+     "say": "The statutory residence test works on days, and a day counts if you're in the UK at midnight. Apply the stages in order. If any automatic overseas test is met, the person is not UK resident and you stop. If not, check the automatic UK tests; if any is met, they're resident. If neither stage decides it, use the sufficient ties tests."
+    },
+    {
+     "type": "table",
+     "heading": "Sufficient ties: days and ties needed",
+     "rows": [
+      [
+       "16 to 45 days",
+       "Leaver: 4"
+      ],
+      [
+       "46 to 90 days",
+       "Arriver: 4, leaver: 3"
+      ],
+      [
+       "91 to 120 days",
+       "Arriver: 3, leaver: 2"
+      ],
+      [
+       "121 to 182 days",
+       "Arriver: 2, leaver: 1"
+      ]
+     ],
+     "say": "Here's the ties table, which is given in the exam. Arrivers are people who weren't UK resident in any of the previous three tax years; leavers were resident in at least one. The more days spent in the UK, the fewer ties it takes to be resident. A leaver spending a hundred and twenty-one to a hundred and eighty-two days needs only one tie. An arriver needs two. Arrivers with fewer than forty-six days are caught by the automatic overseas test."
+    },
+    {
+     "type": "compare",
+     "heading": "Arriver or leaver: ties counted",
+     "cols": [
+      "Tie",
+      "Counts for"
+     ],
+     "rows": [
+      [
+       "Family",
+       "Both"
+      ],
+      [
+       "Accommodation",
+       "Both"
+      ],
+      [
+       "Work: 40+ days",
+       "Both"
+      ],
+      [
+       "90 days: either prior year",
+       "Both"
+      ],
+      [
+       "Country",
+       "Leavers only"
+      ]
+     ],
+     "say": "There are five ties. A family tie: a UK resident spouse, civil partner or minor child. An accommodation tie: a place to live available for at least ninety-one days, used at least one night. A work tie: working three hours or more a day in the UK on at least forty days. A ninety-day tie: more than ninety days in the UK in either of the previous two years. And the country tie, which only counts for leavers: being in the UK more than in any other single country."
+    }
+   ],
+   "act": [
+    "Activity time. Tunde arrives in the UK on the first of October 2025. He wasn't UK resident in any of the previous three years. He keeps his home in Lagos, rents a flat in Ludlow, his wife comes with him, and he has no UK job. He spends a hundred and fifty days in the UK in 2025/26. Is he resident? Pause the video.",
+    "Stage one: no automatic overseas test applies, because he's here more than forty-five days and doesn't work full-time abroad. Stage two: no automatic UK test, because he's under a hundred and eighty-three days and the flat isn't his only home. So stage three. He's an arriver with a hundred and fifty days, so he needs two ties. He has a family tie, because his wife is UK resident, and an accommodation tie, the flat. Two ties: he is UK resident for 2025/26."
+   ]
+  },
+  {
+   "open": "Topic four: the income tax computation. Syllabus area B5a.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Full pro forma: £",
+     "rows": [
+      [
+       "Total income",
+       "x",
+       "x",
+       "x"
+      ],
+      [
+       "Less qualifying interest, losses",
+       "(x)",
+       "",
+       ""
+      ],
+      [
+       "Net income",
+       "x",
+       "x",
+       "x"
+      ],
+      [
+       "Less personal allowance",
+       "(x)",
+       "",
+       ""
+      ],
+      [
+       "Taxable income",
+       "x",
+       "x",
+       "x"
+      ]
+     ],
+     "say": "Here's the full pro forma with its three columns. Start with total income, the sum of all your taxable income. Deduct reliefs, such as interest paid on a qualifying loan or a trading loss, to get net income. Then deduct the personal allowance to get taxable income. Always deduct reliefs and the allowance from non-savings income first, then savings, then dividends.",
+     "cols": [
+      "Non-savings",
+      "Savings",
+      "Dividends"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "What goes in each column",
+     "cols": [
+      "Column",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Non-savings",
+       "Salary, benefits, trade, rent"
+      ],
+      [
+       "Savings",
+       "Bank and building society interest"
+      ],
+      [
+       "Dividends",
+       "UK and overseas company dividends"
+      ]
+     ],
+     "say": "Non-savings income includes employment income and benefits, trading profits, property income and pensions. Savings income is interest from banks, building societies, and loans to companies or the government. Dividends are distributions from companies. Since 2016, interest and dividends are received gross, with no tax taken off, which keeps the computation simple."
+    },
+    {
+     "type": "list",
+     "heading": "Exempt income: the usual list",
+     "items": [
+      "Interest and dividends in an ISA",
+      "Premium bond prizes; NS&I certificates",
+      "Betting, lottery and gaming winnings",
+      "Scholarships; some state benefits",
+      "Income tax repayment interest"
+     ],
+     "say": "Exam questions love to include exempt income as a distractor. Leave out ISA income, premium bond prizes, National Savings certificates, gambling winnings, scholarships, certain social security benefits such as child benefit, and interest on tax repayments. If something's exempt, the best answer just says so in one line."
+    }
+   ],
+   "act": [
+    "Activity time. Ellie has trading profits of thirty-six thousand pounds, ISA interest of three hundred pounds, a premium bond prize of fifty pounds and a lottery win of five hundred pounds. What is her taxable income? Pause the video.",
+    "Only the trading profit is taxable. The ISA interest, the premium bond prize and the lottery win are all exempt. So her total income is thirty-six thousand, and her taxable income is thirty-six thousand less the personal allowance of twelve thousand five hundred and seventy: twenty-three thousand four hundred and thirty pounds."
+   ]
+  },
+  {
+   "open": "Topic five: the personal allowance. Syllabus areas B5b and B5c.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Adjusted net income",
+     "big": "ANI = net income − gross Gift Aid − gross PPCs",
+     "sub": [
+      "PPC: personal pension contributions",
+      "Gross = paid × 100/80"
+     ],
+     "say": "The taper is based on adjusted net income, not net income. Adjusted net income is net income less the gross amount of any Gift Aid donations and any personal pension contributions. Gross means the amount paid, grossed up by a hundred over eighty, because the donor pays net of basic rate tax. That gives a planning point: a pension contribution or charitable gift can restore lost personal allowance."
+    },
+    {
+     "type": "table",
+     "heading": "Jack Marsh: ANI £108,400",
+     "rows": [
+      [
+       "Personal allowance",
+       12570
+      ],
+      [
+       "Less (108,400 − 100,000) ÷ 2",
+       -4200
+      ],
+      [
+       "Reduced allowance",
+       8370,
+       "total"
+      ],
+      [
+       "After £5,000 gross Gift Aid: ANI",
+       "103,400"
+      ],
+      [
+       "Allowance then",
+       10870,
+       "total"
+      ]
+     ],
+     "say": "Ellie's brother Jack has adjusted net income of a hundred and eight thousand four hundred. The excess over a hundred thousand is eight thousand four hundred, halved is four thousand two hundred, so his allowance is eight thousand three hundred and seventy. If he makes a Gift Aid donation of five thousand gross, his adjusted net income falls to a hundred and three thousand four hundred, and the allowance rises to ten thousand eight hundred and seventy. Every pound of donation saves tax at an effective sixty percent in this band."
+    },
+    {
+     "type": "compare",
+     "heading": "Marriage allowance: conditions",
+     "cols": [
+      "Spouse",
+      "Condition"
+     ],
+     "rows": [
+      [
+       "Transferor",
+       "Income below the PA"
+      ],
+      [
+       "Recipient",
+       "Not a higher-rate taxpayer"
+      ],
+      [
+       "Amount",
+       "£1,260 of allowance"
+      ],
+      [
+       "Effect",
+       "Recipient's tax cut by £252"
+      ]
+     ],
+     "say": "The marriage allowance lets one spouse or civil partner transfer a thousand two hundred and sixty pounds of their personal allowance to the other. The transferor must not be a higher or additional rate taxpayer and, in practice, has income below the allowance so it would otherwise be wasted. The recipient must be no more than a basic rate taxpayer. The recipient doesn't get a bigger allowance: instead, their tax liability is reduced by twenty percent of the amount, two hundred and fifty-two pounds. The transferor's own allowance falls to eleven thousand three hundred and ten."
+    }
+   ],
+   "act": [
+    "Activity time. Jack's net income is a hundred and eight thousand four hundred pounds. Calculate his personal allowance. Then work out what happens if he makes a Gift Aid donation of five thousand pounds gross. Pause the video.",
+    "His excess over a hundred thousand is eight thousand four hundred, so the allowance falls by four thousand two hundred, to eight thousand three hundred and seventy pounds. With a five thousand pound gross Gift Aid donation, his adjusted net income becomes a hundred and three thousand four hundred, the excess is three thousand four hundred, and her allowance is twelve thousand five hundred and seventy less one thousand seven hundred: ten thousand eight hundred and seventy pounds."
+   ]
+  },
+  {
+   "open": "Topic six: tax bands and tax payable. Syllabus area B5d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Ellie Marsh 2025/26: £",
+     "rows": [
+      [
+       "Trading profit",
+       36000
+      ],
+      [
+       "Less personal allowance",
+       -12570
+      ],
+      [
+       "Taxable income",
+       23430,
+       "total"
+      ],
+      [
+       "23,430 × 20%",
+       4686,
+       "indent"
+      ],
+      [
+       "Income tax liability",
+       4686,
+       "total"
+      ]
+     ],
+     "say": "Let's do Ellie first. Her trading profit is thirty-six thousand, less the personal allowance gives taxable income of twenty-three thousand four hundred and thirty, all within the basic rate band. At twenty percent, her liability is four thousand six hundred and eighty-six pounds. She has no tax deducted at source, so all of it is payable, through self-assessment."
+    },
+    {
+     "type": "table",
+     "heading": "Rhona: income £115,000",
+     "rows": [
+      [
+       "Employment income",
+       115000
+      ],
+      [
+       "Less PA: 12,570 − 7,500",
+       -5070
+      ],
+      [
+       "Taxable income",
+       109930,
+       "total"
+      ],
+      [
+       "37,700 × 20%",
+       7540,
+       "indent"
+      ],
+      [
+       "72,230 × 40%",
+       28892,
+       "indent"
+      ],
+      [
+       "Liability",
+       36432,
+       "total"
+      ],
+      [
+       "Less PAYE",
+       -35000
+      ]
+     ],
+     "say": "Now someone in the taper band. Rhona earns a hundred and fifteen thousand. Her allowance falls by seven thousand five hundred, to five thousand and seventy. Taxable income is a hundred and nine thousand nine hundred and thirty. The first thirty-seven thousand seven hundred at twenty percent is seven thousand five hundred and forty; the remaining seventy-two thousand two hundred and thirty at forty percent is twenty-eight thousand eight hundred and ninety-two. Her liability is thirty-six thousand four hundred and thirty-two, and after PAYE of thirty-five thousand, she owes one thousand four hundred and thirty-two pounds."
+    },
+    {
+     "type": "key",
+     "big": "The 60% trap",
+     "sub": [
+      "Between £100,000 and £125,140",
+      "each £1 earned costs 60p in tax"
+     ],
+     "say": "Notice what happens in the taper band. Each extra pound of income is taxed at forty percent, and also removes fifty pence of allowance, which costs another twenty pence. That's an effective marginal rate of sixty percent, which is why pension contributions are so valuable for people like Rhona."
+    }
+   ],
+   "act": [
+    "Activity time. Calculate Sam's income tax liability on employment income of sixty-eight thousand pounds. His employer deducted fourteen thousand one hundred pounds under PAYE. How much does he still owe? Pause the video.",
+    "Taxable income is sixty-eight thousand less twelve thousand five hundred and seventy: fifty-five thousand four hundred and thirty. Thirty-seven thousand seven hundred at twenty percent is seven thousand five hundred and forty. The other seventeen thousand seven hundred and thirty at forty percent is seven thousand and ninety-two. His liability is fourteen thousand six hundred and thirty-two. Less PAYE of fourteen thousand one hundred, five hundred and thirty-two pounds is payable."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: the Marsh household's first meeting with their new accountant. Sam Okafor earns a salary of sixty-eight thousand pounds as finance director of Marsh Fruit Farms, with fourteen thousand one hundred pounds deducted under PAYE. Ellie Marsh has trading profits of thirty-six thousand from Teme Valley Cider, plus three hundred pounds of ISA interest. During the meeting Ellie says she doesn't bother recording some cash sales at markets. And Sam's cousin Tunde has just moved to Ludlow. Five questions.",
+  "Question one. Tax evasion is the illegal reduction of tax, for example by concealing income or giving HMRC false information. Leaving cash sales out of the accounts is evasion. Tax avoidance is the legal use of the rules to reduce tax, such as Ellie putting savings into an ISA, although abusive schemes can be counteracted by the GAAR.",
+  "Question two. The accountant should advise Ellie to disclose the unrecorded sales to HMRC, and explain that penalties are much lower for an unprompted disclosure. If she refuses, the firm must cease to act, tell HMRC it has ceased to act without giving the reason, and report the matter to its money laundering reporting officer. It must not tip Ellie off.",
+  "Question three. Ellie's ISA interest is exempt. Her taxable income is thirty-six thousand less twelve thousand five hundred and seventy, twenty-three thousand four hundred and thirty, all at twenty percent: a liability of four thousand six hundred and eighty-six pounds.",
+  "Question four. Sam's taxable income is fifty-five thousand four hundred and thirty. Tax is seven thousand five hundred and forty at basic rate plus seven thousand and ninety-two at higher rate: fourteen thousand six hundred and thirty-two. Less PAYE of fourteen thousand one hundred, five hundred and thirty-two pounds is payable.",
+  "Question five. For Tunde, apply the statutory residence test in order. First, the automatic overseas tests: for example, fewer than forty-six days in the UK if he wasn't resident in the previous three years. Then the automatic UK tests: a hundred and eighty-three days or more, his only home in the UK, or full-time work here. If neither decides it, count his UK ties against his days in the UK, using the arriver column of the table."
+ ],
+ "case_a": [
+  "Cash sales omitted: evasion (illegal); ISA: avoidance (legal)",
+  "Advise disclosure; if refused, cease to act, notify HMRC, report to MLRO",
+  "Ellie: 23,430 × 20% = £4,686",
+  "Sam: liability £14,632; payable £532",
+  "Overseas tests, then UK tests, then ties (arriver)"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the difference between tax avoidance and tax evasion, and the purpose of the general anti-abuse rule. Pause and plan your answer.",
+   "One mark for evasion: an illegal way of reducing tax, such as suppressing income or making false claims. One mark for avoidance: the legal use of tax rules to reduce tax. And two marks for the GAAR: it allows HMRC to counteract tax advantages from arrangements that are abusive, meaning they cannot reasonably be regarded as a reasonable course of action in relation to the tax law."
+  ],
+  [
+   "Question two, four marks. Rhona's only income for 2025/26 is employment income of a hundred and fifteen thousand pounds, with thirty-five thousand pounds deducted under PAYE. Calculate her income tax payable. Pause the video.",
+   "Her personal allowance is twelve thousand five hundred and seventy, less half of fifteen thousand: five thousand and seventy. Taxable income is a hundred and nine thousand nine hundred and thirty. Tax is seven thousand five hundred and forty at basic rate, plus seventy-two thousand two hundred and thirty at forty percent, twenty-eight thousand eight hundred and ninety-two. Total liability thirty-six thousand four hundred and thirty-two; less PAYE of thirty-five thousand, one thousand four hundred and thirty-two pounds is payable."
+  ]
+ ],
+ "close": "Here are the takeaways. One: direct taxes are charged on income, profits and gains; indirect taxes, like VAT, on spending. Two: evasion is a crime, avoidance is legal, and the GAAR counteracts abusive arrangements; if a client won't disclose an error, cease to act and report. Three: residence follows three stages: automatic overseas tests, automatic UK tests, then ties against days. Four: lay out income in three columns, non-savings, savings and dividends, taxed in that order. Five: the personal allowance is twelve thousand five hundred and seventy, tapered by one pound for every two over a hundred thousand of adjusted net income. And six: twenty percent on the first thirty-seven thousand seven hundred, forty percent up to a hundred and twenty-five thousand one hundred and forty, and forty-five percent above. Do the Lecture 1 exercises next. In Lecture 2, we add savings, dividends and property income. Thanks for watching."
+}

@@ -1,0 +1,708 @@
+{
+ "meta": {
+  "n": 12,
+  "short": "Company losses, gains and groups",
+  "title": "company losses, gains and groups",
+  "week": 12,
+  "ch": "E2e–E2g, E3a–E3g, E5a–E5b",
+  "part": "Corporation tax",
+  "summary": "Relief for a company's trading losses in the current period, by carry back and carry forward, and on cessation, choosing the best relief, chargeable gains for companies with indexation to December 2017, capital losses, the matching rules and pool for company shareholdings, rollover relief, 75% group relief and chargeable gains groups."
+ },
+ "videos": [
+  {
+   "id": "12.1",
+   "title": "Company trading losses",
+   "lecture": "Lecture 12 · Company losses, gains and groups",
+   "take": "A trading loss can be set against total profits of the same period and the previous 12 months, or carried forward against total profits",
+   "read": "Syllabus E2e–E2f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ledbury Ltd, a fruit wholesaler, makes a £90,000 trading loss. How can it use it?"
+    },
+    {
+     "type": "compare",
+     "heading": "Loss relief for companies",
+     "cols": [
+      "Relief",
+      "Set against"
+     ],
+     "rows": [
+      [
+       "Current period",
+       "Total profits before QCDs"
+      ],
+      [
+       "Carry back 12 months",
+       "Total profits, after current claim"
+      ],
+      [
+       "Carry forward",
+       "Future total profits: choose amount"
+      ],
+      [
+       "Terminal (final 12 months)",
+       "Carry back 3 years, latest first"
+      ]
+     ],
+     "say": "A company's trading loss can be set against its total profits of the same accounting period, before QCDs. It can then be carried back against total profits of the previous twelve months, but only after a current-period claim. Any unused loss is carried forward against future total profits, and the company can choose how much to use. On cessation, a loss in the final twelve months can be carried back three years."
+    },
+    {
+     "type": "table",
+     "heading": "Ledbury Ltd: £",
+     "rows": [
+      [
+       "Loss: year to 31 March 2026",
+       90000
+      ],
+      [
+       "Current: property income",
+       -10000
+      ],
+      [
+       "Carry back: 2025 total profits",
+       -68000
+      ],
+      [
+       "Carried forward",
+       12000,
+       "total"
+      ],
+      [
+       "2025 QCD of £2,000",
+       "Wasted"
+      ]
+     ],
+     "say": "Ledbury's loss for the year to thirty-first March 2026 is ninety thousand. Its only other income this year is ten thousand of property income, so ten thousand is used now. It carries back sixty-eight thousand against the previous year's total profits of trading profit sixty thousand and property income eight thousand. That year's QCD of two thousand is now wasted. Twelve thousand is carried forward."
+    },
+    {
+     "type": "key",
+     "big": "All or nothing",
+     "sub": [
+      "Current and carry-back claims:",
+      "use as much as possible"
+     ],
+     "say": "Current-period and carry-back claims are all or nothing: they use as much profit as possible, even if that wastes QCDs. Only carry-forward relief lets the company choose the amount."
+    },
+    {
+     "type": "quiz",
+     "q": "A company's carry-back relief for a trading loss goes back…",
+     "opts": [
+      "12 months",
+      "24 months",
+      "36 months",
+      "No carry back"
+     ],
+     "answer": 0,
+     "say": "Quick check. How far back can a company carry a trading loss, normally? Pause and pick.",
+     "reveal": "It's A. Twelve months, or thirty-six on cessation."
+    }
+   ]
+  },
+  {
+   "id": "12.2",
+   "title": "Choosing a company's loss relief",
+   "lecture": "Lecture 12 · Company losses, gains and groups",
+   "take": "Consider the rate saved, cash flow, and wasted QCDs",
+   "read": "Syllabus E2g",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Ledbury could carry its loss forward instead. Which is better?"
+    },
+    {
+     "type": "list",
+     "heading": "Factors",
+     "items": [
+      "Rate saved: 19%, 25%, or 26.5% marginal",
+      "Cash flow: carry back gives a repayment now",
+      "QCDs wasted by a claim",
+      "Future profit uncertain: relief now is safer"
+     ],
+     "say": "When choosing, look at the rate of tax saved in each period: nineteen percent, twenty-five, or the effective twenty-six and a half percent in the marginal band. Carry-back gives a tax repayment now, which helps cash flow. A claim may waste QCDs. And future profits are uncertain."
+    },
+    {
+     "type": "compare",
+     "heading": "Ledbury's choice",
+     "cols": [
+      "Option",
+      "Saves"
+     ],
+     "rows": [
+      [
+       "Current + carry back",
+       "Repayment now; QCD lost"
+      ],
+      [
+       "Carry forward all",
+       "Later; depends on profits"
+      ]
+     ],
+     "say": "Ledbury's previous year was in the marginal band, so carrying back saves around twenty-six and a half percent, and brings a repayment now. Unless next year's profits are much higher, carrying back is better."
+    },
+    {
+     "type": "key",
+     "big": "Individuals v companies",
+     "sub": [
+      "Companies: against total profits",
+      "Individuals: total income (and gains)"
+     ],
+     "say": "Remember the contrast with sole traders: a company relieves losses against total profits, including its gains, while an individual sets them against total income, with an optional extension to gains."
+    },
+    {
+     "type": "quiz",
+     "q": "Which makes carry back most attractive?",
+     "opts": [
+      "Previous period at 19%, future at 25%",
+      "Previous period at 26.5% marginal",
+      "Large QCD in the previous period",
+      "Previous period had no profits"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which makes carry back most attractive? Pause and pick.",
+     "reveal": "It's B. Relief at the effective marginal rate of twenty-six and a half percent."
+    }
+   ]
+  },
+  {
+   "id": "12.3",
+   "title": "Chargeable gains for companies",
+   "lecture": "Lecture 12 · Company losses, gains and groups",
+   "take": "Company gains get an indexation allowance up to December 2017, using a factor given in the exam; capital losses only reduce gains",
+   "read": "Syllabus E3a–E3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Marsh Fruit Farms sold land bought in 1999. How is the gain worked out?"
+    },
+    {
+     "type": "table",
+     "heading": "Company gain pro forma",
+     "rows": [
+      [
+       "Proceeds",
+       "x"
+      ],
+      [
+       "Less costs and cost",
+       "(x)"
+      ],
+      [
+       "Unindexed gain",
+       "x",
+       "total"
+      ],
+      [
+       "Less indexation: cost × factor",
+       "(x)"
+      ],
+      [
+       "Chargeable gain",
+       "x",
+       "total"
+      ]
+     ],
+     "say": "A company's gain is calculated as for an individual, then indexation allowance is deducted: cost times an indexation factor, given in the exam, from the date of each expenditure to December 2017, when indexation was frozen."
+    },
+    {
+     "type": "table",
+     "heading": "Marsh Fruit Farms' land",
+     "rows": [
+      [
+       "Proceeds",
+       75000
+      ],
+      [
+       "Cost, 1999",
+       -50000
+      ],
+      [
+       "Unindexed gain",
+       25000,
+       "total"
+      ],
+      [
+       "Indexation: 50,000 × 0.260",
+       -13000
+      ],
+      [
+       "Chargeable gain",
+       12000,
+       "total"
+      ]
+     ],
+     "say": "Marsh Fruit Farms sold land for seventy-five thousand. It cost fifty thousand in 1999. The unindexed gain is twenty-five thousand. Indexation is fifty thousand times the factor of point two six zero: thirteen thousand. The chargeable gain is twelve thousand, the figure in Lecture 11."
+    },
+    {
+     "type": "list",
+     "heading": "Rules",
+     "items": [
+      "No AEA for companies",
+      "Indexation can't create or increase a loss",
+      "Assets bought after Dec 2017: no indexation",
+      "Capital losses: only against gains, c/f"
+     ],
+     "say": "Some rules. Companies get no annual exempt amount. Indexation can reduce a gain to nil but can't create or increase a loss. Assets bought after December 2017 get no indexation. Capital losses can only be set against gains, now or in the future."
+    },
+    {
+     "type": "quiz",
+     "q": "Proceeds £40,000, cost £30,000, indexation factor 0.400. Gain?",
+     "opts": [
+      "£10,000",
+      "Nil",
+      "£(2,000) loss",
+      "£12,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Proceeds forty thousand, cost thirty thousand, indexation factor point four. What's the gain? Pause and pick.",
+     "reveal": "It's B. Indexation of twelve thousand is restricted to ten thousand: nil, not a loss."
+    }
+   ]
+  },
+  {
+   "id": "12.4",
+   "title": "Company shareholdings",
+   "lecture": "Lecture 12 · Company losses, gains and groups",
+   "take": "Companies match same day, then the previous nine days, then a pool indexed to December 2017",
+   "read": "Syllabus E3d–E3g",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Marsh Fruit Farms sells some of its Severn Foods plc shares. The matching rules are different for a company."
+    },
+    {
+     "type": "flow",
+     "heading": "Matching for companies",
+     "items": [
+      "1. Same day",
+      "2. Previous 9 days, earliest first",
+      "3. The FA 1985 pool"
+     ],
+     "say": "A company matches a disposal first with same-day purchases, then purchases in the previous nine days, then its FA 1985 share pool, which tracks cost and indexed cost."
+    },
+    {
+     "type": "table",
+     "heading": "Severn Foods pool",
+     "rows": [
+      [
+       "2010: buy 10,000 shares",
+       18000
+      ],
+      [
+       "Indexed to Dec 2017: × 1.305",
+       23490
+      ],
+      [
+       "Indexed cost of 4,000 sold",
+       9396
+      ],
+      [
+       "Proceeds",
+       16000
+      ],
+      [
+       "Chargeable gain",
+       6604,
+       "total"
+      ]
+     ],
+     "say": "Marsh Fruit Farms bought ten thousand shares in 2010 for eighteen thousand. Indexed to December 2017, with a factor of point three zero five, their indexed cost is twenty-three thousand four hundred and ninety. It sells four thousand for sixteen thousand. Four tenths of the indexed cost is nine thousand three hundred and ninety-six, so the gain is six thousand six hundred and four."
+    },
+    {
+     "type": "compare",
+     "heading": "Other share events",
+     "cols": [
+      "Event",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Bonus issue",
+       "Add shares, no cost"
+      ],
+      [
+       "Rights issue",
+       "Add shares and cost"
+      ],
+      [
+       "Paper-for-paper takeover",
+       "No disposal"
+      ]
+     ],
+     "say": "Bonus issues, rights issues and takeovers work as for individuals, except that indexation is added to the pool up to December 2017."
+    },
+    {
+     "type": "key",
+     "big": "Rollover relief for companies",
+     "sub": [
+      "Land, buildings, fixed plant:",
+      "not goodwill"
+     ],
+     "say": "Rollover relief applies to companies too, but only for land and buildings and fixed plant and machinery: goodwill is dealt with under the intangibles rules."
+    },
+    {
+     "type": "quiz",
+     "q": "A company sells shares on 20 May. It bought some on 14 May. These are matched…",
+     "opts": [
+      "After the pool",
+      "Before the pool",
+      "Never: 30-day rule",
+      "Same as an individual"
+     ],
+     "answer": 1,
+     "say": "Quick check. A company sells shares on the twentieth of May, having bought some on the fourteenth. How are those matched? Pause and pick.",
+     "reveal": "It's B. Purchases in the previous nine days are matched before the pool."
+    }
+   ]
+  },
+  {
+   "id": "12.5",
+   "title": "Group relief",
+   "lecture": "Lecture 12 · Company losses, gains and groups",
+   "take": "In a 75% group, current-period trading losses can be surrendered to other members",
+   "read": "Syllabus E5a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Marsh Cold Store makes a £40,000 loss while Marsh Fruit Farms is profitable."
+    },
+    {
+     "type": "list",
+     "heading": "75% group relief group",
+     "items": [
+      "Parent owns 75%+ of subsidiary",
+      "Indirect: effective interest 75%+",
+      "Surrender: trading losses, excess QCDs",
+      "Also excess property losses",
+      "Claimant: profits after its own relief"
+     ],
+     "say": "A group relief group exists where one company owns at least seventy-five percent of another, directly or indirectly. Members can surrender current-period trading losses, excess property losses and excess QCDs to each other. The claimant can use them against its taxable total profits after its own current-period and brought-forward reliefs."
+    },
+    {
+     "type": "table",
+     "heading": "Effect on Marsh Fruit Farms",
+     "rows": [
+      [
+       "TTP before group relief",
+       105000
+      ],
+      [
+       "Group relief from Cold Store",
+       -40000
+      ],
+      [
+       "TTP after",
+       65000,
+       "total"
+      ],
+      [
+       "Augmented profits",
+       72000
+      ]
+     ],
+     "say": "Marsh Cold Store surrenders its forty thousand loss to Marsh Fruit Farms. Its taxable total profits fall from a hundred and five thousand to sixty-five thousand, with augmented profits of seventy-two thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Tax saving",
+     "rows": [
+      [
+       "CT before",
+       26067.19
+      ],
+      [
+       "65,000 × 25%",
+       16250
+      ],
+      [
+       "Less marginal relief",
+       -717.71
+      ],
+      [
+       "CT after",
+       15532.29,
+       "total"
+      ],
+      [
+       "Saving",
+       10534.9,
+       "total"
+      ]
+     ],
+     "say": "Its corporation tax falls from twenty-six thousand and sixty-seven to fifteen thousand five hundred and thirty-two. The saving is ten thousand five hundred and thirty-five pounds, about twenty-six percent of the loss, because the profit was in the marginal band."
+    },
+    {
+     "type": "key",
+     "big": "Corresponding periods",
+     "sub": [
+      "Only the overlapping part",
+      "of each company's period"
+     ],
+     "say": "If the companies' accounting periods don't match, only the overlapping part can be relieved, time-apportioned."
+    },
+    {
+     "type": "quiz",
+     "q": "A owns 80% of B; B owns 80% of C. Is C in a group relief group with A?",
+     "opts": [
+      "Yes: 80% each",
+      "No: 64% effective",
+      "Yes: over 50%",
+      "Only with B's consent"
+     ],
+     "answer": 1,
+     "say": "Quick check. A owns eighty percent of B, and B owns eighty percent of C. Is C in a group relief group with A? Pause and pick.",
+     "reveal": "It's B. A's effective interest is sixty-four percent, under seventy-five."
+    }
+   ]
+  },
+  {
+   "id": "12.6",
+   "title": "Chargeable gains groups",
+   "lecture": "Lecture 12 · Company losses, gains and groups",
+   "take": "In a gains group, assets move at no gain, no loss, gains and losses can be matched by election, and rollover relief works across the group",
+   "read": "Syllabus E5b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Marsh Fruit Farms has a gain; Marsh Cold Store has a capital loss. Can they be matched?"
+    },
+    {
+     "type": "define",
+     "big": "Chargeable gains group",
+     "sub": [
+      "75% at each level",
+      "and over 50% effective for the parent"
+     ],
+     "say": "A chargeable gains group needs seventy-five percent ownership at each level, and the top company must have an effective interest of more than fifty percent in each member. That's wider than a group relief group."
+    },
+    {
+     "type": "list",
+     "heading": "Benefits",
+     "items": [
+      "Asset transfers: no gain, no loss",
+      "Elect to reallocate gains and losses",
+      "Rollover relief across the group",
+      "Election within 2 years of AP end"
+     ],
+     "say": "Within a gains group, assets transferred between members move at no gain, no loss. Members can jointly elect to reallocate a gain or loss to another member, so gains and losses can be matched. And rollover relief applies across the group: a gain in one company can be rolled into an asset bought by another."
+    },
+    {
+     "type": "table",
+     "heading": "Matching gain and loss",
+     "rows": [
+      [
+       "Fruit Farms: warehouse gain",
+       30000
+      ],
+      [
+       "Cold Store: capital loss",
+       -18000
+      ],
+      [
+       "Elect: gain to Cold Store",
+       ""
+      ],
+      [
+       "Net gain in Cold Store",
+       12000,
+       "total"
+      ]
+     ],
+     "say": "Marsh Fruit Farms has a thirty thousand gain on a warehouse, and Marsh Cold Store has an eighteen thousand capital loss it can't otherwise use soon. They elect to treat the gain as Marsh Cold Store's, leaving a net gain of twelve thousand there."
+    },
+    {
+     "type": "key",
+     "big": "Choose the lower-rate company",
+     "sub": [
+      "Put the net gain where tax",
+      "is lowest"
+     ],
+     "say": "Choose where to put the net gain: in the company paying the lowest marginal rate."
+    },
+    {
+     "type": "quiz",
+     "q": "A owns 75% of B, B owns 75% of C. Is C in A's gains group?",
+     "opts": [
+      "No: 56.25% effective",
+      "Yes: 75% each level, over 50%",
+      "Only for group relief",
+      "No: needs 90%"
+     ],
+     "answer": 1,
+     "say": "Quick check. A owns seventy-five percent of B, and B seventy-five percent of C. Is C in A's gains group? Pause and pick.",
+     "reveal": "It's B. Seventy-five percent at each level, and A's effective interest of fifty-six and a quarter percent is over fifty."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Marsh Cold Store loses £40,000 in a hard year, while its parent Marsh Fruit Farms makes a profit. Should the loss sit in Marsh Cold Store until it recovers?",
+   "No need: in a 75% group, the loss can be surrendered to Marsh Fruit Farms now, saving tax at the parent's marginal rate this year. Group relief is a key reason to structure a business as a group."
+  ],
+  "acts": [
+   [
+    "Ledbury's loss is £90,000; current-year property income £10,000; previous year: trading £60,000, property £8,000, QCD £2,000. Show the loss memorandum.",
+    "Current 10,000; carry back 68,000; QCD 2,000 wasted; c/f 12,000."
+   ],
+   [
+    "If Ledbury's previous-year profits were taxed at 19% and next year's profits are expected to be £300,000 (25%), would you still carry back?",
+    "Carry forward may save 25% against 19%, but relief is later and uncertain. Choose carry forward if profits are reasonably certain; otherwise carry back for cash now."
+   ],
+   [
+    "Marsh Fruit Farms sells a building for £200,000 (cost £120,000 in 2005, indexation factor 0.450). Calculate the gain.",
+    "Unindexed 80,000; indexation 54,000; gain £26,000."
+   ],
+   [
+    "Marsh Fruit Farms sells 6,000 of its remaining 6,000 Severn Foods shares for £27,000. Pool: 6,000 shares, cost £10,800, indexed cost £14,094. Gain?",
+    "27,000 − 14,094 = £12,906."
+   ],
+   [
+    "Marsh Cold Store's year to 31 December 2025 shows a loss of £40,000; Marsh Fruit Farms' year ends 31 March 2026. How much can be surrendered for MFF's year to 31 March 2026?",
+    "Overlap 1 April–31 December 2025 = 9 months: 40,000 × 9/12 = £30,000 (also limited to 9/12 of MFF's profits)."
+   ],
+   [
+    "P owns 80% of Q, Q owns 70% of R. Which companies form a group relief group, and which a gains group?",
+    "Group relief: P and Q only (R is 70%). Gains group: P and Q; R not (70% < 75% at its level)."
+   ]
+  ],
+  "case": [
+   "The Marsh group's bad year",
+   "Marsh Fruit Farms Ltd (MFF) owns 100% of Marsh Cold Store Ltd (MCS); both have years to 31 March 2026. MFF's TTP before any group relief is £105,000 with augmented profits £112,000. MCS has a trading loss of £40,000 and a capital loss of £18,000 brought forward. MFF also sells a warehouse in the year, giving an additional chargeable gain of £30,000 (not yet included).",
+   [
+    "Explain why MFF and MCS form a group relief group and a gains group.",
+    "How can the gain and capital loss be matched?",
+    "Calculate MFF's TTP and corporation tax if MCS surrenders its loss and the gain is reallocated to MCS.",
+    "Why surrender the loss to MFF rather than carry it forward in MCS?"
+   ],
+   "Both: 100% ownership exceeds 75% (and > 50% effective). Elect within 2 years of the end of the AP to reallocate MFF's £30,000 warehouse gain to MCS, where the £18,000 capital loss b/f reduces it to a net gain of £12,000. MCS has surrendered all its trading loss, so it pays tax on £12,000 (19%, limits halved: lower £25,000). MFF: 105,000 − 40,000 = £65,000 TTP; augmented £72,000; CT 16,250 − 717.71 = £15,532.29. Surrender saves about 26.3% now, rather than waiting for uncertain future MCS profits."
+  ],
+  "exam": [
+   [
+    "State the conditions for two companies to be in a group for group relief and for chargeable gains purposes.",
+    3,
+    "Group relief: one is a 75% subsidiary of the other, or both 75% subsidiaries of a third, with effective interest of at least 75% (1½). Gains: 75% at each level, and the parent's effective interest over 50% (1½)."
+   ],
+   [
+    "Hart Ltd has a trading loss of £120,000 for the year to 31 March 2026, and property income of £15,000 in that year. In the year to 31 March 2025 it had trading profits of £80,000, a chargeable gain of £10,000 and a QCD of £3,000. Calculate the loss carried forward if Hart claims current-year and carry-back relief.",
+    3,
+    "Current year 15,000 (1); carry back against total profits 90,000 (QCD wasted) (1); c/f 120,000 − 15,000 − 90,000 = £15,000 (1)."
+   ]
+  ],
+  "outcomes": [
+   "Relieve a company's trading losses in the current period, by carry back and carry forward",
+   "Choose the best loss relief for a company",
+   "Calculate a company's chargeable gain with indexation",
+   "Apply the company share matching rules and the pool",
+   "Apply group relief in a 75% group",
+   "Use a chargeable gains group: transfers, reallocation and rollover"
+  ],
+  "take": [
+   "Losses: current, back 12 months, forward against total profits",
+   "Choose: rate saved, cash flow, wasted QCDs",
+   "Gains: indexation to Dec 2017; can't create a loss",
+   "Shares: same day, previous 9 days, indexed pool",
+   "Group relief: 75%; current-period losses",
+   "Gains group: 75% each level, > 50% effective"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "A company's trading loss is £50,000. It has property income of £8,000 this year and total profits of £30,000 last year. After current-year and carry-back claims, how much loss is carried forward?",
+   "a": 12000,
+   "unit": "£",
+   "why": "50,000 − 8,000 − 30,000 = 12,000.",
+   "video": "12.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which loss relief lets a company choose how much loss to use?",
+   "opts": [
+    "Current period",
+    "Carry back 12 months",
+    "Carry forward",
+    "Terminal loss relief"
+   ],
+   "a": 2,
+   "why": "Carry forward claims can be restricted; the others are all or nothing.",
+   "video": "12.2"
+  },
+  {
+   "type": "num",
+   "q": "Proceeds £90,000; cost £40,000 in 2001; indexation factor 0.540. What is the company's chargeable gain?",
+   "a": 28400,
+   "unit": "£",
+   "why": "Unindexed 50,000 − indexation 21,600 = 28,400.",
+   "video": "12.3"
+  },
+  {
+   "type": "num",
+   "q": "Proceeds £60,000; cost £55,000; indexation factor 0.300. What is the company's chargeable gain or loss?",
+   "a": 0,
+   "unit": "£",
+   "why": "Indexation (16,500) can only reduce the 5,000 gain to nil.",
+   "video": "12.3"
+  },
+  {
+   "type": "order",
+   "q": "Put the share matching rules for a company in order.",
+   "items": [
+    "Same-day acquisitions",
+    "Acquisitions in the previous 9 days",
+    "The FA 1985 share pool"
+   ],
+   "why": "Same day, previous nine days, then the pool.",
+   "video": "12.4"
+  },
+  {
+   "type": "num",
+   "q": "A company's pool: 5,000 shares, indexed cost £20,000. It sells 2,000 for £11,000. What is the gain?",
+   "a": 3000,
+   "unit": "£",
+   "why": "Indexed cost 20,000 × 2/5 = 8,000; 11,000 − 8,000 = 3,000.",
+   "video": "12.4"
+  },
+  {
+   "type": "sort",
+   "q": "Which subsidiaries of P are in its group relief group?",
+   "cats": [
+    "In the group",
+    "Not in the group"
+   ],
+   "items": [
+    [
+     "P owns 100% of Q",
+     0
+    ],
+    [
+     "P owns 75% of R",
+     0
+    ],
+    [
+     "P owns 70% of S",
+     1
+    ],
+    [
+     "P owns 80% of T; T owns 80% of U (U)",
+     1
+    ]
+   ],
+   "why": "Effective interest must be at least 75%: U is 64%.",
+   "video": "12.5"
+  },
+  {
+   "type": "mcq",
+   "q": "A owns 75% of B and B owns 75% of C. Which is true?",
+   "opts": [
+    "C is in A's group relief and gains groups",
+    "C is in A's gains group only",
+    "C is in A's group relief group only",
+    "C is in neither"
+   ],
+   "a": 1,
+   "why": "Effective 56.25%: below 75% for group relief, but over 50% with 75% at each level for gains.",
+   "video": "12.6"
+  }
+ ]
+}

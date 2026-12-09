@@ -1,0 +1,746 @@
+{
+ "meta": {
+  "n": 8,
+  "short": "Capital gains for individuals",
+  "title": "capital gains for individuals",
+  "week": 8,
+  "ch": "C1a–C3c, C5a",
+  "part": "Capital gains tax and inheritance tax",
+  "summary": "Chargeable persons, disposals and assets, exempt assets, the basic gain computation, capital losses and the annual exempt amount, spouses, rates and payment including the 60-day rule, part disposals, damaged and destroyed assets, chattels and wasting assets, and private residence relief."
+ },
+ "videos": [
+  {
+   "id": "8.1",
+   "title": "Scope of capital gains tax",
+   "lecture": "Lecture 8 · Capital gains for individuals",
+   "take": "CGT needs a chargeable person, a chargeable disposal and a chargeable asset; many assets are exempt",
+   "read": "Syllabus C1a–C1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret sells some shares, an antique dresser and her car. Which are caught by CGT?"
+    },
+    {
+     "type": "flow",
+     "heading": "Three conditions",
+     "items": [
+      "Chargeable person: UK resident",
+      "Chargeable disposal: sale, gift, loss",
+      "Chargeable asset: not exempt"
+     ],
+     "say": "Capital gains tax applies when there's a chargeable person, usually a UK resident individual, making a chargeable disposal, such as a sale, a gift, or the loss or destruction of an asset, of a chargeable asset. Death isn't a disposal for CGT: the heirs inherit at market value."
+    },
+    {
+     "type": "list",
+     "heading": "Exempt assets",
+     "items": [
+      "Cars",
+      "Gilts and qualifying corporate bonds",
+      "Investments in ISAs",
+      "Wasting chattels: life of 50 years or less",
+      "Premium bonds, foreign currency for personal use",
+      "A main residence: private residence relief"
+     ],
+     "say": "Many assets are exempt: cars; government gilts and qualifying corporate bonds; investments held in ISAs; wasting chattels, which have a life of fifty years or less; premium bonds; and foreign currency for personal use. A main residence is usually covered by private residence relief."
+    },
+    {
+     "type": "compare",
+     "heading": "Margaret's disposals",
+     "cols": [
+      "Asset",
+      "CGT?"
+     ],
+     "rows": [
+      [
+       "Quoted shares",
+       "Yes: chargeable"
+      ],
+      [
+       "Antique dresser",
+       "Yes: non-wasting chattel"
+      ],
+      [
+       "Her car",
+       "No: exempt"
+      ]
+     ],
+     "say": "So Margaret's shares are chargeable, the dresser is a non-wasting chattel with its own rules, and her car is exempt."
+    },
+    {
+     "type": "key",
+     "big": "Gifts count too",
+     "sub": [
+      "A gift is a disposal",
+      "at market value"
+     ],
+     "say": "Remember that a gift is a disposal. If Margaret gives shares to Ellie, she's treated as receiving their market value, even though no money changes hands."
+    },
+    {
+     "type": "quiz",
+     "q": "Which disposal is chargeable to CGT?",
+     "opts": [
+      "Selling a car",
+      "Selling ISA shares",
+      "Giving land to a son",
+      "Selling gilts"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which of these is chargeable? Pause and pick.",
+     "reveal": "It's C. A gift is a disposal at market value; the others are exempt."
+    }
+   ]
+  },
+  {
+   "id": "8.2",
+   "title": "Computing a gain, losses and spouses",
+   "lecture": "Lecture 8 · Capital gains for individuals",
+   "take": "Gain = proceeds less costs; current-year losses are set off in full, brought-forward losses only down to the annual exempt amount",
+   "read": "Syllabus C2a–C2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret sells quoted shares for £48,000. She bought them for £20,000. What's her gain?"
+    },
+    {
+     "type": "table",
+     "heading": "Basic computation",
+     "rows": [
+      [
+       "Proceeds (or market value)",
+       "x"
+      ],
+      [
+       "Less costs of disposal",
+       "(x)"
+      ],
+      [
+       "Net proceeds",
+       "x",
+       "total"
+      ],
+      [
+       "Less cost + acquisition costs",
+       "(x)"
+      ],
+      [
+       "Less enhancement expenditure",
+       "(x)"
+      ],
+      [
+       "Chargeable gain",
+       "x",
+       "total"
+      ]
+     ],
+     "say": "A gain is the proceeds, or market value for a gift, less costs of disposal such as legal and agents' fees. Then deduct the cost of the asset, the costs of acquiring it, and any enhancement expenditure that improved it and is still reflected in its state at disposal."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret's shares",
+     "rows": [
+      [
+       "Proceeds",
+       48000
+      ],
+      [
+       "Less cost",
+       -20000
+      ],
+      [
+       "Gain",
+       28000,
+       "total"
+      ]
+     ],
+     "say": "Margaret's shares: forty-eight thousand less twenty thousand, a gain of twenty-eight thousand pounds."
+    },
+    {
+     "type": "compare",
+     "heading": "Capital losses",
+     "cols": [
+      "Current-year",
+      "Brought forward"
+     ],
+     "rows": [
+      [
+       "Set against",
+       "Gains of the same year",
+       "Later years' net gains"
+      ],
+      [
+       "How much",
+       "In full, even wasting AEA",
+       "Only down to the AEA"
+      ],
+      [
+       "Carry forward",
+       "Any excess",
+       "Indefinitely"
+      ]
+     ],
+     "say": "Capital losses of the same year are set against gains in full, even if that wastes the annual exempt amount. Losses brought forward from earlier years are only used to bring net gains down to the annual exempt amount, three thousand pounds, so that isn't wasted."
+    },
+    {
+     "type": "key",
+     "big": "Spouses and civil partners",
+     "sub": [
+      "Transfers at no gain, no loss",
+      "Recipient takes over the cost"
+     ],
+     "say": "Transfers between spouses or civil partners are at no gain and no loss: the recipient simply takes over the original cost. That lets a couple use both annual exempt amounts and both basic rate bands."
+    },
+    {
+     "type": "quiz",
+     "q": "Gains £10,000; losses brought forward £12,000. How much loss is used?",
+     "opts": [
+      "£3,000",
+      "£7,000",
+      "£10,000",
+      "£12,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Gains are ten thousand and losses brought forward twelve thousand. How much loss is used? Pause and pick.",
+     "reveal": "It's B. Seven thousand, bringing gains down to the three thousand pound annual exempt amount."
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "title": "Rates and payment",
+   "lecture": "Lecture 8 · Capital gains for individuals",
+   "take": "Deduct the £3,000 AEA; gains within the unused basic rate band are taxed at 18%, the rest at 24%; UK residential property needs a 60-day return",
+   "read": "Syllabus C5a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret has two gains this year. How much CGT does she pay, and when?"
+    },
+    {
+     "type": "table",
+     "heading": "CGT rates 2025/26",
+     "rows": [
+      [
+       "Annual exempt amount",
+       "£3,000"
+      ],
+      [
+       "Within unused basic rate band",
+       "18%"
+      ],
+      [
+       "Above the basic rate band",
+       "24%"
+      ],
+      [
+       "Business asset disposal relief",
+       "14%"
+      ]
+     ],
+     "say": "Total the year's gains, deduct losses, then the annual exempt amount of three thousand. The taxable gains sit on top of taxable income: any part within the unused basic rate band is taxed at eighteen percent, the rest at twenty-four percent. Gains qualifying for business asset disposal relief are taxed at fourteen percent."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret's CGT",
+     "rows": [
+      [
+       "Shares",
+       28000
+      ],
+      [
+       "Dresser (next video)",
+       4000
+      ],
+      [
+       "Less annual exempt amount",
+       -3000
+      ],
+      [
+       "Taxable gains",
+       29000,
+       "total"
+      ],
+      [
+       "29,000 × 24%",
+       6960,
+       "total"
+      ]
+     ],
+     "say": "Margaret's gains are twenty-eight thousand on shares and four thousand on the dresser. Less the annual exempt amount, twenty-nine thousand. Her taxable income already exceeds the basic rate band, so it's all at twenty-four percent: six thousand nine hundred and sixty pounds."
+    },
+    {
+     "type": "compare",
+     "heading": "Payment",
+     "cols": [
+      "Gain on",
+      "Due"
+     ],
+     "rows": [
+      [
+       "Most assets",
+       "31 January after tax year"
+      ],
+      [
+       "UK residential property",
+       "Return and tax in 60 days"
+      ]
+     ],
+     "say": "CGT is usually paid by the thirty-first of January after the tax year, with the balancing payment. But for UK residential property, a return and payment on account are due within sixty days of completion."
+    },
+    {
+     "type": "quiz",
+     "q": "Taxable income £30,000; taxable gain after the AEA £10,000. What is the CGT?",
+     "opts": [
+      "£1,800",
+      "£1,938",
+      "£2,400",
+      "£2,940"
+     ],
+     "answer": 1,
+     "say": "Quick check. Taxable income is thirty thousand, and the taxable gain after the annual exempt amount is ten thousand. What's the CGT? Pause and pick.",
+     "reveal": "It's B. Seven thousand seven hundred of band left at eighteen percent, one thousand three hundred and eighty-six, plus two thousand three hundred at twenty-four percent, five hundred and fifty-two: one thousand nine hundred and thirty-eight pounds."
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "title": "Part disposals, damage and destruction",
+   "lecture": "Lecture 8 · Capital gains for individuals",
+   "take": "For a part disposal, cost = total cost × A ÷ (A + B); insurance used to restore or replace can defer a gain",
+   "read": "Syllabus C2d–C2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret sells 4 acres of a 20-acre field. How much of the cost can she deduct?"
+    },
+    {
+     "type": "formula",
+     "heading": "Part disposal",
+     "big": "Cost × A ÷ (A + B)",
+     "sub": [
+      "A: proceeds of the part sold",
+      "B: market value of the part kept"
+     ],
+     "say": "When part of an asset is sold, the cost is apportioned using the A over A plus B formula: A is the proceeds of the part sold, and B is the market value of the part kept."
+    },
+    {
+     "type": "table",
+     "heading": "Four acres sold",
+     "rows": [
+      [
+       "Proceeds (A)",
+       60000
+      ],
+      [
+       "Cost: 50,000 × 60 ÷ (60 + 140)",
+       -15000
+      ],
+      [
+       "Gain",
+       45000,
+       "total"
+      ],
+      [
+       "Cost of the rest",
+       35000
+      ]
+     ],
+     "say": "Margaret sells four acres for sixty thousand. The sixteen acres she keeps are worth a hundred and forty thousand. The whole field cost fifty thousand. The allowable cost is fifty thousand times sixty over two hundred: fifteen thousand. Her gain is forty-five thousand, and the remaining thirty-five thousand of cost stays with the land she keeps."
+    },
+    {
+     "type": "compare",
+     "heading": "Damaged or destroyed",
+     "cols": [
+      "Damaged",
+      "Destroyed"
+     ],
+     "rows": [
+      [
+       "Insurance used",
+       "To restore the asset",
+       "On a replacement in 12 months"
+      ],
+      [
+       "Election",
+       "Deduct from cost: no disposal",
+       "Gain deferred into replacement"
+      ],
+      [
+       "Not all used",
+       "Part disposal",
+       "Gain on amount not used"
+      ]
+     ],
+     "say": "If an asset is damaged and the insurance money is used to restore it, the owner can elect to deduct the proceeds from the asset's cost instead of having a part disposal. If the asset is destroyed and the money is spent on a replacement within twelve months, the gain is deferred by deducting it from the replacement's cost."
+    },
+    {
+     "type": "quiz",
+     "q": "Cost £30,000. Part sold for £20,000; rest worth £60,000. Cost of the part sold?",
+     "opts": [
+      "£7,500",
+      "£10,000",
+      "£20,000",
+      "£22,500"
+     ],
+     "answer": 0,
+     "say": "Quick check. The asset cost thirty thousand. Part is sold for twenty thousand, and the rest is worth sixty thousand. What's the cost of the part sold? Pause and pick.",
+     "reveal": "It's A. Thirty thousand times twenty over eighty: seven thousand five hundred."
+    }
+   ]
+  },
+  {
+   "id": "8.5",
+   "title": "Chattels and wasting assets",
+   "lecture": "Lecture 8 · Capital gains for individuals",
+   "take": "Wasting chattels are exempt; for other chattels, gains are capped at 5/3 of proceeds over £6,000, and losses use deemed proceeds of £6,000",
+   "read": "Syllabus C3a–C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Margaret's antique dresser cost £4,000 and sold for £8,400. How is it taxed?"
+    },
+    {
+     "type": "define",
+     "big": "Chattel",
+     "sub": [
+      "Tangible, movable property",
+      "Wasting: life ≤ 50 years: exempt"
+     ],
+     "say": "A chattel is tangible movable property, like furniture, paintings or jewellery. A wasting chattel, with a predictable life of fifty years or less, such as a boat or a racehorse, is exempt, unless it was business plant that got capital allowances."
+    },
+    {
+     "type": "table",
+     "heading": "The £6,000 rules",
+     "rows": [
+      [
+       "Cost and proceeds ≤ £6,000",
+       "Exempt"
+      ],
+      [
+       "Proceeds over £6,000",
+       "Max 5/3 × excess"
+      ],
+      [
+       "Loss, proceeds < £6,000",
+       "Use £6,000"
+      ],
+      [
+       "Both > £6,000",
+       "Normal rules"
+      ]
+     ],
+     "say": "For non-wasting chattels there are four cases. If cost and proceeds are both six thousand or less, it's exempt. If proceeds exceed six thousand but cost doesn't, the gain is capped at five thirds of the excess of proceeds over six thousand. If cost exceeds six thousand but proceeds don't, the loss is calculated with proceeds of six thousand. If both exceed six thousand, normal rules apply."
+    },
+    {
+     "type": "table",
+     "heading": "Margaret's dresser",
+     "rows": [
+      [
+       "Normal gain: 8,400 − 4,000",
+       4400
+      ],
+      [
+       "Cap: 5/3 × (8,400 − 6,000)",
+       4000
+      ],
+      [
+       "Chargeable gain: the lower",
+       4000,
+       "total"
+      ]
+     ],
+     "say": "The dresser's normal gain is four thousand four hundred. The cap is five thirds of two thousand four hundred: four thousand. The chargeable gain is the lower, four thousand pounds."
+    },
+    {
+     "type": "key",
+     "big": "Wasting assets that aren't chattels",
+     "sub": [
+      "Cost written down straight line",
+      "over the asset's life"
+     ],
+     "say": "Wasting assets that aren't chattels, such as a copyright, have their cost written down on a straight-line basis over their life, and only the unexpired part is deducted."
+    },
+    {
+     "type": "quiz",
+     "q": "A painting cost £9,000 and sold for £4,000. What is the allowable loss?",
+     "opts": [
+      "Nil",
+      "£3,000",
+      "£5,000",
+      "£9,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. A painting cost nine thousand and sold for four thousand. What's the allowable loss? Pause and pick.",
+     "reveal": "It's B. Use proceeds of six thousand: a loss of three thousand."
+    }
+   ]
+  },
+  {
+   "id": "8.6",
+   "title": "Private residence relief",
+   "lecture": "Lecture 8 · Capital gains for individuals",
+   "take": "A gain on a main home is exempt for periods of occupation, the last nine months and certain deemed absences",
+   "read": "Syllabus C3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Sam sells the Birmingham flat he lived in before moving to Ludlow. How much of the gain is taxed?"
+    },
+    {
+     "type": "formula",
+     "heading": "Private residence relief",
+     "big": "Gain × exempt months ÷ months owned",
+     "sub": [
+      "Exempt: actual occupation + last 9 months",
+      "+ deemed occupation"
+     ],
+     "say": "The gain on a main residence is exempt for the periods it was actually occupied, plus the last nine months of ownership in all cases, plus certain deemed periods of occupation."
+    },
+    {
+     "type": "list",
+     "heading": "Deemed occupation",
+     "items": [
+      "Up to 3 years for any reason",
+      "Up to 4 years working elsewhere in the UK",
+      "Any period working abroad",
+      "Must occupy before and after*",
+      "*after not needed if work stops return"
+     ],
+     "say": "Deemed occupation covers absences of up to three years for any reason, up to four years working elsewhere in the UK, and any period working abroad, as long as the owner lived there before and after. The after condition is waived if work prevents a return."
+    },
+    {
+     "type": "table",
+     "heading": "Sam's flat",
+     "rows": [
+      [
+       "Owned 1.7.15 to 30.6.25",
+       "120 months"
+      ],
+      [
+       "Lived there to 30.6.19",
+       "48 months"
+      ],
+      [
+       "Last 9 months",
+       "9 months"
+      ],
+      [
+       "Gain: 270,000 − 180,000",
+       90000
+      ],
+      [
+       "Chargeable: 90,000 × 63/120",
+       47250,
+       "total"
+      ]
+     ],
+     "say": "Sam bought the flat in July 2015 for a hundred and eighty thousand, lived there for four years, then let it after moving in with Ellie, and sold it in June 2025 for two hundred and seventy thousand. He owned it for a hundred and twenty months; forty-eight of occupation plus the last nine are exempt. The let period after he moved out isn't deemed occupation, because he never returned. Chargeable: ninety thousand times sixty-three over a hundred and twenty, forty-seven thousand two hundred and fifty."
+    },
+    {
+     "type": "key",
+     "big": "Letting relief",
+     "sub": [
+      "Only if the owner shares",
+      "the home with a tenant"
+     ],
+     "say": "Letting relief now only applies when the owner lives in the property with the tenant, so Sam gets none. He must file a return and pay within sixty days."
+    },
+    {
+     "type": "quiz",
+     "q": "Owned 10 years, lived in for the first 6, then empty. Exempt fraction?",
+     "opts": [
+      "6/10",
+      "6.75/10",
+      "9/10",
+      "All"
+     ],
+     "answer": 1,
+     "say": "Quick check. A house was owned for ten years, lived in for the first six, then left empty. What fraction of the gain is exempt? Pause and pick.",
+     "reveal": "It's B. Six years plus the last nine months: six point seven five out of ten."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "Margaret bought shares for £20,000 and sold them for £48,000. She also sold her car at a £5,000 loss. Can she set the car loss against the share gain?",
+   "No. Cars are exempt assets, so neither gains nor losses on them count. Her gain of £28,000 stands, less her annual exempt amount."
+  ],
+  "acts": [
+   [
+    "Classify for CGT: Ellie gives her mother's old racehorse to a friend; Sam sells gilts; Margaret gives land to Ellie; Jack sells shares in his ISA; Margaret dies owning shares.",
+    "Racehorse: wasting chattel, exempt. Gilts: exempt. Land gift: chargeable at MV. ISA shares: exempt. Death: not a disposal."
+   ],
+   [
+    "Margaret has gains of £28,000 and £4,000, a current-year loss of £2,000 and losses brought forward of £10,000. Calculate taxable gains.",
+    "Net current gains 32,000 − 2,000 = 30,000; b/f losses used 10,000 (still above AEA) → 20,000; less AEA 3,000 → £17,000."
+   ],
+   [
+    "Ellie (taxable income £23,430) has a taxable gain (after AEA) of £20,000 on shares. Calculate her CGT.",
+    "Band left 37,700 − 23,430 = 14,270 × 18% = 2,568.60; 5,730 × 24% = 1,375.20; total £3,943.80."
+   ],
+   [
+    "Margaret's barn was damaged by fire. Repairs cost £18,000; insurance paid £18,000. Cost of the barn was £40,000. What election is available?",
+    "She can elect to deduct the £18,000 from the cost (all used for restoration): no part disposal; revised cost £22,000."
+   ],
+   [
+    "A clock cost £2,500 and sold for £7,200 (selling costs £200). Calculate the gain.",
+    "Normal: 7,200 − 200 − 2,500 = 4,500; cap 5/3 × (7,200 − 6,000) = 2,000; gain £2,000."
+   ],
+   [
+    "A house owned for 15 years: lived in 3 years, worked abroad 4 years, lived in 2 years, then let for 6 years before sale. Gain £120,000. Calculate the chargeable gain.",
+    "Exempt: 3 + 4 (abroad, occupied before and after) + 2 + last 0.75 = 9.75 years. Chargeable 120,000 × 5.25/15 = £42,000."
+   ]
+  ],
+  "case": [
+   "Margaret's and Sam's disposals in 2025/26",
+   "Margaret (taxable income £61,700) sells quoted shares for £48,000 (cost £20,000), an antique dresser for £8,400 (cost £4,000) and her car at a loss. Sam (taxable income £60,385) sells his Birmingham flat on 30 June 2025 for £270,000 (bought 1 July 2015 for £180,000; lived there until 30 June 2019, then let it).",
+   [
+    "Which of Margaret's disposals are chargeable?",
+    "Calculate the gain on the dresser.",
+    "Calculate Margaret's CGT liability.",
+    "Calculate Sam's chargeable gain on the flat.",
+    "Calculate Sam's CGT and state when it must be paid."
+   ],
+   "Shares and dresser chargeable; car exempt. Dresser: lower of 4,400 and 5/3 × 2,400 = 4,000 → £4,000. Margaret: 32,000 − 3,000 = 29,000 × 24% = £6,960, due 31 January 2027. Sam: 90,000 × 63/120 = £47,250. CGT (47,250 − 3,000) × 24% = £10,620; return and payment within 60 days of completion (by 29 August 2025)."
+  ],
+  "exam": [
+   [
+    "Explain the CGT treatment of a non-wasting chattel sold for £9,000 that cost £3,000, and of one sold for £4,000 that cost £8,000.",
+    3,
+    "First: gain capped at 5/3 × (9,000 − 6,000) = 5,000, compared with 6,000 actual: £5,000 (1½). Second: loss restricted by deeming proceeds of £6,000: loss £2,000 (1½)."
+   ],
+   [
+    "Calculate the chargeable gain on the sale for £350,000 of a house bought for £150,000. The owner lived there for 2 years, then worked elsewhere in the UK for 5 years, then lived there 1 year, then moved out and the house was empty for 2 years before sale.",
+    4,
+    "Owned 10 years; gain 200,000 (½). Exempt: 2 years occupied; 4 years UK work (deemed); 1 more year under the 3-year any-reason rule (occupied before and after); 1 year occupied; last 9 months (2½). Exempt 8.75 years; chargeable 200,000 × 1.25/10 = £25,000 (1)."
+   ]
+  ],
+  "outcomes": [
+   "Identify chargeable persons, disposals and assets",
+   "Compute a chargeable gain and apply losses and the annual exempt amount",
+   "Calculate CGT at 18% and 24% and state payment dates",
+   "Apply the part disposal formula and rules for damaged and destroyed assets",
+   "Apply the chattel and wasting asset rules",
+   "Calculate private residence relief"
+  ],
+  "take": [
+   "Person, disposal, asset; death isn't a disposal",
+   "Current losses in full; b/f losses down to £3,000 AEA",
+   "18% within the basic band, 24% above",
+   "Part disposal: cost × A ÷ (A + B)",
+   "Chattels: 5/3 cap; deemed £6,000 for losses",
+   "PRR: occupation + last 9 months + deemed periods"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Chargeable or exempt?",
+   "cats": [
+    "Chargeable",
+    "Exempt"
+   ],
+   "items": [
+    [
+     "Quoted shares",
+     0
+    ],
+    [
+     "A car",
+     1
+    ],
+    [
+     "Gilts",
+     1
+    ],
+    [
+     "A holiday cottage",
+     0
+    ],
+    [
+     "A racehorse",
+     1
+    ]
+   ],
+   "why": "Cars, gilts and wasting chattels are exempt.",
+   "video": "8.1"
+  },
+  {
+   "type": "num",
+   "q": "Current-year gains £15,000; losses brought forward £20,000. How much loss is carried forward to next year?",
+   "a": 8000,
+   "unit": "£",
+   "why": "Use 12,000 to bring gains to the £3,000 AEA; 20,000 − 12,000 = 8,000.",
+   "video": "8.2"
+  },
+  {
+   "type": "num",
+   "q": "Taxable income £30,000; taxable gains after the AEA £10,000. What is the CGT?",
+   "a": 1938,
+   "unit": "£",
+   "why": "7,700 × 18% = 1,386 + 2,300 × 24% = 552 → 1,938.",
+   "video": "8.3"
+  },
+  {
+   "type": "num",
+   "q": "Land cost £80,000. Part is sold for £50,000; the rest is worth £150,000. What is the gain?",
+   "a": 30000,
+   "unit": "£",
+   "why": "Cost 80,000 × 50 ÷ 200 = 20,000; gain 50,000 − 20,000 = 30,000.",
+   "video": "8.4"
+  },
+  {
+   "type": "num",
+   "q": "A painting cost £3,000 and sold for £7,500. What is the chargeable gain?",
+   "a": 2500,
+   "unit": "£",
+   "why": "Normal 4,500; cap 5/3 × 1,500 = 2,500.",
+   "video": "8.5"
+  },
+  {
+   "type": "num",
+   "q": "A chattel cost £10,000 and sold for £2,000. What is the allowable loss?",
+   "a": 4000,
+   "unit": "£",
+   "why": "Deemed proceeds £6,000: loss 10,000 − 6,000 = 4,000.",
+   "video": "8.5"
+  },
+  {
+   "type": "mcq",
+   "q": "A house is owned for 8 years and lived in for the first 5 only. What fraction of the gain is chargeable?",
+   "opts": [
+    "3/8",
+    "2.25/8",
+    "2.5/8",
+    "Nil"
+   ],
+   "a": 1,
+   "why": "Exempt 5 + 0.75 = 5.75; chargeable 2.25/8.",
+   "video": "8.6"
+  },
+  {
+   "type": "match",
+   "q": "Match each period to its PRR treatment.",
+   "pairs": [
+    [
+     "Last 9 months of ownership",
+     "Always exempt"
+    ],
+    [
+     "Working abroad, returned after",
+     "Deemed occupation"
+    ],
+    [
+     "Up to 3 years for any reason",
+     "Deemed if occupied before and after"
+    ],
+    [
+     "Let after moving out, never returned",
+     "Chargeable"
+    ]
+   ],
+   "why": "These are the PRR rules.",
+   "video": "8.6"
+  }
+ ]
+}
