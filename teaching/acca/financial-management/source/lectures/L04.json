@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "n": 4,
+  "short": "Inventory, receivables and payables",
+  "title": "Managing inventory, receivables and payables",
+  "week": 4,
+  "ch": "C2c–C2e",
+  "part": "Working capital management",
+  "summary": "The economic order quantity, bulk purchase discounts and reorder levels, just-in-time inventory, assessing creditworthiness and collecting debts, the cost of early settlement discounts, factoring and invoice discounting, using trade credit, and managing foreign receivables and payables."
+ },
+ "videos": [
+  {
+   "id": "4.1",
+   "title": "The economic order quantity",
+   "lecture": "Lecture 4 · Managing inventory, receivables and payables",
+   "take": "The EOQ is the order size that minimises the total of ordering and holding costs: √(2CoD ÷ Ch)",
+   "read": "Syllabus C2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel uses 40,000 battery packs a year. Should it order them all at once, or a few at a time?"
+    },
+    {
+     "type": "compare",
+     "heading": "Two costs pull against each other",
+     "cols": [
+      "Big orders",
+      "Small orders"
+     ],
+     "rows": [
+      [
+       "Ordering cost",
+       "Low: few orders",
+       "High: many orders"
+      ],
+      [
+       "Holding cost",
+       "High: lots in stock",
+       "Low: little in stock"
+      ]
+     ],
+     "say": "Big orders mean few orders a year, so ordering costs are low, but lots of stock to store and finance. Small orders mean the opposite. The best order size balances the two."
+    },
+    {
+     "type": "formula",
+     "heading": "Economic order quantity",
+     "big": "EOQ = √(2 × Co × D ÷ Ch)",
+     "sub": [
+      "Co = cost per order, D = annual demand,",
+      "Ch = holding cost per unit per year"
+     ],
+     "say": "The economic order quantity is the square root of two times the cost per order times annual demand, divided by the holding cost per unit per year."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's battery packs",
+     "rows": [
+      [
+       "Annual demand (D)",
+       40000
+      ],
+      [
+       "Cost per order (Co)",
+       "$250"
+      ],
+      [
+       "Holding cost per pack a year (Ch)",
+       "$5"
+      ],
+      [
+       "EOQ: √(2 × 250 × 40,000 ÷ 5)",
+       "2,000 packs",
+       "total"
+      ]
+     ],
+     "say": "Kestrel needs forty thousand packs a year. Each order costs two hundred and fifty dollars to place and receive, and holding a pack for a year costs five dollars. The EOQ is two thousand packs."
+    },
+    {
+     "type": "table",
+     "heading": "Costs at the EOQ",
+     "rows": [
+      [
+       "Orders a year: 40,000 ÷ 2,000",
+       20
+      ],
+      [
+       "Ordering cost: 20 × $250",
+       "$5,000"
+      ],
+      [
+       "Holding cost: 2,000 ÷ 2 × $5",
+       "$5,000"
+      ],
+      [
+       "Total",
+       "$10,000",
+       "total"
+      ]
+     ],
+     "say": "That's twenty orders a year, costing five thousand dollars. Average stock is half the order, a thousand packs, costing five thousand to hold. At the EOQ, the two costs are equal."
+    },
+    {
+     "type": "quiz",
+     "q": "Demand is 10,000 units, cost per order $200, holding cost $4 a unit. What is the EOQ?",
+     "opts": [
+      "500",
+      "707",
+      "1,000",
+      "2,000"
+     ],
+     "answer": 2,
+     "say": "Quick check. Demand is ten thousand units a year, each order costs two hundred dollars, and holding costs four dollars a unit. What's the EOQ? Pause and pick.",
+     "reveal": "It's C. Two times two hundred times ten thousand, over four, is a million. Its square root is a thousand."
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "title": "Bulk discounts and reorder levels",
+   "lecture": "Lecture 4 · Managing inventory, receivables and payables",
+   "take": "To evaluate a bulk discount, compare total purchase, ordering and holding costs at the EOQ and at the discount quantity",
+   "read": "Syllabus C2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The battery supplier offers 1% off if Kestrel orders at least 5,000 packs at a time. Should it?"
+    },
+    {
+     "type": "table",
+     "heading": "At the EOQ of 2,000",
+     "rows": [
+      [
+       "Purchases: 40,000 × $200",
+       8000000
+      ],
+      [
+       "Ordering: 20 × $250",
+       5000
+      ],
+      [
+       "Holding: 1,000 × $5",
+       5000
+      ],
+      [
+       "Total",
+       8010000,
+       "total"
+      ]
+     ],
+     "say": "At the EOQ, purchases cost eight million dollars, plus five thousand ordering and five thousand holding: eight million and ten thousand."
+    },
+    {
+     "type": "table",
+     "heading": "At 5,000 with 1% discount",
+     "rows": [
+      [
+       "Purchases: 40,000 × $198",
+       7920000
+      ],
+      [
+       "Ordering: 8 × $250",
+       2000
+      ],
+      [
+       "Holding: 2,500 × $5",
+       12500
+      ],
+      [
+       "Total",
+       7934500,
+       "total"
+      ]
+     ],
+     "say": "At five thousand, each pack costs a hundred and ninety-eight. Purchases are seven point nine two million. Only eight orders, but average stock of two and a half thousand costs twelve and a half thousand to hold. Total: seven million nine hundred and thirty-four thousand five hundred."
+    },
+    {
+     "type": "key",
+     "big": "Take the discount",
+     "sub": [
+      "Saves $75,500 a year"
+     ],
+     "say": "The discount saves seventy-five thousand five hundred dollars a year, so Kestrel should take it, as long as it has space and the packs won't go out of date."
+    },
+    {
+     "type": "formula",
+     "heading": "Reorder level",
+     "big": "Usage per day × lead time",
+     "sub": [
+      "160 packs a day × 5 days = 800 packs"
+     ],
+     "say": "When should Kestrel reorder? The reorder level is daily usage times the lead time. At a hundred and sixty packs a day and a five-day lead time, reorder when stock falls to eight hundred, plus any buffer stock."
+    },
+    {
+     "type": "quiz",
+     "q": "To evaluate a bulk discount, you compare…",
+     "opts": [
+      "Ordering costs only",
+      "Holding costs only",
+      "Total purchase, ordering and holding costs",
+      "The EOQ with the reorder level"
+     ],
+     "answer": 2,
+     "say": "Quick check. To evaluate a bulk discount, what do you compare? Pause and pick.",
+     "reveal": "It's C, the total of purchase, ordering and holding costs."
+    }
+   ]
+  },
+  {
+   "id": "4.3",
+   "title": "Just-in-time",
+   "lecture": "Lecture 4 · Managing inventory, receivables and payables",
+   "take": "Just-in-time aims for zero inventory: materials arrive exactly when needed, which needs reliable suppliers and quality",
+   "read": "Syllabus C2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "What if Kestrel held no motors at all, and they arrived on the line the hour they were needed?"
+    },
+    {
+     "type": "define",
+     "big": "Just-in-time (JIT)",
+     "sub": [
+      "Produce and buy only when needed:",
+      "aim for zero inventory"
+     ],
+     "say": "Just-in-time means buying and producing only when needed, aiming for zero inventory. Materials arrive just as they're used, and bikes are built to order."
+    },
+    {
+     "type": "list",
+     "heading": "JIT needs",
+     "items": [
+      "Reliable suppliers close by",
+      "Frequent small deliveries",
+      "Consistent quality",
+      "Smooth, predictable production"
+     ],
+     "say": "JIT needs reliable suppliers, ideally close by, frequent small deliveries, high quality so nothing is rejected, and smooth production."
+    },
+    {
+     "type": "compare",
+     "heading": "JIT for Kestrel",
+     "cols": [
+      "Benefits",
+      "Risks"
+     ],
+     "rows": [
+      [
+       "Cash",
+       "Less tied up",
+       "None"
+      ],
+      [
+       "Costs",
+       "Less storage",
+       "Higher prices"
+      ],
+      [
+       "Supply",
+       "Fewer obsolete parts",
+       "A hold-up stops the line"
+      ]
+     ],
+     "say": "The benefits are less cash tied up, lower storage costs and fewer obsolete parts. The risk is that any supply hold-up stops the line, and suppliers may charge more for frequent deliveries."
+    },
+    {
+     "type": "key",
+     "big": "Kestrel's choice",
+     "sub": [
+      "JIT for Coventry frames;",
+      "buffer stock for imported batteries"
+     ],
+     "say": "So Kestrel uses JIT for frames from a Coventry supplier, but keeps buffer stock of battery packs shipped from abroad."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is essential for JIT to work?",
+     "opts": [
+      "Large buffer stocks",
+      "Reliable suppliers",
+      "Long production runs",
+      "Bulk purchase discounts"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which is essential for JIT? Pause and pick.",
+     "reveal": "It's B, reliable suppliers."
+    }
+   ]
+  },
+  {
+   "id": "4.4",
+   "title": "Managing receivables",
+   "lecture": "Lecture 4 · Managing inventory, receivables and payables",
+   "take": "Assess creditworthiness, set credit limits and terms, invoice promptly and chase overdue debts",
+   "read": "Syllabus C2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A new dealer in Lyon wants $400,000 of bikes on 60 days' credit. Will it pay?"
+    },
+    {
+     "type": "list",
+     "heading": "Assessing creditworthiness",
+     "items": [
+      "Bank and trade references",
+      "Credit rating agencies",
+      "Published accounts",
+      "Visits and past payment record"
+     ],
+     "say": "First, assess creditworthiness: references from the dealer's bank and other suppliers, a credit rating agency report, its published accounts, and its record if it has bought before."
+    },
+    {
+     "type": "list",
+     "heading": "Credit policy",
+     "items": [
+      "Credit limit for each customer",
+      "Credit period: e.g. 30 or 60 days",
+      "Invoice promptly and accurately",
+      "Monitor with an aged receivables list"
+     ],
+     "say": "Then set a credit limit and a credit period, invoice promptly and accurately, and monitor balances with an aged receivables listing."
+    },
+    {
+     "type": "flow",
+     "heading": "Collecting overdue debts",
+     "items": [
+      "Reminder",
+      "Phone call",
+      "Stop supplies",
+      "Debt collector",
+      "Legal action"
+     ],
+     "say": "When debts go overdue, follow a clear process: a reminder, a phone call, stopping further supplies, a debt collection agency, and finally legal action."
+    },
+    {
+     "type": "key",
+     "big": "Balance the cost",
+     "sub": [
+      "Tight credit loses sales;",
+      "loose credit costs cash and bad debts"
+     ],
+     "say": "Credit policy is a balance. Tight credit loses sales. Loose credit ties up cash and raises bad debts."
+    },
+    {
+     "type": "quiz",
+     "q": "An aged receivables listing shows…",
+     "opts": [
+      "Customers' credit ratings",
+      "How long each debt has been owed",
+      "Next year's sales",
+      "Supplier payment dates"
+     ],
+     "answer": 1,
+     "say": "Quick check. What does an aged receivables listing show? Pause and pick.",
+     "reveal": "It's B, how long each debt has been outstanding."
+    }
+   ]
+  },
+  {
+   "id": "4.5",
+   "title": "Early settlement discounts and factoring",
+   "lecture": "Lecture 4 · Managing inventory, receivables and payables",
+   "take": "The annual cost of a discount is (100 ÷ (100 − d))^(365 ÷ days saved) − 1; compare it with the cost of finance",
+   "read": "Syllabus C2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's dealers take 60 days to pay. Would a discount for paying in 15 days be worth it?"
+    },
+    {
+     "type": "formula",
+     "heading": "Annual cost of a discount",
+     "big": "(100 ÷ (100 − d))^(365 ÷ t) − 1",
+     "sub": [
+      "d = discount %, t = days earlier"
+     ],
+     "say": "The annual cost of an early settlement discount is a hundred over a hundred minus the discount, raised to the power of three sixty-five over the number of days earlier, minus one."
+    },
+    {
+     "type": "formula",
+     "heading": "Kestrel: 1.5% for 15 days",
+     "big": "(100 ÷ 98.5)^(365 ÷ 45) − 1 = 13.0%",
+     "sub": [
+      "Overdraft costs 7%: too expensive"
+     ],
+     "say": "Kestrel would give one and a half per cent to be paid forty-five days early. The annual cost is thirteen per cent. Its overdraft costs seven, so the discount is too expensive."
+    },
+    {
+     "type": "compare",
+     "heading": "Factoring and invoice discounting",
+     "cols": [
+      "Factoring",
+      "Invoice discounting"
+     ],
+     "rows": [
+      [
+       "Factor runs sales ledger",
+       "Yes",
+       "No"
+      ],
+      [
+       "Advance against invoices",
+       "Yes, up to 80%",
+       "Yes"
+      ],
+      [
+       "Customers know",
+       "Yes",
+       "Usually not"
+      ]
+     ],
+     "say": "Factoring hands the sales ledger to a factor, which collects the debts and advances up to eighty per cent of invoices. Invoice discounting just advances cash against invoices; the business still collects them, and customers usually don't know."
+    },
+    {
+     "type": "key",
+     "big": "Recourse or not",
+     "sub": [
+      "Non-recourse: factor bears bad debts",
+      "and charges more"
+     ],
+     "say": "With recourse factoring, the business bears bad debts. With non-recourse, the factor does, for a higher fee."
+    },
+    {
+     "type": "quiz",
+     "q": "A 2% discount for paying in 10 days instead of 30. What is the approximate annual cost?",
+     "opts": [
+      "2%",
+      "24%",
+      "37%",
+      "45%"
+     ],
+     "answer": 3,
+     "say": "Quick check. Two per cent for paying in ten days instead of thirty. Roughly what's the annual cost? Pause and pick.",
+     "reveal": "It's D, about forty-five per cent: a very expensive way to get paid early."
+    }
+   ]
+  },
+  {
+   "id": "4.6",
+   "title": "Payables and foreign trade",
+   "lecture": "Lecture 4 · Managing inventory, receivables and payables",
+   "take": "Trade credit is a free source of finance if used well; foreign trade adds credit risk, which export credit insurance and letters of credit reduce",
+   "read": "Syllabus C2d–C2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's motor supplier offers 2% off for paying in 10 days instead of 40. Should Kestrel take it?"
+    },
+    {
+     "type": "formula",
+     "heading": "Supplier's discount",
+     "big": "(100 ÷ 98)^(365 ÷ 30) − 1 = 27.9%",
+     "sub": [
+      "Overdraft 7%: borrow and take it"
+     ],
+     "say": "The annual benefit of taking the discount is twenty-seven point nine per cent. Borrowing on the overdraft costs only seven, so Kestrel should borrow and pay early."
+    },
+    {
+     "type": "list",
+     "heading": "Using trade credit well",
+     "items": [
+      "Pay on the agreed date, not before",
+      "Take worthwhile discounts",
+      "Don't stretch suppliers too far"
+     ],
+     "say": "Trade credit is free finance if used well: pay on the agreed date, take discounts that are worth it, but don't stretch suppliers so far that you lose goodwill or supplies."
+    },
+    {
+     "type": "list",
+     "heading": "Foreign receivables risks",
+     "items": [
+      "Customer harder to check",
+      "Longer delivery and payment times",
+      "Different laws and languages",
+      "Exchange rate risk"
+     ],
+     "say": "Selling abroad adds risk. Customers are harder to check, it takes longer to deliver and get paid, laws differ, and exchange rates move."
+    },
+    {
+     "type": "table",
+     "heading": "Reducing foreign credit risk",
+     "rows": [
+      [
+       "Letter of credit",
+       "Bank guarantees payment"
+      ],
+      [
+       "Credit insurance",
+       "Insurer covers default"
+      ],
+      [
+       "Export factoring",
+       "Factor collects abroad"
+      ],
+      [
+       "Forfaiting",
+       "Bank buys promissory notes"
+      ]
+     ],
+     "say": "Tools include letters of credit, where a bank guarantees payment; export credit insurance; export factoring; and forfaiting, for big capital goods."
+    },
+    {
+     "type": "quiz",
+     "q": "A supplier offers 1% for paying 20 days early; the overdraft costs 10%. The annual benefit is about 20%. Should the company…",
+     "opts": [
+      "Ignore the discount",
+      "Borrow and take the discount",
+      "Pay later than agreed",
+      "Factor its receivables"
+     ],
+     "answer": 1,
+     "say": "Quick check. One per cent for paying twenty days early is worth about twenty per cent a year. The overdraft costs ten. What should the company do? Pause and pick.",
+     "reveal": "It's B. Borrow at ten per cent to earn twenty."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You buy coffee beans for your café. Each delivery costs $40 however much you order, and storing a bag for a year costs $2 (space, freshness, the cash tied up). You use 1,600 bags a year. Would you order 100 bags at a time, or 800? What would you look at to decide?",
+   "100 bags: 16 deliveries × $40 = $640 + average 50 bags × $2 = $100 → $740. 800 bags: 2 × $40 = $80 + 400 × $2 = $800 → $880. The best is in between (EOQ = √(2 × 40 × 1,600 ÷ 2) = 253 bags, total about $506). Introduces the trade-off behind the EOQ."
+  ],
+  "acts": [
+   [
+    "Kestrel uses 18,000 motors a year. Each order costs $180 to place and receive; holding one motor for a year costs $10. Calculate the EOQ, the number of orders a year and the total ordering and holding cost.",
+    "EOQ = √(2 × 180 × 18,000 ÷ 10) = √648,000 = 805 motors. Orders 18,000 ÷ 805 ≈ 22.4. Ordering ≈ $4,025; holding 402.5 × 10 = $4,025; total ≈ $8,050."
+   ],
+   [
+    "The motor supplier (price $120) offers 2% off orders of 3,000 or more. Should Kestrel accept? Use the figures from activity 1, with holding cost $10 a unit.",
+    "EOQ: purchases 2,160,000 + 8,050 = $2,168,050. At 3,000: price 117.60 → 2,116,800; ordering 6 × 180 = 1,080; holding 1,500 × 10 = 15,000; total $2,132,880. Saving $35,170: accept, if storage and obsolescence allow."
+   ],
+   [
+    "Kestrel is considering JIT for battery packs, which are shipped from South Korea with a six-week lead time. Give two reasons why JIT may not suit them, and one way to make it work.",
+    "Long, uncertain lead time; shipping disruption; currency and customs delays; supplier far away and not dedicated. Make it work: a local assembler or warehouse holding consigned stock; a supplier hub near Coventry; long-term partnership with penalties."
+   ],
+   [
+    "The Lyon dealer wants $400,000 of credit. List four pieces of information Kestrel should obtain, and two terms it might set.",
+    "Bank and trade references; credit agency rating; latest accounts; directors and ownership; payment history in the trade; a visit. Terms: credit limit (e.g. $200,000 initially), 30 days, payment by direct debit, retention of title, credit insurance."
+   ],
+   [
+    "Kestrel's UK credit sales are $90m, collected in 60 days. A factor offers non-recourse factoring: fee 1.75% of sales, collection in 45 days, 80% advance at 9%. Kestrel would save admin of $400,000 a year and bad debts of 1% of sales. Its overdraft costs 7%. Is factoring worthwhile on cost?",
+    "Now: finance 90 × 60 ÷ 365 = 14.79 × 7% = $1.036m; admin $0.4m; bad debts $0.9m; total $2.336m. Factor: fee $1.575m; advance 80% × 11.10 = 8.88 × 9% = $0.799m; rest 2.22 × 7% = $0.155m; total $2.529m. Factoring costs $0.193m more: reject on cost, unless other benefits (staff time, growth funding) justify it."
+   ],
+   [
+    "A supplier offers 1.5% for payment within 10 days instead of 45. Kestrel's overdraft costs 7%. Should Kestrel take the discount? Show the annual benefit.",
+    "(100 ÷ 98.5)^(365 ÷ 35) − 1 = 17.1%. That exceeds 7%, so borrow on the overdraft and take the discount."
+   ]
+  ],
+  "case": [
+   "Tightening up",
+   "Hannah Okafor wants $8m released from working capital. Chloe Barnes, the credit controller, proposes: (1) offering European dealers 1% discount for paying in 20 days rather than 60 (she expects half to take it); (2) using a supplier's 2% discount for paying motors in 10 days rather than 40 ($12m of purchases a year); (3) moving battery packs from a 10-week buffer to 6 weeks. European credit sales are $72m a year; battery packs cost $8m a year. The overdraft costs 7%.",
+   [
+    "Calculate the annual cost of the dealer discount and decide whether to offer it.",
+    "Should Kestrel take the supplier's discount?",
+    "How much cash does the battery change release?",
+    "What risks and other factors should Hannah weigh?"
+   ],
+   "(1) (100 ÷ 99)^(365 ÷ 40) − 1 = 9.6% > 7%: on cost alone, too expensive. Cash released: 36 × 40 ÷ 365 = $3.9m; saving 0.28m at 7%, discount cost $0.36m: net cost $0.08m. Might still help if bad-debt risk or currency risk falls. (2) (100 ÷ 98)^(365 ÷ 30) − 1 = 27.9% > 7%: take it; saves $240,000 of discount for overdraft interest of 12 × 30 ÷ 365 × 7% ≈ $69,000; but uses $1.0m of cash. (3) $8m × 4 ÷ 52 = $0.62m. Risks: supply disruption for batteries; dealers may take the discount and still pay late; currency; relationships."
+  ],
+  "exam": [
+   [
+    "Explain the factors a company should consider before introducing a just-in-time inventory system.",
+    4,
+    "Supplier reliability and proximity (1); quality of supplies, as there is no buffer (1); cost of frequent deliveries and possible higher prices (1); demand predictability and production flexibility (1); IT links, relationships, loss of bulk discounts, risk of disruption."
+   ],
+   [
+    "A company offers a 2% discount for payment within 15 days. Customers currently pay in 50 days. Calculate the annual cost of the discount to two decimal places.",
+    2,
+    "(100 ÷ 98)^(365 ÷ 35) − 1 = 1.020408^10.43 − 1 = 23.45%."
+   ]
+  ],
+  "outcomes": [
+   "Calculate and apply the economic order quantity",
+   "Evaluate bulk purchase discounts and set reorder levels",
+   "Discuss and evaluate just-in-time inventory",
+   "Explain how to assess, manage and collect receivables",
+   "Evaluate early settlement discounts, factoring and invoice discounting",
+   "Explain how to use trade credit and manage foreign receivables and payables"
+  ],
+  "take": [
+   "EOQ = √(2CoD ÷ Ch)",
+   "Bulk discount: compare total costs",
+   "JIT needs reliable suppliers and quality",
+   "Assess, limit, invoice, chase",
+   "Discount cost = (100 ÷ (100 − d))^(365 ÷ t) − 1",
+   "Trade credit is free finance; insure foreign risk"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "Annual demand 20,000 units, cost per order $100, holding cost $10 a unit a year. What is the EOQ?",
+   "a": 632,
+   "unit": "units",
+   "why": "√(2 × 100 × 20,000 ÷ 10) = √400,000 = 632.",
+   "video": "4.1",
+   "tol": 1
+  },
+  {
+   "type": "num",
+   "q": "At an EOQ of 1,500 units with a holding cost of $6 a unit, what is the annual holding cost?",
+   "a": 4500,
+   "unit": "$",
+   "why": "Average stock 750 × $6 = $4,500.",
+   "video": "4.1",
+   "tol": 1
+  },
+  {
+   "type": "num",
+   "q": "Usage is 120 units a day and the lead time is 7 days. With no buffer, what is the reorder level?",
+   "a": 840,
+   "unit": "units",
+   "why": "120 × 7 = 840.",
+   "video": "4.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is a risk of just-in-time?",
+   "opts": [
+    "Higher storage costs",
+    "More obsolete inventory",
+    "Production stops if a delivery is late",
+    "More cash tied up"
+   ],
+   "a": 2,
+   "why": "With no buffer, any delay stops production.",
+   "video": "4.3"
+  },
+  {
+   "type": "order",
+   "q": "Put these debt collection steps in order.",
+   "items": [
+    "Send a reminder",
+    "Telephone the customer",
+    "Stop further supplies",
+    "Pass to a debt collector",
+    "Take legal action"
+   ],
+   "why": "Escalate step by step.",
+   "video": "4.4"
+  },
+  {
+   "type": "num",
+   "q": "A 1% discount is offered for payment in 10 days instead of 40. What is the annual cost, to one decimal place?",
+   "a": 13.0,
+   "unit": "%",
+   "why": "(100 ÷ 99)^(365 ÷ 30) − 1 = 13.0%.",
+   "video": "4.5",
+   "tol": 0.1
+  },
+  {
+   "type": "match",
+   "q": "Match each method to its description.",
+   "pairs": [
+    [
+     "Factoring",
+     "Factor manages the sales ledger and advances cash"
+    ],
+    [
+     "Invoice discounting",
+     "Cash advanced against invoices, customers unaware"
+    ],
+    [
+     "Non-recourse",
+     "The factor bears bad debts"
+    ],
+    [
+     "Letter of credit",
+     "A bank guarantees an exporter is paid"
+    ]
+   ],
+   "why": "Ways to finance and protect receivables.",
+   "video": "4.5"
+  },
+  {
+   "type": "mcq",
+   "q": "A supplier's discount is worth 25% a year and the overdraft costs 8%. The company should…",
+   "opts": [
+    "Ignore the discount",
+    "Borrow and take the discount",
+    "Delay paying the supplier",
+    "Ask for a longer credit period"
+   ],
+   "a": 1,
+   "why": "Earning 25% by borrowing at 8% is worthwhile.",
+   "video": "4.6"
+  }
+ ]
+}

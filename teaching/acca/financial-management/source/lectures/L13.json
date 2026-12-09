@@ -1,0 +1,645 @@
+{
+ "meta": {
+  "n": 13,
+  "short": "Currency risk",
+  "title": "Foreign currency risk",
+  "week": 13,
+  "ch": "G1a, G2a–c, G3a–c",
+  "part": "Valuations and risk management",
+  "summary": "Transaction, translation and economic exposure, the causes of exchange rate movements including the balance of payments, purchasing power parity, interest rate parity and the four-way equivalence model, forecasting exchange rates, internal hedging by invoicing currency, netting, matching and leading and lagging, forward contracts and money market hedges, and an introduction to currency futures, options and swaps."
+ },
+ "videos": [
+  {
+   "id": "13.1",
+   "title": "Three kinds of currency risk",
+   "lecture": "Lecture 13 · Foreign currency risk",
+   "take": "Transaction risk hits cash flows on deals, translation risk hits reported accounts, and economic risk hits long-term competitiveness",
+   "read": "Syllabus G1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel will receive €6m from European dealers in three months. How many dollars will that be?"
+    },
+    {
+     "type": "compare",
+     "heading": "Types of currency risk",
+     "cols": [
+      "What it hits",
+      "Kestrel example"
+     ],
+     "rows": [
+      [
+       "Transaction",
+       "Cash on deals",
+       "€6m receipt"
+      ],
+      [
+       "Translation",
+       "Reported accounts",
+       "Amsterdam subsidiary"
+      ],
+      [
+       "Economic",
+       "Long-run value",
+       "Dutch rivals"
+      ]
+     ],
+     "say": "Transaction risk is that rates move between agreeing a deal and settling it. Translation risk is that a foreign subsidiary's results change when converted into dollars. Economic risk is the long-term effect of rates on competitiveness."
+    },
+    {
+     "type": "table",
+     "heading": "The €6m receipt today",
+     "rows": [
+      [
+       "Spot rate €/$",
+       "1.0950 – 1.1050"
+      ],
+      [
+       "Kestrel sells € at",
+       "1.1050"
+      ],
+      [
+       "Dollars: 6m ÷ 1.1050",
+       "$5.43m"
+      ]
+     ],
+     "say": "Rates are quoted as euros per dollar. When Kestrel sells euros, the bank uses the rate that gives it fewer dollars: one point one oh five oh. Today, six million euros is worth five point four three million dollars. If the euro weakens, it will be worth less."
+    },
+    {
+     "type": "list",
+     "heading": "Which matters most?",
+     "items": [
+      "Transaction: real cash, short term: hedge",
+      "Translation: accounting only, often ignored",
+      "Economic: biggest but hardest to hedge"
+     ],
+     "say": "Transaction risk affects real cash, so companies usually hedge it. Translation risk is an accounting effect with no cash flow, so many ignore it. Economic risk is often the largest, but can only be managed by strategy: where to make and sell."
+    },
+    {
+     "type": "quiz",
+     "q": "A rival's costs fall as its currency weakens. Which risk?",
+     "opts": [
+      "Transaction",
+      "Translation",
+      "Economic",
+      "Interest rate"
+     ],
+     "answer": 2,
+     "say": "Quick check. A foreign rival's costs fall because its currency weakens, so it cuts prices. Which risk is that? Pause and pick.",
+     "reveal": "It's C. Economic risk: an effect on long-term competitiveness."
+    }
+   ]
+  },
+  {
+   "id": "13.2",
+   "title": "Why exchange rates move",
+   "lecture": "Lecture 13 · Foreign currency risk",
+   "take": "Rates move with trade flows, inflation and interest rates; PPP and IRP link them",
+   "read": "Syllabus G2a–G2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Why does the euro strengthen or weaken against the dollar?"
+    },
+    {
+     "type": "list",
+     "heading": "Causes of exchange rate changes",
+     "items": [
+      "Balance of payments: trade flows",
+      "Inflation differences",
+      "Interest rate differences",
+      "Speculation and confidence",
+      "Government and central bank policy"
+     ],
+     "say": "A country that exports more creates demand for its currency, which strengthens it. Higher inflation weakens a currency. Higher interest rates attract investors and strengthen it in the short term. And speculation and policy matter too."
+    },
+    {
+     "type": "formula",
+     "heading": "Purchasing power parity",
+     "big": "S1 = S0 × (1 + hc) ÷ (1 + hb)",
+     "sub": [
+      "€ inflation 2%, $ inflation 3%, S0 €1.1000/$",
+      "1.1000 × 1.02 ÷ 1.03 = €1.0893/$"
+     ],
+     "say": "Purchasing power parity says the currency with higher inflation weakens. Dollar inflation is three per cent, euro inflation two. So in a year, a dollar should buy fewer euros: one point oh eight nine three."
+    },
+    {
+     "type": "formula",
+     "heading": "Interest rate parity",
+     "big": "F0 = S0 × (1 + ic) ÷ (1 + ib)",
+     "sub": [
+      "€ interest 3%, $ interest 4.5%",
+      "1.1000 × 1.03 ÷ 1.045 = €1.0842/$"
+     ],
+     "say": "Interest rate parity sets forward rates. With euro interest at three per cent and dollar at four and a half, the one year forward rate is one point oh eight four two. The higher interest currency trades at a forward discount."
+    },
+    {
+     "type": "quiz",
+     "q": "$ inflation 4%, € inflation 2%. Under PPP, the dollar will…",
+     "opts": [
+      "Strengthen",
+      "Weaken",
+      "Stay the same",
+      "Can't tell"
+     ],
+     "answer": 1,
+     "say": "Quick check. Dollar inflation four per cent, euro inflation two. Under purchasing power parity, what happens to the dollar? Pause and pick.",
+     "reveal": "It's B. It weakens: the higher inflation currency loses value."
+    }
+   ]
+  },
+  {
+   "id": "13.3",
+   "title": "Internal hedging",
+   "lecture": "Lecture 13 · Foreign currency risk",
+   "take": "Before paying a bank, reduce exposure: invoice in dollars, net and match flows, lead or lag payments",
+   "read": "Syllabus G3a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel owes a German supplier €2.5m and is owed €6m. How much is really at risk?"
+    },
+    {
+     "type": "list",
+     "heading": "Internal techniques",
+     "items": [
+      "Invoice in dollars",
+      "Netting: offset receipts and payments",
+      "Matching: € costs against € sales",
+      "Leading and lagging payments",
+      "Asset and liability management"
+     ],
+     "say": "Internal hedging costs little. Invoice in dollars and the customer takes the risk. Net receipts against payments. Match euro income with euro costs or a euro loan. Pay early or late depending on the expected rate."
+    },
+    {
+     "type": "table",
+     "heading": "Netting Kestrel's euros, 3 months",
+     "rows": [
+      [
+       "Receipt from dealers",
+       "€6.0m"
+      ],
+      [
+       "Payment to German supplier",
+       "−€2.5m"
+      ],
+      [
+       "Net exposure",
+       "€3.5m",
+       "total"
+      ]
+     ],
+     "say": "Kestrel receives six million euros and pays two and a half million in the same month. Use the receipt to make the payment. Only three and a half million is left to hedge."
+    },
+    {
+     "type": "list",
+     "heading": "Limits",
+     "items": [
+      "Customers may refuse $ invoices",
+      "Leading or lagging is a bet",
+      "Lagging may harm supplier relations",
+      "Netting needs matching dates"
+     ],
+     "say": "These methods have limits. European dealers may insist on paying in euros. Leading and lagging is a bet on rates and can upset suppliers. And netting only works when dates and amounts line up."
+    },
+    {
+     "type": "quiz",
+     "q": "Paying a € supplier early because € is expected to strengthen is…",
+     "opts": [
+      "Netting",
+      "Matching",
+      "Leading",
+      "Lagging"
+     ],
+     "answer": 2,
+     "say": "Quick check. Kestrel pays a euro supplier early because the euro is expected to strengthen. What's that called? Pause and pick.",
+     "reveal": "It's C. Leading: paying early."
+    }
+   ]
+  },
+  {
+   "id": "13.4",
+   "title": "Forward contracts",
+   "lecture": "Lecture 13 · Foreign currency risk",
+   "take": "A forward contract fixes the exchange rate today for a future transaction",
+   "read": "Syllabus G3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Can Kestrel lock in its dollars today?"
+    },
+    {
+     "type": "define",
+     "big": "Forward contract",
+     "sub": [
+      "A binding agreement to exchange currency",
+      "on a future date at a rate fixed today"
+     ],
+     "say": "A forward contract is a binding agreement with a bank to buy or sell a set amount of currency on a future date, at a rate fixed now. It removes uncertainty completely."
+    },
+    {
+     "type": "table",
+     "heading": "Hedging €3.5m forward, 3 months",
+     "rows": [
+      [
+       "3-month forward €/$",
+       "1.0920 – 1.1030"
+      ],
+      [
+       "Kestrel sells € at",
+       "1.1030"
+      ],
+      [
+       "Dollars: 3.5m ÷ 1.1030",
+       "$3.17m",
+       "total"
+      ]
+     ],
+     "say": "The three month forward rate is one point oh nine two oh to one point one oh three oh. Kestrel sells euros at one point one oh three oh, so three and a half million euros will give three point one seven million dollars, whatever happens to spot."
+    },
+    {
+     "type": "compare",
+     "heading": "Forward contracts",
+     "cols": [
+      "For",
+      "Against"
+     ],
+     "rows": [
+      [
+       "Certainty",
+       "Fixed rate",
+       "No upside"
+      ],
+      [
+       "Cost",
+       "No upfront fee",
+       "Bank spread"
+      ],
+      [
+       "Flexibility",
+       "Any amount, any date",
+       "Binding even if deal fails"
+      ]
+     ],
+     "say": "Forwards are simple, tailored and certain. But Kestrel loses any gain if the euro strengthens, and must still deliver the euros even if the dealer doesn't pay."
+    },
+    {
+     "type": "quiz",
+     "q": "Forward €/$ 1.0920 – 1.1030. Kestrel must pay €1m. Cost?",
+     "opts": [
+      "$906,618",
+      "$915,751",
+      "$1,092,000",
+      "$1,103,000"
+     ],
+     "answer": 1,
+     "say": "Quick check. Forward rate one point oh nine two oh to one point one oh three oh. Kestrel must pay one million euros. What's the dollar cost? Pause and pick.",
+     "reveal": "It's B. Buying euros, the bank gives fewer per dollar: one million divided by one point oh nine two oh is nine hundred and fifteen thousand seven hundred and fifty-one dollars."
+    }
+   ]
+  },
+  {
+   "id": "13.5",
+   "title": "Money market hedges",
+   "lecture": "Lecture 13 · Foreign currency risk",
+   "take": "Borrow or deposit today to create an offsetting currency position, converting at spot",
+   "read": "Syllabus G3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "No forward market? Kestrel can build its own hedge with loans and deposits."
+    },
+    {
+     "type": "flow",
+     "heading": "Hedging a € receipt",
+     "items": [
+      "Borrow PV of € now",
+      "Convert to $ at spot",
+      "Deposit the $",
+      "Repay € loan with receipt"
+     ],
+     "say": "To hedge a euro receipt, borrow euros today so that, with interest, the loan equals the receipt. Convert to dollars at spot and deposit them. When the customer pays, use the euros to repay the loan."
+    },
+    {
+     "type": "table",
+     "heading": "Money market hedge, €6m in 3 months",
+     "rows": [
+      [
+       "Borrow €: 6m ÷ 1.01 (4% p.a.)",
+       "€5.941m"
+      ],
+      [
+       "Convert at spot 1.1050",
+       "$5.376m"
+      ],
+      [
+       "Deposit at 0.75% (3% p.a.)",
+       "$5.416m",
+       "total"
+      ],
+      [
+       "Forward: 6m ÷ 1.1030",
+       "$5.440m"
+      ]
+     ],
+     "say": "Borrow five point nine four one million euros at one per cent for the quarter. Convert at spot to five point three seven six million dollars, and deposit at three quarters of a per cent. That gives five point four one six million, a little less than the forward."
+    },
+    {
+     "type": "list",
+     "heading": "Points to watch",
+     "items": [
+      "Use period rates, not annual",
+      "Receipt: borrow foreign, deposit home",
+      "Payment: deposit foreign, borrow home",
+      "Compare with the forward and pick the best"
+     ],
+     "say": "Watch three things in the exam. Turn annual interest rates into period rates. For receipts, borrow foreign currency now; for payments, deposit it now. And compare the result with the forward."
+    },
+    {
+     "type": "quiz",
+     "q": "To hedge a € payment with a money market hedge, Kestrel should…",
+     "opts": [
+      "Borrow € now",
+      "Deposit € now",
+      "Sell € forward",
+      "Do nothing"
+     ],
+     "answer": 1,
+     "say": "Quick check. To hedge a euro payment with a money market hedge, what should Kestrel do with euros now? Pause and pick.",
+     "reveal": "It's B. Deposit euros now, bought at spot, so that with interest they equal the payment."
+    }
+   ]
+  },
+  {
+   "id": "13.6",
+   "title": "Futures, options and swaps",
+   "lecture": "Lecture 13 · Foreign currency risk",
+   "take": "Futures are standardised exchange-traded contracts; options give a right but not an obligation; swaps exchange currencies over longer periods",
+   "read": "Syllabus G3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "What if Kestrel isn't sure the dealer will pay?"
+    },
+    {
+     "type": "compare",
+     "heading": "Currency derivatives",
+     "cols": [
+      "Key feature",
+      "Main drawback"
+     ],
+     "rows": [
+      [
+       "Futures",
+       "Exchange traded",
+       "Fixed sizes, margins"
+      ],
+      [
+       "Options",
+       "Right, not obligation",
+       "Premium cost"
+      ],
+      [
+       "Swaps",
+       "Long-term exchange",
+       "Counterparty risk"
+      ]
+     ],
+     "say": "Currency futures are standardised contracts traded on an exchange, with daily margin payments. Options give the right to exchange at a set rate, so Kestrel can walk away if spot is better. Swaps exchange principal and interest in two currencies over years."
+    },
+    {
+     "type": "key",
+     "big": "Options suit uncertain deals",
+     "sub": [
+      "Protect the downside,",
+      "keep the upside, for a premium"
+     ],
+     "say": "Options are ideal when a deal might not happen, such as a tender for a big European order. If Kestrel wins, it uses the option; if not, it lets it lapse and loses only the premium."
+    },
+    {
+     "type": "list",
+     "heading": "Choosing a hedge",
+     "items": [
+      "Net internally first",
+      "Forwards for known, certain flows",
+      "Options for uncertain flows",
+      "Swaps for long-term exposures"
+     ],
+     "say": "So Kestrel should net its flows internally first. Then use forwards or money market hedges for known amounts, options where the flow is uncertain, and currency swaps for long-term exposures like a euro loan."
+    },
+    {
+     "type": "quiz",
+     "q": "Which hedge lets Kestrel benefit if the euro strengthens?",
+     "opts": [
+      "Forward contract",
+      "Money market hedge",
+      "Currency option",
+      "Futures contract"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which hedge lets Kestrel benefit if the euro strengthens? Pause and pick.",
+     "reveal": "It's C. An option: Kestrel can let it lapse and use the better spot rate."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You're going to Paris in three months and have budgeted €2,000 for the trip. Today €1 costs about 91 cents. What could go wrong, and what could you do about it today?",
+   "The euro might strengthen, making the trip cost more dollars. You could buy euros now (a money market hedge), use a prepaid card fixing the rate (like a forward), or wait and hope (unhedged). Introduces transaction risk and hedging choices."
+  ],
+  "acts": [
+   [
+    "Classify each as transaction, translation or economic risk: (a) €6m due from dealers; (b) Kestrel's Amsterdam sales office's net assets; (c) Dutch rivals cutting UK prices after a weaker euro; (d) €2.5m owed to a German motor supplier.",
+    "(a) Transaction. (b) Translation. (c) Economic. (d) Transaction. Transaction risks have cash flows and are usually hedged; translation is an accounting effect; economic is long-term and strategic."
+   ],
+   [
+    "Spot is €1.1000/$. $ inflation 3%, € inflation 2%; $ interest 4.5%, € interest 3%. Forecast the spot rate in two years using PPP, and the one-year forward rate using IRP.",
+    "PPP 2 years: 1.1000 × (1.02 ÷ 1.03)² = €1.0787/$. IRP 1-year forward: 1.1000 × 1.03 ÷ 1.045 = €1.0842/$. Both predict the dollar weakens against the euro. Four-way equivalence: interest rate differences reflect expected inflation differences, so forward = expected spot."
+   ],
+   [
+    "Kestrel's sales director wants to invoice European dealers in dollars to remove currency risk. Discuss.",
+    "Removes transaction risk for Kestrel, but passes it to dealers, who may switch to suppliers invoicing in euros or demand lower prices. Competitive risk: may lose sales. Kestrel still has economic exposure. Could share risk (part-$), or keep € invoicing and hedge."
+   ],
+   [
+    "Kestrel will receive €6m in three months. Using the forward rate of €1.0920–1.1030/$, calculate the dollar receipt. What happens if spot in three months is €1.0500/$ or €1.1500/$?",
+    "Forward: 6m ÷ 1.1030 = $5.440m, fixed. At 1.0500 unhedged: $5.714m (hedge 'lost' $0.27m). At 1.1500 unhedged: $5.217m (hedge saved $0.22m). The forward removes both upside and downside."
+   ],
+   [
+    "Kestrel must pay €2.5m in three months. Spot €1.0950–1.1050/$; € deposit rate 3% p.a.; $ borrowing rate 5% p.a.; forward €1.0920–1.1030/$. Compare a money market hedge with the forward.",
+    "MMH: deposit 2.5m ÷ 1.0075 = €2.481m; cost at spot 2.481 ÷ 1.0950 = $2.266m; borrow $ at 1.25%: repay $2.294m. Forward: 2.5m ÷ 1.0920 = $2.289m. Forward is cheaper by about $5,000."
+   ],
+   [
+    "Kestrel is bidding for a €4m order from a Spanish city's bike-share scheme; the result is known in two months. Which hedge is best and why?",
+    "An option (or option on futures): if Kestrel wins, it exercises if the rate is worse than the strike; if it loses the bid, it lets the option lapse and loses only the premium. A forward would leave Kestrel obliged to sell €4m it may never receive."
+   ]
+  ],
+  "case": [
+   "Euros in, euros out",
+   "Kestrel will receive €6m from European dealers in three months and pay €2.5m to a German motor supplier on the same date. Spot is €1.0950–1.1050/$ and the three-month forward €1.0920–1.1030/$. Annual rates: € borrowing 4%, € deposit 3%, $ borrowing 5%, $ deposit 3%. Raj Mehta also notes US inflation 3%, eurozone 2%. Daniel Reeve says: 'Hedging costs money; the euro will probably rise anyway.'",
+   [
+    "Calculate the net exposure and hedge it with a forward contract.",
+    "Hedge the net exposure with a money market hedge and compare.",
+    "Use PPP to forecast spot in one year from a mid rate of €1.1000/$. Does it support Daniel's view?",
+    "Advise the board on Kestrel's currency hedging policy."
+   ],
+   "Net €3.5m receipt. Forward: 3.5m ÷ 1.1030 = $3.173m. MMH: borrow 3.5 ÷ 1.01 = €3.465m; ÷ 1.1050 = $3.136m; × 1.0075 = $3.160m: forward better by ~$13k. PPP: 1.1 × 1.02 ÷ 1.03 = €1.0893/$: the dollar weakens, i.e. the euro rises, supporting Daniel; but the forward rate already prices this in, and forecasts are unreliable. Policy: net internally, hedge committed flows with forwards, options for uncertain bids, don't speculate; set hedge ratios and approval limits."
+  ],
+  "exam": [
+   [
+    "Explain the difference between transaction, translation and economic risk, and discuss whether a company should hedge each.",
+    6,
+    "Transaction: cash flows from deals; usually hedge (1–2). Translation: accounting, no cash; often not hedged, though may affect covenants/gearing (1–2). Economic: long-term PV of future cash flows; hard to hedge, managed by strategy, e.g. diversifying production and markets (1–2)."
+   ],
+   [
+    "Spot $1.2500/£. UK interest 5%, US interest 3% a year. Calculate the one-year forward rate ($/£) using interest rate parity.",
+    2,
+    "F = 1.2500 × 1.03 ÷ 1.05 = $1.2262/£. The higher-interest pound trades at a forward discount."
+   ]
+  ],
+  "outcomes": [
+   "Describe transaction, translation and economic risk",
+   "Explain the causes of exchange rate movements",
+   "Forecast exchange rates using PPP and interest rate parity",
+   "Evaluate internal hedging techniques",
+   "Calculate and compare forward and money market hedges",
+   "Describe currency futures, options and swaps"
+  ],
+  "take": [
+   "Hedge transaction risk; strategy for economic risk",
+   "Inflation and interest rates drive exchange rates",
+   "Net and match before you buy a hedge",
+   "Forwards fix the rate; no upside",
+   "Money market hedge: borrow or deposit now, convert at spot",
+   "Options for uncertain flows; swaps for long term"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Classify each exposure for Kestrel.",
+   "cats": [
+    "Transaction",
+    "Translation",
+    "Economic"
+   ],
+   "items": [
+    [
+     "€6m due from dealers",
+     0
+    ],
+    [
+     "Amsterdam office's net assets",
+     1
+    ],
+    [
+     "Weaker euro helps Dutch rivals",
+     2
+    ],
+    [
+     "€2.5m owed to a German supplier",
+     0
+    ]
+   ],
+   "why": "Transaction risk has a cash flow on a specific deal.",
+   "video": "13.1"
+  },
+  {
+   "type": "num",
+   "q": "Spot €1.2000/$. $ inflation 4%, € inflation 2%. PPP spot in one year, to four decimal places?",
+   "a": 1.1769,
+   "unit": "€/$",
+   "why": "1.2000 × 1.02 ÷ 1.04 = 1.1769.",
+   "video": "13.2",
+   "tol": 5e-05
+  },
+  {
+   "type": "num",
+   "q": "Spot €1.1000/$. $ interest 5%, € interest 2%. One-year forward rate by IRP, to four decimal places?",
+   "a": 1.0686,
+   "unit": "€/$",
+   "why": "1.1000 × 1.02 ÷ 1.05 = 1.0686.",
+   "video": "13.2",
+   "tol": 5e-05
+  },
+  {
+   "type": "match",
+   "q": "Match each internal technique to its description.",
+   "pairs": [
+    [
+     "Netting",
+     "Offsetting receipts and payments in the same currency"
+    ],
+    [
+     "Matching",
+     "Funding € assets with a € loan"
+    ],
+    [
+     "Leading",
+     "Paying early"
+    ],
+    [
+     "Lagging",
+     "Paying late"
+    ]
+   ],
+   "why": "Internal techniques cost little.",
+   "video": "13.3"
+  },
+  {
+   "type": "num",
+   "q": "Kestrel will receive €2m. Forward €1.0920–1.1030/$. Dollar receipt to the nearest dollar?",
+   "a": 1813237,
+   "unit": "$",
+   "why": "2,000,000 ÷ 1.1030 = $1,813,237.",
+   "video": "13.4",
+   "tol": 1
+  },
+  {
+   "type": "mcq",
+   "q": "A money market hedge of a foreign currency receipt involves…",
+   "opts": [
+    "Depositing foreign currency now",
+    "Borrowing foreign currency now and converting at spot",
+    "Buying foreign currency forward",
+    "Borrowing home currency now"
+   ],
+   "a": 1,
+   "why": "Borrow the PV of the receipt, convert at spot and deposit at home.",
+   "video": "13.5"
+  },
+  {
+   "type": "num",
+   "q": "€ receipt of €1.01m in 3 months, € borrowing rate 4% a year. How much should Kestrel borrow now, in €?",
+   "a": 1000000,
+   "unit": "€",
+   "why": "1,010,000 ÷ 1.01 = €1,000,000.",
+   "video": "13.5",
+   "tol": 1
+  },
+  {
+   "type": "match",
+   "q": "Match each derivative to its feature.",
+   "pairs": [
+    [
+     "Futures",
+     "Standardised and exchange traded"
+    ],
+    [
+     "Options",
+     "Right but not obligation"
+    ],
+    [
+     "Swaps",
+     "Exchange of currencies over several years"
+    ],
+    [
+     "Forward contract",
+     "Tailored, binding OTC agreement"
+    ]
+   ],
+   "why": "Choose by certainty, size and term.",
+   "video": "13.6"
+  }
+ ]
+}

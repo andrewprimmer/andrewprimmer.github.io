@@ -1,0 +1,546 @@
+{
+ "intro": "Welcome to Lecture 9, the first of three on business finance, learning outcomes E1 and E5. Kestrel has projects with positive NPVs. Now it has to pay for them. This lecture surveys the sources of finance: short term and long term, debt and equity, internal and external, and two areas with their own learning outcomes: Islamic finance, and the special problems of small and medium-sized businesses. Most of this is tested in objective test questions and in discussion parts of section C, but the theoretical ex-rights price is a calculation you must know. In Lecture 10 we'll work out what each source costs, and in Lecture 11 how the mix affects risk and value.",
+ "outcomes": "By the end of this lecture you'll be able to identify and discuss short-term sources of finance, identify and discuss long-term debt, preference shares, equity and venture capital, explain rights issues, placings, public offers and listing and calculate the theoretical ex-rights price, discuss internal finance and the dividend decision, explain the principles and instruments of Islamic finance, and explain the financing problems of small businesses and the sources available to them.",
+ "warmup": [
+  "Here's the warm-up. You want to open a second café. You could borrow from the bank, bring in a friend as a partner who shares the profits, or wait two years and use your own savings. List one advantage and one disadvantage of each. Pause and think.",
+  "The bank loan lets you keep control and all the profit, but you must pay the interest whatever happens, and the bank may want your house as security. The partner shares the risk, and there are no fixed payments, but you give up some control and a share of the profits for good. Your savings cost nothing and you keep full control, but you have to wait, and the opportunity may be gone. Those are the three families of finance: debt, equity and internal funds. Every company faces the same trade-offs, just with bigger numbers."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: short-term finance. Learning outcome E1a.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Overdraft and short-term loan",
+     "cols": [
+      "Overdraft",
+      "Short-term loan"
+     ],
+     "rows": [
+      [
+       "Amount",
+       "Varies up to a limit",
+       "Fixed sum"
+      ],
+      [
+       "Interest",
+       "On balance used, variable",
+       "On whole loan"
+      ],
+      [
+       "Security of finance",
+       "Repayable on demand",
+       "Fixed term"
+      ],
+      [
+       "Best for",
+       "Fluctuating needs",
+       "Known short-term need"
+      ],
+      [
+       "Cost",
+       "Fee plus interest",
+       "Arrangement fee plus interest"
+      ]
+     ],
+     "say": "The two main bank sources are the overdraft and the short-term loan. An overdraft lets a business borrow up to an agreed limit on its current account. Interest is charged only on the balance actually used, at a variable rate, and there's usually an arrangement fee. It's very flexible and ideal for fluctuating needs, like Kestrel's spring peak. But it's technically repayable on demand, so the bank could withdraw it at the worst moment. A short-term loan is a fixed amount for a fixed period, with a repayment schedule. It's less flexible, and interest is paid on the full amount, but the business knows the money is there for the term."
+    },
+    {
+     "type": "text",
+     "heading": "Trade credit",
+     "paras": [
+      "The most important short-term source for most businesses.",
+      "No interest, no application, no security.",
+      "Costs: lost early payment discounts, possibly higher prices, damaged relationships if abused.",
+      "Its use depends on the bargaining power of buyer and supplier."
+     ],
+     "say": "Trade credit, which we covered in Lecture 4, is the most important source of short-term finance for most businesses. When Kestrel receives sixty days' credit on fifteen and a half million of payables, its suppliers are lending it that money, interest-free. There's no application and no security. The costs are indirect: lost discounts, perhaps higher prices, and damaged relationships if Kestrel pays late. How much trade credit a business can get depends on its bargaining power: a big buyer like Kestrel can demand longer terms from a small supplier like Spoke and Sprocket."
+    },
+    {
+     "type": "compare",
+     "heading": "Lease finance",
+     "cols": [
+      "Finance lease",
+      "Operating lease"
+     ],
+     "rows": [
+      [
+       "Term",
+       "Most of asset's life",
+       "Shorter"
+      ],
+      [
+       "Risks and rewards",
+       "With the lessee",
+       "With the lessor"
+      ],
+      [
+       "Maintenance",
+       "Usually lessee",
+       "Often lessor"
+      ],
+      [
+       "Use",
+       "Long-term assets",
+       "Vehicles, IT, short use"
+      ]
+     ],
+     "say": "Leasing lets a business use an asset without buying it. It can be short term or long term. Traditionally, a finance lease covers most of the asset's life, and the lessee bears the risks and rewards of ownership, like maintenance and obsolescence. An operating lease is shorter, and the lessor keeps those risks, often providing maintenance. Under current accounting rules, most leases appear on the balance sheet either way, but the commercial distinction still matters. Leasing can be easier to obtain than a loan, because the lessor owns the asset and can take it back."
+    },
+    {
+     "type": "key",
+     "big": "Short-term finance: cheaper but riskier",
+     "sub": [
+      "Usually lower rates; pay only when needed",
+      "but must be renewed, and rates can rise"
+     ],
+     "say": "In general, short-term finance is cheaper than long-term, and more flexible. But it has to be renewed, sometimes at higher rates, and may not be available when needed. That's the refinancing risk we met in Lecture 5. It's right for short-term needs, and dangerous for long-term ones."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel needs six million dollars each spring for three months, a fleet of forty delivery vans, and thirty million for a battery plant with a twenty-year life. Suggest a suitable source for each, and explain why. Pause the video.",
+    "For the spring peak, an overdraft or a revolving credit facility: it matches the seasonal need, and Kestrel pays interest only when it uses the money. For the vans, leasing: it spreads the cost, may include maintenance, and makes it easy to upgrade to electric vans later. For the battery plant, long-term finance to match its long life: long-term secured loans or loan notes, or equity from a rights issue, depending on how much more debt Kestrel can carry. We'll look at that next."
+   ]
+  },
+  {
+   "open": "Topic two: long-term debt, preference shares, equity and venture capital. Learning outcome E1b.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Types of long-term debt",
+     "cols": [
+      "Features"
+     ],
+     "rows": [
+      [
+       "Bank term loan",
+       "Negotiated privately; often secured"
+      ],
+      [
+       "Loan notes (bonds)",
+       "Traded; fixed coupon; redeemable"
+      ],
+      [
+       "Deep discount bonds",
+       "Low coupon, issued below par"
+      ],
+      [
+       "Zero coupon bonds",
+       "No interest; big discount"
+      ],
+      [
+       "Convertible loan notes",
+       "Can convert into shares later"
+      ]
+     ],
+     "say": "Long-term debt comes in several forms. A bank term loan is negotiated privately, often for five to ten years, and is usually secured. Loan notes, also called bonds or debentures, are issued to investors and traded. They pay a fixed coupon on their nominal value, usually a hundred dollars, and are redeemed on a set date. Deep discount bonds pay a low coupon but are issued well below their nominal value, so most of the return comes on redemption; zero coupon bonds take that to the extreme, with no interest at all. And convertible loan notes give the holder the right to convert into shares at a set rate, which lets the company pay a lower coupon."
+    },
+    {
+     "type": "list",
+     "heading": "Security and covenants",
+     "items": [
+      "Fixed charge: on a specific asset, like the factory",
+      "Floating charge: on assets generally, like inventory",
+      "Covenants: limits on gearing, dividends, further borrowing",
+      "Breach: loan becomes repayable"
+     ],
+     "say": "Lenders protect themselves in two ways. Security: a fixed charge is over a specific asset, like Kestrel's factory, which can't then be sold without permission. A floating charge is over assets in general, like inventory and receivables, and crystallises if the company defaults. And covenants: conditions in the loan agreement, like a maximum gearing ratio, a minimum interest cover, or limits on dividends and further borrowing. Breaching a covenant usually lets the lender demand repayment, so covenants restrict the company's freedom."
+    },
+    {
+     "type": "compare",
+     "heading": "Preference shares and ordinary shares",
+     "cols": [
+      "Preference shares",
+      "Ordinary shares"
+     ],
+     "rows": [
+      [
+       "Dividend",
+       "Fixed %, before ordinary",
+       "Variable, at directors' choice"
+      ],
+      [
+       "If unpaid",
+       "Cumulative: carried forward",
+       "Nothing owed"
+      ],
+      [
+       "Votes",
+       "Usually none",
+       "One per share"
+      ],
+      [
+       "Tax relief",
+       "None",
+       "None"
+      ],
+      [
+       "Winding up",
+       "Before ordinary shares",
+       "Last"
+      ]
+     ],
+     "say": "Preference shares sit between debt and equity. They pay a fixed dividend, which must be paid before any ordinary dividend. If it's missed, cumulative preference shares carry the arrears forward. They usually have no votes. Unlike interest, the dividend isn't tax-deductible, so they're relatively expensive and now rare. Ordinary shares, or equity, carry the votes and own whatever's left after everyone else is paid. Their dividends are at the directors' discretion. Equity is the riskiest source for investors and therefore the most expensive for the company, but it has no fixed obligations, which makes it the safest for the company."
+    },
+    {
+     "type": "text",
+     "heading": "Venture capital",
+     "paras": [
+      "Equity, sometimes with loans, for unlisted companies with high growth potential.",
+      "Venture capitalists expect returns of 25% or more, a board seat and influence.",
+      "They plan an exit within 5–7 years: flotation, sale, or buyback.",
+      "Used for start-ups, expansion, management buyouts."
+     ],
+     "say": "Venture capital is equity finance, sometimes combined with loans, provided by specialist firms to unlisted companies with high growth potential. Because the risk is high, venture capitalists expect high returns, often twenty-five per cent a year or more. They usually want a seat on the board and real influence, and they plan an exit within five to seven years, by floating the company, selling it, or selling their shares back. Venture capital is used for start-ups, for expansion, and for management buyouts. It's more relevant to a firm like Spoke and Sprocket than to Kestrel, which is already listed."
+    }
+   ],
+   "act": [
+    "Activity time. Compare loan notes and a rights issue for raising thirty million dollars, from Kestrel's point of view. Pause the video.",
+    "Loan notes are cheaper: lenders take less risk, and interest is tax-deductible. Existing shareholders keep control, and earnings per share may rise. But interest must be paid whatever happens, the money must be repaid, gearing and financial risk rise, and there may be covenants. A rights issue has no fixed payments and lowers gearing, making Kestrel safer. But equity costs more, there are issue costs, the shares must be priced at a discount, and some shareholders may not be able to afford to take up their rights."
+   ]
+  },
+  {
+   "open": "Topic three: raising equity. Learning outcome E1c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Methods of issuing shares",
+     "cols": [
+      "How it works",
+      "Pros and cons"
+     ],
+     "rows": [
+      [
+       "Rights issue",
+       "Existing holders, in proportion",
+       "Cheap; keeps control"
+      ],
+      [
+       "Placing",
+       "Sold to chosen institutions",
+       "Quick, cheap; dilutes"
+      ],
+      [
+       "Public offer",
+       "Offered to the public",
+       "Large sums; costly"
+      ],
+      [
+       "IPO / listing",
+       "Private firm joins exchange",
+       "Access; costs, scrutiny"
+      ]
+     ],
+     "say": "There are several ways to issue shares. A rights issue offers new shares to existing shareholders, in proportion to their holdings. Company law in many countries, including the UK, requires this pre-emption right unless shareholders agree otherwise, because it protects them from dilution. A placing sells new shares directly to selected institutional investors, through a broker. It's quick and cheap, but needs shareholders' approval to set aside their rights. A public offer, by offer for sale or offer for subscription, invites the general public to buy, and is used for large issues, often when a company first lists. An initial public offering, or IPO, is a private company joining a stock exchange."
+    },
+    {
+     "type": "list",
+     "heading": "Why list on a stock exchange?",
+     "items": [
+      "Access to large amounts of equity",
+      "Shares can be traded: founders can sell",
+      "Shares can be used to buy other companies",
+      "Higher profile and credibility",
+      "But: costs, disclosure, scrutiny, loss of control, takeover risk"
+     ],
+     "say": "Why would a company list? It gains access to a large pool of equity, its shares become easy to trade, so founders and early investors can cash in, it can use its shares to pay for acquisitions, and it gains a higher profile. But listing is expensive, with large fees for advisers and underwriters, and ongoing costs. It brings strict disclosure rules and public scrutiny, the original owners lose some control, and the company becomes vulnerable to takeover."
+    },
+    {
+     "type": "formula",
+     "heading": "Theoretical ex-rights price",
+     "big": "TERP = (N × cum-rights price + issue price) ÷ (N + 1)",
+     "sub": [
+      "Kestrel: (4 × 4.20 + 3.40) ÷ 5 = $4.04",
+      "Value of a right = TERP − issue price = $0.64"
+     ],
+     "say": "When a rights issue is priced at a discount, the share price will fall to reflect the cheap new shares. The theoretical ex-rights price, or TERP, is the total market value of the shares after the issue divided by the total number of shares. For a one for N issue, it's N times the cum-rights price, plus the issue price, all over N plus one. For Kestrel's one for four issue at three forty, with shares at four twenty: four times four twenty is sixteen eighty, plus three forty is twenty dollars twenty, divided by five, four dollars and four cents. The value of a right to buy one new share is the TERP less the issue price: sixty-four cents. This assumes the money raised earns just enough to maintain the share's value; if the market expects the investment to create value, the actual price will be higher."
+    },
+    {
+     "type": "table",
+     "heading": "A shareholder with 1,000 shares",
+     "rows": [
+      [
+       "Before: 1,000 × $4.20",
+       4200
+      ],
+      [
+       "Take up: 1,250 × $4.04 − $850 paid",
+       4200
+      ],
+      [
+       "Sell rights: 1,000 × $4.04 + 250 × $0.64",
+       4200
+      ],
+      [
+       "Do nothing: 1,000 × $4.04",
+       4040,
+       "total"
+      ]
+     ],
+     "say": "Here's why shareholders don't lose from the discount. A shareholder with a thousand shares worth four twenty has wealth of four thousand two hundred. If they take up their rights, they pay eight hundred and fifty dollars for two hundred and fifty new shares, and own twelve hundred and fifty at four oh four: five thousand and fifty, less the eight fifty paid, still four thousand two hundred. If they sell the rights for sixty-four cents each, they keep a thousand shares at four oh four plus a hundred and sixty dollars in cash: four thousand two hundred again. Only if they do nothing do they lose, ending up with four thousand and forty. In practice, companies usually sell unexercised rights and pass the proceeds to shareholders. So the size of the discount doesn't matter to shareholders, though a deep discount makes the issue more likely to succeed."
+    }
+   ],
+   "act": [
+    "Activity time. A company's shares trade at six dollars. It announces a one for three rights issue at four dollars eighty. Calculate the theoretical ex-rights price and the value of a right per new share. Pause the video.",
+    "Three times six dollars is eighteen, plus four eighty is twenty-two eighty, divided by four: five dollars seventy. That's the TERP. The value of a right is the TERP less the issue price: five seventy minus four eighty, ninety cents per new share, or thirty cents per existing share, since you need three existing shares for each right to one new share."
+   ]
+  },
+  {
+   "open": "Topic four: retained earnings and dividend policy. Learning outcome E1e.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Internal sources of finance",
+     "items": [
+      "Retained earnings: profit not paid out as dividends",
+      "Releasing cash from working capital",
+      "Selling surplus or non-core assets",
+      "Advantages: no issue costs, no dilution, no lender's approval",
+      "But: not free, it belongs to shareholders"
+     ],
+     "say": "Internal finance is the most important source for most established companies. Retained earnings are profits kept in the business rather than paid as dividends. More cash can be released by better working capital management, as we saw in Lectures 3 to 5, and by selling surplus assets. Internal finance has no issue costs, doesn't dilute control, and doesn't need a lender's or the market's approval. But it isn't free: retained earnings belong to the shareholders, who could have invested the money elsewhere, so their cost is the cost of equity."
+    },
+    {
+     "type": "compare",
+     "heading": "Theories of dividend policy",
+     "cols": [
+      "View"
+     ],
+     "rows": [
+      [
+       "MM irrelevance (1961)",
+       "In perfect markets, payout doesn't affect value"
+      ],
+      [
+       "Residual theory",
+       "Invest in all positive-NPV projects; pay the rest"
+      ],
+      [
+       "Bird in the hand",
+       "Certain dividends now preferred to uncertain gains"
+      ],
+      [
+       "Signalling",
+       "Dividends convey management's private information"
+      ]
+     ],
+     "say": "What's the right payout? Miller and Modigliani argued in 1961 that, in a perfect market, dividend policy is irrelevant. If a company pays less, shareholders who want cash can sell some shares, and the retained profit, invested in positive-NPV projects, raises the share price by the same amount. What matters is the investment decision. The residual theory follows from this: fund all positive-NPV projects first, and pay out whatever is left. Against that, the bird-in-the-hand argument says investors prefer a certain dividend now to an uncertain capital gain later, so a higher payout raises value."
+    },
+    {
+     "type": "list",
+     "heading": "Practical influences on dividends",
+     "items": [
+      "Signalling: cuts are read as bad news",
+      "Clientele: investors pick firms for their payout",
+      "Liquidity: dividends need cash, not just profit",
+      "Legal limits and loan covenants",
+      "Tax on dividends versus capital gains",
+      "Investment opportunities and growth"
+     ],
+     "say": "In the real world, markets aren't perfect, so dividends matter. Managers know more than investors, so a dividend change acts as a signal: a rise signals confidence, a cut signals trouble, and share prices react sharply. Shareholders choose companies partly for their dividend policy, which is the clientele effect: pensioners want income, others want growth, so changing policy upsets the existing clientele. Dividends need cash, not just profit. The law limits dividends to distributable profits, and loan covenants may restrict them. Tax rates on dividends and capital gains differ. And companies with lots of good projects need to retain more."
+    },
+    {
+     "type": "key",
+     "big": "Stable, progressive dividends",
+     "sub": [
+      "Most listed companies smooth dividends:",
+      "a steady, slowly rising payout"
+     ],
+     "say": "As a result, most listed companies follow a stable, progressive dividend policy: a dividend that rises steadily, and is cut only in a crisis. Kestrel has paid forty per cent of earnings for three years, and its dividend has risen each year. Some companies also use share buybacks to return surplus cash, because a buyback doesn't create an expectation that it will be repeated. And some offer scrip dividends: new shares instead of cash, which keeps cash in the business."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel has profits of twelve million and projects needing ten million. It has paid out forty per cent, twelve cents a share, for three years. Under the residual theory, what would it pay? And what would you advise? Pause the video.",
+    "Under the residual theory, Kestrel would fund the ten million of projects first and pay the remaining two million: five cents a share, less than half last year's dividend. But that cut would signal bad news to the market, and upset the shareholders who own Kestrel for its income. So I'd advise keeping a stable dividend of twelve cents, four point eight million, and funding the gap of about two point eight million with debt or a small equity issue. Miller and Modigliani say the policy is irrelevant, but only in perfect markets."
+   ]
+  },
+  {
+   "open": "Topic five: Islamic finance. Learning outcome E1d.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Principles of Islamic finance",
+     "paras": [
+      "Riba (interest) is prohibited: money is not a commodity that earns a return by itself.",
+      "Returns must be linked to real economic activity and assets.",
+      "Risk and reward must be shared between provider and user of finance.",
+      "Gharar (excessive uncertainty) and maysir (speculation) are prohibited.",
+      "Investment must be ethical: no alcohol, gambling, weapons and so on."
+     ],
+     "say": "Islamic finance follows Sharia, Islamic law, and differs from conventional finance in several ways. The central principle is that riba, which means interest, is forbidden. Money is seen as a means of exchange, not something that should earn a return on its own. Instead, returns must be linked to real economic activity: trade, assets or businesses. Risk and reward must be shared, so the provider of finance can't simply demand a fixed return regardless of how the business does. Excessive uncertainty, called gharar, and speculation are prohibited. And investments must be ethical, avoiding industries like alcohol and gambling. The syllabus requires you to understand these principles and the main instruments, but not to do calculations."
+    },
+    {
+     "type": "compare",
+     "heading": "Debt-like instruments",
+     "cols": [
+      "How the return arises"
+     ],
+     "rows": [
+      [
+       "Murabaha",
+       "Bank buys goods, resells at a mark-up, paid later"
+      ],
+      [
+       "Ijara",
+       "Bank buys the asset and leases it for rent"
+      ],
+      [
+       "Sukuk",
+       "Investors own part of an asset and share its income"
+      ]
+     ],
+     "say": "Some instruments work like debt. Murabaha is a form of trade credit. The bank buys the goods the customer needs and sells them to the customer at an agreed mark-up, with payment deferred, perhaps in instalments. The mark-up is fixed in advance, but it's profit on a sale, not interest on a loan. Ijara is like a lease: the bank buys an asset and leases it to the customer for rent. Sukuk are like bonds, but investors own a share of an underlying asset, such as a building, and receive a share of the income it generates, rather than interest. Sukuk are now widely issued by governments and companies, including in London."
+    },
+    {
+     "type": "compare",
+     "heading": "Equity-like instruments",
+     "cols": [
+      "How it works"
+     ],
+     "rows": [
+      [
+       "Mudaraba",
+       "One party funds, the other manages; profits shared"
+      ],
+      [
+       "Musharaka",
+       "Both fund and manage; profits and losses shared"
+      ]
+     ],
+     "say": "Other instruments work like equity. Mudaraba is a partnership in which one party, the investor, provides the capital, and the other provides expertise and management. Profits are shared in an agreed ratio, but losses fall on the investor, while the manager loses their time and effort. Musharaka is a joint venture in which both parties contribute capital and share profits in an agreed ratio, and losses in proportion to their capital. These are genuine risk-sharing arrangements, closer to venture capital than to a loan."
+    },
+    {
+     "type": "key",
+     "big": "Kestrel and Islamic finance",
+     "sub": [
+      "Murabaha for Gulf dealers' stock;",
+      "a sukuk is possible for a future plant"
+     ],
+     "say": "For Kestrel, Islamic finance matters in two ways. Its new Gulf dealer group finances its stock through murabaha: the dealer's Islamic bank buys the bikes from Kestrel and sells them to the dealer at a mark-up, so Kestrel is paid promptly by the bank. And if Kestrel ever wanted to tap the large pool of Islamic investors, it could issue a sukuk backed by an asset, like its warehouse, though the structuring costs are high."
+    }
+   ],
+   "act": [
+    "Activity time. Explain how a sukuk differs from a conventional bond. Pause the video.",
+    "A conventional bond is a loan: the holder receives fixed interest and repayment of the principal, whatever happens to the company's assets. A sukuk holder owns a share of an underlying asset, or the right to its income, and receives a share of the income it generates, like rent, rather than interest. The return is linked to the asset's performance, and sukuk must be backed by real, Sharia-compliant assets. In practice, many sukuk are structured to give returns that look quite like bond coupons, but legally the basis is ownership, not lending."
+   ]
+  },
+  {
+   "open": "Topic six: financing small and medium-sized enterprises. Learning outcomes E5a to E5d.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Why SMEs struggle to raise finance",
+     "cols": [
+      "Problem"
+     ],
+     "rows": [
+      [
+       "Funding gap",
+       "Need more than owners have, less than markets offer"
+      ],
+      [
+       "Maturity gap",
+       "Overdrafts easy, medium-term loans hard"
+      ],
+      [
+       "Inadequate security",
+       "Few assets; owner's home often pledged"
+      ],
+      [
+       "Information",
+       "Short track record, thin accounts"
+      ]
+     ],
+     "say": "Small and medium-sized enterprises, SMEs, have financing needs like any business: working capital, equipment and growth funding. But they face particular problems. The funding gap: they often need more than the owners, family and friends can provide, but too little for it to be worth listing or attracting venture capital. The maturity gap: banks happily lend short term through overdrafts, but are reluctant to lend for the medium term, five to ten years, which is what buying equipment needs. Inadequate security: they have few assets to offer as collateral, so owners often have to pledge their homes or give personal guarantees. Behind all of this is a lack of information: a short track record makes them hard to assess."
+    },
+    {
+     "type": "list",
+     "heading": "Government and institutional responses",
+     "items": [
+      "Loan guarantee schemes: government guarantees part of a bank loan",
+      "Grants and subsidised loans for start-ups and innovation",
+      "Tax reliefs for investors in small firms",
+      "State-backed banks and investment funds",
+      "Banks' specialist small business teams"
+     ],
+     "say": "Governments recognise that SMEs drive jobs and innovation, so they help. Loan guarantee schemes have the government guarantee part of a bank loan, so the bank will lend without full security. Grants and subsidised loans support start-ups and innovation. Tax reliefs encourage individuals to invest in small unlisted companies. Some countries have state-backed banks or funds that invest in SMEs. And financial institutions themselves have developed specialist teams and products for small businesses."
+    },
+    {
+     "type": "compare",
+     "heading": "Sources for SMEs",
+     "cols": [
+      "Strengths",
+      "Watch out"
+     ],
+     "rows": [
+      [
+       "Business angels",
+       "Cash, experience, contacts",
+       "Give up equity"
+      ],
+      [
+       "Government help",
+       "Cheaper, less security",
+       "Red tape, limited"
+      ],
+      [
+       "Supply chain finance",
+       "Cheap, on buyer's rating",
+       "Only for approved invoices"
+      ],
+      [
+       "Crowdfunding",
+       "Wide reach, marketing",
+       "Public, may fail"
+      ],
+      [
+       "Peer-to-peer lending",
+       "Fast, online",
+       "Can be costly"
+      ]
+     ],
+     "say": "Several sources help SMEs. Business angels are wealthy individuals who invest their own money, typically tens or hundreds of thousands, in return for equity, and often bring experience and contacts. Government schemes reduce cost or security requirements. Supply chain finance, sometimes called reverse factoring, lets a supplier be paid early on invoices that a large, creditworthy buyer has approved, at a rate based on the buyer's credit rating, not the supplier's. Crowdfunding raises money from many people online, for rewards, equity or debt, and doubles as marketing. Peer-to-peer lending matches businesses with individual lenders online. Each has costs: angels and equity crowdfunding mean giving up a share of the business."
+    },
+    {
+     "type": "text",
+     "heading": "Spoke & Sprocket's financing plan",
+     "paras": [
+      "Needs: $250,000 for CNC machines, $80,000 of working capital.",
+      "Machines: asset finance or leasing, secured on the machines; or a government-guaranteed loan.",
+      "Working capital: supply chain finance on invoices to Kestrel, at Kestrel's credit rating.",
+      "Growth: a business angel with industry experience, for about 20% of the equity."
+     ],
+     "say": "Ellie Ward's start-up, Spoke and Sprocket, makes precision bike parts in Leamington Spa, and Kestrel is its biggest customer. She needs two hundred and fifty thousand dollars for CNC machines, and eighty thousand of working capital. Her bank offers only a small overdraft. For the machines, asset finance or leasing works well, because the lender is secured on the machines themselves; a government-guaranteed loan is another option. For working capital, supply chain finance on her invoices to Kestrel lets her be paid in days rather than sixty days, at a rate based on Kestrel's strong credit rating. And for growth, a business angel with experience in manufacturing could invest for, say, twenty per cent of the company, bringing advice as well as cash."
+    }
+   ],
+   "act": [
+    "Activity time. Explain the funding gap, the maturity gap and the problem of inadequate security, using Spoke and Sprocket as an example. Pause the video.",
+    "The funding gap: Ellie needs three hundred and thirty thousand dollars, more than she and her family can provide, but far too little to list on a stock market or interest most venture capitalists. The maturity gap: her bank will give her a short-term overdraft, but she needs five-year finance for machines that last five years or more. And inadequate security: as a young company, Spoke and Sprocket owns few assets that a bank could take as collateral, so the bank may ask for a personal guarantee or a charge on her home. All three stem from the lack of a track record."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: financing the battery plant. Kestrel needs thirty-four million dollars for a battery plant. Option one: a one for four rights issue at three dollars forty, with the market price at four twenty and forty million shares in issue. Option two: thirty-four million of seven per cent loan notes, for ten years, secured on the plant. Kestrel's current long-term debt is forty million, its equity at market value is a hundred and sixty-eight million, and a bank covenant limits debt to fifty per cent of equity at market value. Option three: cut the dividend from twelve cents to zero for two years, saving nine point six million, and borrow the rest. Daniel Reeve's family trust owns fifteen per cent of the shares. Four questions. One: calculate the TERP and the cash raised by the rights issue. Two: would the loan notes breach the covenant? Three: evaluate the dividend cut. Four: recommend a financing plan. Pause the video and work through them.",
+  "Question one. The TERP is four times four twenty plus three forty, over five: four dollars and four cents. Ten million new shares at three forty raise thirty-four million, less issue costs. Daniel Reeve's family trust would have to find five point one million dollars to take up its fifteen per cent of the rights, or see its stake diluted if it sells them.",
+  "Question two. Debt would rise from forty million to seventy-four million. Against equity of a hundred and sixty-eight million, that's forty-four per cent, so it's within the fifty per cent covenant, but close. If the share price fell by about twelve per cent, the covenant would be breached. And Kestrel would pay two point three eight million a year in interest.",
+  "Question three. Cutting the dividend saves nine point six million, but sends a strong negative signal to the market, and upsets the shareholders who own Kestrel for its income. The share price would probably fall, which, ironically, makes the debt covenant tighter. And Kestrel would still need to find twenty-four point four million.",
+  "Question four. I'd recommend a mix: for example, twenty million of loan notes and a rights issue of about fourteen million, or the full rights issue if the board wants to keep gearing low. That keeps debt comfortably within the covenant, spreads the risk, and keeps the dividend stable. The rights issue also means existing shareholders, including the family trust, keep their proportion of the company if they take up their rights."
+ ],
+ "case_a": [
+  "TERP $4.04; raises $34m; family trust needs $5.1m",
+  "Debt 74 ÷ equity 168 = 44%: within 50%, but close",
+  "Signals bad news, upsets clientele; still need $24.4m",
+  "Mix of loan notes and rights; keep the dividend"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, five marks: discuss the factors a company should consider when deciding its dividend policy. Pause and plan your answer.",
+   "One mark for each well-explained factor. The need for finance for investment, since retained earnings are a key source. The signalling effect of changes in the dividend. The expectations of the shareholder clientele. Liquidity: dividends need cash. Legal restrictions on distributable profits, and loan covenants. You could also discuss the tax position of shareholders, the desire for stability, inflation, and the theories, Miller and Modigliani's irrelevance against the bird-in-the-hand view."
+  ],
+  [
+   "Question two, two marks. A company's shares trade at six dollars. It announces a one for three rights issue at four dollars eighty. Calculate the theoretical ex-rights price and the value of a right per new share. Pause the video.",
+   "The TERP is three times six, plus four eighty, over four: five dollars seventy. The value of a right is five seventy minus four eighty: ninety cents per new share. One mark each."
+  ]
+ ],
+ "close": "Here are the takeaways. One: short-term finance means overdrafts, short-term loans, trade credit and leases: flexible and usually cheaper, but it must be renewed. Two: debt is cheaper than equity, because it's less risky for investors and interest is tax-deductible, but it adds risk for the company; preference shares sit in between. Three: the theoretical ex-rights price is the total value of the shares divided by the total number. Four: retained earnings are the main source of finance, so dividend policy is a financing decision, shaped by signalling and the clientele. Five: Islamic finance prohibits interest and links returns to assets and shared risk. And six: SMEs face a funding gap, a maturity gap and a lack of security, eased by angels, government schemes, supply chain finance and crowdfunding. Do the Lecture 9 exercises next. In Lecture 10 we calculate the cost of each source, and the weighted average cost of capital. Thanks for watching."
+}

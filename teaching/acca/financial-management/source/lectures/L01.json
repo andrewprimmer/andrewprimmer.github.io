@@ -1,0 +1,707 @@
+{
+ "meta": {
+  "n": 1,
+  "short": "Objectives and stakeholders",
+  "title": "Financial objectives and stakeholders",
+  "week": 1,
+  "ch": "A1a–A4c",
+  "part": "The financial management function and environment",
+  "summary": "What financial management is and its three decisions, shareholder wealth maximisation and other financial objectives, stakeholders and agency theory, measuring achievement with ROCE, ROE, EPS, DPS and total shareholder return, managerial rewards and corporate governance, and objectives and value for money in not-for-profit organisations."
+ },
+ "videos": [
+  {
+   "id": "1.1",
+   "title": "What financial management is",
+   "lecture": "Lecture 1 · Financial objectives and stakeholders",
+   "take": "Financial management makes three linked decisions: what to invest in, how to finance it and how much to pay out as dividends",
+   "read": "Syllabus A1a–A1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel Cycles makes electric bikes in Coventry. Every year its board faces the same three big money questions."
+    },
+    {
+     "type": "list",
+     "heading": "The three decisions",
+     "items": [
+      "Investment: which assets and projects?",
+      "Financing: equity, debt or retained profit?",
+      "Dividend: pay out or reinvest?"
+     ],
+     "say": "Financial management is about three decisions. The investment decision: which projects and assets to put money into. The financing decision: where the money comes from, whether shares, borrowing or retained profit. And the dividend decision: how much profit to pay out, and how much to keep."
+    },
+    {
+     "type": "key",
+     "big": "The decisions are linked",
+     "sub": [
+      "Paying a bigger dividend",
+      "leaves less to invest,",
+      "so more must be borrowed"
+     ],
+     "say": "The three are linked. If Kestrel pays a bigger dividend, it keeps less profit, so a new factory needs more borrowing or new shares."
+    },
+    {
+     "type": "compare",
+     "heading": "Three kinds of accounting",
+     "cols": [
+      "Looks at",
+      "For"
+     ],
+     "rows": [
+      [
+       "Financial accounting",
+       "Past results, published",
+       "Investors, lenders"
+      ],
+      [
+       "Management accounting",
+       "Plans, costs and control",
+       "Managers"
+      ],
+      [
+       "Financial management",
+       "Raising and using funds",
+       "Shareholder value"
+      ]
+     ],
+     "say": "Financial accounting reports the past to outsiders. Management accounting helps managers plan and control. Financial management uses both, but looks forward: how to raise money and use it to create value for the owners."
+    },
+    {
+     "type": "key",
+     "big": "Short term and long term",
+     "sub": [
+      "Long term: projects and finance",
+      "Short term: working capital"
+     ],
+     "say": "It works at two time scales. Long term: big investments and how to finance them. Short term: managing cash, inventory, receivables and payables, which we call working capital."
+    },
+    {
+     "type": "quiz",
+     "q": "Deciding whether to raise money with a bank loan or new shares is the…",
+     "opts": [
+      "Investment decision",
+      "Financing decision",
+      "Dividend decision",
+      "Working capital decision"
+     ],
+     "answer": 1,
+     "say": "Quick check. Kestrel is choosing between a bank loan and a share issue. Which decision is that? Pause and pick.",
+     "reveal": "It's B, the financing decision."
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "title": "Financial objectives",
+   "lecture": "Lecture 1 · Financial objectives and stakeholders",
+   "take": "The main financial objective of a company is to maximise shareholder wealth; profit and EPS growth are weaker substitutes",
+   "read": "Syllabus A2a–A2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "What should Kestrel's managers be trying to achieve? Profit sounds obvious. It isn't quite the answer."
+    },
+    {
+     "type": "define",
+     "big": "Shareholder wealth maximisation",
+     "sub": [
+      "Maximise the value of the shares:",
+      "dividends plus share price growth"
+     ],
+     "say": "Financial management assumes the main objective of a company is to maximise the wealth of its shareholders. That's the dividends they receive plus the growth in the value of their shares."
+    },
+    {
+     "type": "list",
+     "heading": "Why not just profit?",
+     "items": [
+      "Profit is a short-term accounting number",
+      "It ignores risk",
+      "It ignores the timing of cash",
+      "It can be managed by accounting choices"
+     ],
+     "say": "Why not maximise profit? Profit is an accounting figure for one year. It ignores risk and the timing of cash flows, and it can be pushed up by cutting research or maintenance, which harms the future."
+    },
+    {
+     "type": "key",
+     "big": "EPS growth",
+     "sub": [
+      "Earnings per share can rise",
+      "while shareholders get poorer"
+     ],
+     "say": "Earnings per share growth is another common target. But EPS can rise because a company borrows heavily or buys back shares, while the risk to shareholders rises too."
+    },
+    {
+     "type": "flow",
+     "heading": "Objectives cascade",
+     "items": [
+      "Corporate objective",
+      "Financial objectives",
+      "Strategy and targets"
+     ],
+     "say": "Financial objectives sit inside the wider corporate objectives and drive strategy: for Kestrel, maybe growing European sales while keeping gearing below forty per cent and growing dividends each year."
+    },
+    {
+     "type": "quiz",
+     "q": "Which objective takes account of risk and the timing of returns?",
+     "opts": [
+      "Profit maximisation",
+      "Sales growth",
+      "Shareholder wealth maximisation",
+      "EPS growth"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which objective takes account of both risk and the timing of returns? Pause and pick.",
+     "reveal": "It's C. The share price reflects both risk and timing."
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "title": "Stakeholders and agency theory",
+   "lecture": "Lecture 1 · Financial objectives and stakeholders",
+   "take": "Stakeholders want different things; agency theory explains why directors may not act in shareholders' interests",
+   "read": "Syllabus A3a–A3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's shareholders own it, but its directors run it. What if they want different things?"
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's stakeholders",
+     "rows": [
+      [
+       "Shareholders",
+       "Dividends, share price"
+      ],
+      [
+       "Lenders",
+       "Interest and repayment"
+      ],
+      [
+       "Employees",
+       "Pay, security, conditions"
+      ],
+      [
+       "Customers",
+       "Good bikes at fair prices"
+      ],
+      [
+       "Community",
+       "Jobs, a clean environment"
+      ]
+     ],
+     "say": "Stakeholders are groups with an interest in the company. Shareholders want returns. Lenders want to be repaid. Employees want good pay and secure jobs. Customers want good products at fair prices. The local community wants jobs and a clean environment."
+    },
+    {
+     "type": "key",
+     "big": "Objectives conflict",
+     "sub": [
+      "A pay rise for staff",
+      "means less profit for shareholders"
+     ],
+     "say": "These objectives often conflict. A pay rise helps employees but cuts profit. A riskier strategy may help shareholders but worry lenders."
+    },
+    {
+     "type": "define",
+     "big": "The agency problem",
+     "sub": [
+      "Directors (agents) act for shareholders (principals)",
+      "but may pursue their own interests"
+     ],
+     "say": "Agency theory says directors are agents, appointed to act for the shareholders, who are the principals. But directors may pursue their own interests instead: higher pay, empire building, or avoiding risk to protect their jobs."
+    },
+    {
+     "type": "list",
+     "heading": "Examples at Kestrel",
+     "items": [
+      "Buying a rival to run a bigger company",
+      "Rejecting a good but risky project",
+      "Focusing on this year's bonus"
+     ],
+     "say": "At Kestrel, that might mean buying a rival just to run a bigger company, rejecting a good but risky project, or chasing this year's bonus at the expense of next year."
+    },
+    {
+     "type": "quiz",
+     "q": "In agency theory, the principals are…",
+     "opts": [
+      "The directors",
+      "The shareholders",
+      "The auditors",
+      "The lenders"
+     ],
+     "answer": 1,
+     "say": "Quick check. In agency theory, who are the principals? Pause and pick.",
+     "reveal": "It's B, the shareholders. The directors are their agents."
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "title": "Measuring achievement",
+   "lecture": "Lecture 1 · Financial objectives and stakeholders",
+   "take": "Measure achievement with ROCE, ROE, EPS and DPS, and with total shareholder return: dividends plus share price change",
+   "read": "Syllabus A3d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "How do Kestrel's shareholders know whether the company is meeting its objectives? They look at the numbers."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel: key figures, $m",
+     "rows": [
+      [
+       "Operating profit (PBIT)",
+       18.5
+      ],
+      [
+       "Profit after tax",
+       12.0
+      ],
+      [
+       "Equity",
+       85.0
+      ],
+      [
+       "Equity plus long-term debt",
+       125.0
+      ],
+      [
+       "Shares in issue (m)",
+       40
+      ]
+     ],
+     "say": "Here are Kestrel's figures. Operating profit of eighteen and a half million, profit after tax of twelve million, equity of eighty-five million, long-term debt of forty million, and forty million shares."
+    },
+    {
+     "type": "table",
+     "heading": "Ratios",
+     "rows": [
+      [
+       "ROCE: 18.5 ÷ 125",
+       "14.8%"
+      ],
+      [
+       "ROE: 12 ÷ 85",
+       "14.1%"
+      ],
+      [
+       "EPS: 12 ÷ 40",
+       "30c"
+      ],
+      [
+       "DPS: 4.8 ÷ 40",
+       "12c"
+      ]
+     ],
+     "say": "Return on capital employed is operating profit over equity plus debt: fourteen point eight per cent. Return on equity is profit after tax over equity: fourteen point one per cent. Earnings per share is thirty cents, and the dividend per share is twelve cents."
+    },
+    {
+     "type": "formula",
+     "heading": "Total shareholder return",
+     "big": "(P1 − P0 + D1) ÷ P0",
+     "sub": [
+      "(4.20 − 3.90 + 0.12) ÷ 3.90 = 10.8%"
+     ],
+     "say": "Total shareholder return combines the dividend and the change in share price. Kestrel's shares rose from three ninety to four twenty, and it paid twelve cents. That's forty-two cents on three ninety: ten point eight per cent."
+    },
+    {
+     "type": "key",
+     "big": "Compare over time and with rivals",
+     "sub": [
+      "One year's ratio says little",
+      "on its own"
+     ],
+     "say": "A ratio on its own says little. Compare it with last year, with rivals, and with what shareholders require."
+    },
+    {
+     "type": "quiz",
+     "q": "Shares rise from $2.00 to $2.10 and a dividend of 10c is paid. What is TSR?",
+     "opts": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+     ],
+     "answer": 1,
+     "say": "Quick check. A share rises from two dollars to two dollars ten, and pays a ten-cent dividend. What's the total shareholder return? Pause and pick.",
+     "reveal": "It's B. Twenty cents on two dollars is ten per cent."
+    }
+   ]
+  },
+  {
+   "id": "1.5",
+   "title": "Aligning managers with shareholders",
+   "lecture": "Lecture 1 · Financial objectives and stakeholders",
+   "take": "Share options and performance pay align managers with shareholders; governance codes and listing rules regulate them",
+   "read": "Syllabus A3e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "How do Kestrel's shareholders get the directors to act in their interests?"
+    },
+    {
+     "type": "list",
+     "heading": "Managerial rewards",
+     "items": [
+      "Share options",
+      "Performance-related pay and bonuses",
+      "Long-term incentive plans"
+     ],
+     "say": "One answer is pay. Share options give directors the right to buy shares at a fixed price, so they gain when the share price rises, just like shareholders. Bonuses can be tied to performance targets."
+    },
+    {
+     "type": "table",
+     "heading": "Rewards: watch out",
+     "rows": [
+      [
+       "Short-term targets",
+       "Encourage short-termism"
+      ],
+      [
+       "Share options",
+       "Reward market luck"
+      ],
+      [
+       "Profit bonuses",
+       "Invite creative accounting"
+      ]
+     ],
+     "say": "But rewards need care. Short-term targets encourage short-term thinking. Options can pay out just because the whole market rose. Profit bonuses can tempt managers to massage the numbers."
+    },
+    {
+     "type": "list",
+     "heading": "Regulation",
+     "items": [
+      "Corporate governance codes",
+      "Independent non-executive directors",
+      "Remuneration committees",
+      "Stock exchange listing rules"
+     ],
+     "say": "The other answer is regulation. Corporate governance codes require independent non-executive directors and a remuneration committee to set directors' pay. Stock exchange listing rules require disclosure."
+    },
+    {
+     "type": "key",
+     "big": "Kestrel's approach",
+     "sub": [
+      "Options vest over three years",
+      "only if TSR beats rivals"
+     ],
+     "say": "Kestrel's directors get share options that vest only after three years, and only if Kestrel's total shareholder return beats its rivals'. That links reward to long-term, relative performance."
+    },
+    {
+     "type": "quiz",
+     "q": "Which body usually sets directors' pay in a listed company?",
+     "opts": [
+      "The finance director",
+      "The remuneration committee",
+      "The external auditor",
+      "The shareholders' bank"
+     ],
+     "answer": 1,
+     "say": "Quick check. In a listed company, who usually sets the directors' pay? Pause and pick.",
+     "reveal": "It's B, the remuneration committee, made up of independent non-executive directors."
+    }
+   ]
+  },
+  {
+   "id": "1.6",
+   "title": "Not-for-profit organisations",
+   "lecture": "Lecture 1 · Financial objectives and stakeholders",
+   "take": "Not-for-profits aim for value for money: economy, efficiency and effectiveness, measured against non-financial objectives",
+   "read": "Syllabus A4a–A4c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Midlands Active Travel builds cycle lanes with public money. It has no shareholders. So what's its financial objective?"
+    },
+    {
+     "type": "key",
+     "big": "No profit motive",
+     "sub": [
+      "Objectives are about service,",
+      "limited by the money available"
+     ],
+     "say": "A not-for-profit organisation has no shareholders to make wealthy. Its objectives are about the service it provides, and its main financial objective is to get the best service from limited funds."
+    },
+    {
+     "type": "define",
+     "big": "Value for money",
+     "sub": [
+      "Economy, efficiency, effectiveness"
+     ],
+     "say": "That idea is called value for money, and it has three parts: economy, efficiency and effectiveness."
+    },
+    {
+     "type": "compare",
+     "heading": "The three Es",
+     "cols": [
+      "Means",
+      "Midlands Active Travel"
+     ],
+     "rows": [
+      [
+       "Economy",
+       "Inputs at the lowest cost",
+       "Cost per tonne of asphalt"
+      ],
+      [
+       "Efficiency",
+       "Most output per input",
+       "Km of lane per $1m"
+      ],
+      [
+       "Effectiveness",
+       "Meeting objectives",
+       "Rise in cycling journeys"
+      ]
+     ],
+     "say": "Economy is buying inputs at the lowest cost for the quality needed. Efficiency is getting the most output from those inputs, like kilometres of lane per million dollars. Effectiveness is whether the objectives are met: did more people cycle?"
+    },
+    {
+     "type": "list",
+     "heading": "Measurement problems",
+     "items": [
+      "Many objectives, often conflicting",
+      "Outcomes hard to quantify",
+      "Benefits arise over many years"
+     ],
+     "say": "Measuring this is hard. There are many objectives, outcomes like better health are hard to measure, and the benefits come over many years."
+    },
+    {
+     "type": "quiz",
+     "q": "Cycling journeys rose 20% after the new lanes opened. Which E does that measure?",
+     "opts": [
+      "Economy",
+      "Efficiency",
+      "Effectiveness",
+      "Equity"
+     ],
+     "answer": 2,
+     "say": "Quick check. Cycling journeys rose by twenty per cent after the lanes opened. Which E is that? Pause and pick.",
+     "reveal": "It's C, effectiveness. It measures an outcome against the objective."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You own 1,000 shares in a company. The directors want to buy a bigger head office with a gym and a rooftop garden. Is that good for you? What would you want them to do instead?",
+   "It depends on whether it creates value. A smarter office may help recruit staff, but if it's mainly for the directors' comfort, it's an agency cost: your money spent on their interests. Shareholders want investments that earn more than their cost of capital. Introduces the objective of shareholder wealth and agency theory."
+  ],
+  "acts": [
+   [
+    "Classify each as an investment, financing or dividend decision for Kestrel: (a) build a battery assembly line; (b) issue $20m of loan notes; (c) buy back shares; (d) hold more inventory of motors; (e) cut the dividend to fund growth.",
+    "(a) Investment; (b) financing; (c) financing/dividend (returns cash to shareholders); (d) investment, short-term (working capital); (e) dividend, linked to financing."
+   ],
+   [
+    "Kestrel's CEO wants to double EPS in three years by borrowing to buy back shares. Explain why this may not maximise shareholder wealth.",
+    "EPS rises because there are fewer shares, but borrowing raises financial risk, so shareholders' required return rises and the share price may not. Nothing new is created: no new investment, just more risk. Profit and EPS ignore risk and timing."
+   ],
+   [
+    "List four stakeholder groups at Kestrel. For each, suggest one way their objectives might conflict with shareholders'.",
+    "Employees (pay rises cut profit); lenders (want low risk, shareholders may want risky growth); customers (want lower prices); community (wants the factory to stay in Coventry when production abroad is cheaper); government (tax, environmental rules)."
+   ],
+   [
+    "Last year Kestrel's EPS was 27c and DPS 11.5c; this year 30c and 12c. The share price rose from $3.90 to $4.20. Calculate the growth in EPS and DPS, the dividend payout ratio and TSR.",
+    "EPS growth 11.1%; DPS growth 4.3%; payout 12 ÷ 30 = 40%; TSR (0.30 + 0.12) ÷ 3.90 = 10.8%."
+   ],
+   [
+    "Design a reward package for Kestrel's finance director that encourages long-term shareholder wealth. Explain one weakness of your design.",
+    "E.g. modest salary; bonus on cash flow and ROCE targets; share options vesting after 3–5 years if TSR beats a peer group; shares held for 2 years after vesting. Weakness: TSR is affected by the market and luck; targets can be gamed; options encourage excess risk."
+   ],
+   [
+    "Suggest one economy, one efficiency and one effectiveness measure for Midlands Active Travel's bike-hire scheme.",
+    "Economy: purchase cost per bike or maintenance cost per hour. Efficiency: hires per bike per day; cost per hire. Effectiveness: % of hires replacing car journeys; users' satisfaction; reduction in congestion or emissions."
+   ]
+  ],
+  "case": [
+   "The battery plant debate",
+   "Kestrel's board is split. Daniel Reeve, the chief executive, wants to build a $30m battery plant to secure supply, financed by a bank loan, and has said publicly that EPS will double by 2030. His bonus is 50% of salary if EPS grows 10% a year. Hannah Okafor, finance director, is worried about the loan and that shareholders' total return has lagged rivals for three years. The trade union wants guarantees that Coventry jobs are safe, and the bank has a covenant limiting gearing.",
+   [
+    "Identify the investment, financing and dividend issues.",
+    "Explain the agency issues in Daniel Reeve's reward package.",
+    "Identify the stakeholders and how their objectives conflict.",
+    "Recommend how Kestrel should judge whether the plant is a good idea."
+   ],
+   "Investment: the plant; financing: the loan, against gearing covenant; dividend: may be cut to fund it. Agency: EPS bonus encourages debt-financed growth whatever the risk, and short-term thinking; public EPS promise may drive the decision. Stakeholders: shareholders (wealth, risk), bank (covenant), union (jobs), customers (supply security). Judge on NPV at a risk-adjusted cost of capital (Lectures 6–8), effect on gearing and risk (Lecture 11), and TSR rather than EPS; change the bonus to long-term TSR and cash-flow measures."
+  ],
+  "exam": [
+   [
+    "Explain why shareholder wealth maximisation is generally regarded as a better objective for a company than profit maximisation.",
+    4,
+    "Wealth is measured by share price plus dividends, which reflect risk, timing and the long term (2). Profit is a single-period accounting measure, ignores risk and timing, can be manipulated, and short-term profit can be raised at the expense of long-term value (2)."
+   ],
+   [
+    "A company's share price was $5.00 at the start of the year and $5.30 at the end. A dividend of 20c was paid. EPS was 50c. Calculate the total shareholder return and the dividend payout ratio.",
+    2,
+    "TSR = (5.30 − 5.00 + 0.20) ÷ 5.00 = 10% (1). Payout = 20 ÷ 50 = 40% (1)."
+   ]
+  ],
+  "outcomes": [
+   "Explain the nature and purpose of financial management and its three decisions",
+   "Discuss shareholder wealth, profit and EPS as financial objectives",
+   "Identify stakeholders and explain agency theory",
+   "Measure achievement with ROCE, ROE, EPS, DPS and TSR",
+   "Explain how rewards and regulation align managers with shareholders",
+   "Discuss objectives and value for money in not-for-profit organisations"
+  ],
+  "take": [
+   "Invest, finance, pay dividends: three linked decisions",
+   "Maximise shareholder wealth, not just profit",
+   "Directors are agents of shareholders",
+   "TSR = (P1 − P0 + D1) ÷ P0",
+   "Long-term rewards and governance align interests",
+   "Not-for-profits: economy, efficiency, effectiveness"
+  ]
+ },
+ "ex": [
+  {
+   "type": "mcq",
+   "q": "Kestrel decides to keep 60% of its profit to fund a new factory. This is mainly the…",
+   "opts": [
+    "Investment decision",
+    "Financing decision",
+    "Dividend decision",
+    "Working capital decision"
+   ],
+   "a": 2,
+   "why": "Deciding how much profit to retain is the dividend decision, which is linked to financing.",
+   "video": "1.1"
+  },
+  {
+   "type": "sort",
+   "q": "Is each a weakness of profit maximisation as an objective?",
+   "cats": [
+    "Weakness",
+    "Not a weakness"
+   ],
+   "items": [
+    [
+     "Ignores risk",
+     0
+    ],
+    [
+     "Ignores the timing of cash flows",
+     0
+    ],
+    [
+     "Can be raised by cutting research",
+     0
+    ],
+    [
+     "Reflects the market's view of the future",
+     1
+    ],
+    [
+     "Is a short-term measure",
+     0
+    ]
+   ],
+   "why": "The share price, not profit, reflects the market's view of the future.",
+   "video": "1.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each stakeholder to its main interest.",
+   "pairs": [
+    [
+     "Shareholders",
+     "Dividends and share price growth"
+    ],
+    [
+     "Lenders",
+     "Interest and repayment"
+    ],
+    [
+     "Employees",
+     "Pay and job security"
+    ],
+    [
+     "Customers",
+     "Quality and price"
+    ]
+   ],
+   "why": "Each group's interest can conflict with others'.",
+   "video": "1.3"
+  },
+  {
+   "type": "num",
+   "q": "Operating profit is $9m. Equity is $40m and long-term debt is $20m. What is ROCE?",
+   "a": 15,
+   "unit": "%",
+   "why": "9 ÷ (40 + 20) = 15%.",
+   "video": "1.4",
+   "tol": 0.1
+  },
+  {
+   "type": "num",
+   "q": "A share was $3.00 a year ago and is $3.24 now. A dividend of 15c was paid. What is the total shareholder return?",
+   "a": 13,
+   "unit": "%",
+   "why": "(3.24 − 3.00 + 0.15) ÷ 3.00 = 13%.",
+   "video": "1.4",
+   "tol": 0.1
+  },
+  {
+   "type": "mcq",
+   "q": "Which reward is most likely to encourage long-term shareholder wealth?",
+   "opts": [
+    "An annual bonus on this year's profit",
+    "A bonus based on sales growth",
+    "Share options that vest after three years if TSR beats rivals",
+    "A fixed salary only"
+   ],
+   "a": 2,
+   "why": "It rewards long-term, relative share performance.",
+   "video": "1.5"
+  },
+  {
+   "type": "sort",
+   "q": "Economy, efficiency or effectiveness?",
+   "cats": [
+    "Economy",
+    "Efficiency",
+    "Effectiveness"
+   ],
+   "items": [
+    [
+     "Cost per tonne of asphalt",
+     0
+    ],
+    [
+     "Kilometres of lane per $1m",
+     1
+    ],
+    [
+     "Rise in cycling journeys",
+     2
+    ],
+    [
+     "Bike hires per bike per day",
+     1
+    ],
+    [
+     "Price paid for each hire bike",
+     0
+    ]
+   ],
+   "why": "Inputs (economy), outputs per input (efficiency), outcomes (effectiveness).",
+   "video": "1.6"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is a problem in measuring performance in a not-for-profit organisation?",
+   "opts": [
+    "It has no costs",
+    "Its objectives are many and hard to quantify",
+    "It has too many shareholders",
+    "It cannot use budgets"
+   ],
+   "a": 1,
+   "why": "Multiple, non-financial objectives are hard to measure.",
+   "video": "1.6"
+  }
+ ]
+}

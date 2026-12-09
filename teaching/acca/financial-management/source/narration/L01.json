@@ -1,0 +1,473 @@
+{
+ "intro": "Welcome to Lecture 1 of this course on ACCA Financial Management, learning outcomes A1 to A4. This first lecture sets the scene for everything that follows. We'll ask what financial management is for, what a company's financial objective should be, who else has a stake in the company, and how we measure whether objectives are being met. Most of this area is examined in objective test questions and in the discussion parts of section C questions, so the words matter as much as the numbers. Throughout the course we'll follow Kestrel Cycles, a listed company in Coventry that designs and builds electric bikes: the Urban for commuters, the Trail for mountain riders, and the Cargo for delivery firms. Its finance director is Hannah Okafor, and its chief executive is Daniel Reeve.",
+ "outcomes": "By the end of this lecture you'll be able to explain the nature and purpose of financial management and its three decisions, discuss shareholder wealth, profit and earnings per share as financial objectives, identify stakeholders and explain agency theory, measure achievement with ROCE, ROE, EPS, DPS and total shareholder return, explain how rewards and regulation align managers with shareholders, and discuss objectives and value for money in not-for-profit organisations.",
+ "warmup": [
+  "Here's the warm-up. Imagine you own a thousand shares in a company. The directors want to spend some of the company's money on a bigger head office, with a gym and a rooftop garden. Is that good for you? And what would you rather they did? Pause and think about it.",
+  "It depends on whether the new office creates value. A better office might help the company recruit and keep good staff, and that could pay off. But if it's mainly for the directors' own comfort, then it's your money being spent on their interests. That's what we'll call an agency cost. As a shareholder, you'd want the directors to invest in projects that earn more than the return you could get elsewhere at the same risk, or to give you the money back as dividends. Keep that tension in mind: it runs through this whole lecture."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: what financial management is. Learning outcomes A1a and A1b.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Financial management",
+     "sub": [
+      "Planning, raising, using and controlling",
+      "funds to meet the organisation's objectives"
+     ],
+     "say": "Financial management is the planning, raising, using and controlling of funds, so that the organisation meets its objectives. For a company, that usually means creating wealth for its shareholders. It isn't about recording transactions, which is bookkeeping, or producing published accounts, which is financial accounting. It's about decisions."
+    },
+    {
+     "type": "compare",
+     "heading": "The three decisions",
+     "cols": [
+      "Question",
+      "Kestrel example"
+     ],
+     "rows": [
+      [
+       "Investment",
+       "What should we invest in?",
+       "A new battery assembly line"
+      ],
+      [
+       "Financing",
+       "Where does the money come from?",
+       "Bank loan, loan notes or shares"
+      ],
+      [
+       "Dividend",
+       "How much do we pay out?",
+       "Hold the dividend at 12c"
+      ]
+     ],
+     "say": "There are three main decisions. The investment decision is about which assets and projects to put money into: a new assembly line, a new warehouse, more inventory. The financing decision is about where that money comes from: retained profits, borrowing, or issuing new shares. And the dividend decision is how much of each year's profit to pay out to shareholders, and how much to keep in the business."
+    },
+    {
+     "type": "text",
+     "heading": "Why the decisions are linked",
+     "paras": [
+      "Retained profit is the main source of finance for most companies, so the dividend decision is also a financing decision.",
+      "The investment decision decides how much finance is needed.",
+      "The financing decision changes the risk, and so the return shareholders require, which changes which investments are worth making."
+     ],
+     "say": "These decisions can't be made in isolation. Retained profit is the biggest source of finance for most companies, so every dollar paid out as a dividend is a dollar that has to be raised some other way if Kestrel wants to invest. The investment decision sets how much money is needed. And the financing decision changes the company's risk, which changes the return shareholders require, which in turn changes which investments are worth making. We'll see that link in detail when we reach the cost of capital in Lectures 10 and 11."
+    },
+    {
+     "type": "compare",
+     "heading": "Financial management and accounting",
+     "cols": [
+      "Focus",
+      "Users"
+     ],
+     "rows": [
+      [
+       "Financial accounting",
+       "Past results, to standards",
+       "Shareholders, lenders"
+      ],
+      [
+       "Management accounting",
+       "Costs, budgets, control",
+       "Internal managers"
+      ],
+      [
+       "Financial management",
+       "Future funds and value",
+       "Board, treasurer"
+      ]
+     ],
+     "say": "How does financial management relate to accounting? Financial accounting records and reports what has happened, following accounting standards, mainly for people outside the business. Management accounting provides information for managers to plan and control the business: costs, budgets and variances. Financial management draws on both, but its focus is forward-looking: raising funds and using them to create value. Hannah Okafor needs all three: the published accounts that investors read, the management accounts that tell her which bikes make money, and the financial management tools to decide whether a new plant is worth building."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each of these as an investment, financing or dividend decision for Kestrel: building a battery assembly line; issuing twenty million dollars of loan notes; buying back shares; holding more motors in inventory; and cutting the dividend to fund growth. Pause the video.",
+    "The battery line is an investment decision. Issuing loan notes is a financing decision. A share buyback is a way of returning cash to shareholders, so it's linked to both the financing and dividend decisions. Holding more inventory is an investment decision too, but a short-term one: it's part of working capital management, which we'll cover in Lectures 3 to 5. And cutting the dividend to fund growth is a dividend decision that's also a financing decision. Notice how often the categories overlap."
+   ]
+  },
+  {
+   "open": "Topic two: financial objectives. Learning outcomes A2a and A2b.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Shareholder wealth maximisation",
+     "sub": [
+      "The primary financial objective of a company:",
+      "maximise dividends plus the value of the shares"
+     ],
+     "say": "In financial management we assume that the primary financial objective of a company is to maximise the wealth of its ordinary shareholders. Shareholders own the company and bear the most risk, because they're paid last. Their wealth comes from two things: the dividends they receive, and the market value of their shares. For a listed company like Kestrel, the share price is the best single measure of that wealth, because it reflects the market's view of all future dividends, their timing, and their risk."
+    },
+    {
+     "type": "compare",
+     "heading": "Profit maximisation: the problems",
+     "cols": [
+      "Why it falls short"
+     ],
+     "rows": [
+      [
+       "Time period",
+       "One year; ignores the future"
+      ],
+      [
+       "Risk",
+       "A riskier profit counts the same"
+      ],
+      [
+       "Timing",
+       "Ignores when cash arrives"
+      ],
+      [
+       "Measurement",
+       "Depends on accounting policies"
+      ]
+     ],
+     "say": "Why not simply maximise profit? There are four problems. First, profit is measured over a single year, so managers can increase it by cutting spending on training, research or maintenance, damaging future profits. Second, profit ignores risk: a profit of ten million from a safe business and ten million from a very risky one count the same. Third, it ignores timing: a dollar received now is worth more than a dollar in five years. And fourth, profit depends on accounting choices, such as depreciation methods, so it can be managed."
+    },
+    {
+     "type": "text",
+     "heading": "Earnings per share growth",
+     "paras": [
+      "EPS = profit after tax and preference dividends ÷ number of ordinary shares.",
+      "Often used as a target by listed companies and analysts.",
+      "It can be raised by borrowing to buy back shares, or by acquisitions that add risk, without creating value."
+     ],
+     "say": "Earnings per share growth is popular with listed companies and analysts. EPS is profit attributable to ordinary shareholders divided by the number of shares. But it has the same weaknesses as profit, plus one more. EPS can be increased by borrowing to buy back shares: fewer shares means higher EPS, but the extra debt makes the shares riskier. If shareholders demand a higher return to compensate, the share price may not rise at all. So EPS growth isn't the same as wealth creation."
+    },
+    {
+     "type": "flow",
+     "heading": "From corporate objectives to targets",
+     "items": [
+      "Mission: clean transport",
+      "Objective: shareholder wealth",
+      "Grow dividends; gearing < 40%",
+      "Strategy: expand in Europe",
+      "Target: ROCE above 14%"
+     ],
+     "say": "Financial objectives sit within a company's wider corporate objectives and strategy. Kestrel's mission is affordable, clean transport. Its corporate objective is to maximise shareholder wealth. Its financial objectives include growing the dividend every year and keeping gearing below forty per cent. Its strategy is to grow by expanding into Europe. And its targets, like a return on capital above fourteen per cent, let the board check progress. Non-financial objectives, like employee welfare and product quality, sit alongside these, and often support them in the long run."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's chief executive wants to double earnings per share within three years by borrowing money to buy back shares. Explain why this may not maximise shareholder wealth. Pause the video.",
+    "EPS will rise because the same profit, less the extra interest, is shared among fewer shares. But nothing new has been created: there's no new investment, no extra sales. What has changed is risk. More debt means more financial risk for shareholders, so they'll demand a higher return, and that can hold the share price back or even push it down. EPS ignores risk, so it can rise while shareholders become no better off, or worse off."
+   ]
+  },
+  {
+   "open": "Topic three: stakeholders and agency theory. Learning outcomes A3a to A3c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Stakeholder groups",
+     "cols": [
+      "Objectives"
+     ],
+     "rows": [
+      [
+       "Internal: directors, employees",
+       "Pay, bonuses, security, status"
+      ],
+      [
+       "Connected: shareholders, lenders",
+       "Returns, repayment, low risk"
+      ],
+      [
+       "Connected: customers, suppliers",
+       "Quality, price, prompt payment"
+      ],
+      [
+       "External: government, community",
+       "Tax, jobs, environment"
+      ]
+     ],
+     "say": "A stakeholder is any group with an interest in what an organisation does. Internal stakeholders are the directors and employees. Connected stakeholders have a financial relationship with the company: shareholders, lenders, customers and suppliers. External stakeholders include the government, regulators, pressure groups and the local community. Each has its own objectives."
+    },
+    {
+     "type": "text",
+     "heading": "Conflicts between stakeholders",
+     "paras": [
+      "Employees v shareholders: pay rises reduce profit.",
+      "Lenders v shareholders: shareholders may prefer risky projects, lenders want safety.",
+      "Customers v shareholders: lower prices or higher quality cost money.",
+      "Community v shareholders: moving production abroad may cut costs but lose local jobs."
+     ],
+     "say": "These objectives often conflict. A pay rise for Kestrel's staff reduces profit for shareholders. Lenders want the company to be safe, so they'll be repaid, while shareholders may prefer risky projects with high potential returns. Customers want lower prices. And the community in Coventry wants Kestrel to keep the factory there, even if making the bikes abroad would be cheaper. The directors have to balance these. Most of the time, treating stakeholders well supports long-term shareholder wealth, but sometimes there is a real trade-off."
+    },
+    {
+     "type": "define",
+     "big": "Agency theory",
+     "sub": [
+      "A principal appoints an agent to act on its behalf;",
+      "the agent may act in its own interests"
+     ],
+     "say": "Agency theory describes the relationship between a principal and an agent. In a company, the shareholders are the principals. They appoint the directors as their agents to run the company. The problem is that directors may act in their own interests rather than the shareholders'. Directors have more information than shareholders, and shareholders can't watch everything they do. The costs that arise from this, including the cost of monitoring the directors, are called agency costs."
+    },
+    {
+     "type": "list",
+     "heading": "Signs of the agency problem",
+     "items": [
+      "Excessive pay and perks",
+      "Empire building: growth for its own sake",
+      "Rejecting risky but valuable projects",
+      "Short-termism to hit bonus targets",
+      "Resisting a takeover that would benefit shareholders"
+     ],
+     "say": "What does the agency problem look like? Directors may pay themselves too much, or enjoy perks. They may build empires, buying other companies to run something bigger, even when the price paid destroys value. They may be more risk averse than shareholders, because their job depends on the company, while shareholders hold diversified portfolios. They may chase short-term targets to earn bonuses. And they may resist a takeover bid that would benefit shareholders, because it would cost them their jobs. There's a second agency relationship too, between shareholders and lenders: shareholders, through the directors, might take risks with money the lenders have provided."
+    }
+   ],
+   "act": [
+    "Activity time. List four stakeholder groups at Kestrel. For each, suggest one way their objectives might conflict with those of the shareholders. Pause the video.",
+    "Employees want higher pay, which reduces profit. Lenders want low risk, while shareholders might prefer riskier growth. Customers want lower prices or longer warranties, which cost money. The community wants Kestrel to stay in Coventry, even if production abroad would be cheaper. You might also mention the government, which wants tax and environmental compliance, or suppliers, who want to be paid quickly while shareholders benefit from paying later."
+   ]
+  },
+  {
+   "open": "Topic four: measuring achievement. Learning outcome A3d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Kestrel's results, $m",
+     "rows": [
+      [
+       "Revenue",
+       180.0
+      ],
+      [
+       "Operating profit (PBIT)",
+       18.5
+      ],
+      [
+       "Interest",
+       -2.5
+      ],
+      [
+       "Profit before tax",
+       16.0
+      ],
+      [
+       "Tax at 25%",
+       -4.0
+      ],
+      [
+       "Profit after tax",
+       12.0,
+       "total"
+      ],
+      [
+       "Dividends paid",
+       -4.8
+      ]
+     ],
+     "say": "Here are Kestrel's results for the year, in millions. Revenue was a hundred and eighty million, and operating profit, which is profit before interest and tax, was eighteen and a half million. Interest was two and a half million, giving profit before tax of sixteen million. Tax at twenty-five per cent was four million, leaving twelve million of profit after tax. Kestrel paid dividends of four point eight million. The balance sheet shows equity of eighty-five million and long-term debt of forty million, and there are forty million shares."
+    },
+    {
+     "type": "compare",
+     "heading": "Ratios for objectives",
+     "cols": [
+      "Formula",
+      "Kestrel"
+     ],
+     "rows": [
+      [
+       "ROCE",
+       "PBIT ÷ (equity + debt)",
+       "18.5 ÷ 125 = 14.8%"
+      ],
+      [
+       "ROE",
+       "Profit after tax ÷ equity",
+       "12 ÷ 85 = 14.1%"
+      ],
+      [
+       "EPS",
+       "Earnings ÷ shares",
+       "12 ÷ 40 = 30c"
+      ],
+      [
+       "DPS",
+       "Dividends ÷ shares",
+       "4.8 ÷ 40 = 12c"
+      ]
+     ],
+     "say": "Four ratios help measure achievement. Return on capital employed is profit before interest and tax divided by capital employed, which is equity plus long-term debt: eighteen and a half over a hundred and twenty-five is fourteen point eight per cent. It measures how well all the long-term capital is used. Return on equity is profit after tax divided by equity: fourteen point one per cent, the return to shareholders' funds. Earnings per share is thirty cents, and dividend per share twelve cents."
+    },
+    {
+     "type": "formula",
+     "heading": "Total shareholder return",
+     "big": "TSR = (D1 + P1 − P0) ÷ P0",
+     "sub": [
+      "Dividend yield + capital gain",
+      "(0.12 + 4.20 − 3.90) ÷ 3.90 = 10.8%"
+     ],
+     "say": "The most direct measure of shareholder wealth is total shareholder return. It's the dividend received plus the change in share price, divided by the share price at the start of the year. Kestrel's share price rose from three dollars ninety to four dollars twenty, and it paid a dividend of twelve cents. So the return is forty-two cents on three ninety: ten point eight per cent. You can split that into the dividend yield, twelve over three ninety, three point one per cent, and the capital gain, thirty over three ninety, seven point seven per cent."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "Last year EPS was 27c and DPS 11.5c. Calculate the growth in each and the payout ratio this year.",
+     "a": "EPS growth (30 − 27) ÷ 27 = 11.1%; DPS growth 0.5 ÷ 11.5 = 4.3%; payout ratio 12 ÷ 30 = 40%.",
+     "say": "A worked example. Last year Kestrel's earnings per share were twenty-seven cents and its dividend per share eleven and a half cents. Calculate the growth in each, and this year's dividend payout ratio. Pause and try it.",
+     "reveal": "EPS grew by three cents on twenty-seven: eleven point one per cent. The dividend grew by half a cent on eleven and a half: four point three per cent. And the payout ratio, dividend over earnings, is twelve over thirty: forty per cent. So Kestrel keeps sixty per cent of its earnings to reinvest. When you interpret these, always compare: with last year, with competitors, and with the return shareholders require."
+    }
+   ],
+   "act": [
+    "Activity time. Using Kestrel's figures, calculate the dividend yield and the capital gain separately, and explain why total shareholder return might be negative in a year when profits rose. Pause the video.",
+    "The dividend yield is twelve cents over three ninety, three point one per cent, and the capital gain is thirty cents over three ninety, seven point seven per cent, together ten point eight. TSR can be negative even when profits rise, because the share price depends on expectations of the future. If the market expected profits to rise even more, or if interest rates rose so investors required higher returns, or if the whole stock market fell, the share price could fall by more than the dividend."
+   ]
+  },
+  {
+   "open": "Topic five: aligning managers with shareholders. Learning outcome A3e.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Managerial reward schemes",
+     "cols": [
+      "How it aligns",
+      "Risk"
+     ],
+     "rows": [
+      [
+       "Share options",
+       "Gain when price rises",
+       "Rewards market rises"
+      ],
+      [
+       "Performance bonus",
+       "Paid for hitting targets",
+       "Short-termism"
+      ],
+      [
+       "Long-term incentive plan",
+       "Shares after 3–5 years",
+       "Complex to design"
+      ]
+     ],
+     "say": "The first way to reduce the agency problem is to design directors' pay so that they gain when shareholders gain. Share options give directors the right to buy shares at a fixed price in the future. If the share price rises above that price, the options are valuable. Performance-related pay gives bonuses for hitting targets, like profit or return on capital. Long-term incentive plans award shares after three to five years if targets are met."
+    },
+    {
+     "type": "text",
+     "heading": "Designing good targets",
+     "paras": [
+      "Link rewards to long-term shareholder value, not one year's profit.",
+      "Use relative measures: beat a peer group, so a rising market alone isn't rewarded.",
+      "Use measures directors can influence but can't easily manipulate.",
+      "Require directors to hold shares for some years."
+     ],
+     "say": "Designing good rewards is hard. A bonus on this year's profit encourages short-termism and creative accounting. Share options can pay out just because the whole stock market rose, or can encourage excessive risk-taking, because directors share the upside but not the downside. Good schemes reward long-term value, measured relative to competitors, using measures that directors can influence but not easily manipulate, and require directors to keep holding shares so they stay aligned."
+    },
+    {
+     "type": "list",
+     "heading": "Corporate governance regulation",
+     "items": [
+      "Separate chair and chief executive",
+      "Independent non-executive directors",
+      "Audit, remuneration and nomination committees",
+      "Annual re-election of directors",
+      "Listing rules: disclosure and shareholder votes"
+     ],
+     "say": "The second way is regulation. Corporate governance codes, like the UK Corporate Governance Code, require a balance of power on the board: a chair separate from the chief executive, and enough independent non-executive directors. Remuneration committees of non-executives set directors' pay. Audit committees oversee financial reporting. Stock exchange listing rules require companies to disclose information, publish a remuneration report, and let shareholders vote on pay policy."
+    },
+    {
+     "type": "key",
+     "big": "Kestrel's scheme",
+     "sub": [
+      "Options vest after three years",
+      "only if TSR beats a group of rivals"
+     ],
+     "say": "Kestrel's directors receive share options that vest after three years, but only if Kestrel's total shareholder return beats that of a group of comparable companies. That deals with two problems at once: it's long term, and it's relative, so the directors aren't rewarded just because the market went up. Shareholders also have their own tools: they can vote against the remuneration report, and large institutional investors can engage directly with the board."
+    }
+   ],
+   "act": [
+    "Activity time. Design a reward package for Kestrel's finance director that encourages long-term shareholder wealth, and explain one weakness of your design. Pause the video.",
+    "A sensible package has a moderate basic salary, an annual bonus based on cash flow and return on capital, not just profit, and share awards that vest after three to five years only if Kestrel's TSR beats a peer group, with a requirement to hold the shares for two more years. A weakness: TSR is affected by things the director can't control, like market sentiment and luck, and any target can be gamed. Options in particular can encourage too much risk, because the director shares the gains but not the losses."
+   ]
+  },
+  {
+   "open": "Topic six: not-for-profit organisations. Learning outcomes A4a to A4c.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Objectives without profit",
+     "paras": [
+      "Not-for-profits include charities, public services and government bodies.",
+      "Their main objective is to provide a service, not to make profit.",
+      "Their financial objective: the best possible service from limited funds, or keeping costs within budget."
+     ],
+     "say": "Not-for-profit organisations include charities, public services like hospitals and schools, and government bodies. They don't have shareholders whose wealth they can maximise. Their main objective is to provide a service, and their financial objectives are about doing that within the money available: raising funds, keeping spending within budget, and getting the best service for that money. Midlands Active Travel, for example, is a public body that funds cycle lanes and a bike-hire scheme across the West Midlands."
+    },
+    {
+     "type": "compare",
+     "heading": "Value for money: the three Es",
+     "cols": [
+      "Definition",
+      "Measure"
+     ],
+     "rows": [
+      [
+       "Economy",
+       "Inputs at lowest cost for quality",
+       "Cost per km of lane"
+      ],
+      [
+       "Efficiency",
+       "Most output from inputs",
+       "Hires per bike per day"
+      ],
+      [
+       "Effectiveness",
+       "Outputs achieve objectives",
+       "% of car trips replaced"
+      ]
+     ],
+     "say": "The key idea is value for money, made up of the three Es. Economy means acquiring resources of the right quality at the lowest cost. Efficiency means getting the most output from those resources. And effectiveness means the outputs achieve the organisation's objectives. You can be economical and efficient but not effective: building cheap cycle lanes quickly in places nobody wants to cycle."
+    },
+    {
+     "type": "list",
+     "heading": "Measurement difficulties",
+     "items": [
+      "Several objectives, possibly conflicting",
+      "Outcomes, like health, hard to quantify",
+      "Benefits spread over many years",
+      "Many stakeholders: taxpayers, users, government",
+      "Spending constrained by budgets set politically"
+     ],
+     "say": "Measuring performance in a not-for-profit is difficult. There are usually several objectives, which may conflict, like reducing congestion and serving poorer areas. Many outcomes, like better health, are hard to quantify. Benefits arise over many years. There are many stakeholders, from taxpayers to users to ministers. And budgets are often set politically rather than by need. So not-for-profits use a range of financial and non-financial measures, and compare them over time and with similar bodies."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "Midlands Active Travel spent $12m building 30km of lanes last year, against a budget of $13.5m for 28km. Comment on economy and efficiency.",
+     "a": "Spent under budget (economy, if quality held); cost per km $400,000 v budget $482,000 (efficiency better).",
+     "say": "A worked example. Midlands Active Travel spent twelve million building thirty kilometres of lanes, against a budget of thirteen and a half million for twenty-eight kilometres. Comment on economy and efficiency. Pause and try it.",
+     "reveal": "It spent less than budget, which suggests economy, as long as quality wasn't cut. Cost per kilometre was twelve million over thirty, four hundred thousand dollars, against a budgeted thirteen and a half over twenty-eight, about four hundred and eighty-two thousand. So it was more efficient too. But we don't yet know if it was effective: we'd need to know whether people actually use the lanes, and whether car journeys fell."
+    }
+   ],
+   "act": [
+    "Activity time. Suggest one economy, one efficiency and one effectiveness measure for Midlands Active Travel's bike-hire scheme. Pause the video.",
+    "For economy: the purchase price paid per bike, or maintenance cost per bike. For efficiency: the number of hires per bike per day, or the cost per hire. For effectiveness: the percentage of hires that replace a car journey, user satisfaction, or a fall in congestion or emissions in the areas served. Effectiveness is usually hardest to measure, but it's the one that matters most."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: the battery plant debate. Kestrel's board is split. Daniel Reeve, the chief executive, wants to build a thirty million dollar battery plant to secure the supply of battery packs, financed by a bank loan. He has told investors that earnings per share will double by twenty thirty. His bonus is half his salary if EPS grows by ten per cent a year. Hannah Okafor, the finance director, is worried about the loan, and points out that Kestrel's total shareholder return has lagged its rivals for three years. The trade union wants guarantees that Coventry jobs are safe. And the bank has a covenant limiting Kestrel's gearing. There are four questions. One: identify the investment, financing and dividend issues. Two: explain the agency issues in Daniel Reeve's reward package. Three: identify the stakeholders and how their objectives conflict. Four: recommend how Kestrel should judge whether the plant is a good idea. Pause the video and work through them.",
+  "Question one. The investment decision is whether to build the plant. The financing decision is how to pay for it: a thirty million dollar loan, which may breach the gearing covenant, or perhaps equity. And the dividend decision is linked: Kestrel might cut its dividend to retain more profit and borrow less.",
+  "Question two. Daniel's bonus is tied to EPS growth, which encourages exactly this kind of debt-financed expansion, because borrowing raises EPS as long as the plant earns more than the interest, regardless of the extra risk. It's also short term: ten per cent growth every year. And having promised the market that EPS will double, he has a personal reason to push the project through. That's the agency problem: his rewards aren't aligned with long-term shareholder wealth.",
+  "Question three. Shareholders want wealth, but they've seen weak returns, so they may welcome growth but worry about risk. The bank wants its covenant respected. The union wants job security, which the plant might help, if it's in Coventry. Customers want reliable supply of bikes. These conflict where the plant's risk, or its financing, threatens the lenders, or where cheaper overseas production threatens jobs.",
+  "Question four. Kestrel should judge the plant by its net present value, discounted at a cost of capital that reflects its risk, which we'll learn to calculate in Lectures 6 to 8 and 10 to 11. It should check the effect on gearing and the covenant, and on financial risk. And it should judge success by total shareholder return, not EPS. The board should also change Daniel's bonus to long-term, relative measures like TSR against rivals, and cash-flow based targets."
+ ],
+ "case_a": [
+  "Investment: the plant; financing: loan v covenant; dividend: retain more",
+  "EPS bonus rewards debt-funded growth and short-termism",
+  "Shareholders, bank, union, customers conflict over risk and jobs",
+  "Use NPV at a risk-adjusted rate; check gearing; reward TSR"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain why shareholder wealth maximisation is generally regarded as a better objective for a company than profit maximisation. Pause and plan your answer.",
+   "Two marks for explaining shareholder wealth: it's measured by dividends and the share price, and the share price reflects the market's view of all future cash flows, their timing and their risk, so it's a long-term measure. Two marks for the problems with profit: it's a single-period accounting measure, it ignores risk and the timing of cash flows, it can be raised in the short term by cutting investment at the expense of long-term value, and it depends on accounting policies."
+  ],
+  [
+   "Question two, two marks. A company's share price was five dollars at the start of the year and five dollars thirty at the end. A dividend of twenty cents was paid, and earnings per share were fifty cents. Calculate the total shareholder return and the dividend payout ratio. Pause the video.",
+   "Total shareholder return is the dividend plus the capital gain, twenty cents plus thirty cents, fifty cents, over the opening price of five dollars: ten per cent. The payout ratio is the dividend over earnings, twenty over fifty: forty per cent. One mark each."
+  ]
+ ],
+ "close": "Here are the takeaways. One: financial management makes three linked decisions: investment, financing and dividends. Two: the main financial objective of a company is to maximise shareholder wealth, which is better than profit or EPS because it reflects risk and timing. Three: directors are agents of the shareholders, and may pursue their own interests. Four: total shareholder return is the dividend plus the change in share price, over the opening price. Five: long-term, relative reward schemes and corporate governance help align directors with shareholders. And six: not-for-profits aim for value for money: economy, efficiency and effectiveness. Do the Lecture 1 exercises next. In Lecture 2 we look outward, at the economic environment and the financial markets that Kestrel works within. Thanks for watching."
+}

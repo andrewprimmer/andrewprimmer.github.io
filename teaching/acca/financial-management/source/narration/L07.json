@@ -1,0 +1,579 @@
+{
+ "intro": "Welcome to Lecture 7, on the internal rate of return, inflation and taxation, learning outcomes D1f, D1h, and D2a to D2c. In Lecture 6 we calculated a simple NPV. Real exam questions are more demanding: cash flows rise with inflation, often at different rates for sales and costs, and tax has to be paid on profits, with tax relief on capital spending. This lecture gives you the full section C investment appraisal technique. We'll start with the internal rate of return and how it compares with NPV, then add inflation, then tax. At the end, we'll re-appraise Kestrel's Cargo line properly.",
+ "outcomes": "By the end of this lecture you'll be able to calculate the internal rate of return by linear interpolation, discuss the relative merits of NPV and IRR, explain real and nominal rates and apply the Fisher equation, apply specific inflation rates in an NPV calculation, calculate tax on project cash flows and tax-allowable depreciation, and prepare an after-tax NPV using an after-tax discount rate.",
+ "warmup": [
+  "Here's the warm-up. Your savings account pays five per cent, and inflation is three per cent. Roughly how much richer are you in real terms after a year? Now suppose the interest is taxed at twenty per cent. What's your real return now? Pause and think.",
+  "Before tax, your money grows by five per cent, but prices rise by three, so your real return is about one point oh five over one point oh three, minus one: one point nine per cent. After twenty per cent tax, you keep four per cent, and your real return is one point oh four over one point oh three, minus one: about one per cent. So inflation and tax together take a five per cent return down to one. Investment appraisal has to allow for both, and that's what this lecture is about."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: the internal rate of return. Learning outcome D1f.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Internal rate of return",
+     "sub": [
+      "The discount rate at which the NPV of a project is zero:",
+      "the project's own rate of return"
+     ],
+     "say": "The internal rate of return, or IRR, is the discount rate at which a project's net present value is exactly zero. Think of it as the project's own rate of return, the highest cost of capital it could bear and still break even. The decision rule: accept a project if its IRR is higher than the cost of capital. For a normal project, with an outflow followed by inflows, that's the same as saying its NPV at the cost of capital is positive."
+    },
+    {
+     "type": "table",
+     "heading": "Cargo line NPV at 20%, $m",
+     "rows": [
+      [
+       "Year 0",
+       -5.0,
+       1.0,
+       -5.0
+      ],
+      [
+       "Year 1",
+       1.2,
+       0.833,
+       1.0
+      ],
+      [
+       "Year 2",
+       1.6,
+       0.694,
+       1.11
+      ],
+      [
+       "Year 3",
+       1.8,
+       0.579,
+       1.042
+      ],
+      [
+       "Year 4",
+       1.6,
+       0.482,
+       0.771
+      ],
+      [
+       "Year 5",
+       1.7,
+       0.402,
+       0.683
+      ],
+      [
+       "NPV",
+       "",
+       "",
+       -0.393,
+       "total"
+      ]
+     ],
+     "say": "To find the IRR, we need two NPVs: one positive and one negative. At ten per cent, the Cargo line's NPV was plus point nine one three million. So we need a higher rate to get a negative NPV. At twenty per cent, the present values total four point six oh seven million, and the NPV is minus point three nine three million. So the IRR is somewhere between ten and twenty per cent.",
+     "cols": [
+      "Cash",
+      "DF 20%",
+      "PV"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Linear interpolation",
+     "big": "IRR ≈ a + [NPVa ÷ (NPVa − NPVb)] × (b − a)",
+     "sub": [
+      "10 + [0.913 ÷ (0.913 + 0.393)] × (20 − 10)",
+      "= 10 + 0.699 × 10 = 17.0%"
+     ],
+     "say": "The interpolation formula is on the formula sheet. a is the lower rate, b the higher, and NPV a and NPV b the NPVs at each. Notice that NPV a minus NPV b, with a negative NPV b, means adding the two numbers together. For the Cargo line: ten plus point nine one three over one point three oh six, times ten. That's ten plus six point nine nine: about seventeen per cent. Since seventeen is above Kestrel's ten per cent cost of capital, the project is acceptable."
+    },
+    {
+     "type": "text",
+     "heading": "Tips for the exam",
+     "paras": [
+      "Choose a second rate likely to give the opposite sign.",
+      "The closer the two rates are to the IRR, the more accurate the estimate.",
+      "Interpolation slightly overstates the true IRR, because the NPV curve is convex.",
+      "You can also extrapolate from two positive NPVs, but it's less accurate."
+     ],
+     "say": "Some exam tips. Pick your second rate sensibly: if the NPV at ten per cent is large and positive, jump to twenty or more. The closer your two rates are to the true IRR, the more accurate the estimate, because the NPV curve isn't straight; the true IRR here is about sixteen point six per cent. Straight-line interpolation slightly overstates it, because the curve bows. Examiners accept any reasonable estimate, as long as your method is right. And if you happen to get two positive NPVs, you can still extrapolate with the same formula."
+    }
+   ],
+   "act": [
+    "Activity time. The eight hundred thousand dollar project from Lecture 6 has an NPV of plus ninety-seven thousand three hundred dollars at ten per cent, and minus twelve thousand one hundred at fifteen per cent. Estimate its IRR. Pause the video.",
+    "IRR is ten plus ninety-seven point three over ninety-seven point three plus twelve point one, times five. Ninety-seven point three over a hundred and nine point four is point eight eight nine. Times five is four point four five. So the IRR is about fourteen point four per cent, comfortably above the ten per cent cost of capital."
+   ]
+  },
+  {
+   "open": "Topic two: NPV versus IRR. Learning outcome D1h.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Comparing NPV and IRR",
+     "cols": [
+      "NPV",
+      "IRR"
+     ],
+     "rows": [
+      [
+       "Result",
+       "Absolute gain in $",
+       "Relative return in %"
+      ],
+      [
+       "Size of project",
+       "Taken into account",
+       "Ignored"
+      ],
+      [
+       "Reinvestment assumption",
+       "Cost of capital",
+       "The IRR itself"
+      ],
+      [
+       "Non-conventional flows",
+       "One NPV",
+       "Several or no IRRs"
+      ],
+      [
+       "Changing discount rates",
+       "Easily handled",
+       "Hard to compare"
+      ]
+     ],
+     "say": "NPV and IRR are both discounted cash flow methods, so they share the big advantages: they use cash, allow for the time value of money and cover the whole project. For a single project with conventional cash flows, they always give the same accept or reject decision. But they differ in important ways. NPV gives an absolute dollar gain, directly linked to shareholder wealth. IRR gives a percentage, which ignores the size of the project. NPV assumes cash flows are reinvested at the cost of capital; IRR implicitly assumes reinvestment at the IRR, which may be unrealistically high. If the cash flows change sign more than once, there can be several IRRs, or none. And if the cost of capital is expected to change over time, NPV handles it easily, but IRR has nothing to compare against."
+    },
+    {
+     "type": "table",
+     "heading": "Mutually exclusive projects, $000",
+     "rows": [
+      [
+       "Project A: investment",
+       2000
+      ],
+      [
+       "Project A: NPV at 10%",
+       500
+      ],
+      [
+       "Project A: IRR",
+       "18%"
+      ],
+      [
+       "Project B: investment",
+       800
+      ],
+      [
+       "Project B: NPV at 10%",
+       300
+      ],
+      [
+       "Project B: IRR",
+       "25%"
+      ]
+     ],
+     "say": "The real problem arises with mutually exclusive projects, where choosing one rules out the other. Kestrel has one site in its Coventry factory, and two possible uses. Project A, a large battery assembly area, costs two million, with an NPV of five hundred thousand and an IRR of eighteen per cent. Project B, a smaller servicing centre, costs eight hundred thousand, with an NPV of three hundred thousand and an IRR of twenty-five per cent. IRR ranks B first. NPV ranks A first."
+    },
+    {
+     "type": "key",
+     "big": "Choose the higher NPV",
+     "sub": [
+      "A adds $500,000 to shareholder wealth;",
+      "B adds only $300,000"
+     ],
+     "say": "The correct choice is A, the higher NPV. Shareholders are two hundred thousand dollars better off with A, even though its percentage return is lower. IRR prefers B because it's small and quick, but a high return on a small sum can be worth less than a lower return on a large one. Would you rather earn fifty per cent on ten dollars, or twenty per cent on a thousand?"
+    },
+    {
+     "type": "list",
+     "heading": "Why IRR is still popular",
+     "items": [
+      "Managers find percentages intuitive",
+      "Easy to compare with a hurdle rate or borrowing rate",
+      "Can be calculated without knowing the cost of capital",
+      "The gap above the cost of capital shows the safety margin"
+     ],
+     "say": "Even so, IRR remains popular with managers. Percentages are intuitive, and easy to compare with a hurdle rate or the cost of borrowing. You can calculate an IRR without first agreeing what the cost of capital is. And the gap between IRR and the cost of capital gives a feel for how much could go wrong before the project becomes unprofitable. The sensible approach is to report both, but decide on NPV."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel must choose between two projects for one site. Project X costs one million, with an NPV of two hundred and forty thousand and an IRR of nineteen per cent. Project Y costs three million, with an NPV of four hundred and ten thousand and an IRR of fifteen per cent. The cost of capital is ten per cent. Which should Kestrel choose and why? And why might managers prefer X? Pause the video.",
+    "Kestrel should choose Y, because it has the higher NPV and adds a hundred and seventy thousand dollars more to shareholder wealth. IRR is misleading here because it ignores the size of the projects. Managers might still prefer X: it has a higher percentage return, needs less money, and leaves more room for error. And if capital is limited, X might allow Kestrel to do other projects too. We'll look at capital rationing in Lecture 8."
+   ]
+  },
+  {
+   "open": "Topic three: real and nominal rates. Learning outcome D2a.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Real and nominal",
+     "cols": [
+      "Definition",
+      "Kestrel"
+     ],
+     "rows": [
+      [
+       "Nominal (money) rate",
+       "Includes inflation",
+       "10% cost of capital"
+      ],
+      [
+       "Real rate",
+       "Excludes inflation",
+       "6.8%"
+      ],
+      [
+       "Nominal cash flows",
+       "Actual dollars expected",
+       "Inflated forecasts"
+      ],
+      [
+       "Real cash flows",
+       "In today's prices",
+       "Current price forecasts"
+      ]
+     ],
+     "say": "Inflation affects both the cash flows and the discount rate. A nominal, or money, cash flow is the actual number of dollars expected, including inflation. A real cash flow is expressed in today's prices. Similarly, a nominal interest rate or cost of capital includes a premium for inflation, while a real rate doesn't. The rates you see quoted in the market, and the cost of capital calculated from market data, are nominal."
+    },
+    {
+     "type": "formula",
+     "heading": "The Fisher equation",
+     "big": "(1 + i) = (1 + r)(1 + h)",
+     "sub": [
+      "i = nominal rate, r = real rate, h = general inflation",
+      "Real: 1.10 ÷ 1.03 − 1 = 6.8%"
+     ],
+     "say": "The Fisher equation links the two, and it's on the formula sheet. One plus the nominal rate equals one plus the real rate, times one plus the general rate of inflation. Kestrel's nominal cost of capital is ten per cent, and general inflation is three per cent. So one plus the real rate is one point one oh divided by one point oh three: one point oh six eight. The real rate is six point eight per cent. Don't just subtract: ten minus three gives seven, which is close but not exact."
+    },
+    {
+     "type": "text",
+     "heading": "Two consistent methods",
+     "paras": [
+      "Nominal method: inflate each cash flow to money terms, discount at the nominal rate.",
+      "Real method: leave cash flows in today's prices, discount at the real rate.",
+      "Both give the same NPV if all cash flows inflate at the general rate.",
+      "Never mix: real flows at a nominal rate understate NPV."
+     ],
+     "say": "There are two consistent ways to handle inflation. The nominal method inflates every cash flow to the money amounts expected and discounts them at the nominal rate. The real method leaves cash flows in today's prices and discounts them at the real rate. If all cash flows rise at the general rate of inflation, the two methods give exactly the same NPV. The cardinal sin is mixing them: discounting real cash flows at a nominal rate double-penalises the project and understates its NPV."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "A project generates $1m a year for 3 years in today's prices, all inflating at 3.5%. The real cost of capital is 6%. Show that both methods give the same present value.",
+     "a": "Real: 1m × 2.673 = $2.673m. Nominal rate 1.06 × 1.035 − 1 = 9.71%; nominal flows 1.035, 1.071, 1.109; PV 0.943 + 0.890 + 0.840 = $2.673m.",
+     "say": "A worked example. A project generates one million dollars a year for three years, in today's prices, all inflating at three and a half per cent. The real cost of capital is six per cent. Show that both methods give the same present value. Pause and try it.",
+     "reveal": "Real method: one million times the three-year annuity factor at six per cent, two point six seven three: two point six seven three million. Nominal method: first, the nominal rate is one point oh six times one point oh three five, minus one: nine point seven one per cent. The nominal cash flows are one point oh three five million, one point oh seven one and one point one oh nine. Discount each at nine point seven one per cent and you get point nine four three, point eight nine oh and point eight four oh, which also total two point six seven three million. Same answer, as it should be."
+    }
+   ],
+   "act": [
+    "Activity time. Explain why, in practice, the nominal method is usually safer than the real method. Pause the video.",
+    "The real method only works if every cash flow rises at the general rate of inflation. In practice, sales prices, materials, wages and overheads often inflate at different rates. And some cash flows don't inflate at all: the tax savings on tax-allowable depreciation are based on the original cost of the asset, and fixed contract payments are fixed in money terms. The nominal method handles all of these correctly, because you inflate each item at its own rate, or not at all, and discount at the nominal rate."
+   ]
+  },
+  {
+   "open": "Topic four: specific inflation in NPV. Learning outcome D2a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Specific inflation rates",
+     "paras": [
+      "Different items rise at different rates: sales prices, materials, labour, overheads.",
+      "Inflate each item at its own rate: today's price × (1 + rate)ⁿ.",
+      "Discount the resulting nominal cash flows at the nominal cost of capital.",
+      "Watch the start point: is year 1 already inflated?"
+     ],
+     "say": "Exam questions usually give different inflation rates for different items: for example, selling prices rising at four per cent, materials at six and labour at five. Each item must be inflated separately, from its current price, using one plus its own rate to the power of the year. Then add them up to get the nominal net cash flow, and discount at the nominal cost of capital. Read carefully whether the figures you're given are in today's prices, which need inflating from year one, or already in year one prices."
+    },
+    {
+     "type": "table",
+     "heading": "Urban Plus: nominal cash flows, $m",
+     "rows": [
+      [
+       "Sales: 3.0 × 1.04ⁿ",
+       3.12,
+       3.245,
+       3.375
+      ],
+      [
+       "Costs: 1.8 × 1.06ⁿ",
+       -1.908,
+       -2.022,
+       -2.144
+      ],
+      [
+       "Net cash flow",
+       1.212,
+       1.222,
+       1.231,
+       "total"
+      ],
+      [
+       "DF at 10%",
+       0.909,
+       0.826,
+       0.751
+      ],
+      [
+       "Present value",
+       1.102,
+       1.01,
+       0.924,
+       "total"
+      ]
+     ],
+     "say": "Here's Kestrel's Urban Plus project, a premium commuter bike. It needs three million of investment. In today's prices, it would earn sales of three million and costs of one point eight million a year for three years. Sales prices are expected to rise at four per cent a year, but costs at six. Year one sales are three million times one point oh four, three point one two. Year one costs are one point eight times one point oh six, one point nine oh eight. In year two, sales are three point two four five and costs two point oh two two, and so on. The present values at Kestrel's nominal ten per cent total three point oh three six million. Less the three million investment, the NPV is just thirty-six thousand dollars.",
+     "cols": [
+      "Y1",
+      "Y2",
+      "Y3"
+     ]
+    },
+    {
+     "type": "key",
+     "big": "The squeeze",
+     "sub": [
+      "Costs rising faster than prices",
+      "erode the margin every year"
+     ],
+     "say": "Look at what's happening. In today's prices, the project would earn one point two million a year. But because costs rise faster than prices, the margin is squeezed every year, and the NPV is close to zero. If Kestrel had wrongly used one inflation rate for everything, it would have overstated the project's value. This is why specific inflation matters, and why examiners love it."
+    },
+    {
+     "type": "text",
+     "heading": "Working capital and inflation",
+     "paras": [
+      "Working capital is often a % of next year's sales.",
+      "As sales inflate, working capital rises, so each year's increase is an outflow.",
+      "Only the incremental change each year is a cash flow.",
+      "All of it is released at the end of the project."
+     ],
+     "say": "Working capital interacts with inflation too. Questions often say working capital is a percentage of the following year's sales. As sales rise with inflation, so does working capital, and each year's increase is an extra cash outflow. Be careful to include only the change each year, not the whole balance. At the end of the project, the full amount is released as an inflow. A neat layout is a separate working for working capital, showing the balance each year and the change."
+    }
+   ],
+   "act": [
+    "Activity time. Rework the Urban Plus NPV if costs inflate at only three per cent instead of six. What does this show? Pause the video.",
+    "Costs become one point eight five four, one point nine one oh and one point nine six seven million in years one to three. Net cash flows are one point two six six, one point three three five and one point four oh eight. At ten per cent, the present values are about one point one five one, one point one oh three and one point oh five seven, a total of three point three one one. So the NPV rises to about three hundred and eleven thousand dollars, almost nine times the previous figure. The NPV is very sensitive to the difference between price and cost inflation, so Kestrel should test it, and think about whether it can pass cost increases on to customers."
+   ]
+  },
+  {
+   "open": "Topic five: tax and tax-allowable depreciation. Learning outcome D2b.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Tax in investment appraisal",
+     "items": [
+      "Tax on the extra taxable profit: operating cash flows × tax rate",
+      "Tax relief on capital spending: tax-allowable depreciation",
+      "Timing: same year, or one year in arrears, as the question says",
+      "Assume the company has other profits to absorb any tax losses"
+     ],
+     "say": "Tax affects projects in two ways. First, the extra operating cash flows are taxable, so tax is a cash outflow equal to the cash flow times the tax rate. Second, the government gives relief on capital spending through tax-allowable depreciation, also called capital allowances, which reduce taxable profits and so save tax. Accounting depreciation is ignored, because the tax authority uses its own rules. The question will tell you whether tax is paid in the same year the profit arises, or a year later. And assume the company has other profits, so any tax loss on the project saves tax elsewhere in the group."
+    },
+    {
+     "type": "table",
+     "heading": "$2m machine: tax-allowable depreciation",
+     "rows": [
+      [
+       "Year 1: 25% × 2,000,000",
+       500000
+      ],
+      [
+       "  Written-down value",
+       1500000,
+       "indent"
+      ],
+      [
+       "Year 2: 25% × 1,500,000",
+       375000
+      ],
+      [
+       "  Written-down value",
+       1125000,
+       "indent"
+      ],
+      [
+       "Year 3: 25% × 1,125,000",
+       281250
+      ],
+      [
+       "Year 4: 843,750 − 400,000 sale",
+       443750,
+       "total"
+      ]
+     ],
+     "say": "The usual exam basis is twenty-five per cent on a reducing balance. Take a machine costing two million dollars, used for four years and sold for four hundred thousand. In year one, the allowance is twenty-five per cent of two million: five hundred thousand, leaving a written-down value of one and a half million. In year two, twenty-five per cent of that: three hundred and seventy-five thousand. In year three, two hundred and eighty-one thousand two hundred and fifty, leaving eight hundred and forty-three thousand seven hundred and fifty. In year four, the machine is sold, so there's no normal allowance. Instead, there's a balancing allowance: the written-down value less the sale proceeds, four hundred and forty-three thousand seven hundred and fifty."
+    },
+    {
+     "type": "text",
+     "heading": "Balancing allowances and charges",
+     "paras": [
+      "In the year of sale: compare sale proceeds with written-down value.",
+      "Proceeds below WDV: balancing allowance, which saves tax.",
+      "Proceeds above WDV: balancing charge, which is taxed.",
+      "Check: total allowances = cost − sale proceeds."
+     ],
+     "say": "In the final year, compare the sale proceeds with the written-down value. If the proceeds are lower, there's a balancing allowance, which saves tax. If they're higher, there's a balancing charge, which is taxed. A useful check: total allowances over the life always equal cost less sale proceeds. Here, five hundred, plus three seventy-five, plus two eighty-one and a quarter, plus four forty-three and three quarters, makes one point six million, which is two million less four hundred thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Tax savings at 25%",
+     "rows": [
+      [
+       "Year 1: 25% × 500,000",
+       125000
+      ],
+      [
+       "Year 2: 25% × 375,000",
+       93750
+      ],
+      [
+       "Year 3: 25% × 281,250",
+       70313
+      ],
+      [
+       "Year 4: 25% × 443,750",
+       110938
+      ],
+      [
+       "Total: 25% × 1,600,000",
+       400000,
+       "total"
+      ]
+     ],
+     "say": "The tax saved each year is the allowance times the tax rate. At twenty-five per cent, that's a hundred and twenty-five thousand in year one, ninety-three thousand seven hundred and fifty in year two, seventy thousand three hundred and thirteen in year three, and a hundred and ten thousand nine hundred and thirty-eight in year four: four hundred thousand in total. If tax is paid a year in arrears, each saving moves one year later, so the year-one allowance saves tax in year two, and the project's cash flows run to year five. A common exam trap: the first allowance is claimed in year one, not year zero, unless the question says otherwise."
+    }
+   ],
+   "act": [
+    "Activity time. A six-hundred-thousand-dollar machine gets twenty-five per cent reducing balance allowances, and is sold for a hundred and fifty thousand after three years. Tax is twenty-five per cent, paid in the year profits arise. Calculate the allowances and tax savings each year. Pause the video.",
+    "Year one: twenty-five per cent of six hundred thousand, a hundred and fifty thousand, leaving four hundred and fifty. Year two: a hundred and twelve thousand five hundred, leaving three hundred and thirty-seven thousand five hundred. Year three is the year of sale, so the balancing allowance is three hundred and thirty-seven thousand five hundred less a hundred and fifty thousand: a hundred and eighty-seven thousand five hundred. Total allowances are four hundred and fifty thousand, cost less proceeds. Tax savings at twenty-five per cent are thirty-seven thousand five hundred, twenty-eight thousand one hundred and twenty-five, and forty-six thousand eight hundred and seventy-five."
+   ]
+  },
+  {
+   "open": "Topic six: after-tax NPV and discount rates. Learning outcomes D2b and D2c.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "The after-tax NPV layout",
+     "items": [
+      "Sales revenue (inflated)",
+      "Variable and fixed costs (inflated)",
+      "Net operating cash flow",
+      "Tax on operating cash flow",
+      "Tax saved on tax-allowable depreciation",
+      "Investment, scrap and working capital",
+      "Net cash flow × discount factor = PV"
+     ],
+     "say": "A clear layout earns marks. Put the years across the top, from zero to the end of the project, plus one more if tax is paid in arrears. Then the rows: sales revenue, inflated; costs, inflated; net operating cash flow; tax on that cash flow; tax saved on allowances; the investment and scrap value; working capital changes; and finally the net cash flow, the discount factor and the present value. Do the workings, like the allowances and the working capital, separately and refer to them."
+    },
+    {
+     "type": "table",
+     "heading": "Cargo line: after-tax nominal NPV, $m",
+     "rows": [
+      [
+       "Operating cash",
+       1.236,
+       1.697,
+       1.967,
+       1.801,
+       1.391
+      ],
+      [
+       "Tax at 25%",
+       -0.309,
+       -0.424,
+       -0.492,
+       -0.45,
+       -0.348
+      ],
+      [
+       "Tax saved (TAD)",
+       0.312,
+       0.234,
+       0.176,
+       0.132,
+       0.271
+      ],
+      [
+       "Scrap",
+       "",
+       "",
+       "",
+       "",
+       0.5
+      ],
+      [
+       "Net cash flow",
+       1.24,
+       1.507,
+       1.651,
+       1.482,
+       1.814,
+       "total"
+      ],
+      [
+       "PV at 9%",
+       1.137,
+       1.269,
+       1.275,
+       1.05,
+       1.179,
+       "total"
+      ]
+     ],
+     "say": "Here's the Cargo line re-appraised. The operating inflows from Lecture 6 are inflated at three per cent. Tax is paid at twenty-five per cent in the same year. Allowances on the five million machinery, at twenty-five per cent reducing balance, are one point two five million in year one, then point nine three eight, point seven oh three, point five two seven, and a balancing allowance of one point oh eight two in year five, after the half-million scrap. The tax savings are a quarter of those. The present values at Kestrel's after-tax nominal cost of capital of nine per cent total five point nine oh nine million. Less the five million investment, the NPV is plus nine hundred and nine thousand dollars. Still clearly worth doing.",
+     "cols": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Y4",
+      "Y5"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "After-tax discount rates",
+     "big": "After-tax cash flows need an after-tax discount rate",
+     "sub": [
+      "Cost of debt after tax = Kd × (1 − T)",
+      "8% × (1 − 0.25) = 6%"
+     ],
+     "say": "When cash flows are after tax, the discount rate must be after tax too. The main difference is in the cost of debt. Interest is tax-deductible, so every dollar of interest saves twenty-five cents of tax. The after-tax cost of debt is the pre-tax cost times one minus the tax rate: eight per cent becomes six per cent. The cost of equity isn't affected, because dividends aren't tax-deductible. So the after-tax weighted average cost of capital is lower than the pre-tax one. We'll calculate it properly in Lecture 10."
+    },
+    {
+     "type": "text",
+     "heading": "Common mistakes to avoid",
+     "paras": [
+      "Including interest as a cash flow: it's in the discount rate.",
+      "Using accounting depreciation instead of tax-allowable depreciation.",
+      "Forgetting the balancing allowance or charge.",
+      "Inflating tax savings on allowances: they're based on historical cost.",
+      "Mixing real cash flows with a nominal rate."
+     ],
+     "say": "Here are the common mistakes. Including interest as a cash flow, when it's already in the discount rate. Using accounting depreciation instead of tax-allowable depreciation. Forgetting the balancing allowance or charge in the final year. Inflating the tax savings on allowances, which are fixed by the original cost. And mixing real cash flows with a nominal rate. Avoid these, set out your answer clearly, and investment appraisal questions become reliable marks."
+    }
+   ],
+   "act": [
+    "Activity time. Explain why interest isn't included in project cash flows, but tax relief on interest still affects the appraisal. Pause the video.",
+    "Interest is a cost of financing the project. The discount rate, the cost of capital, already represents the return required by the providers of finance, including lenders. So including interest as a cash flow as well would count it twice. But interest is tax-deductible, so the company's after-tax cost of debt is lower than the interest rate. That lower after-tax cost of debt feeds into a lower after-tax weighted average cost of capital, which is the rate used to discount after-tax cash flows. So the tax relief is captured in the discount rate."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: the Cargo line after tax and inflation. The board wants the Cargo line re-appraised properly. Machinery costs five million dollars now, with a scrap value of half a million at the end of year five. Operating cash inflows in today's prices are one point two, one point six, one point eight, one point six and one point two million, rising with inflation of three per cent a year. Tax is twenty-five per cent, paid in the same year. Tax-allowable depreciation is twenty-five per cent reducing balance, with a balancing allowance in year five. Kestrel's nominal after-tax cost of capital is nine per cent. Four questions. One: calculate the tax-allowable depreciation for each year. Two: calculate the after-tax nominal NPV. Three: estimate the real after-tax cost of capital and explain when you'd use it. Four: explain how the answer would change if tax were paid one year in arrears. Pause the video and work through them.",
+  "Question one. The allowances are one point two five million in year one, point nine three eight in year two, point seven oh three in year three and point five two seven in year four. The written-down value at the start of year five is one point five eight two million, and with scrap of half a million, the balancing allowance is one point oh eight two million. Together they total four and a half million, which is cost less scrap.",
+  "Question two. As we saw on the slide, the net cash flows are one point two four, one point five oh seven, one point six five one, one point four eight two and one point eight one four million, including the scrap value in year five. Their present values at nine per cent total five point nine oh nine million, so the NPV is about plus nine hundred and nine thousand dollars. Accept.",
+  "Question three. The real rate is one point oh nine over one point oh three, minus one: about five point eight per cent. You'd use it only with cash flows in today's prices, and only if every cash flow rises at the general rate of inflation. Here, the tax savings on allowances don't inflate, so the nominal method is the right one.",
+  "Question four. With tax a year in arrears, the tax on each year's cash flow, and each tax saving, would move one year later, so the project's cash flows would run to year six. Delaying the tax payments helps, because they're discounted more; delaying the tax savings hurts. Since the tax payments are larger than the savings in most years, the NPV would rise a little."
+ ],
+ "case_a": [
+  "TAD $m: 1.250, 0.938, 0.703, 0.527, balancing 1.082",
+  "NPV ≈ +$0.909m at 9%: accept",
+  "Real ≈ 5.8%: only for real flows inflating at the general rate",
+  "Tax flows move a year later; NPV rises slightly"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, five marks: discuss the relative merits of NPV and IRR as investment appraisal methods. Pause and plan your answer.",
+   "One mark for each well-made point. Both use cash flows and the time value of money, and consider the whole project. NPV gives an absolute measure of the increase in shareholder wealth, consistent with the company's objective. IRR gives a percentage, which managers find easy to understand, but which ignores the size of the project. For mutually exclusive projects they can conflict, and NPV gives the correct answer. IRR assumes cash is reinvested at the IRR, which is unrealistic. Non-conventional cash flows can give multiple IRRs, or none. And IRR can't easily cope with a cost of capital that changes over time."
+  ],
+  [
+   "Question two, two marks. A project has an NPV of twelve thousand dollars at ten per cent and minus eight thousand dollars at fifteen per cent. Estimate its IRR. Pause the video.",
+   "IRR is ten plus twelve over twelve plus eight, times fifteen minus ten. That's ten plus twelve twentieths of five: ten plus three, thirteen per cent."
+  ]
+ ],
+ "close": "Here are the takeaways. One: the IRR is the discount rate that gives a zero NPV, estimated by interpolating between a positive and a negative NPV. Two: when NPV and IRR conflict, as they can with mutually exclusive projects, NPV is the better guide. Three: the Fisher equation links nominal and real rates: one plus i equals one plus r times one plus h. Four: when items inflate at different rates, inflate each separately and discount at the nominal rate. Five: tax-allowable depreciation is usually twenty-five per cent reducing balance, with a balancing allowance or charge in the final year. And six: discount after-tax cash flows at an after-tax rate, where the cost of debt is reduced by the tax rate. Do the Lecture 7 exercises next. In Lecture 8 we deal with risk and uncertainty, and with three special decisions: leasing or buying, asset replacement, and capital rationing. Thanks for watching."
+}

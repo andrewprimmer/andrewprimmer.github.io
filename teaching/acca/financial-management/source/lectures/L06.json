@@ -1,0 +1,798 @@
+{
+ "meta": {
+  "n": 6,
+  "short": "Payback, ARR and NPV",
+  "title": "Investment appraisal: payback, ARR and NPV",
+  "week": 6,
+  "ch": "D1a–D1e, D1g",
+  "part": "Investment appraisal",
+  "summary": "Relevant cash flows for investment decisions, the payback period, the accounting rate of return (ROCE), the time value of money and discounting, net present value with annuities and perpetuities, discounted payback, and why discounted cash flow methods are better than non-discounted ones."
+ },
+ "videos": [
+  {
+   "id": "6.1",
+   "title": "Relevant cash flows",
+   "lecture": "Lecture 6 · Investment appraisal: payback, ARR and NPV",
+   "take": "Appraise projects using future, incremental cash flows: ignore sunk costs, depreciation, allocated overheads and interest",
+   "read": "Syllabus D1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel is thinking of a new Cargo bike line. Which numbers should go into the decision?"
+    },
+    {
+     "type": "define",
+     "big": "Relevant cash flows",
+     "sub": [
+      "Future, incremental cash flows",
+      "that arise because of the decision"
+     ],
+     "say": "Only relevant cash flows count: future, incremental cash flows that happen because Kestrel goes ahead."
+    },
+    {
+     "type": "compare",
+     "heading": "In or out?",
+     "cols": [
+      "Include",
+      "Exclude"
+     ],
+     "rows": [
+      [
+       "Timing",
+       "Future cash",
+       "Sunk, past costs"
+      ],
+      [
+       "Change",
+       "Extra costs and revenue",
+       "Allocated overheads"
+      ],
+      [
+       "Cash",
+       "Opportunity costs",
+       "Depreciation"
+      ],
+      [
+       "Finance",
+       "Working capital",
+       "Interest paid"
+      ]
+     ],
+     "say": "Include future cash, extra costs and revenues, opportunity costs and working capital. Exclude sunk costs already spent, overheads that would be paid anyway, depreciation, which isn't cash, and interest, which is allowed for in the discount rate."
+    },
+    {
+     "type": "list",
+     "heading": "Cargo line examples",
+     "items": [
+      "$200,000 market survey last year: sunk, exclude",
+      "Factory space could be rented for $150,000: include",
+      "Head office recharge: exclude",
+      "Extra $0.5m of inventory: include"
+     ],
+     "say": "Last year's two-hundred-thousand-dollar market survey is sunk: exclude it. Rent lost on factory space is an opportunity cost: include it. A head office recharge that doesn't change: exclude it. Extra inventory is working capital: include it."
+    },
+    {
+     "type": "key",
+     "big": "Working capital",
+     "sub": [
+      "Outflow at the start,",
+      "recovered at the end"
+     ],
+     "say": "Working capital is an outflow when the project starts, and usually comes back at the end."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is a relevant cash flow?",
+     "opts": [
+      "Depreciation of the new machine",
+      "A survey already paid for",
+      "Rent lost on space the project uses",
+      "Interest on the loan to fund it"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which of these is a relevant cash flow? Pause and pick.",
+     "reveal": "It's C, the rent lost: an opportunity cost."
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "Payback period",
+   "lecture": "Lecture 6 · Investment appraisal: payback, ARR and NPV",
+   "take": "Payback is how long a project takes to repay its initial investment from cash inflows; quick and simple, but it ignores later cash and the time value of money",
+   "read": "Syllabus D1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "How long will the Cargo line take to pay for itself?"
+    },
+    {
+     "type": "table",
+     "heading": "Cargo line cash flows, $m",
+     "rows": [
+      [
+       "Year 0: machinery",
+       -5.0
+      ],
+      [
+       "Year 1",
+       1.2
+      ],
+      [
+       "Year 2",
+       1.6
+      ],
+      [
+       "Year 3",
+       1.8
+      ],
+      [
+       "Year 4",
+       1.6
+      ],
+      [
+       "Year 5 (incl. scrap 0.5)",
+       1.7
+      ]
+     ],
+     "say": "The Cargo line costs five million. It brings in one point two million in year one, rising to one point eight in year three, and one point seven in year five, including scrap value."
+    },
+    {
+     "type": "table",
+     "heading": "Cumulative cash flow, $m",
+     "rows": [
+      [
+       "Year 0",
+       -5.0
+      ],
+      [
+       "Year 1",
+       -3.8
+      ],
+      [
+       "Year 2",
+       -2.2
+      ],
+      [
+       "Year 3",
+       -0.4
+      ],
+      [
+       "Year 4",
+       1.2,
+       "total"
+      ]
+     ],
+     "say": "Add them up. After three years, Kestrel is still four hundred thousand short. Year four brings in one point six million, so payback happens a quarter of the way through year four."
+    },
+    {
+     "type": "formula",
+     "heading": "Payback",
+     "big": "3 + 0.4 ÷ 1.6 = 3.25 years",
+     "sub": [
+      "Kestrel's target: 4 years: accept"
+     ],
+     "say": "Payback is three plus point four over one point six: three point two five years. Kestrel's target is four years, so the project passes."
+    },
+    {
+     "type": "compare",
+     "heading": "Payback",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Ease",
+       "Simple to understand",
+       "Target is arbitrary"
+      ],
+      [
+       "Risk",
+       "Favours quick returns",
+       "Ignores later cash"
+      ],
+      [
+       "Liquidity",
+       "Shows cash recovery",
+       "Ignores time value"
+      ]
+     ],
+     "say": "Payback is simple, favours quick returns, which reduces risk, and shows how fast cash comes back. But the target is arbitrary, and it ignores cash after payback and the time value of money."
+    },
+    {
+     "type": "quiz",
+     "q": "A $600,000 project brings in $200,000 a year. What is its payback?",
+     "opts": [
+      "2 years",
+      "3 years",
+      "4 years",
+      "6 years"
+     ],
+     "answer": 1,
+     "say": "Quick check. A six-hundred-thousand-dollar project brings in two hundred thousand a year. What's its payback? Pause and pick.",
+     "reveal": "It's B, three years."
+    }
+   ]
+  },
+  {
+   "id": "6.3",
+   "title": "Accounting rate of return",
+   "lecture": "Lecture 6 · Investment appraisal: payback, ARR and NPV",
+   "take": "ARR (ROCE) is average annual profit over the investment; it uses profit, not cash, and ignores timing",
+   "read": "Syllabus D1d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's board likes return on capital employed. What ROCE does the Cargo line give?"
+    },
+    {
+     "type": "formula",
+     "heading": "Accounting rate of return",
+     "big": "Average annual profit ÷ average investment",
+     "sub": [
+      "Or ÷ initial investment: state which"
+     ],
+     "say": "The accounting rate of return, also called ROCE, is average annual accounting profit divided by the average investment, or sometimes the initial investment."
+    },
+    {
+     "type": "table",
+     "heading": "Average annual profit, $m",
+     "rows": [
+      [
+       "Total cash inflows",
+       7.4
+      ],
+      [
+       "Less depreciation: 5.0 − 0.5",
+       -4.5
+      ],
+      [
+       "Total profit over 5 years",
+       2.9,
+       "total"
+      ],
+      [
+       "Average a year",
+       0.58,
+       "total"
+      ]
+     ],
+     "say": "Profit is cash inflow less depreciation. Total inflows are seven point four million. Depreciation over the life is cost less scrap: four and a half million. Total profit is two point nine million, or five hundred and eighty thousand a year."
+    },
+    {
+     "type": "formula",
+     "heading": "ARR on average investment",
+     "big": "0.58 ÷ ((5.0 + 0.5) ÷ 2) = 21.1%",
+     "sub": [
+      "On initial investment: 0.58 ÷ 5.0 = 11.6%"
+     ],
+     "say": "Average investment is cost plus scrap, over two: two point seven five million. ARR is twenty-one point one per cent. On the initial investment, it's eleven point six."
+    },
+    {
+     "type": "compare",
+     "heading": "ARR",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Familiar",
+       "Like ROCE in accounts",
+       "Uses profit, not cash"
+      ],
+      [
+       "Whole life",
+       "Uses all years",
+       "Ignores timing"
+      ],
+      [
+       "Target",
+       "Compare with ROCE",
+       "Several definitions"
+      ]
+     ],
+     "say": "ARR is familiar and uses the whole project life. But it uses profit not cash, ignores timing, and has more than one definition."
+    },
+    {
+     "type": "quiz",
+     "q": "A project's average profit is $40,000 and its average investment is $200,000. What is its ARR?",
+     "opts": [
+      "5%",
+      "10%",
+      "20%",
+      "40%"
+     ],
+     "answer": 2,
+     "say": "Quick check. Average profit forty thousand, average investment two hundred thousand. What's the ARR? Pause and pick.",
+     "reveal": "It's C, twenty per cent."
+    }
+   ]
+  },
+  {
+   "id": "6.4",
+   "title": "The time value of money",
+   "lecture": "Lecture 6 · Investment appraisal: payback, ARR and NPV",
+   "take": "A dollar today is worth more than a dollar later; discounting converts future cash into present values",
+   "read": "Syllabus D1e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Would you rather have $1,000 today, or $1,000 in a year's time?"
+    },
+    {
+     "type": "list",
+     "heading": "Why money now is worth more",
+     "items": [
+      "It can be invested to earn interest",
+      "Inflation erodes future money",
+      "Future cash is uncertain"
+     ],
+     "say": "Money today is worth more because it can be invested, because inflation erodes future money, and because future cash is less certain."
+    },
+    {
+     "type": "formula",
+     "heading": "Compounding",
+     "big": "FV = PV × (1 + r)ⁿ",
+     "sub": [
+      "$1,000 at 10% for 2 years = $1,210"
+     ],
+     "say": "Compounding takes money forward. A thousand dollars at ten per cent grows to eleven hundred after one year and twelve hundred and ten after two."
+    },
+    {
+     "type": "formula",
+     "heading": "Discounting",
+     "big": "PV = FV ÷ (1 + r)ⁿ",
+     "sub": [
+      "$1,210 in 2 years at 10% = $1,000 today"
+     ],
+     "say": "Discounting does the reverse. Twelve hundred and ten dollars in two years is worth a thousand today at ten per cent."
+    },
+    {
+     "type": "table",
+     "heading": "Discount factors at 10%",
+     "rows": [
+      [
+       "Year 1: 1 ÷ 1.10",
+       0.909
+      ],
+      [
+       "Year 2: 1 ÷ 1.10²",
+       0.826
+      ],
+      [
+       "Year 3",
+       0.751
+      ],
+      [
+       "Year 4",
+       0.683
+      ],
+      [
+       "Year 5",
+       0.621
+      ]
+     ],
+     "say": "The discount factor is one over one plus r, to the power n. At ten per cent: point nine oh nine for year one, point eight two six for year two, down to point six two one for year five. You'll find these in the exam tables."
+    },
+    {
+     "type": "quiz",
+     "q": "What is the present value of $500 received in 3 years at 10%?",
+     "opts": [
+      "$376",
+      "$455",
+      "$500",
+      "$666"
+     ],
+     "answer": 0,
+     "say": "Quick check. What's the present value of five hundred dollars in three years at ten per cent? Pause and pick.",
+     "reveal": "It's A. Five hundred times point seven five one is about three hundred and seventy-six."
+    }
+   ]
+  },
+  {
+   "id": "6.5",
+   "title": "Net present value",
+   "lecture": "Lecture 6 · Investment appraisal: payback, ARR and NPV",
+   "take": "NPV is the present value of all cash flows at the cost of capital; accept positive-NPV projects, because they add to shareholder wealth",
+   "read": "Syllabus D1e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's cost of capital is 10%. Is the Cargo line worth it in today's money?"
+    },
+    {
+     "type": "table",
+     "heading": "NPV at 10%, $m",
+     "rows": [
+      [
+       "Year 0",
+       -5.0,
+       1.0,
+       -5.0
+      ],
+      [
+       "Year 1",
+       1.2,
+       0.909,
+       1.091
+      ],
+      [
+       "Year 2",
+       1.6,
+       0.826,
+       1.322
+      ],
+      [
+       "Year 3",
+       1.8,
+       0.751,
+       1.352
+      ],
+      [
+       "Year 4",
+       1.6,
+       0.683,
+       1.093
+      ],
+      [
+       "Year 5",
+       1.7,
+       0.621,
+       1.056
+      ],
+      [
+       "NPV",
+       "",
+       "",
+       0.913,
+       "total"
+      ]
+     ],
+     "say": "Multiply each cash flow by its discount factor, and add them up. The present values of the inflows total five point nine one million. Less the five million cost, the NPV is plus nine hundred and thirteen thousand dollars.",
+     "cols": [
+      "Cash",
+      "DF 10%",
+      "PV"
+     ]
+    },
+    {
+     "type": "key",
+     "big": "The NPV rule",
+     "sub": [
+      "Positive NPV: accept",
+      "It adds that much to shareholder wealth"
+     ],
+     "say": "The rule is simple: accept projects with a positive NPV. A positive NPV means the project earns more than the cost of capital, and adds that much to shareholder wealth."
+    },
+    {
+     "type": "formula",
+     "heading": "Annuities",
+     "big": "PV = annual cash × annuity factor",
+     "sub": [
+      "$1m a year for 5 years at 10%: 1 × 3.791 = $3.79m"
+     ],
+     "say": "If a cash flow is the same every year, use the annuity factor from the tables. A million a year for five years at ten per cent is worth three point seven nine million."
+    },
+    {
+     "type": "formula",
+     "heading": "Perpetuities",
+     "big": "PV = annual cash ÷ r",
+     "sub": [
+      "$100,000 a year forever at 10% = $1m"
+     ],
+     "say": "If it lasts forever, it's a perpetuity: divide by the cost of capital. A hundred thousand a year forever at ten per cent is worth a million."
+    },
+    {
+     "type": "quiz",
+     "q": "A project costs $10,000 and returns $4,000 a year for 3 years. The 3-year annuity factor at 10% is 2.487. What is the NPV?",
+     "opts": [
+      "−$52",
+      "$2,000",
+      "−$1,000",
+      "$9,948"
+     ],
+     "answer": 0,
+     "say": "Quick check. A ten-thousand-dollar project returns four thousand a year for three years. The annuity factor is two point four eight seven. What's the NPV? Pause and pick.",
+     "reveal": "It's A. Four thousand times two point four eight seven is nine thousand nine hundred and forty-eight, so the NPV is minus fifty-two."
+    }
+   ]
+  },
+  {
+   "id": "6.6",
+   "title": "Discounted payback and why DCF is better",
+   "lecture": "Lecture 6 · Investment appraisal: payback, ARR and NPV",
+   "take": "Discounted payback uses present values; DCF methods beat payback and ARR because they use cash and the time value of money",
+   "read": "Syllabus D1c, D1g",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Payback said 3.25 years. What if we count in today's money?"
+    },
+    {
+     "type": "table",
+     "heading": "Cumulative present value, $m",
+     "rows": [
+      [
+       "Year 0",
+       -5.0
+      ],
+      [
+       "Year 1",
+       -3.909
+      ],
+      [
+       "Year 2",
+       -2.588
+      ],
+      [
+       "Year 3",
+       -1.236
+      ],
+      [
+       "Year 4",
+       -0.143
+      ],
+      [
+       "Year 5",
+       0.913,
+       "total"
+      ]
+     ],
+     "say": "Add up the present values instead. After four years, Kestrel is still a hundred and forty-three thousand short, in today's money."
+    },
+    {
+     "type": "formula",
+     "heading": "Discounted payback",
+     "big": "4 + 0.143 ÷ 1.056 = 4.14 years",
+     "sub": [
+      "Longer than simple payback of 3.25"
+     ],
+     "say": "Discounted payback is four plus point one four three over one point oh five six: four point one four years. It's always longer than simple payback, because later cash is worth less."
+    },
+    {
+     "type": "compare",
+     "heading": "Why DCF is better",
+     "cols": [
+      "Payback and ARR",
+      "NPV and IRR"
+     ],
+     "rows": [
+      [
+       "Time value",
+       "Ignored",
+       "Built in"
+      ],
+      [
+       "Measure",
+       "Profit or cash",
+       "Cash"
+      ],
+      [
+       "Whole life",
+       "Payback: no",
+       "Yes"
+      ],
+      [
+       "Link to wealth",
+       "Weak",
+       "Direct"
+      ]
+     ],
+     "say": "Discounted cash flow methods are better. They allow for the time value of money, use cash, which is what creates wealth, count every year of the project, and link directly to shareholder wealth."
+    },
+    {
+     "type": "key",
+     "big": "Use them together",
+     "sub": [
+      "NPV to decide;",
+      "payback as a check on risk and liquidity"
+     ],
+     "say": "In practice, firms use NPV to decide, and payback as an extra check on risk and liquidity."
+    },
+    {
+     "type": "quiz",
+     "q": "Which method does NOT allow for the time value of money?",
+     "opts": [
+      "NPV",
+      "Discounted payback",
+      "Accounting rate of return",
+      "IRR"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which method ignores the time value of money? Pause and pick.",
+     "reveal": "It's C, the accounting rate of return."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "A friend offers you $1,000 today or $1,100 in a year. Which do you take? What if it were $1,050 in a year? What decides your answer?",
+   "It depends on what you could earn on $1,000 for a year (and inflation and risk). If you can earn more than 10%, take $1,000 now; more than 5% beats $1,050. The interest rate you could earn is your cost of capital. Introduces the time value of money and discounting."
+  ],
+  "acts": [
+   [
+    "For the Cargo line, classify each as relevant or not and explain: (a) $200,000 market research already done; (b) the new line uses factory space that could be let for $150,000 a year; (c) a share of head office costs of $80,000 a year; (d) depreciation of $900,000 a year; (e) interest of $300,000 a year on the loan; (f) extra inventory of $500,000.",
+    "(a) Sunk: no. (b) Opportunity cost: yes, −$150,000 a year. (c) Allocated, unchanged: no. (d) Not cash: no. (e) Financing cost, in discount rate: no. (f) Working capital: yes, outflow at start, inflow at end."
+   ],
+   [
+    "A project costs $800,000 and generates $150,000, $250,000, $300,000, $300,000 and $200,000 in years 1–5. Calculate its payback period.",
+    "Cumulative: −650, −400, −100, +200. Payback 3 + 100 ÷ 300 = 3.33 years (3 years 4 months)."
+   ],
+   [
+    "For the same project, with zero scrap value, calculate ARR on average and on initial investment.",
+    "Total inflow 1,200; depreciation 800; profit 400 over 5 years = 80 a year. Average investment 400: ARR 20%. Initial: 10%."
+   ],
+   [
+    "What is the present value at 8% of (a) $5,000 in 4 years; (b) $5,000 a year for 4 years; (c) $5,000 a year forever?",
+    "(a) 5,000 × 0.735 = $3,675. (b) 5,000 × 3.312 = $16,560. (c) 5,000 ÷ 0.08 = $62,500."
+   ],
+   [
+    "Calculate the NPV of the project in activity 2 at 10%. Should it be accepted?",
+    "PVs: 136.4 + 206.5 + 225.3 + 204.9 + 124.2 = 897.3; NPV = +$97,300 (approx). Accept."
+   ],
+   [
+    "Calculate the discounted payback of the project in activity 2, and explain why the board might still want to know simple payback.",
+    "Cumulative PV: −663.6, −457.1, −231.8, −26.9, +97.3. Discounted payback 4 + 26.9 ÷ 124.2 = 4.22 years. Simple payback shows how quickly cash returns: liquidity and a rough guard against risk in the later years."
+   ]
+  ],
+  "case": [
+   "The Cargo line decision",
+   "Kestrel's board is reviewing the Cargo line: machinery $5m, cash inflows of $1.2m, $1.6m, $1.8m, $1.6m and $1.2m in years 1–5, scrap $0.5m at the end of year 5. The production director's paper also lists depreciation of $0.9m a year, a $200,000 survey done last year, and interest of $300,000 a year on a loan. Kestrel's cost of capital is 10%, its payback target is 4 years and its target ROCE 15%.",
+   [
+    "Which items in the paper should be excluded, and why?",
+    "Calculate payback, ARR (average investment) and NPV.",
+    "Do the methods agree? Which should the board rely on?",
+    "What else should the board consider before deciding?"
+   ],
+   "Exclude depreciation (not cash), the survey (sunk) and interest (financing; in the discount rate). Payback 3.25 years (< 4: accept); ARR 21.1% (> 15%: accept); NPV +$0.913m at 10% (accept). All agree. Rely on NPV: it uses cash and time value and measures the gain in shareholder wealth. Also consider: tax and inflation (Lecture 7), risk and sensitivity (Lecture 8), working capital, how reliable the forecasts are, strategic fit, capacity and financing."
+  ],
+  "exam": [
+   [
+    "Discuss the advantages of net present value over payback and accounting rate of return as methods of investment appraisal.",
+    5,
+    "NPV uses cash flows, not profit (1); allows for time value of money (1); considers all cash flows over the project life (1); gives an absolute measure of the increase in shareholder wealth (1); can include risk via the discount rate (1). Payback ignores later flows and time value; ARR uses profit and ignores timing; both have arbitrary targets."
+   ],
+   [
+    "A project costs $120,000 and generates $35,000 a year for 5 years with no scrap value. The cost of capital is 12% (5-year annuity factor 3.605). Calculate the NPV and the payback period.",
+    3,
+    "NPV = 35,000 × 3.605 − 120,000 = 126,175 − 120,000 = $6,175 (2). Payback = 120,000 ÷ 35,000 = 3.43 years (1)."
+   ]
+  ],
+  "outcomes": [
+   "Identify relevant cash flows for investment projects",
+   "Calculate payback and discuss its usefulness",
+   "Calculate ARR and discuss its usefulness",
+   "Explain the time value of money, compounding and discounting",
+   "Calculate NPV, including annuities and perpetuities",
+   "Calculate discounted payback and explain why DCF is superior"
+  ],
+  "take": [
+   "Future, incremental cash only",
+   "Payback: time to recover the investment",
+   "ARR = average profit ÷ average investment",
+   "PV = FV ÷ (1 + r)ⁿ",
+   "Positive NPV adds shareholder wealth",
+   "DCF beats payback and ARR"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Relevant cash flow or not?",
+   "cats": [
+    "Relevant",
+    "Not relevant"
+   ],
+   "items": [
+    [
+     "Rent lost on factory space used",
+     0
+    ],
+    [
+     "Market research already paid",
+     1
+    ],
+    [
+     "Depreciation of new machine",
+     1
+    ],
+    [
+     "Extra working capital needed",
+     0
+    ],
+    [
+     "Interest on the loan",
+     1
+    ],
+    [
+     "Extra sales revenue",
+     0
+    ]
+   ],
+   "why": "Future, incremental cash only; interest is in the discount rate.",
+   "video": "6.1"
+  },
+  {
+   "type": "num",
+   "q": "A project costs $450,000 and earns $100,000 in year 1, then $150,000 a year. What is the payback in years, to two decimal places?",
+   "a": 3.33,
+   "unit": "years",
+   "why": "Cumulative −350, −200, −50, +100: 3 + 50 ÷ 150 = 3.33.",
+   "video": "6.2",
+   "tol": 0.01
+  },
+  {
+   "type": "num",
+   "q": "Cost $200,000, scrap $40,000, average annual profit $30,000. What is ARR on average investment?",
+   "a": 25,
+   "unit": "%",
+   "why": "Average investment (200 + 40) ÷ 2 = 120; 30 ÷ 120 = 25%.",
+   "video": "6.3",
+   "tol": 0.1
+  },
+  {
+   "type": "num",
+   "q": "What is the present value of $10,000 received in 5 years at 10% (discount factor 0.621)?",
+   "a": 6210,
+   "unit": "$",
+   "why": "10,000 × 0.621 = $6,210.",
+   "video": "6.4"
+  },
+  {
+   "type": "num",
+   "q": "What is the present value of $20,000 a year forever at 8%?",
+   "a": 250000,
+   "unit": "$",
+   "why": "20,000 ÷ 0.08 = $250,000.",
+   "video": "6.5"
+  },
+  {
+   "type": "num",
+   "q": "A project costs $50,000 and returns $15,000 a year for 4 years. The 4-year annuity factor at 10% is 3.170. What is the NPV in $?",
+   "a": -2450,
+   "unit": "$",
+   "why": "15,000 × 3.170 = 47,550; NPV = −$2,450.",
+   "video": "6.5"
+  },
+  {
+   "type": "mcq",
+   "q": "Discounted payback is always…",
+   "opts": [
+    "Shorter than simple payback",
+    "Longer than simple payback (for positive inflows)",
+    "Equal to the NPV",
+    "Unaffected by the discount rate"
+   ],
+   "a": 1,
+   "why": "Discounting reduces later inflows, so recovery takes longer.",
+   "video": "6.6"
+  },
+  {
+   "type": "match",
+   "q": "Match each method to its weakness.",
+   "pairs": [
+    [
+     "Payback",
+     "Ignores cash flows after the payback period"
+    ],
+    [
+     "ARR",
+     "Uses accounting profit, not cash"
+    ],
+    [
+     "NPV",
+     "Needs an estimate of the cost of capital"
+    ],
+    [
+     "Discounted payback",
+     "Still ignores cash after payback"
+    ]
+   ],
+   "why": "Each method's main limitation.",
+   "video": "6.6"
+  }
+ ]
+}

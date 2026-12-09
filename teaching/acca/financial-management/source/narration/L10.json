@@ -1,0 +1,553 @@
+{
+ "intro": "Welcome to Lecture 10, on the cost of capital, learning outcome E2. Every NPV we've calculated has needed a discount rate, and so far we've simply been given one. In this lecture we work out where it comes from. The cost of capital is the return investors require for providing finance, and it's the minimum return a project must earn to keep them satisfied. We'll calculate the cost of equity in two ways, using the dividend growth model and the capital asset pricing model, then the cost of each type of debt, and finally combine them into the weighted average cost of capital. This is one of the most calculation-heavy areas in the syllabus, and a regular section C question. At Kestrel, the board has used ten per cent for years without knowing why. Let's find out if it's right.",
+ "outcomes": "By the end of this lecture you'll be able to calculate the cost of equity using the dividend growth model, estimate dividend growth from past dividends and from Gordon's model, explain systematic and unsystematic risk and portfolio theory, calculate the cost of equity using the CAPM and discuss its assumptions, calculate the cost of irredeemable, redeemable and convertible debt, preference shares and bank debt, and calculate the weighted average cost of capital using market and book values.",
+ "warmup": [
+  "Here's the warm-up. You could buy a government bond paying four per cent, or shares in Kestrel. What return would you want from Kestrel shares, and why more? And would you want even more if Kestrel were the only share you owned? Pause and think.",
+  "You'd want more than four per cent, because shares are riskier: dividends aren't guaranteed and the price can fall. But here's the subtle part. Much of Kestrel's risk, like a fire at the factory or a failed new model, is specific to Kestrel. If you own shares in twenty or thirty companies, those individual disasters average out. So a well-diversified investor needs to be paid only for the risk that can't be diversified away, like a recession. An investor who owned only Kestrel would want more, but share prices are set by diversified investors. That's the foundation of the capital asset pricing model."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: the dividend growth model. Learning outcome E2a i.",
+   "deep": [
+    {
+     "type": "key",
+     "big": "The cost of capital is the investors' required return",
+     "sub": [
+      "Company's cost of finance = investors' required return",
+      "= the minimum return a project must earn"
+     ],
+     "say": "Let's start with the key idea. The cost of capital to the company is the same thing as the return its investors require. If Kestrel's shareholders require eleven and a half per cent, then equity costs Kestrel eleven and a half per cent, and any project financed by equity must earn at least that to avoid making shareholders worse off. Because investors require more return for more risk, the cost of each source depends on its risk, as we saw with the creditor hierarchy in Lecture 2."
+    },
+    {
+     "type": "formula",
+     "heading": "Valuing a share",
+     "big": "P0 = D1 ÷ (Ke − g)   so   Ke = D1 ÷ P0 + g",
+     "sub": [
+      "D1 = D0 × (1 + g)",
+      "Share price must be ex dividend"
+     ],
+     "say": "The dividend growth model starts from the idea that a share's value is the present value of all future dividends. If dividends grow at a constant rate, g, forever, that present value is a growing perpetuity: next year's dividend divided by the cost of equity minus growth. Rearrange it, and the cost of equity is next year's dividend over today's share price, plus g. In other words, the dividend yield plus the growth rate. Next year's dividend, D1, is the dividend just paid, D0, times one plus g. The formula is on your formula sheet."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's cost of equity: DGM",
+     "rows": [
+      [
+       "Dividend just paid, D0",
+       "12.0c"
+      ],
+      [
+       "Expected growth, g",
+       "8.5%"
+      ],
+      [
+       "Next year's dividend, D1: 12 × 1.085",
+       "13.02c"
+      ],
+      [
+       "Ex-div share price, P0",
+       "$4.20"
+      ],
+      [
+       "Dividend yield: 13.02 ÷ 420",
+       "3.1%"
+      ],
+      [
+       "Ke = 3.1% + 8.5%",
+       "11.6%",
+       "total"
+      ]
+     ],
+     "say": "For Kestrel: the dividend just paid was twelve cents, and growth is expected at eight and a half per cent, so next year's dividend is thirteen point oh two cents. The ex-dividend share price is four dollars twenty. The dividend yield on next year's dividend is thirteen point oh two over four hundred and twenty cents: three point one per cent. Add growth of eight point five per cent, and the cost of equity is eleven point six per cent."
+    },
+    {
+     "type": "text",
+     "heading": "Cum div and ex div prices",
+     "paras": [
+      "Cum div: the buyer receives the dividend about to be paid.",
+      "Ex div: the buyer doesn't.",
+      "The DGM needs the ex-div price: subtract the imminent dividend from a cum-div price.",
+      "Example: cum-div $4.32 with a 12c dividend due → ex div $4.20."
+     ],
+     "say": "One trap. The DGM needs the ex-dividend share price, the price without the dividend that's about to be paid. Shortly before a dividend is paid, shares trade cum dividend, meaning the buyer receives that dividend. If you're given a cum-div price, subtract the imminent dividend first. If Kestrel's shares were quoted at four thirty-two cum div, with a twelve-cent dividend about to be paid, the ex-div price would be four twenty. Retained earnings have the same cost as new equity in this model, because they belong to the shareholders. A new share issue would cost slightly more, because of issue costs."
+    }
+   ],
+   "act": [
+    "Activity time. A company's shares are two dollars fifty ex div. It has just paid a dividend of fifteen cents, which has grown from eleven cents four years ago. Calculate the growth rate and the cost of equity. Pause the video.",
+    "Growth: fifteen over eleven is one point three six four. Take the fourth root, by raising to the power point two five: one point oh eight oh six. So growth is about eight point oh six per cent a year. Next year's dividend is fifteen times one point oh eight oh six, sixteen point two one cents. Over two hundred and fifty cents, that's a yield of six point four eight per cent. Add growth, and the cost of equity is about fourteen and a half per cent."
+   ]
+  },
+  {
+   "open": "Topic two: estimating dividend growth. Learning outcome E2a i.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Historical growth",
+     "big": "g = (latest dividend ÷ earliest dividend)^(1 ÷ n) − 1",
+     "sub": [
+      "n = number of years of growth, not number of dividends",
+      "Kestrel: (12.0 ÷ 8.7)^(1/4) − 1 = 8.4%"
+     ],
+     "say": "The first way to estimate growth is to look at past dividends and assume the trend continues. Divide the latest dividend by the earliest, take the nth root, where n is the number of years of growth, and subtract one. Be careful with n: from four years ago to now is four years of growth, even though that's five dividends. Kestrel paid eight point seven cents four years ago and twelve cents now. Twelve over eight point seven is one point three seven nine; the fourth root is one point oh eight four; so growth has been about eight point four per cent a year."
+    },
+    {
+     "type": "formula",
+     "heading": "Gordon's growth model",
+     "big": "g = b × r",
+     "sub": [
+      "b = proportion of earnings retained",
+      "r = return earned on reinvested earnings (often ROE)"
+     ],
+     "say": "The second way is Gordon's growth model. It says growth comes from reinvestment: if a company retains a proportion b of its earnings, and earns a return r on what it reinvests, earnings and dividends will grow at b times r. Kestrel pays out forty per cent, so it retains sixty per cent, and its return on equity is fourteen point one per cent, from Lecture 1. So g is point six times fourteen point one: eight point five per cent. That's encouragingly close to the historical figure."
+    },
+    {
+     "type": "text",
+     "heading": "Weaknesses of the DGM",
+     "paras": [
+      "Assumes constant growth forever: rarely true.",
+      "Very sensitive to g: at g = 7%, Kestrel's Ke falls to 10.1%.",
+      "Past growth may not continue; ROE may change.",
+      "Can't be used if no dividends are paid, or growth exceeds Ke.",
+      "Ignores risk directly: it's implied by the share price."
+     ],
+     "say": "The dividend growth model is simple and based on actual market prices, but it has weaknesses. It assumes dividends grow at a constant rate forever, which is unrealistic, especially for a fast-growing company. It's very sensitive to the growth estimate: if Kestrel's growth were seven per cent instead of eight and a half, its cost of equity would fall from eleven point six to about ten point one per cent. Past growth may not continue. The model can't be used for a company that doesn't pay dividends, or whose growth rate is above its cost of equity. And it doesn't measure risk directly: risk is only implied by the share price."
+    },
+    {
+     "type": "key",
+     "big": "Use judgement",
+     "sub": [
+      "If growth is unusually high now,",
+      "it will probably slow later"
+     ],
+     "say": "So use judgement. If a company is growing unusually fast now, as Kestrel is with e-bikes, growth will probably slow later. Some analysts use a two-stage model, with high growth for a few years and lower growth after, but for the FM exam you'll apply a single constant rate. That's a reason to cross-check with the CAPM, which we'll come to next."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's shares are four dollars thirty cum div, with a twelve-cent dividend about to be paid. Explain why you must adjust the price before using the dividend growth model, and recalculate the cost of equity, using growth of eight and a half per cent. Pause the video.",
+    "The cum-div price includes the dividend that's about to be paid, so a buyer at four thirty gets twelve cents almost immediately, plus all the future dividends. The model values only future dividends, so it needs the ex-div price: four thirty minus twelve cents, four eighteen. The cost of equity is thirteen point oh two over four eighteen, three point one one per cent, plus eight point five: about eleven point six per cent."
+   ]
+  },
+  {
+   "open": "Topic three: systematic risk and portfolio theory. Learning outcomes E2a ii and iii.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Systematic and unsystematic risk",
+     "cols": [
+      "Unsystematic risk",
+      "Systematic risk"
+     ],
+     "rows": [
+      [
+       "Also called",
+       "Specific, diversifiable",
+       "Market, non-diversifiable"
+      ],
+      [
+       "Caused by",
+       "Events at one company",
+       "Economy-wide factors"
+      ],
+      [
+       "Kestrel examples",
+       "Battery recall, strike",
+       "Recession, interest rates"
+      ],
+      [
+       "Removed by diversifying?",
+       "Yes",
+       "No"
+      ]
+     ],
+     "say": "The total risk of a share has two parts. Unsystematic risk, also called specific or diversifiable risk, comes from events particular to one company or industry: a product recall, a strike, losing a big customer, or a new competitor. Systematic risk, also called market risk, comes from factors that affect the whole economy: recessions, interest rates, inflation, exchange rates and political shocks. Every share is exposed to these, to a greater or lesser degree."
+    },
+    {
+     "type": "text",
+     "heading": "Portfolio theory",
+     "paras": [
+      "Returns on different shares don't move perfectly together.",
+      "Combining shares reduces risk without reducing expected return.",
+      "With 15–20 well-chosen shares, most unsystematic risk disappears.",
+      "What's left is systematic risk, which can't be diversified away."
+     ],
+     "say": "Portfolio theory, developed by Harry Markowitz, shows why diversification works. The returns on different shares don't move perfectly together: when Kestrel has a bad year, a supermarket may have a good one. So combining shares in a portfolio reduces risk, without reducing expected return. The less closely the shares are correlated, the bigger the reduction. Studies show that with fifteen to twenty well-chosen shares, almost all unsystematic risk disappears. What's left is systematic risk, which no amount of diversification can remove."
+    },
+    {
+     "type": "key",
+     "big": "The market rewards only systematic risk",
+     "sub": [
+      "Unsystematic risk can be removed for free,",
+      "so no premium is paid for it"
+     ],
+     "say": "Here's the crucial conclusion. Since investors can remove unsystematic risk at almost no cost, simply by diversifying, the market won't pay them a premium for bearing it. Share prices are set by large, diversified institutions, like pension funds. So the return required on a share depends only on its systematic risk. A company with lots of specific risk but little systematic risk, like a gold miner, may have a low cost of equity."
+    },
+    {
+     "type": "compare",
+     "heading": "Beta: measuring systematic risk",
+     "cols": [
+      "Meaning",
+      "Typical sectors"
+     ],
+     "rows": [
+      [
+       "β = 1.0",
+       "Moves with the market",
+       "Average company"
+      ],
+      [
+       "β > 1.0",
+       "Amplifies market moves",
+       "Luxury goods, airlines"
+      ],
+      [
+       "β < 1.0",
+       "Dampens market moves",
+       "Utilities, supermarkets"
+      ],
+      [
+       "Kestrel β = 1.25",
+       "25% more than the market",
+       "Discretionary spending"
+      ]
+     ],
+     "say": "Systematic risk is measured by beta. Beta measures how sensitive a share's returns are to movements in the market as a whole. The market has a beta of one. A share with a beta above one tends to rise more than the market in good times and fall more in bad times: luxury goods, airlines and house builders, whose sales depend on the economy. A share with a beta below one is defensive: utilities and supermarkets, which people use whatever happens. Kestrel's beta is one point two five, because e-bikes are a discretionary purchase that people postpone in a recession."
+    }
+   ],
+   "act": [
+    "Activity time. Explain, with Kestrel examples, the difference between systematic and unsystematic risk, and why only systematic risk affects the cost of equity. Pause the video.",
+    "Unsystematic risk is specific to Kestrel: a battery recall, a strike at the Coventry factory, or losing a big European dealer. Systematic risk affects all companies: a recession that cuts spending on bikes, a rise in interest rates, or a stronger currency hurting all exporters. Investors holding diversified portfolios can eliminate unsystematic risk at almost no cost, because one company's bad luck is offset by another's good luck. So the market doesn't reward it. Only systematic risk, which can't be diversified away, earns a risk premium, and that's what determines the cost of equity."
+   ]
+  },
+  {
+   "open": "Topic four: the capital asset pricing model. Learning outcome E2a iv.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "The CAPM",
+     "big": "E(ri) = Rf + βi (E(rm) − Rf)",
+     "sub": [
+      "Rf: risk-free rate (government bond or bill yield)",
+      "E(rm) − Rf: market (equity) risk premium",
+      "βi: the share's beta"
+     ],
+     "say": "The capital asset pricing model turns that idea into a formula, which is on your formula sheet. The required return on a share equals the risk-free rate, plus the share's beta times the market risk premium. The risk-free rate is the return on a government security. The market risk premium is the extra return investors expect from the market as a whole over the risk-free rate, historically around five to seven per cent. Beta scales that premium up or down for the share's systematic risk. Read questions carefully: sometimes you're given the market return, and must subtract the risk-free rate to get the premium; sometimes you're given the premium directly."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel: CAPM",
+     "rows": [
+      [
+       "Risk-free rate",
+       "4.0%"
+      ],
+      [
+       "Expected market return",
+       "10.0%"
+      ],
+      [
+       "Market risk premium: 10% − 4%",
+       "6.0%"
+      ],
+      [
+       "Beta",
+       1.25
+      ],
+      [
+       "Risk premium for Kestrel: 1.25 × 6%",
+       "7.5%"
+      ],
+      [
+       "Ke = 4.0% + 7.5%",
+       "11.5%",
+       "total"
+      ]
+     ],
+     "say": "For Kestrel, the risk-free rate is four per cent and the expected market return ten per cent, so the market risk premium is six per cent. Kestrel's beta is one point two five, so its risk premium is seven and a half per cent. Its cost of equity is four plus seven and a half: eleven and a half per cent. That's very close to the dividend growth model's eleven point six, which gives us confidence in both."
+    },
+    {
+     "type": "list",
+     "heading": "Assumptions of the CAPM",
+     "items": [
+      "Investors hold well-diversified portfolios",
+      "A perfect capital market: no taxes, no transaction costs",
+      "Investors can borrow and lend at the risk-free rate",
+      "A single period",
+      "Investors are rational and have the same expectations"
+     ],
+     "say": "The CAPM rests on assumptions. Investors hold well-diversified portfolios. Capital markets are perfect, with no taxes or transaction costs, and information is freely available. Investors can borrow and lend at the risk-free rate. It's a single-period model. And all investors are rational and share the same expectations. None of these is exactly true, but the model works reasonably well in practice."
+    },
+    {
+     "type": "compare",
+     "heading": "CAPM: advantages and disadvantages",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Risk",
+       "Prices only systematic risk",
+       "Beta is estimated from past data"
+      ],
+      [
+       "Usability",
+       "Works without dividends",
+       "Rf and premium hard to pin down"
+      ],
+      [
+       "Projects",
+       "Gives project-specific rates",
+       "Single-period model"
+      ],
+      [
+       "Evidence",
+       "Widely used in practice",
+       "Some anomalies in tests"
+      ]
+     ],
+     "say": "Compared with the DGM, the CAPM has clear advantages. It's based on systematic risk, which is consistent with how diversified investors think. It can be used for companies that don't pay dividends or whose growth is erratic. And it can give a project-specific discount rate, using the beta of a similar business, which we'll do in Lecture 11. The disadvantages: betas are estimated from past data and may not be stable; it's hard to agree on the risk-free rate and the market premium; it's a single-period model applied to multi-period projects; and empirical tests show some anomalies, for example small companies tend to earn more than the CAPM predicts."
+    }
+   ],
+   "act": [
+    "Activity time. The risk-free rate is three and a half per cent and the market risk premium six and a half. Calculate the cost of equity for betas of point seven, one, and one point four. Which might be a supermarket, the market average, and a luxury car maker? Pause the video.",
+    "Beta point seven: three and a half plus point seven times six and a half, eight point oh five per cent. Beta one: three and a half plus six and a half, ten per cent, which is the market return. Beta one point four: three and a half plus nine point one, twelve point six per cent. The supermarket is the defensive share with a beta of point seven, and the luxury car maker, very sensitive to the economy, has a beta of one point four."
+   ]
+  },
+  {
+   "open": "Topic five: the cost of debt. Learning outcome E2b.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Cost of debt: the formulas",
+     "cols": [
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Irredeemable debt",
+       "Kd = I(1 − T) ÷ P0"
+      ],
+      [
+       "Redeemable debt",
+       "IRR of −P0, I(1 − T), redemption"
+      ],
+      [
+       "Bank loan",
+       "Interest rate × (1 − T)"
+      ],
+      [
+       "Preference shares",
+       "Kp = D ÷ P0 (no tax relief)"
+      ],
+      [
+       "Convertible debt",
+       "IRR using higher of cash and shares"
+      ]
+     ],
+     "say": "The cost of debt depends on the type. For all debt, interest is tax-deductible, so the after-tax cost is lower, and that's the figure we use in the WACC. Irredeemable debt is never repaid, so its cost is the after-tax interest divided by the ex-interest market price. Redeemable debt is repaid on a set date, so its cost is the internal rate of return of the cash flows to the investor, adjusted for tax: pay the market price today, receive after-tax interest each year, and the redemption value at the end. A bank loan has no market price, so its cost is simply the interest rate times one minus tax. Preference shares cost their dividend divided by their price, with no tax adjustment, because dividends aren't tax-deductible."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's 6% loan notes: IRR, $ per $100",
+     "rows": [
+      [
+       "Price, Y0",
+       -96.0,
+       1.0,
+       -96.0,
+       1.0,
+       -96.0
+      ],
+      [
+       "Interest, Y1–5",
+       4.5,
+       4.329,
+       19.48,
+       4.212,
+       18.95
+      ],
+      [
+       "Redemption, Y5",
+       100.0,
+       0.784,
+       78.4,
+       0.747,
+       74.7
+      ],
+      [
+       "NPV",
+       "",
+       "",
+       1.88,
+       "",
+       -2.35,
+       "total"
+      ]
+     ],
+     "say": "Kestrel's six per cent loan notes are redeemable at par, a hundred dollars, in five years, and trade at ninety-six dollars ex interest. Interest is six dollars a year, which after twenty-five per cent tax is four fifty. Try five per cent: the annuity factor is four point three two nine, so the interest is worth nineteen forty-eight, and the redemption, at a factor of point seven eight four, seventy-eight forty. Less ninety-six, the NPV is plus one eighty-eight. At six per cent, the NPV is minus two thirty-five. Interpolating: five plus one eighty-eight over four twenty-three, which gives five point four four per cent. That's the after-tax cost of the loan notes.",
+     "cols": [
+      "Cash",
+      "AF/DF 5%",
+      "PV 5%",
+      "AF/DF 6%",
+      "PV 6%"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "Convertible debt",
+     "paras": [
+      "At conversion, the holder chooses the higher of the cash redemption value and the value of the shares.",
+      "Conversion value = conversion ratio × expected share price at conversion.",
+      "Example: 20 shares per $100 note; share price $4.20 growing 5% for 4 years → 20 × $5.11 = $102.10 > $100.",
+      "Kd = IRR of −P0, after-tax interest, and $102.10 in year 4."
+     ],
+     "say": "Convertible loan notes give the holder a choice at the conversion date: take the cash redemption value, or convert into a fixed number of shares. A rational investor will take whichever is worth more. So first, estimate the conversion value: the number of shares times the expected share price at that date. Suppose a seven per cent convertible note can be converted in four years into twenty Kestrel shares, and the share price is expected to grow at five per cent a year from four twenty. In four years, the share price would be about five dollars eleven, so the conversion value is a hundred and two dollars ten, more than the hundred-dollar cash redemption. So the cost of the convertible is the IRR of paying its market price, say a hundred and four, receiving after-tax interest of five twenty-five a year, and a hundred and two ten in year four. That works out at about four point six per cent."
+    },
+    {
+     "type": "key",
+     "big": "Why debt is cheaper than equity",
+     "sub": [
+      "Lower risk: paid before shareholders, often secured",
+      "Tax relief on interest",
+      "Kestrel: Kd 5.4% after tax v Ke 11.5%"
+     ],
+     "say": "Notice how much cheaper debt is: five point four four per cent after tax for Kestrel's loan notes, against eleven and a half per cent for equity. There are two reasons. Lenders take less risk: they're paid first, often have security, and have a legal right to interest. And interest is tax-deductible, so the government effectively pays a quarter of it. That's the temptation to borrow more, and in Lecture 11 we'll see what happens if a company gives in to it."
+    }
+   ],
+   "act": [
+    "Activity time. Eight per cent loan notes are redeemable at par in three years, and trade at ninety-eight dollars. Tax is twenty-five per cent. Calculate the after-tax cost of debt. Pause the video.",
+    "After-tax interest is eight times point seven five, six dollars. At six per cent: six times the three-year annuity factor of two point six seven three is sixteen oh four, plus a hundred times point eight four oh, eighty-four, less ninety-eight: plus two point oh four. At seven per cent: six times two point six two four is fifteen seventy-four, plus eighty-one sixty, less ninety-eight: minus point six six. Interpolating: six plus two point oh four over two point seven, times one: about six point seven six per cent."
+   ]
+  },
+  {
+   "open": "Topic six: the weighted average cost of capital. Learning outcome E2c.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "WACC",
+     "big": "WACC = [Ve ÷ (Ve + Vd)] ke + [Vd ÷ (Ve + Vd)] kd (1 − T)",
+     "sub": [
+      "Ve, Vd: market values of equity and debt",
+      "kd(1 − T): after-tax cost of debt"
+     ],
+     "say": "The weighted average cost of capital combines the costs of all the sources, weighted by their market values. The formula on your sheet shows it for equity and debt: the proportion of equity times the cost of equity, plus the proportion of debt times the after-tax cost of debt. With more sources, just add more terms. Market value of equity is the number of shares times the ex-div share price. Market value of each type of debt is its nominal value times the market price per hundred dollars. A bank loan has no market price, so use its book value."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's WACC at market values",
+     "rows": [
+      [
+       "Equity: 40m × $4.20",
+       168.0,
+       "11.5%",
+       19.32
+      ],
+      [
+       "Loan notes: $30m × 96 ÷ 100",
+       28.8,
+       "5.44%",
+       1.567
+      ],
+      [
+       "Bank loan (book value)",
+       10.0,
+       "5.25%",
+       0.525
+      ],
+      [
+       "Total",
+       206.8,
+       "",
+       21.412,
+       "total"
+      ],
+      [
+       "WACC: 21.412 ÷ 206.8",
+       "",
+       "10.4%",
+       "",
+       "total"
+      ]
+     ],
+     "say": "Here's Kestrel's WACC. Equity is worth a hundred and sixty-eight million and costs eleven and a half per cent, using the CAPM figure, contributing nineteen point three two million a year. The loan notes are worth twenty-eight point eight million at five point four four per cent, contributing about one point five seven million. The bank loan is ten million at five point two five per cent, contributing about half a million. In total, twenty-one point four one million on two hundred and six point eight million: a WACC of ten point four per cent. So the board's ten per cent wasn't far off, but it's a little low.",
+     "cols": [
+      "Value $m",
+      "Cost",
+      "Value × cost"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Market or book value weights?",
+     "cols": [
+      "Market values",
+      "Book values"
+     ],
+     "rows": [
+      [
+       "What they show",
+       "What investors would pay now",
+       "Historical amounts"
+      ],
+      [
+       "Equity",
+       "$168m",
+       "$85m"
+      ],
+      [
+       "Kestrel's WACC",
+       "10.4%",
+       "9.5%"
+      ],
+      [
+       "When to use",
+       "Always, if available",
+       "No market price exists"
+      ]
+     ],
+     "say": "Should we weight by market or book values? Market values are better, because they reflect the current opportunity cost to investors: the value they could get by selling and investing elsewhere. Book values are historical, and for equity they can be badly out of date: Kestrel's equity has a book value of eighty-five million, but a market value of a hundred and sixty-eight. Using book values gives a WACC of nine point five per cent, understating the cost because it gives too little weight to equity, the dearest source. Use book values only where there's no market value, like the bank loan."
+    },
+    {
+     "type": "text",
+     "heading": "Average and marginal cost of capital",
+     "paras": [
+      "The WACC is an average of the costs of existing finance.",
+      "The marginal cost is the cost of the next dollar raised.",
+      "WACC is a valid discount rate only if the project: has the same business risk as the company; is financed in the same proportions; and is small relative to the company.",
+      "Otherwise, use a project-specific rate (Lecture 11)."
+     ],
+     "say": "Finally, the WACC is an average: the cost of the finance Kestrel already has. The marginal cost of capital is the cost of the next dollar raised, which may be higher if Kestrel has to borrow more. The WACC is a valid discount rate for a new project only if three conditions hold: the project has the same business risk as Kestrel's existing operations; it's financed in the same proportions of debt and equity, so financial risk doesn't change; and it's small relative to the company. If the battery plant is a different business, with different risk, Kestrel needs a project-specific rate, and that's where we start in Lecture 11."
+    }
+   ],
+   "act": [
+    "Activity time. Using book values, with equity of eighty-five million, loan notes of thirty million and the bank loan of ten million, and the same costs, calculate Kestrel's WACC. Why is it different from the market-value WACC of ten point four per cent? Pause the video.",
+    "Eighty-five times eleven point five is nine seven seven point five. Thirty times five point four four is a hundred and sixty-three point two. Ten times five point two five is fifty-two point five. Together that's eleven ninety-three point two, divided by a hundred and twenty-five: nine point five five per cent. It's lower because the book value of equity is only half its market value, so equity, the most expensive source, gets much less weight. Market values reflect the current opportunity cost to investors, so they give the better answer."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: what should Kestrel's hurdle rate be? Kestrel's board has used ten per cent as its discount rate for years without knowing where it came from. Raj Mehta has gathered the data: forty million shares at four dollars twenty ex div; a dividend just paid of twelve cents, up from eight point seven cents four years ago; a retention ratio of sixty per cent and return on equity of fourteen point one per cent; a beta of one point two five; a risk-free rate of four per cent and a market return of ten; thirty million dollars of six per cent loan notes redeemable at par in five years, trading at ninety-six; a ten million dollar bank loan at seven per cent; and tax at twenty-five per cent. Four questions. One: estimate Kestrel's cost of equity using the DGM and the CAPM. Two: calculate the after-tax cost of the loan notes and the bank loan. Three: calculate the WACC using market values. Four: can Kestrel use the WACC to appraise all its projects? Pause the video and work through them.",
+  "Question one. Growth from past dividends is about eight point four per cent, and from Gordon's model point six times fourteen point one, eight point five per cent. Using eight point five, the DGM gives thirteen point oh two over four twenty, plus eight point five: eleven point six per cent. The CAPM gives four plus one point two five times six: eleven point five per cent. The two methods agree closely.",
+  "Question two. The loan notes' after-tax cost is the IRR of paying ninety-six, receiving four fifty a year for five years, and a hundred at the end: five point four four per cent. The bank loan costs seven times point seven five: five point two five per cent.",
+  "Question three. Equity is worth a hundred and sixty-eight million, loan notes twenty-eight point eight million and the bank loan ten million, a total of two hundred and six point eight million. Weighting the costs, using the CAPM cost of equity, gives a WACC of ten point four per cent.",
+  "Question four. No. The WACC is the right rate only for projects with the same business risk as Kestrel's existing operations, financed in the same proportions, and small enough not to change the company's risk. A battery plant, or expansion into a new market, may have very different risk. For those, Kestrel should use a project-specific cost of capital based on the CAPM and the beta of companies in that business, which we'll cover in Lecture 11."
+ ],
+ "case_a": [
+  "DGM 11.6%; CAPM 11.5%",
+  "Loan notes 5.44%; bank 5.25%",
+  "WACC 10.4% at market values",
+  "Only for similar-risk projects financed in the same mix"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, five marks: discuss whether the capital asset pricing model is a better method than the dividend growth model for estimating the cost of equity. Pause and plan your answer.",
+   "For the CAPM: it considers only systematic risk, which is consistent with diversified investors; it can be used when a company pays no dividends or growth is erratic; and it can give project-specific discount rates. Its limitations: beta, the risk-free rate and the market premium are hard to estimate; it's a single-period model; and it assumes perfect markets. The DGM is simple and based on the market price, but assumes constant growth forever, is very sensitive to the growth estimate, and can't be used without dividends. A balanced conclusion: the CAPM is generally preferred, but using both as a cross-check is sensible."
+  ],
+  [
+   "Question two, two marks. A company has equity with a market value of eighty million and a cost of thirteen per cent, and redeemable debt with a market value of twenty million and an after-tax cost of six per cent. Calculate the WACC. Pause the video.",
+   "Equity is eighty per cent of the total of a hundred million, and debt twenty per cent. Point eight times thirteen is ten point four, and point two times six is one point two. The WACC is eleven point six per cent."
+  ]
+ ],
+ "close": "Here are the takeaways. One: the dividend growth model gives the cost of equity as next year's dividend over the ex-div share price, plus growth. Two: estimate growth from past dividends, or from Gordon's model, the retention ratio times the return on reinvestment. Three: diversification removes unsystematic risk, so only systematic risk, measured by beta, is rewarded. Four: the CAPM gives the cost of equity as the risk-free rate plus beta times the market risk premium. Five: the cost of redeemable debt is the IRR of its after-tax cash flows; irredeemable debt and bank loans use simpler formulas, all after tax. And six: the WACC weights each cost by its market value, and suits only projects similar to the existing business. Do the Lecture 10 exercises next. In Lecture 11 we look at capital structure: whether borrowing more reduces the cost of capital, and how to find a project-specific discount rate. Thanks for watching."
+}

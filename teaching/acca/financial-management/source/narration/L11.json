@@ -1,0 +1,480 @@
+{
+ "intro": "Welcome to Lecture 11, on capital structure and project discount rates, learning outcomes E3 and E4. In Lecture 10 we calculated Kestrel's weighted average cost of capital. Now we ask two questions. First: can Kestrel lower its cost of capital, and raise its value, by changing its mix of debt and equity? That's the capital structure debate, from the traditional view to Miller and Modigliani and the pecking order. Second: when can Kestrel use its WACC to appraise a project, and when it can't, how does it calculate a project-specific rate using asset betas? Both are favourites for section C questions, with calculations and discussion. And Kestrel's board needs to decide how to finance its battery plant, and what rate to appraise it at.",
+ "outcomes": "By the end of this lecture you'll be able to describe the creditor hierarchy and explain the problems of high gearing, measure gearing, interest cover and the effect of financing on earnings per share and risk, describe the traditional view and Miller and Modigliani's view without tax, explain Miller and Modigliani with tax, market imperfections and pecking order theory, explain when the WACC can be used to appraise projects, and calculate a project-specific cost of capital using the CAPM and asset betas.",
+ "warmup": [
+  "Here's the warm-up. You buy a two-hundred-thousand-dollar flat with forty thousand of your own money and a hundred and sixty thousand dollar mortgage. House prices rise ten per cent. What's the return on your forty thousand? What if they fall ten per cent? Now redo it with a hundred thousand dollar deposit. Pause and work it out.",
+  "If prices rise ten per cent, the flat is worth two hundred and twenty thousand, and your forty thousand has become sixty thousand: a fifty per cent return, before interest. If they fall ten per cent, you lose twenty thousand, half your money. With a hundred thousand deposit, the same price changes give you plus or minus twenty per cent. Borrowing magnifies the gains and the losses for the owner. That's financial gearing, and exactly the same thing happens to a company's shareholders when it borrows."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: gearing and financial risk. Learning outcomes E3a to E3c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Creditor hierarchy and required return",
+     "rows": [
+      [
+       "1. Secured lenders: fixed or floating charge",
+       "5–6%"
+      ],
+      [
+       "2. Unsecured lenders and trade payables",
+       "6–7%"
+      ],
+      [
+       "3. Preference shareholders",
+       "7–8%"
+      ],
+      [
+       "4. Ordinary shareholders",
+       "11%+"
+      ]
+     ],
+     "say": "When a company is wound up, its creditors and owners are paid in a set order, called the creditor hierarchy. Secured lenders come first, from the assets they're secured on. Then unsecured lenders and other creditors, like trade payables. Then preference shareholders. And ordinary shareholders get whatever is left, which is often nothing. The further down the hierarchy, the greater the risk, and so the higher the return investors require. That's why equity is the most expensive source of finance, and secured debt the cheapest. Tax relief makes debt cheaper still."
+    },
+    {
+     "type": "define",
+     "big": "Financial risk",
+     "sub": [
+      "The extra variability in shareholders' returns",
+      "caused by fixed interest payments"
+     ],
+     "say": "Business risk is the variability of a company's operating profit, caused by the nature of its business: demand, competition and costs. Financial risk is the extra variability in shareholders' returns caused by using debt. Interest is a fixed charge that must be paid before shareholders receive anything. So when operating profit rises, shareholders gain more than proportionately; when it falls, they lose more than proportionately. The more debt, the greater the swing. Shareholders bear both business and financial risk, which is why their required return rises with gearing."
+    },
+    {
+     "type": "list",
+     "heading": "The problems of high gearing",
+     "items": [
+      "Higher cost of equity, as financial risk rises",
+      "Interest must be paid in bad years too",
+      "Restrictive covenants limit dividends, borrowing, asset sales",
+      "Less capacity to borrow in an emergency",
+      "Financial distress: lost customers, suppliers, staff",
+      "Ultimately, bankruptcy"
+     ],
+     "say": "High gearing causes several problems. The cost of equity rises as shareholders demand compensation for financial risk. Interest must be paid even when profits fall, which can create a cash crisis. Lenders impose covenants that restrict dividends, further borrowing and asset sales. A highly geared company has no spare borrowing capacity for an emergency or an opportunity. As gearing rises further, the company enters financial distress: customers worry about warranties, suppliers demand cash, good staff leave, and managers focus on survival rather than value. And in the end, it may go bankrupt."
+    },
+    {
+     "type": "key",
+     "big": "So what's the right amount?",
+     "sub": [
+      "Some debt is cheap and tax-efficient;",
+      "too much is dangerous"
+     ],
+     "say": "So debt is a double-edged sword. It's cheaper than equity and saves tax, but too much makes the company fragile. The central question of capital structure theory, which we'll come to in topics three and four, is whether there's an optimal level of gearing, and if so, where it is. First, let's measure gearing and see its effects in numbers."
+    }
+   ],
+   "act": [
+    "Activity time. Explain, using the creditor hierarchy, why Kestrel's loan notes cost five point four per cent after tax, but its equity costs eleven and a half. Pause the video.",
+    "Lenders rank ahead of shareholders, both for annual payments and in a liquidation. Interest is a legal obligation, the loan notes may be secured, and if Kestrel defaults, lenders can take action. So lenders bear much less risk and accept a lower return, around seven per cent before tax. Interest is also tax-deductible, which cuts the after-tax cost by a quarter, to about five point four per cent. Shareholders are paid last, dividends are at the directors' discretion, and they lose first if things go wrong, so they require eleven and a half per cent."
+   ]
+  },
+  {
+   "open": "Topic two: measuring gearing and its effects. Learning outcome E3d.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Gearing and interest cover",
+     "cols": [
+      "Formula",
+      "Kestrel now"
+     ],
+     "rows": [
+      [
+       "Gearing, book",
+       "Debt ÷ (debt + equity)",
+       "40 ÷ 125 = 32%"
+      ],
+      [
+       "Gearing, market",
+       "Debt ÷ equity",
+       "38.8 ÷ 168 = 23%"
+      ],
+      [
+       "Interest cover",
+       "PBIT ÷ interest",
+       "18.5 ÷ 2.5 = 7.4×"
+      ],
+      [
+       "Interest gearing",
+       "Interest ÷ PBIT",
+       "13.5%"
+      ]
+     ],
+     "say": "Gearing is usually measured in one of two ways: debt divided by equity, or debt divided by debt plus equity. Both can use book values or market values; market values are better for cost of capital work, while lenders' covenants often use book values. Kestrel's book gearing, debt over debt plus equity, is thirty-two per cent, and its market gearing, debt over equity, is twenty-three per cent. Interest cover is profit before interest and tax divided by interest: seven point four times. It shows how far profits could fall before interest couldn't be paid. Lenders often require a minimum, perhaps three or four times."
+    },
+    {
+     "type": "table",
+     "heading": "Financing the battery plant, $m",
+     "rows": [
+      [
+       "PBIT after the plant",
+       23.5,
+       23.5
+      ],
+      [
+       "Interest: 2.5 + 7% × 34",
+       -4.88,
+       -2.5
+      ],
+      [
+       "Profit before tax",
+       18.62,
+       21.0
+      ],
+      [
+       "Tax at 25%",
+       -4.655,
+       -5.25
+      ],
+      [
+       "Profit after tax",
+       13.965,
+       15.75,
+       "total"
+      ],
+      [
+       "Shares (m): 40, or 40 + 10 rights",
+       40,
+       50
+      ],
+      [
+       "EPS (cents)",
+       34.9,
+       31.5,
+       "total"
+      ],
+      [
+       "Interest cover",
+       "4.8×",
+       "9.4×"
+      ],
+      [
+       "Book gearing: D ÷ (D + E)",
+       "54%",
+       "25%"
+      ]
+     ],
+     "say": "Here's the comparison for the battery plant. Kestrel expects operating profit to rise from eighteen and a half to twenty-three and a half million. If it borrows thirty-four million at seven per cent, interest rises to four point eight eight million, and profit after tax is thirteen point nine seven million, shared among forty million shares: EPS of thirty-four point nine cents. If it raises the money by a rights issue of ten million shares at three forty, interest stays at two and a half million, profit after tax is fifteen seventy-five, but shared among fifty million shares: EPS of thirty-one and a half cents. Debt gives higher EPS. But interest cover falls to four point eight times, against nine point four, and book gearing rises to fifty-four per cent, against twenty-five.",
+     "cols": [
+      "Debt",
+      "Equity"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "Reading the numbers",
+     "paras": [
+      "Debt gives higher EPS because the plant earns more than the after-tax cost of debt.",
+      "But EPS becomes more volatile: a fall in PBIT hits EPS harder.",
+      "Interest cover and gearing worsen: covenant and distress risk rise.",
+      "Financing also affects cash flow forecasts: interest and repayments."
+     ],
+     "say": "Debt gives higher EPS because the plant's return on the thirty-four million is higher than the after-tax cost of the debt, so the surplus goes to existing shareholders. But that's not the end of the story. With more debt, EPS becomes more volatile: if the plant disappoints, EPS falls much further. Interest cover and gearing worsen, raising the risk of breaching covenants. And the cash flow forecast must show the extra interest, and eventually the repayment. So the higher EPS comes with higher risk, which will push up the cost of equity, and could hold back the share price."
+    },
+    {
+     "type": "formula",
+     "heading": "Operating gearing",
+     "big": "Contribution ÷ PBIT  (or fixed ÷ variable costs)",
+     "sub": [
+      "Kestrel: contribution $54m ÷ PBIT $18.5m = 2.9",
+      "A 10% fall in sales cuts PBIT by about 29%"
+     ],
+     "say": "Financial gearing comes from fixed interest. Operating gearing comes from fixed operating costs, like factory rent, depreciation and salaried staff. It's measured as contribution divided by profit before interest and tax, or fixed costs over variable costs. Suppose Kestrel's contribution is fifty-four million, against operating profit of eighteen and a half: operating gearing of two point nine. That means a ten per cent fall in sales would cut operating profit by about twenty-nine per cent. Operating and financial gearing multiply together, so a company with high operating gearing, like a manufacturer with an expensive factory, should be cautious about adding high financial gearing too."
+    }
+   ],
+   "act": [
+    "Activity time. Suppose the plant's extra profit turns out to be only one million, so PBIT is nineteen and a half million. Recalculate EPS and interest cover under debt and equity financing. What does this show? Pause the video.",
+    "With debt: profit before tax is nineteen and a half less four point eight eight, fourteen point six two. After tax, ten point nine seven, over forty million shares: twenty-seven point four cents. Interest cover is four times. With equity: profit before tax is seventeen, after tax twelve seventy-five, over fifty million shares: twenty-five and a half cents. Cover is seven point eight times. Debt still gives higher EPS, but it has fallen from thirty-four point nine to twenty-seven point four, a much bigger drop than equity's from thirty-one and a half to twenty-five and a half. Financial gearing magnifies changes in operating profit."
+   ]
+  },
+  {
+   "open": "Topic three: the traditional view and Miller and Modigliani without tax. Learning outcomes E4a and E4b.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The traditional view",
+     "paras": [
+      "As gearing rises from zero, the cost of equity rises only slowly at first.",
+      "Cheap debt replaces expensive equity, so the WACC falls.",
+      "At higher gearing, Ke rises steeply, and eventually Kd rises too.",
+      "So the WACC curve is U-shaped, with an optimal gearing where it is lowest.",
+      "Assumes: no tax, no issue costs; managers find the optimum by judgement."
+     ],
+     "say": "The traditional view, which isn't based on a formal theory, says this. As a company starts to borrow, the cost of equity rises, but only slowly at first, because shareholders aren't too worried by modest debt. Since cheap debt is replacing expensive equity, the WACC falls. But as gearing rises further, shareholders become alarmed and the cost of equity rises steeply. At very high gearing, lenders demand more too. So the WACC curve is U-shaped. There's an optimal gearing level at the bottom, where the WACC is lowest and the company's value is highest. The view doesn't say where that point is; managers must judge it."
+    },
+    {
+     "type": "define",
+     "big": "Miller and Modigliani, 1958",
+     "sub": [
+      "In a perfect market with no tax, a company's value",
+      "and WACC are independent of its gearing"
+     ],
+     "say": "In 1958, Franco Modigliani and Merton Miller challenged this. They showed that in a perfect capital market, with no taxes, no transaction or bankruptcy costs, and investors who can borrow at the same rate as companies, a company's value and its WACC don't depend on its capital structure. The cost of equity rises as gearing rises, in a straight line, exactly enough to cancel out the benefit of using cheaper debt. So the WACC stays flat, and there is no optimal gearing."
+    },
+    {
+     "type": "list",
+     "heading": "Why: the arbitrage argument",
+     "items": [
+      "Two firms with identical business and cash flows: one geared, one ungeared",
+      "If the geared firm were worth more, investors would sell its shares",
+      "and buy the ungeared firm's, borrowing personally to copy the gearing",
+      "That gives the same income for less money: a risk-free profit",
+      "So their values must be equal"
+     ],
+     "say": "Their proof is an arbitrage argument. Take two companies with identical businesses and operating cash flows, one with debt and one without. Suppose the geared one were worth more. An investor could sell shares in the geared company, buy shares in the ungeared one, and borrow personally to recreate the same gearing. They'd get the same income for less money: a risk-free profit. As investors did this, the prices would adjust until the two companies were worth the same. So in a perfect market, gearing can't create value, because investors can create or undo gearing themselves."
+    },
+    {
+     "type": "key",
+     "big": "The pizza analogy",
+     "sub": [
+      "Cutting a pizza into more slices",
+      "doesn't make more pizza"
+     ],
+     "say": "Miller later explained it with a pizza. Cutting a pizza into eight slices instead of four doesn't give you more pizza. A company's value comes from its business, its operating cash flows and their risk. Splitting those cash flows between lenders and shareholders in a different way doesn't change their total value. It was a revolutionary idea, and it won both men Nobel prizes, but it depended on assumptions that don't hold in the real world, starting with tax."
+    }
+   ],
+   "act": [
+    "Activity time. Sketch the cost of equity and the WACC against gearing under the traditional view, and under Miller and Modigliani without tax. Where is the optimal gearing in each? Pause the video.",
+    "Under the traditional view, the cost of equity is flat at first, then rises more and more steeply; the cost of debt is flat, then rises at high gearing; and the WACC is U-shaped, falling then rising, with the optimal gearing at the bottom of the U. Under MM without tax, the cost of debt is constant, the cost of equity rises in a straight line as gearing increases, and the WACC is a flat horizontal line. There's no optimum: any level of gearing is as good as any other."
+   ]
+  },
+  {
+   "open": "Topic four: MM with tax, market imperfections and pecking order. Learning outcomes E4b to E4d.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Miller and Modigliani, 1963: with tax",
+     "paras": [
+      "Interest is tax-deductible, so debt creates a tax shield.",
+      "Value of a geared firm = value of an ungeared firm + present value of the tax shield.",
+      "The cost of equity still rises, but by less than without tax.",
+      "So the WACC falls and value rises continuously as gearing rises.",
+      "Implication: the optimal capital structure is almost 100% debt."
+     ],
+     "say": "In 1963, Miller and Modigliani corrected their theory to include corporate tax. Because interest is tax-deductible, debt creates a tax shield: every dollar of interest saves twenty-five cents of tax for Kestrel. The value of a geared company equals the value of an identical ungeared company, plus the present value of the tax shield on its debt. The cost of equity still rises with gearing, but by less, because the tax saving offsets part of the risk. So the WACC falls continuously, and value rises, as gearing increases. Taken literally, the best capital structure is almost entirely debt. Clearly, companies don't do that, so something else must be going on."
+    },
+    {
+     "type": "compare",
+     "heading": "Market imperfections",
+     "cols": [
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Bankruptcy costs",
+       "Legal costs, fire-sale prices"
+      ],
+      [
+       "Financial distress costs",
+       "Lost sales, staff, supplier credit"
+      ],
+      [
+       "Agency costs",
+       "Covenants; monitoring by lenders"
+      ],
+      [
+       "Tax exhaustion",
+       "No profits left to shield"
+      ],
+      [
+       "Debt capacity",
+       "Lenders cap borrowing"
+      ]
+     ],
+     "say": "The answer is market imperfections. Bankruptcy costs: if a company fails, much of its value goes in legal fees and selling assets cheaply, and investors anticipate this. Financial distress costs arise well before bankruptcy: customers, suppliers and staff drift away. Agency costs: lenders protect themselves with restrictive covenants and monitoring, which limit what managers can do. Tax exhaustion: a company can only benefit from the tax shield if it has enough taxable profits. And debt capacity: lenders will only lend so much, usually against good security. All of these grow as gearing rises."
+    },
+    {
+     "type": "key",
+     "big": "The trade-off",
+     "sub": [
+      "Optimum: where the extra tax benefit",
+      "equals the extra cost of distress"
+     ],
+     "say": "Putting MM with tax together with these imperfections gives what's often called the static trade-off theory. As gearing rises, the tax benefits of debt increase, but so do the expected costs of distress. The optimal gearing is where the extra tax benefit of a little more debt just equals the extra expected distress cost. In practice that means moderate gearing, which looks rather like the traditional view's U-shaped curve, but now with a theory behind it."
+    },
+    {
+     "type": "text",
+     "heading": "Pecking order theory",
+     "paras": [
+      "Firms prefer finance in this order: retained earnings, then debt, then new equity.",
+      "Internal funds have no issue costs and reveal nothing to the market.",
+      "Managers know more than investors: a share issue signals the shares may be overvalued, so the price falls.",
+      "So gearing reflects past profits and investment needs, not a target ratio."
+     ],
+     "say": "Pecking order theory takes a different approach. It says companies don't aim for a target gearing at all. They prefer internal finance first, because retained earnings have no issue costs and don't need anyone's approval. If they need external finance, they prefer debt, and issue new equity only as a last resort. Why? Because managers know more about the company than investors. If managers issue shares, investors suspect they think the shares are overvalued, so the share price falls when an equity issue is announced. Under pecking order theory, a company's gearing simply reflects its history of profits and investment needs. It explains why very profitable companies often have little debt."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's finance director says: 'Miller and Modigliani proved that debt is good, so we should borrow until gearing is eighty per cent.' Comment. Pause the video.",
+    "MM with tax does show that the tax shield on interest increases value as gearing rises, and taken literally implies almost all debt. But the theory assumes perfect markets. In reality, as gearing rises, bankruptcy and distress costs, agency costs and covenants, and the risk of tax exhaustion all increase, and lenders limit how much they'll lend. At eighty per cent gearing, Kestrel's cost of equity and cost of debt would rise sharply, it would probably breach its covenant, and it could face financial distress in a downturn. The trade-off theory suggests moderate gearing, and pecking order theory suggests using retained earnings first."
+   ]
+  },
+  {
+   "open": "Topic five: when to use the WACC. Learning outcomes E3e i to iii.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Value and the cost of capital",
+     "big": "Value of the firm = PV of future operating cash flows at the WACC",
+     "sub": [
+      "If cash flows are a perpetuity: value = cash flow ÷ WACC",
+      "Kestrel: lower WACC → higher value"
+     ],
+     "say": "There's a direct link between the cost of capital and the value of a company. The value of a company is the present value of its future operating cash flows, discounted at its WACC. For a company with constant cash flows forever, it's simply the annual cash flow divided by the WACC. So, all else being equal, a lower WACC means a higher company value. That's why the capital structure debate matters: if a change in gearing lowers the WACC, it raises shareholder wealth."
+    },
+    {
+     "type": "list",
+     "heading": "Conditions for using the WACC",
+     "items": [
+      "The project has the same business risk as existing operations",
+      "It will be financed in the same proportions, so financial risk is unchanged",
+      "It is small relative to the company",
+      "The WACC reflects current market values and costs"
+     ],
+     "say": "The WACC is the average cost of the company's existing finance. It's an appropriate discount rate for a new project only if certain conditions hold. First, the project must have the same business risk as the company's existing operations; if it's riskier, investors will want a higher return. Second, it must be financed in the same proportions of debt and equity, so the company's financial risk doesn't change. Third, it must be small relative to the company, so it doesn't change the company's overall risk. And the WACC should be based on current market values and costs. For Kestrel's new Urban model, all the conditions are met. For the battery plant, they aren't."
+    },
+    {
+     "type": "compare",
+     "heading": "WACC or project-specific CAPM rate?",
+     "cols": [
+      "Company WACC",
+      "Project-specific CAPM"
+     ],
+     "rows": [
+      [
+       "Risk reflected",
+       "Company's average",
+       "This project's systematic risk"
+      ],
+      [
+       "Business risk",
+       "Assumes it's the same",
+       "Uses a proxy company's beta"
+      ],
+      [
+       "Financial risk",
+       "Assumes same mix",
+       "Regeared to the actual gearing"
+      ],
+      [
+       "Danger",
+       "Accept bad risky projects",
+       "Needs a good proxy"
+      ]
+     ],
+     "say": "If the conditions don't hold, using the WACC leads to bad decisions. A company that uses one rate for everything will tend to accept risky projects that don't earn enough for their risk, and reject safe projects that do. Over time, it becomes riskier and destroys value. The CAPM offers a better approach: it lets us find a discount rate that reflects the systematic risk of the specific project, using the beta of a company that's already in that line of business, which we call a proxy company."
+    },
+    {
+     "type": "key",
+     "big": "Advantages of CAPM over WACC",
+     "sub": [
+      "Reflects the project's own systematic risk",
+      "Can adjust for different gearing"
+     ],
+     "say": "So the advantage of the CAPM over the WACC, which the syllabus asks you to explain, is that it can give a project-specific discount rate reflecting the project's own systematic risk, and it can be adjusted for differences in gearing between the proxy company and the company doing the project. The disadvantages are those of the CAPM itself, plus the difficulty of finding a proxy company that really is in the same business."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel plans three projects: a new Urban model; a chain of bike cafés; and buying a rival twice Kestrel's size. For which could it use its WACC, and why? Pause the video.",
+    "The new Urban model: yes. It's the same business, so the same business risk, it's small relative to Kestrel, and presumably financed in the usual mix. The bike cafés: no. Hospitality is a different business, with different risk, so Kestrel should use a project-specific rate based on the beta of a listed café or restaurant chain. Buying a rival twice its size: no. It's far too big, it will change Kestrel's risk and probably its gearing, so it should be valued separately, as we'll see in Lecture 12."
+   ]
+  },
+  {
+   "open": "Topic six: project-specific discount rates. Learning outcome E3e iv.",
+   "deep": [
+    {
+     "type": "flow",
+     "heading": "Four steps to a project-specific rate",
+     "items": [
+      "Find a proxy company's equity beta",
+      "Ungear it to an asset beta",
+      "Regear to the company's own gearing",
+      "Use CAPM, then WACC if needed"
+     ],
+     "say": "Here's the method in four steps. One: find a proxy company, already in the project's line of business, and its equity beta. Two: ungear that beta, to remove the proxy's financial risk and leave just the business risk, called the asset beta. Three: regear the asset beta to reflect the financial risk of the company doing the project. Four: put the regeared equity beta into the CAPM to get the cost of equity for the project, and if needed combine it with the cost of debt to get a project WACC."
+    },
+    {
+     "type": "formula",
+     "heading": "Ungearing: the asset beta formula",
+     "big": "βa = [Ve ÷ (Ve + Vd(1 − T))] βe + [Vd(1 − T) ÷ (Ve + Vd(1 − T))] βd",
+     "sub": [
+      "Usually assume debt is risk-free: βd = 0",
+      "VoltCell: 1.6 × 70 ÷ (70 + 30 × 0.75) = 1.6 × 70 ÷ 92.5 = 1.21"
+     ],
+     "say": "The asset beta formula is on your formula sheet. It's a weighted average of the equity beta and the debt beta. In most exam questions, debt is assumed to be risk-free, with a beta of zero, so the second term disappears, and the asset beta is just the equity beta times the market value of equity, over equity plus debt after tax. Kestrel's proxy is VoltCell, a listed battery cell maker, with an equity beta of one point six. VoltCell's market-value gearing is thirty debt to seventy equity, and tax is twenty-five per cent. So the asset beta is one point six times seventy, over seventy plus twenty-two point five: one point two one. That's the systematic risk of the battery business itself."
+    },
+    {
+     "type": "formula",
+     "heading": "Regearing to Kestrel",
+     "big": "βe = βa × (Ve + Vd(1 − T)) ÷ Ve",
+     "sub": [
+      "Kestrel: Ve $168m, Vd $38.8m",
+      "1.21 × (168 + 29.1) ÷ 168 = 1.42"
+     ],
+     "say": "To regear, rearrange the same formula, using Kestrel's own market values: equity of a hundred and sixty-eight million and debt of thirty-eight point eight million. The regeared equity beta is one point two one, times a hundred and sixty-eight plus twenty-nine point one, over a hundred and sixty-eight. That's one point four two. Notice it's lower than VoltCell's one point six, because Kestrel is less highly geared than VoltCell, so its shareholders bear less financial risk. But it's higher than Kestrel's own beta of one point two five, because the battery business is riskier than bike assembly."
+    },
+    {
+     "type": "table",
+     "heading": "The battery plant's discount rate",
+     "rows": [
+      [
+       "Cost of equity: 4% + 1.42 × 6%",
+       "12.5%"
+      ],
+      [
+       "After-tax cost of debt",
+       "5.4%"
+      ],
+      [
+       "Weights: equity 168 ÷ 206.8",
+       "81%"
+      ],
+      [
+       "Weights: debt 38.8 ÷ 206.8",
+       "19%"
+      ],
+      [
+       "Project WACC",
+       "11.2%",
+       "total"
+      ],
+      [
+       "Kestrel's WACC, for comparison",
+       "10.4%"
+      ]
+     ],
+     "say": "Now the CAPM: four per cent plus one point four two times the six per cent market premium gives a cost of equity for the project of twelve and a half per cent. If the project is financed in Kestrel's usual proportions, combine it with the after-tax cost of debt of five point four per cent, weighted eighty-one to nineteen: a project WACC of eleven point two per cent. That's the rate Kestrel should use for the battery plant, not its company WACC of ten point four. If you're asked only for the cost of equity, stop at twelve and a half. The method assumes the proxy really is comparable, and that the CAPM and MM's gearing adjustment hold."
+    }
+   ],
+   "act": [
+    "Activity time. A proxy company has an equity beta of one point four, debt of forty million and equity of sixty million, at market values. Tax is twenty-five per cent. Kestrel's gearing is thirty-eight point eight million debt to a hundred and sixty-eight million equity. The risk-free rate is four per cent and the market premium six per cent. Calculate the project cost of equity. Pause the video.",
+    "Ungear: one point four times sixty, over sixty plus forty times point seven five, which is thirty. That's one point four times sixty over ninety: an asset beta of point nine three three. Regear: point nine three three times a hundred and sixty-eight plus twenty-nine point one, over a hundred and sixty-eight: one point oh nine five. Cost of equity: four plus one point oh nine five times six, about ten point six per cent."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: the right rate for batteries. Kestrel's battery plant would cost thirty-four million dollars. Its NPV at Kestrel's WACC of ten point four per cent is three point one million. Raj Mehta has found VoltCell plc, a listed battery cell maker with an equity beta of one point six and market-value gearing of thirty per cent debt, seventy per cent equity. Kestrel's market values are equity of a hundred and sixty-eight million and debt of thirty-eight point eight million, and its after-tax cost of debt is five point four per cent. The risk-free rate is four per cent, the market return ten, and tax twenty-five per cent. Raj thinks the NPV at the right rate will be about point six million. The board must also decide whether to finance the plant with debt or a rights issue. Four questions. One: why is ten point four per cent not an appropriate rate for this project? Two: calculate a project-specific cost of capital. Three: explain what the change in rate means for the decision. Four: using capital structure theory, advise on the financing. Pause the video and work through them.",
+  "Question one. Kestrel's WACC reflects the risk of its existing business, assembling and selling bikes. Making battery cells is a different business, with higher systematic risk, because demand for batteries is volatile and the technology changes fast. And at thirty-four million, the project is large relative to Kestrel. So the WACC isn't appropriate.",
+  "Question two. Ungear VoltCell's beta: one point six times seventy, over seventy plus thirty times point seven five, gives an asset beta of one point two one. Regear to Kestrel's gearing: one point two one times a hundred and sixty-eight plus twenty-nine point one, over a hundred and sixty-eight, gives one point four two. The cost of equity is four plus one point four two times six: twelve and a half per cent. Weighted with the after-tax cost of debt, eighty-one to nineteen, the project WACC is eleven point two per cent.",
+  "Question three. At eleven point two per cent, the NPV falls from three point one million to about point six million. It's still positive, so the plant should still be accepted. But the margin is much thinner, so the board should test how sensitive the NPV is to the key estimates, like battery prices and volumes, before committing. Using ten point four per cent would have made the project look far more attractive than it is.",
+  "Question four. Miller and Modigliani with tax suggest debt, because of the tax shield. But borrowing thirty-four million would raise market gearing to seventy-four over a hundred and sixty-eight, forty-four per cent, close to the fifty per cent covenant, and the battery plant is itself risky, so distress costs matter. Pecking order theory suggests retained earnings, then debt, before equity, and a rights issue may signal that managers think the shares are overvalued. I'd recommend a balanced mix of debt and equity that keeps gearing comfortably within the covenant, and a stable dividend. Note too that if Kestrel's gearing changes significantly, the regeared beta, and so the discount rate, would change as well."
+ ],
+ "case_a": [
+  "Different business risk; large project",
+  "βa 1.21; βe 1.42; Ke 12.5%; project WACC 11.2%",
+  "NPV still positive but much smaller: test sensitivity",
+  "Tax shield v distress costs and covenant: balanced mix"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, six marks: discuss the view that a company can increase its value by increasing its gearing. Pause and plan your answer.",
+   "Up to two marks for each strand. Miller and Modigliani without tax: in a perfect market, gearing is irrelevant, because the rising cost of equity exactly offsets cheaper debt, so value is unchanged. MM with tax: the tax shield on interest means value rises as gearing rises. Market imperfections: bankruptcy and distress costs, agency costs, tax exhaustion and limits on debt capacity reduce and eventually reverse the benefit. The traditional view also suggests an optimal gearing. Conclusion: value can be increased by moving to a moderate level of gearing, but beyond a point, further borrowing reduces value. Pecking order theory adds that companies may not target a gearing level at all."
+  ],
+  [
+   "Question two, two marks. A company's equity beta is one point three. Its market values are equity of seventy-five million and debt of twenty-five million, and tax is twenty per cent. Assuming debt is risk-free, calculate its asset beta. Pause the video.",
+   "The asset beta is one point three times seventy-five, over seventy-five plus twenty-five times point eight, which is twenty. That's one point three times seventy-five over ninety-five: about one point oh three."
+  ]
+ ],
+ "close": "Here are the takeaways. One: debt is cheaper than equity because of the creditor hierarchy and tax relief, but more debt adds financial risk, and high gearing brings distress. Two: debt finance can raise EPS but lowers interest cover and makes earnings more volatile. Three: the traditional view sees a U-shaped WACC with an optimal gearing; Miller and Modigliani in 1958 said, without tax, gearing doesn't matter. Four: with tax, debt adds value through the tax shield, until bankruptcy and agency costs bite; and pecking order theory says firms prefer retained earnings, then debt, then equity. Five: use the WACC only for projects with the same business risk, financed in the same mix, and small relative to the firm. And six: for other projects, ungear a proxy beta, regear it to your own gearing, and use the CAPM. Do the Lecture 11 exercises next. In Lecture 12 we value businesses and their shares, and ask how efficient the stock market really is. Thanks for watching."
+}

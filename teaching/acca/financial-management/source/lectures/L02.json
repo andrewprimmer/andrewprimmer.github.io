@@ -1,0 +1,732 @@
+{
+ "meta": {
+  "n": 2,
+  "short": "Economic and financial environment",
+  "title": "The economic and financial environment",
+  "week": 2,
+  "ch": "B1a–B3c",
+  "part": "The financial management function and environment",
+  "summary": "Macroeconomic policy targets and fiscal, monetary, interest rate and exchange rate policy, how government policy affects business, competition policy, government assistance, green policies and governance regulation, money and capital markets, financial intermediaries, stock and bond markets, the risk-return trade-off, Fintech, and money market instruments."
+ },
+ "videos": [
+  {
+   "id": "2.1",
+   "title": "Economic policy targets and tools",
+   "lecture": "Lecture 2 · The economic and financial environment",
+   "take": "Governments aim for growth, low inflation, full employment and a sustainable balance of payments, using fiscal and monetary policy",
+   "read": "Syllabus B1a–B1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Interest rates go up, and Kestrel's loan gets dearer. Why did the central bank do that?"
+    },
+    {
+     "type": "list",
+     "heading": "Macroeconomic targets",
+     "items": [
+      "Economic growth",
+      "Low, stable inflation",
+      "Full employment",
+      "Balance of payments equilibrium"
+     ],
+     "say": "Governments have four main economic targets: steady growth, low and stable inflation, full employment, and a sustainable balance of payments with the rest of the world."
+    },
+    {
+     "type": "table",
+     "heading": "The policy tools",
+     "rows": [
+      [
+       "Fiscal policy",
+       "Government spending and tax"
+      ],
+      [
+       "Monetary policy",
+       "Money supply and credit"
+      ],
+      [
+       "Interest rates",
+       "Central bank base rate"
+      ],
+      [
+       "Exchange rates",
+       "Value of the currency"
+      ]
+     ],
+     "say": "To hit them, governments use four tools. Fiscal policy changes spending and taxes. Monetary policy controls money and credit. Interest rate policy sets the base rate. And exchange rate policy manages the value of the currency."
+    },
+    {
+     "type": "flow",
+     "heading": "Raising interest rates",
+     "items": [
+      "Borrowing costs rise",
+      "Spending and investment fall",
+      "Demand falls",
+      "Inflation falls"
+     ],
+     "say": "If inflation is too high, the central bank raises interest rates. Borrowing becomes more expensive, so people and firms spend and invest less, demand falls, and inflation comes down."
+    },
+    {
+     "type": "key",
+     "big": "Targets conflict",
+     "sub": [
+      "Higher rates cut inflation",
+      "but slow growth and jobs"
+     ],
+     "say": "But the targets can conflict. Higher rates cut inflation, but they also slow growth and can raise unemployment."
+    },
+    {
+     "type": "quiz",
+     "q": "A government cuts income tax to boost spending. This is…",
+     "opts": [
+      "Monetary policy",
+      "Fiscal policy",
+      "Exchange rate policy",
+      "Competition policy"
+     ],
+     "answer": 1,
+     "say": "Quick check. A government cuts income tax to boost spending. Which policy is that? Pause and pick.",
+     "reveal": "It's B, fiscal policy: tax and government spending."
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "title": "How government policy affects business",
+   "lecture": "Lecture 2 · The economic and financial environment",
+   "take": "Interest rates, exchange rates, competition rules, grants, green policies and governance rules all shape business decisions",
+   "read": "Syllabus B1c–B1d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's plans depend on decisions made in government offices and central banks."
+    },
+    {
+     "type": "table",
+     "heading": "Effects on Kestrel",
+     "rows": [
+      [
+       "Rates rise",
+       "Dearer loans"
+      ],
+      [
+       "Pound strengthens",
+       "Euro sales worth less"
+      ],
+      [
+       "Higher taxes",
+       "Less consumer spending"
+      ],
+      [
+       "E-bike grants",
+       "Demand rises"
+      ]
+     ],
+     "say": "Higher interest rates make Kestrel's borrowing dearer and raise the return projects must earn. A stronger home currency makes its euro sales worth less. Higher taxes cut spending on bikes. And government grants for e-bikes boost demand."
+    },
+    {
+     "type": "list",
+     "heading": "Competition policy",
+     "items": [
+      "Stops monopolies abusing power",
+      "Reviews mergers",
+      "Bans price fixing"
+     ],
+     "say": "Competition policy stops firms abusing a dominant position, reviews big mergers, and bans cartels. If Kestrel bought its biggest rival, regulators might block it."
+    },
+    {
+     "type": "list",
+     "heading": "Government assistance",
+     "items": [
+      "Grants for investment and research",
+      "Low-interest loans",
+      "Tax reliefs",
+      "Support for exporters"
+     ],
+     "say": "Governments also help business: grants for investment and research, cheap loans, tax reliefs and export support."
+    },
+    {
+     "type": "list",
+     "heading": "Green policies and governance",
+     "items": [
+      "Carbon taxes and emissions rules",
+      "Sustainability reporting",
+      "Governance codes for listed companies"
+     ],
+     "say": "Green policies, like carbon taxes and emissions rules, change costs and create demand for products like e-bikes. And corporate governance rules shape how listed companies are run."
+    },
+    {
+     "type": "quiz",
+     "q": "The home currency strengthens against the euro. For Kestrel's euro sales this means…",
+     "opts": [
+      "More home-currency revenue",
+      "Less home-currency revenue",
+      "No effect",
+      "Lower interest costs"
+     ],
+     "answer": 1,
+     "say": "Quick check. The home currency strengthens against the euro. What happens to the value of Kestrel's euro sales? Pause and pick.",
+     "reveal": "It's B. Each euro buys fewer dollars, so revenue falls."
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "title": "Financial markets and intermediaries",
+   "lecture": "Lecture 2 · The economic and financial environment",
+   "take": "Money markets lend short term, capital markets long term; intermediaries pool savings and transform maturity and risk",
+   "read": "Syllabus B2a–B2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Where does Kestrel go to raise money? And who's actually lending it?"
+    },
+    {
+     "type": "compare",
+     "heading": "Money v capital markets",
+     "cols": [
+      "Money markets",
+      "Capital markets"
+     ],
+     "rows": [
+      [
+       "Term",
+       "Under one year",
+       "Over one year"
+      ],
+      [
+       "Instruments",
+       "Bills, deposits, CDs",
+       "Shares, bonds"
+      ],
+      [
+       "Used for",
+       "Liquidity",
+       "Long-term finance"
+      ]
+     ],
+     "say": "Money markets deal in short-term funds, for less than a year: Treasury bills, deposits and certificates of deposit. Capital markets deal in long-term funds: shares and bonds."
+    },
+    {
+     "type": "table",
+     "heading": "Primary and secondary markets",
+     "rows": [
+      [
+       "Primary",
+       "New securities sold to raise money"
+      ],
+      [
+       "Secondary",
+       "Investors trade existing shares"
+      ]
+     ],
+     "say": "A primary market is where new shares or bonds are sold to raise money. A secondary market is where investors trade them afterwards. The secondary market matters because investors will only buy if they can sell later."
+    },
+    {
+     "type": "list",
+     "heading": "What intermediaries do",
+     "items": [
+      "Aggregation: pool many small savings",
+      "Maturity transformation: lend long, borrow short",
+      "Risk transformation: spread risk",
+      "Lower search and transaction costs"
+     ],
+     "say": "Financial intermediaries, like banks, pension funds and insurers, stand between savers and borrowers. They pool lots of small savings into big loans, lend long using short-term deposits, spread risk across many borrowers, and cut the cost of finding a match."
+    },
+    {
+     "type": "key",
+     "big": "Markets are global",
+     "sub": [
+      "Kestrel can borrow in euros",
+      "or sell bonds to overseas investors"
+     ],
+     "say": "These markets are international. Kestrel could borrow in euros or sell bonds to investors anywhere."
+    },
+    {
+     "type": "quiz",
+     "q": "A bank uses customers' instant-access deposits to make five-year loans. This is…",
+     "opts": [
+      "Aggregation",
+      "Maturity transformation",
+      "Disintermediation",
+      "Securitisation"
+     ],
+     "answer": 1,
+     "say": "Quick check. A bank uses instant-access deposits to make five-year loans. What's that called? Pause and pick.",
+     "reveal": "It's B, maturity transformation."
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "title": "Stock markets, bonds and the risk-return trade-off",
+   "lecture": "Lecture 2 · The economic and financial environment",
+   "take": "Investors demand more return for more risk: government bonds, then corporate debt, preference shares, then equity",
+   "read": "Syllabus B2c–B2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Why do Kestrel's shareholders expect a higher return than its lenders?"
+    },
+    {
+     "type": "list",
+     "heading": "Stock market functions",
+     "items": [
+      "Raise new equity",
+      "Trade existing shares",
+      "Value companies",
+      "Enable takeovers"
+     ],
+     "say": "A stock market lets companies raise new equity, lets investors trade shares, puts a market value on companies, and makes takeovers possible."
+    },
+    {
+     "type": "list",
+     "heading": "Corporate bond market",
+     "items": [
+      "Companies issue loan notes",
+      "Fixed interest, usually",
+      "Traded like shares"
+     ],
+     "say": "The corporate bond market lets companies borrow directly from investors by issuing bonds, or loan notes, which pay interest and can be traded."
+    },
+    {
+     "type": "table",
+     "heading": "Risk and return: typical returns",
+     "rows": [
+      [
+       "Government bonds",
+       "4%"
+      ],
+      [
+       "Secured loan notes",
+       "6%"
+      ],
+      [
+       "Unsecured loan notes",
+       "7%"
+      ],
+      [
+       "Preference shares",
+       "8%"
+      ],
+      [
+       "Ordinary shares",
+       "11%"
+      ]
+     ],
+     "say": "Investors demand more return for more risk. Government bonds are safest, so they pay least. Secured debt comes next, then unsecured debt, then preference shares. Ordinary shares are riskiest, so they need the highest return."
+    },
+    {
+     "type": "key",
+     "big": "Why equity is riskiest",
+     "sub": [
+      "Paid last, after lenders,",
+      "and dividends are not guaranteed"
+     ],
+     "say": "Ordinary shareholders are paid last, after everyone else, and dividends aren't guaranteed. So they bear the most risk."
+    },
+    {
+     "type": "quiz",
+     "q": "Which security would normally require the lowest return?",
+     "opts": [
+      "Ordinary shares",
+      "Preference shares",
+      "Secured loan notes",
+      "Unsecured loan notes"
+     ],
+     "answer": 2,
+     "say": "Quick check. Of these, which would normally need the lowest return? Pause and pick.",
+     "reveal": "It's C, secured loan notes, because they carry the least risk."
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "title": "Fintech",
+   "lecture": "Lecture 2 · The economic and financial environment",
+   "take": "Fintech uses technology to change how money is raised, lent, paid and invested, bypassing traditional intermediaries",
+   "read": "Syllabus B2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's customers pay by phone, and a small supplier just raised money online. That's Fintech."
+    },
+    {
+     "type": "define",
+     "big": "Fintech",
+     "sub": [
+      "Financial technology: new technology",
+      "used to deliver financial services"
+     ],
+     "say": "Fintech means financial technology: using new technology to deliver financial services in new ways."
+    },
+    {
+     "type": "list",
+     "heading": "Examples",
+     "items": [
+      "Mobile and instant payments",
+      "Peer-to-peer lending and crowdfunding",
+      "Online invoice finance",
+      "Blockchain and digital currencies",
+      "Robo-advice and AI in lending"
+     ],
+     "say": "Examples include mobile and instant payments, peer-to-peer lending and crowdfunding, online invoice finance, blockchain and digital currencies, and AI that decides on loans in seconds."
+    },
+    {
+     "type": "table",
+     "heading": "Effects on markets",
+     "rows": [
+      [
+       "Disintermediation",
+       "No bank in the middle"
+      ],
+      [
+       "Speed and cost",
+       "Cheaper, faster services"
+      ],
+      [
+       "Access",
+       "Finance for small firms"
+      ],
+      [
+       "Risk",
+       "New regulation and cyber risk"
+      ]
+     ],
+     "say": "Fintech lets savers and borrowers meet directly, cutting out banks. It's faster and cheaper, and opens finance to small firms. But it brings new risks: fraud, cyber attacks, and gaps in regulation."
+    },
+    {
+     "type": "key",
+     "big": "For Kestrel",
+     "sub": [
+      "Faster customer payments",
+      "means less cash tied up"
+     ],
+     "say": "For Kestrel, instant payments mean customers pay faster, so less cash is tied up in receivables."
+    },
+    {
+     "type": "quiz",
+     "q": "Peer-to-peer lending is an example of…",
+     "opts": [
+      "Maturity transformation",
+      "Disintermediation",
+      "Fiscal policy",
+      "Aggregation by banks"
+     ],
+     "answer": 1,
+     "say": "Quick check. Peer-to-peer lending is an example of what? Pause and pick.",
+     "reveal": "It's B, disintermediation: lenders and borrowers deal directly."
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "title": "Money market instruments",
+   "lecture": "Lecture 2 · The economic and financial environment",
+   "take": "Interest-bearing instruments pay interest on a face value; discount instruments are bought below face value; derivatives manage risk",
+   "read": "Syllabus B3a–B3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel has $5 million of spare cash for three months. Where should it put it?"
+    },
+    {
+     "type": "compare",
+     "heading": "Instrument types",
+     "cols": [
+      "How it pays",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Interest-bearing",
+       "Interest on face value",
+       "Deposits, CDs"
+      ],
+      [
+       "Discount",
+       "Bought below face value",
+       "Treasury bills, CP"
+      ],
+      [
+       "Derivatives",
+       "Value from another asset",
+       "Forwards, futures"
+      ]
+     ],
+     "say": "Money market instruments come in three types. Interest-bearing ones pay interest on their face value: bank deposits and certificates of deposit. Discount instruments pay no interest, but are bought for less than face value: Treasury bills and commercial paper. Derivatives are used to manage risk."
+    },
+    {
+     "type": "formula",
+     "heading": "Yield on a discount instrument",
+     "big": "(100 − 98.50) ÷ 98.50 = 1.52%",
+     "sub": [
+      "For 3 months; about 6.1% a year"
+     ],
+     "say": "Kestrel buys a three-month Treasury bill with face value one hundred for ninety-eight fifty. It gains one fifty on ninety-eight fifty: one point five two per cent for three months, about six point one per cent a year."
+    },
+    {
+     "type": "list",
+     "heading": "Money market uses",
+     "items": [
+      "Invest short-term surplus cash",
+      "Borrow to cover short-term needs",
+      "Finance trade",
+      "Manage currency and interest rate risk"
+     ],
+     "say": "Firms use money markets to invest surplus cash, borrow short term, finance trade, and manage currency and interest rate risk."
+    },
+    {
+     "type": "key",
+     "big": "Certificates of deposit",
+     "sub": [
+      "A deposit that can be sold",
+      "before it matures"
+     ],
+     "say": "A certificate of deposit is a bank deposit that can be sold to another investor, so Kestrel can get its cash back early if needed."
+    },
+    {
+     "type": "quiz",
+     "q": "A $1m commercial paper issue is sold for $985,000 and repaid at $1m in six months. What's the six-month yield?",
+     "opts": [
+      "1.5%",
+      "1.52%",
+      "3.0%",
+      "3.05%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Commercial paper is sold for nine hundred and eighty-five thousand and repaid at a million in six months. What's the six-month yield? Pause and pick.",
+     "reveal": "It's B. Fifteen thousand on nine eight five is one point five two per cent."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "The central bank has raised interest rates from 3% to 5% over a year. List three ways this might affect Kestrel Cycles.",
+   "Higher interest on its floating-rate bank loan; customers who buy bikes on credit spend less; the return required on new projects rises so fewer are worth doing; the home currency may strengthen, making euro sales worth less; spare cash earns more. Introduces macroeconomic policy and its effect on business."
+  ],
+  "acts": [
+   [
+    "Inflation is 7% and rising. Explain how the government could use (a) fiscal policy and (b) monetary policy to reduce it, and one side effect of each.",
+    "(a) Raise taxes or cut government spending to reduce demand; side effect: slower growth, unemployment, unpopular. (b) Raise interest rates or restrict credit; side effect: dearer borrowing cuts investment, stronger currency hurts exporters."
+   ],
+   [
+    "For each, explain the likely effect on Kestrel: (a) a carbon tax on vehicles; (b) a 10% grant on e-bike purchases; (c) the home currency strengthening 10% against the euro; (d) the competition authority investigating Kestrel's purchase of a rival.",
+    "(a) Car use dearer, e-bike demand rises. (b) Demand rises; may raise prices a little. (c) Euro sales worth 10% less in dollars unless prices raised; imports in euros cheaper. (d) Delay, cost, possible conditions or block."
+   ],
+   [
+    "Explain three ways a bank's role as financial intermediary helps both savers and Kestrel.",
+    "Aggregation: Kestrel borrows $10m in one loan from many small deposits. Maturity transformation: savers keep instant access while Kestrel gets a 5-year loan. Risk pooling: savers' risk spread across many borrowers. Also expertise and lower search costs."
+   ],
+   [
+    "Rank these by the return an investor would require, lowest first, and explain why: Kestrel ordinary shares, UK government bonds, Kestrel secured loan notes, Kestrel preference shares.",
+    "Government bonds (almost no default risk); secured loan notes (security, paid before shareholders); preference shares (fixed dividend, paid before ordinary); ordinary shares (paid last, variable dividends)."
+   ],
+   [
+    "Give two benefits and two risks for Kestrel of using a Fintech invoice-finance platform instead of its bank.",
+    "Benefits: faster decisions and cash; possibly cheaper; selective invoices; online integration. Risks: platform less regulated or may fail; data and cyber security; cost may rise; weaker relationship with the bank."
+   ],
+   [
+    "A 91-day Treasury bill with face value $1,000,000 is bought for $988,000. Calculate the yield for the period and the approximate annual yield (365-day year).",
+    "12,000 ÷ 988,000 = 1.215% for 91 days; × 365/91 ≈ 4.87% a year."
+   ]
+  ],
+  "case": [
+   "Riding out the rate rise",
+   "The central bank has raised its base rate by two percentage points. Kestrel has a $10m bank loan at base plus 3%, $5m of spare cash for three months, and earns 40% of revenue in euros. The government has also announced a $500 grant for each e-bike bought by commuters, and a carbon tax on company cars. Raj Mehta, the treasurer, must brief the board.",
+   [
+    "What is the effect of the rate rise on the loan interest and on spare cash?",
+    "Where could Kestrel invest the $5m for three months, and what are the trade-offs?",
+    "How might the rate rise affect the exchange rate and euro revenue?",
+    "How will the grant and the carbon tax affect Kestrel's plans?"
+   ],
+   "Loan interest +2% × $10m = $200,000 a year; spare cash earns more. Invest in bank deposits, CDs (saleable), Treasury bills (safest, discount) or commercial paper (higher yield, more risk); balance yield, risk and liquidity. Higher rates tend to strengthen the currency, so euro revenue is worth less in dollars; consider hedging (Lecture 13). Grant and carbon tax raise demand for Urban and Cargo bikes: plan capacity, working capital and possibly investment; but higher rates may damp spending."
+  ],
+  "exam": [
+   [
+    "Explain how an increase in interest rates by the central bank might affect a company's financial management decisions.",
+    4,
+    "1 mark each, up to 4: higher cost of variable-rate debt and new borrowing; higher cost of capital so fewer projects have positive NPV; lower consumer demand; currency strengthens, hurting exports; better returns on surplus cash; may favour equity or fixed-rate finance."
+   ],
+   [
+    "A company invests in commercial paper with a face value of $500,000, paying $492,500, maturing in 6 months. What is the annual yield, to one decimal place, using simple interest?",
+    2,
+    "7,500 ÷ 492,500 = 1.523% for 6 months; × 2 = 3.0% a year."
+   ]
+  ],
+  "outcomes": [
+   "Explain macroeconomic targets and fiscal, monetary, interest rate and exchange rate policy",
+   "Explain how government policy affects business planning",
+   "Explain money and capital markets and the role of financial intermediaries",
+   "Explain stock and bond markets and the risk-return trade-off",
+   "Explain how Fintech is changing financial markets",
+   "Explain and apply money market instruments"
+  ],
+  "take": [
+   "Growth, inflation, jobs, balance of payments",
+   "Rates, currency, grants and rules shape decisions",
+   "Intermediaries pool savings and transform maturity",
+   "More risk, more required return",
+   "Fintech: disintermediation, speed, new risks",
+   "Discount instruments: yield = gain ÷ price paid"
+  ]
+ },
+ "ex": [
+  {
+   "type": "match",
+   "q": "Match each policy to its tool.",
+   "pairs": [
+    [
+     "Fiscal policy",
+     "Taxation and government spending"
+    ],
+    [
+     "Monetary policy",
+     "Money supply and credit"
+    ],
+    [
+     "Interest rates",
+     "Central bank base rate"
+    ],
+    [
+     "Exchange rates",
+     "Value of the currency"
+    ]
+   ],
+   "why": "Four tools for four targets.",
+   "video": "2.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is most likely to follow a rise in interest rates?",
+   "opts": [
+    "Consumer spending rises",
+    "Investment rises",
+    "Inflation falls",
+    "The currency weakens"
+   ],
+   "a": 2,
+   "why": "Dearer borrowing reduces demand, so inflation falls.",
+   "video": "2.1"
+  },
+  {
+   "type": "sort",
+   "q": "Is each a form of government assistance to business?",
+   "cats": [
+    "Assistance",
+    "Not assistance"
+   ],
+   "items": [
+    [
+     "Grant for new machinery",
+     0
+    ],
+    [
+     "Competition investigation",
+     1
+    ],
+    [
+     "Low-interest start-up loan",
+     0
+    ],
+    [
+     "Carbon tax",
+     1
+    ],
+    [
+     "Research and development tax relief",
+     0
+    ]
+   ],
+   "why": "Competition rules and carbon taxes regulate rather than assist.",
+   "video": "2.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each intermediary role to its meaning.",
+   "pairs": [
+    [
+     "Aggregation",
+     "Pooling many small deposits"
+    ],
+    [
+     "Maturity transformation",
+     "Lending long using short-term deposits"
+    ],
+    [
+     "Risk transformation",
+     "Spreading risk across many borrowers"
+    ],
+    [
+     "Primary market",
+     "Where new securities are issued"
+    ]
+   ],
+   "why": "How intermediaries connect savers and borrowers.",
+   "video": "2.3"
+  },
+  {
+   "type": "order",
+   "q": "Put these in order of the return investors require, lowest first.",
+   "items": [
+    "Government bonds",
+    "Secured loan notes",
+    "Unsecured loan notes",
+    "Preference shares",
+    "Ordinary shares"
+   ],
+   "why": "Return rises with risk and with ranking in a liquidation.",
+   "video": "2.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Crowdfunding and peer-to-peer lending are examples of…",
+   "opts": [
+    "Maturity transformation",
+    "Disintermediation",
+    "Monetary policy",
+    "Discount instruments"
+   ],
+   "a": 1,
+   "why": "Investors fund borrowers directly, cutting out banks.",
+   "video": "2.5"
+  },
+  {
+   "type": "sort",
+   "q": "Interest-bearing or discount instrument?",
+   "cats": [
+    "Interest-bearing",
+    "Discount"
+   ],
+   "items": [
+    [
+     "Treasury bill",
+     1
+    ],
+    [
+     "Certificate of deposit",
+     0
+    ],
+    [
+     "Commercial paper",
+     1
+    ],
+    [
+     "Money market deposit",
+     0
+    ]
+   ],
+   "why": "Discount instruments are bought below face value and pay no interest.",
+   "video": "2.6"
+  },
+  {
+   "type": "num",
+   "q": "A three-month Treasury bill with face value $100 costs $98.80. What is the yield for the three months, to two decimal places?",
+   "a": 1.21,
+   "unit": "%",
+   "why": "1.20 ÷ 98.80 = 1.21%.",
+   "video": "2.6",
+   "tol": 0.01
+  }
+ ]
+}

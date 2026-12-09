@@ -1,0 +1,472 @@
+{
+ "intro": "Welcome to Lecture 12, on business valuations and market efficiency, syllabus area F. So far, Kestrel has been investing in assets and choosing how to finance them. Now it faces a different kind of decision. Brackley Batteries, a private company that makes a large share of Kestrel's battery packs, is for sale. How much is it worth? We'll value it with asset-based, income-based and cash-flow methods, see how to value debt and convertibles, and then ask how efficient the stock market is, and what that means for how Kestrel's own shares are priced. Valuations come up in almost every FM exam, usually as part of a section C question that asks for calculations and a discussion of which value is most useful.",
+ "outcomes": "By the end of this lecture you'll be able to explain why businesses are valued and the information needed, value a business using asset bases, value a business using P/E ratios and earnings yield, value shares and businesses using the dividend growth model and discounted cash flow, value debt, preference shares and convertibles, and explain the efficient market hypothesis, practical influences on value and behavioural finance.",
+ "warmup": [
+  "Here's the warm-up. You're selling your car. A dealer offers six thousand dollars. A neighbour offers seven and a half thousand. The online price guide says seven thousand, and the scrap value is twelve hundred. What is the car worth? Pause and think about it.",
+  "The honest answer is: it depends who's asking, and why. Scrap value is the floor: you'd never accept less. The price guide is a market reference. And each buyer's value depends on what the car is worth to them: the dealer needs a profit margin, and your neighbour might need exactly this car. Business valuation works the same way. We'll get a range of values, and the price that's finally agreed depends on negotiation, and on what the buyer can do with the business."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why value a business, and asset-based values. Learning outcomes F1 and F2a.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Reasons for a valuation",
+     "items": [
+      "A takeover or merger bid",
+      "Buying or selling shares in an unlisted company",
+      "A stock market listing: setting the issue price",
+      "Tax: inheritance and capital gains",
+      "Security for lenders",
+      "Divorce, partnership disputes, management buy-outs"
+     ],
+     "say": "Listed companies have a market price every day, but even they need a valuation when a bidder is deciding how much to offer. Unlisted companies have no market price at all, so a valuation is needed whenever shares change hands: a sale, a new investor, a management buy-out, or an inheritance that must be taxed. A company floating on the stock market needs a value to set its issue price. And lenders value businesses to decide how much they can safely lend."
+    },
+    {
+     "type": "list",
+     "heading": "Information needed",
+     "items": [
+      "Financial statements and forecasts",
+      "Asset values: market, realisable, replacement",
+      "Ownership, size of stake, and restrictions",
+      "Industry data: proxy P/E ratios and betas",
+      "Management, staff, key customers and suppliers",
+      "Synergies and plans of the buyer"
+     ],
+     "say": "To value Brackley, Hannah needs its financial statements and forecasts, current values of its assets, details of who owns the shares and any restrictions on selling them, and data on comparable listed companies. She needs to understand the people, the customers and the risks, especially key-person risk with founders who are retiring. And she needs Kestrel's own plans, because the synergies Kestrel can create affect how much it can afford to pay. Information asymmetry is a big problem: the sellers know far more than the buyer, which is why due diligence matters."
+    },
+    {
+     "type": "table",
+     "heading": "Brackley: asset-based values",
+     "rows": [
+      [
+       "Book value of net assets",
+       "$14.0m"
+      ],
+      [
+       "Net realisable value: break-up",
+       "$16.5m"
+      ],
+      [
+       "Replacement cost: build from scratch",
+       "$19.0m"
+      ]
+     ],
+     "say": "There are three asset bases. Book value, from the balance sheet, is fourteen million, but it's based on historic cost and depreciation policy, so it means little. Net realisable value, what the assets would fetch if sold off separately, is sixteen and a half million. That's the minimum the sellers should accept, since they could close the business and sell the assets for that. Replacement cost, what it would cost Kestrel to build the same assets itself, is nineteen million. It's a guide to the alternative of building rather than buying, though it still leaves out the know-how and relationships that a new factory wouldn't have."
+    },
+    {
+     "type": "key",
+     "big": "Asset values are a floor",
+     "sub": [
+      "They ignore future earnings and intangibles;",
+      "use them as a minimum or for asset-rich firms"
+     ],
+     "say": "The big weakness of asset valuations is that a going concern is worth what it will earn, not what its assets cost. Brackley's skilled staff, its battery know-how and its contract with Kestrel aren't on the balance sheet. So asset values are best used as a floor in negotiations, for a business that's going to be broken up, or for property and investment companies whose value really is their assets."
+    }
+   ],
+   "act": [
+    "Activity time. Brackley's balance sheet shows net assets of fourteen million. Give three reasons why Kestrel should pay more, and one situation where net assets would be the right basis. Pause the video.",
+    "Kestrel should pay more because net assets ignore Brackley's future earnings and growth, they miss intangibles like its battery know-how, skilled staff and customer contracts, and historic book values may understate what the assets are worth today. Kestrel can also add synergies. Net assets would be the right basis if the business were going to be broken up, for asset stripping, or for property and investment companies, and they always set a floor for negotiation."
+   ]
+  },
+  {
+   "open": "Topic two: income-based valuations. Learning outcome F2b.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "The P/E method",
+     "big": "Value = maintainable post-tax earnings × P/E ratio",
+     "sub": [
+      "P/E from a similar listed company or sector",
+      "Adjust for differences: size, growth, risk, marketability"
+     ],
+     "say": "The price earnings method values the equity by multiplying earnings by a suitable P/E ratio. Use maintainable earnings: profit after tax, cleaned of one-off items and adjusted for anything that will change after the sale, such as directors' salaries that aren't at market rates. The P/E ratio usually comes from a similar listed company or the sector average. It reflects the market's view of the growth and risk of that kind of business."
+    },
+    {
+     "type": "table",
+     "heading": "Brackley at an adjusted P/E",
+     "rows": [
+      [
+       "Listed battery makers' P/E",
+       "12"
+      ],
+      [
+       "Discount for unlisted, smaller: 25%",
+       "−3"
+      ],
+      [
+       "Brackley's P/E",
+       "9"
+      ],
+      [
+       "Maintainable earnings",
+       "$3.0m"
+      ],
+      [
+       "Value of equity",
+       "$27.0m",
+       "total"
+      ]
+     ],
+     "say": "Listed battery makers trade on a P/E of twelve. But Brackley's shares aren't listed, so they're harder to sell, and it's smaller and depends on a few customers and two retiring founders. So we apply a discount, typically between a quarter and a third. With a twenty-five per cent discount, the P/E is nine, and nine times three million dollars of earnings gives twenty-seven million. Notice that the choice of discount is judgement. A one-third discount would give twenty-four million."
+    },
+    {
+     "type": "formula",
+     "heading": "Earnings yield",
+     "big": "Value = earnings ÷ earnings yield",
+     "sub": [
+      "Earnings yield = EPS ÷ share price = 1 ÷ P/E",
+      "At 11%: 3.0 ÷ 0.11 = $27.3m"
+     ],
+     "say": "The earnings yield method is the P/E method turned upside down. Earnings yield is earnings divided by the share price, which is one over the P/E ratio. If an appropriate yield for Brackley is eleven per cent, its value is three million divided by point one one, twenty-seven point three million, close to our P/E answer, as you'd expect."
+    },
+    {
+     "type": "list",
+     "heading": "Strengths and weaknesses",
+     "items": [
+      "Simple, widely used by analysts",
+      "Based on the market's view of similar firms",
+      "Earnings are accounting numbers, not cash",
+      "Proxy may differ in growth, risk, gearing",
+      "Historic earnings may not reflect the future"
+     ],
+     "say": "The P/E method is simple and widely used, and it's anchored in what the market actually pays for similar companies. But earnings are accounting numbers, affected by policies like depreciation, not cash. The proxy may differ in growth, gearing and risk. And it uses one year's earnings to stand for the future. Use it as a cross-check, alongside cash-flow methods."
+    }
+   ],
+   "act": [
+    "Activity time. Brackley's post-tax earnings of three million include a one-off insurance receipt of point four million, and the founder takes a salary point two million below the market rate. Tax is twenty-five per cent. Adjust the earnings and value Brackley at a P/E of nine. Pause the video.",
+    "Remove the one-off receipt: three million less point four is two point six. A replacement manager would need point two million more salary, which after tax costs point one five million. So maintainable earnings are two point four five million. At a P/E of nine, that's twenty-two point oh five million, almost five million less than the unadjusted figure. Always value on maintainable earnings."
+   ]
+  },
+  {
+   "open": "Topic three: cash-flow based valuations. Learning outcome F2c.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "The dividend valuation model",
+     "big": "P0 = D0(1 + g) ÷ (ke − g)",
+     "sub": [
+      "Brackley: D0 $1.8m, g 5%, ke 13%",
+      "1.8 × 1.05 ÷ (0.13 − 0.05) = $23.6m"
+     ],
+     "say": "The dividend valuation model says a share is worth the present value of its future dividends. With constant growth, that's next year's dividend divided by the cost of equity minus the growth rate. The formula is on your formula sheet. Brackley paid one point eight million, growing at five per cent a year, and its cost of equity, from a proxy, is thirteen per cent. So its equity is worth one point eight nine million divided by point oh eight: twenty-three point six million. Because small shareholders only receive dividends, this is a good basis for valuing a minority stake. It's less suitable for a controlling stake, because the new owner can change the dividend policy."
+    },
+    {
+     "type": "table",
+     "heading": "Brackley: discounted free cash flows at 13%, $m",
+     "rows": [
+      [
+       "Year 1 FCF 3.2 × 0.885",
+       2.83
+      ],
+      [
+       "Year 2 FCF 3.5 × 0.783",
+       2.74
+      ],
+      [
+       "Year 3 FCF 3.8 × 0.693",
+       2.63
+      ],
+      [
+       "Terminal value 3.8 × 1.02 ÷ 0.11 = 35.24, × 0.693",
+       24.42
+      ],
+      [
+       "Value of the business",
+       32.63,
+       "total"
+      ],
+      [
+       "Less debt",
+       -4.0
+      ],
+      [
+       "Value of equity",
+       28.63,
+       "total"
+      ]
+     ],
+     "say": "Discounted cash flow values the whole business as the present value of its free cash flows: operating cash flows after tax and the investment needed to sustain them. Hannah forecasts three point two, three point five and three point eight million for the next three years. After that, cash flows grow at two per cent forever, so the terminal value at the end of year three is three point eight times one point oh two, divided by thirteen minus two per cent: thirty-five point two million. Discounting everything at thirteen per cent gives thirty-two point six million for the business. Subtract the four million of debt, and the equity is worth twenty-eight point six million."
+    },
+    {
+     "type": "list",
+     "heading": "Issues with cash-flow methods",
+     "items": [
+      "Terminal value is most of the answer",
+      "Growth rates are hard to estimate",
+      "Unlisted: ke from a proxy, adjusted",
+      "Use WACC for business value, ke for equity",
+      "Theoretically the best method"
+     ],
+     "say": "Cash-flow methods are theoretically the best, because value comes from cash. But look at that table: the terminal value is three quarters of the total, and it depends on a growth rate that nobody really knows. For an unlisted company, the cost of equity must come from a proxy beta, regeared as in Lecture 11. Make sure the discount rate matches the cash flows: free cash flows to the whole business are discounted at a WACC, and dividends at the cost of equity. Here we've kept it simple with one rate."
+    },
+    {
+     "type": "key",
+     "big": "Value to Kestrel includes synergies",
+     "sub": [
+      "$0.5m a year of synergies ÷ (13% − 2%)",
+      "adds about $4.5m to Brackley's value to Kestrel"
+     ],
+     "say": "Finally, what Brackley is worth to Kestrel is more than its standalone value. Kestrel expects half a million a year of post-tax synergies, from secure supply and shared purchasing. Growing at two per cent and discounted at thirteen, they're worth about four and a half million. So the most Kestrel could pay is around thirty-three million. But if it pays that, all the benefit goes to Brackley's sellers."
+    }
+   ],
+   "act": [
+    "Activity time. Recalculate Brackley's dividend growth value if growth is six per cent rather than five, and its DCF equity value if terminal growth is three per cent rather than two. What does this show? Pause the video.",
+    "With six per cent growth, the dividend model gives one point eight times one point oh six, divided by point oh seven: twenty-seven point three million, up from twenty-three point six. With three per cent terminal growth, the terminal value becomes three point eight times one point oh three over point one oh: thirty-nine point one million. The business value rises to about thirty-five point three, and the equity to thirty-one point three, up from twenty-eight point six. A one point change in growth moves the value by around three or four million. That's why valuations need sensitivity analysis."
+   ]
+  },
+  {
+   "open": "Topic four: valuing debt and other securities. Learning outcomes F3a to F3c.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Redeemable debt",
+     "big": "Value = PV of future interest + PV of redemption, at kd",
+     "sub": [
+      "Kestrel: 6% loan notes, redeem at $100 in 5 years, kd 7%",
+      "6 × 4.100 + 100 × 0.713 = 24.60 + 71.30 = $95.90"
+     ],
+     "say": "The market value of debt is the present value of the future cash flows the lender will receive, discounted at the lender's pre-tax required return. Use pre-tax, because investors receive the interest before the company's tax relief. Kestrel's loan notes pay six dollars a year for five years and a hundred dollars at the end. If lenders now want seven per cent, the value is six times the five-year annuity factor, four point one, plus a hundred times the discount factor, point seven one three. That's ninety-five dollars ninety. It's below a hundred because the coupon of six per cent is less than the seven per cent lenders now require."
+    },
+    {
+     "type": "table",
+     "heading": "Perpetuities",
+     "rows": [
+      [
+       "Irredeemable debt",
+       "Interest ÷ kd"
+      ],
+      [
+       "Irredeemable 7% debt, kd 10%",
+       "$70.00"
+      ],
+      [
+       "Preference shares",
+       "Dividend ÷ kp"
+      ],
+      [
+       "8% $1 preference share, kp 10%",
+       "$0.80"
+      ]
+     ],
+     "say": "Irredeemable debt and preference shares pay a fixed amount forever, so their value is the annual payment divided by the required return. Irredeemable seven per cent debt, when lenders want ten per cent, is worth seventy dollars per hundred. An eight per cent one dollar preference share, when investors want ten per cent, is worth eighty cents."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel convertible: 8%, 4 years, 25 shares or $105",
+     "rows": [
+      [
+       "Share price in 4 years: 4.20 × 1.05⁴",
+       "$5.105"
+      ],
+      [
+       "Conversion value: 25 × 5.105",
+       "$127.63"
+      ],
+      [
+       "Redemption value",
+       "$105.00"
+      ],
+      [
+       "Take the higher",
+       "$127.63"
+      ],
+      [
+       "Interest: 8 × 3.387 (4 yrs, 7%)",
+       "$27.10"
+      ],
+      [
+       "Conversion: 127.63 × 0.763",
+       "$97.37"
+      ],
+      [
+       "Market value",
+       "$124.46",
+       "total"
+      ]
+     ],
+     "say": "A convertible loan note gives the holder a choice at maturity: take cash, or convert into shares. Suppose Kestrel issues eight per cent convertibles, convertible in four years into twenty-five shares per hundred dollars, or redeemable at a hundred and five. If the share price of four twenty grows at five per cent a year, it will be five dollars ten and a half in four years, so twenty-five shares are worth a hundred and twenty-seven sixty-three. That beats redemption, so investors will convert. The value is the present value of four years' interest, plus the conversion value, at seven per cent: a hundred and twenty-four forty-six."
+    },
+    {
+     "type": "list",
+     "heading": "Why convertibles appeal",
+     "items": [
+      "Lower coupon than straight debt",
+      "May never need to be repaid",
+      "Investors get a share of the upside",
+      "Floor value: the straight debt value",
+      "Conversion premium: market value over conversion value"
+     ],
+     "say": "Convertibles appeal to companies because the conversion option lets them pay a lower coupon, and the debt may never need repaying in cash. Investors get a floor, the value as straight debt, plus a share in any rise in the share price. The difference between the convertible's market value and today's conversion value is called the conversion premium."
+    }
+   ],
+   "act": [
+    "Activity time. A five per cent loan note is redeemable at a hundred and five dollars in three years. Lenders require eight per cent. Calculate its market value. Pause the video.",
+    "The three-year annuity factor at eight per cent is two point five seven seven, and the three-year discount factor is point seven nine four. So the value is five times two point five seven seven, twelve dollars eighty-nine, plus a hundred and five times point seven nine four, eighty-three dollars thirty-seven. That's ninety-six dollars twenty-six per hundred dollars nominal."
+   ]
+  },
+  {
+   "open": "Topic five: the efficient market hypothesis. Learning outcomes F4a and F4b.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "An efficient market",
+     "sub": [
+      "Share prices fully and quickly reflect",
+      "all relevant available information"
+     ],
+     "say": "A market is efficient if share prices fully and quickly reflect all relevant information. Then the price is always a fair estimate of value, and investors can't consistently make abnormal returns. We're talking about pricing efficiency here; markets also need operational efficiency, meaning low transaction costs, and allocative efficiency, meaning funds go to the best investments."
+    },
+    {
+     "type": "table",
+     "heading": "The three forms",
+     "rows": [
+      [
+       "Weak form: past prices and trends",
+       "Technical analysis fails"
+      ],
+      [
+       "Semi-strong: all public information",
+       "Fundamental analysis fails"
+      ],
+      [
+       "Strong form: all info, incl. private",
+       "Even insiders fail"
+      ]
+     ],
+     "say": "Fama defined three forms. In weak form efficiency, prices reflect all past price information, so studying charts and trends can't give an edge. In semi-strong form, prices also reflect all publicly available information, like results and announcements, and adjust instantly when news is released, so analysing public data can't give an edge either. In strong form efficiency, prices reflect all information, even private information known only to insiders."
+    },
+    {
+     "type": "list",
+     "heading": "The evidence",
+     "items": [
+      "Weak form: price changes look random",
+      "Semi-strong: prices react within minutes",
+      "Strong form: insiders can profit",
+      "Anomalies: small firms, January, momentum"
+     ],
+     "say": "What does the evidence say? Price changes in major markets look random, supporting weak form efficiency. Prices react to announcements within minutes, supporting semi-strong efficiency. But strong form efficiency fails: insiders who trade before announcements make abnormal profits, which is why insider dealing is illegal. Researchers have also found anomalies, like small-company and momentum effects, that challenge efficiency."
+    },
+    {
+     "type": "list",
+     "heading": "Implications for Kestrel's managers",
+     "items": [
+      "The share price reflects the value of decisions",
+      "Timing a share issue doesn't help",
+      "Creative accounting won't fool investors",
+      "Communicate clearly and consistently",
+      "Bargain acquisitions are rare in listed firms"
+     ],
+     "say": "For Kestrel, semi-strong efficiency has practical implications. Good investment decisions, with positive NPVs, will be reflected in the share price as soon as they're announced. There's no point trying to time a share issue for when the price seems high, because the price is already fair. Window-dressing the accounts won't fool investors, who look at the underlying cash flows. And a listed takeover target is fairly priced, so a bidder must find synergies to justify paying a premium."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's share price jumped eight per cent the morning it announced the Brackley talks. A director says: the market is over-reacting, we should issue shares now while they're high. Comment, using the efficient market hypothesis. Pause the video.",
+    "If the market is semi-strong efficient, the eight per cent rise is the market's unbiased estimate of the value the deal will add. It's not an over-reaction; it's the share price doing its job. So there's no advantage in rushing to issue shares now: the price is fair, not high. Behavioural finance allows that markets sometimes overreact, but managers can't reliably tell when. Kestrel should raise funds when it needs them, for the right projects."
+   ]
+  },
+  {
+   "open": "Topic six: practical influences and behavioural finance. Learning outcomes F2d, F4c and F4d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Brackley: the valuation range",
+     "rows": [
+      [
+       "Book value",
+       "$14.0m"
+      ],
+      [
+       "Net realisable value: the floor",
+       "$16.5m"
+      ],
+      [
+       "Dividend growth model: minority",
+       "$23.6m"
+      ],
+      [
+       "P/E at 9",
+       "$27.0m"
+      ],
+      [
+       "DCF equity: standalone",
+       "$28.6m"
+      ],
+      [
+       "DCF plus synergies: Kestrel's ceiling",
+       "$33.1m"
+      ],
+      [
+       "Founders' asking price",
+       "$30.0m"
+      ]
+     ],
+     "say": "Let's pull Brackley together. Our values range from fourteen million on book value to thirty-three million including synergies. That's not a failure: different methods answer different questions. Net realisable value is the sellers' floor. The dividend model values a minority stake. The P/E method tells Kestrel what the market pays for similar earnings. DCF values the whole business, and with synergies gives Kestrel's walk-away price. The final price will be negotiated, somewhere between what the sellers need and what the business is worth to Kestrel."
+    },
+    {
+     "type": "list",
+     "heading": "Practical considerations",
+     "items": [
+      "Control premium for 50%+ stakes",
+      "Minority discount for small stakes",
+      "Marketability and liquidity of unlisted shares",
+      "Market capitalisation: listed firms' value",
+      "Quality of information: due diligence",
+      "Key people: earn-outs keep founders"
+     ],
+     "say": "Practical factors push the price around. A controlling stake carries a premium, because the owner controls dividends, strategy and assets. A minority stake is worth less per share. Unlisted shares lack marketability and liquidity, so they're discounted. For listed companies, market capitalisation, share price times shares, is the starting point, and bidders typically pay a premium of thirty to forty per cent over it. And with founders retiring, Kestrel might use an earn-out, paying part of the price later if targets are met, to keep them engaged during the handover."
+    },
+    {
+     "type": "list",
+     "heading": "Behavioural finance",
+     "items": [
+      "Overconfidence: in forecasts and synergies",
+      "Herding: following the crowd into bubbles",
+      "Anchoring: on past or asking prices",
+      "Loss aversion: holding losers too long",
+      "Overreaction and momentum",
+      "Explains bubbles, crashes, winner's curse"
+     ],
+     "say": "Behavioural finance studies how psychology affects investors and managers. People are overconfident in their forecasts; bidders are notoriously overconfident about synergies, which leads to the winner's curse, where the winner of a bidding contest overpays. Investors herd, piling into rising shares and creating bubbles. They anchor on past prices, or on an asking price. They hate losses, so hold losing shares too long. And they overreact to news, creating momentum. These biases explain price movements that efficient market theory struggles with."
+    },
+    {
+     "type": "key",
+     "big": "Valuation is judgement",
+     "sub": [
+      "Use several methods, test sensitivity,",
+      "and negotiate within the range"
+     ],
+     "say": "So the lesson for the exam is this. Never present one number as the value. Calculate using several methods, say which is most appropriate for the purpose and the size of stake, test how sensitive the answers are to growth and discount rates, and discuss the practical and behavioural factors that will shape the final price."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's board wants to offer twenty-seven million for all of Brackley; the founders ask thirty. Write two arguments for each side. Pause the video.",
+    "For Kestrel's offer: the P/E method with an unlisted discount gives twenty-seven million, and the dividend model only twenty-three point six; there's key-person risk as the founders retire; and the DCF relies on an optimistic terminal value. For the founders: the standalone DCF is already twenty-eight point six million before synergies; Kestrel is buying control and should pay a premium; Kestrel gains secure battery supply and about four and a half million of synergies; and replacing the assets and know-how would cost far more than nineteen million. A deal around twenty-eight to thirty million, perhaps with an earn-out, is likely."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: buying Brackley. Brackley Batteries Limited, an unlisted battery pack maker in Northamptonshire, supplies forty per cent of Kestrel's packs. Its founders want to retire and have asked thirty million dollars for all the shares. Hannah Okafor has gathered the data: post-tax earnings of three million, dividends of one point eight million growing at five per cent, net assets of fourteen million with a net realisable value of sixteen and a half, a listed battery makers' P/E of twelve, free cash flows of three point two, three point five and three point eight million, then two per cent growth, debt of four million, and a cost of equity of thirteen per cent. Kestrel expects half a million a year of post-tax synergies. Four questions. One: value Brackley using asset, P/E with a twenty-five per cent unlisted discount, and dividend growth methods. Two: value Brackley's equity using DCF, with and without synergies, assuming synergies grow at two per cent from year one. Three: recommend a price range for Kestrel's offer. Four: explain how market efficiency and behavioural finance might affect the market's reaction to the deal. Pause the video and work through them.",
+  "Question one. Net realisable value is sixteen and a half million, the sellers' floor; replacement cost is nineteen. The P/E method, at twelve less twenty-five per cent, nine times three million, gives twenty-seven million. The dividend growth model gives one point eight times one point oh five over point oh eight, twenty-three point six million, but that's a minority value, and Kestrel is buying control.",
+  "Question two. Standalone, the DCF gives a business value of thirty-two point six million and an equity value of twenty-eight point six. The synergies are a growing perpetuity: half a million divided by thirteen minus two per cent, about four point five million. So Brackley's equity is worth about thirty-three point one million to Kestrel.",
+  "Question three. Kestrel should open around twenty-seven million, supported by the P/E value, and walk away well before thirty-three, because paying that would hand all the synergies to the sellers. A price of twenty-eight to thirty million is reasonable, perhaps with part paid as an earn-out to keep the founders involved during the handover, and subject to due diligence.",
+  "Question four. If the market is semi-strong efficient, Kestrel's share price will react as soon as the deal is announced, reflecting the market's view of its NPV. If Kestrel overpays, its share price will fall. Behavioural finance warns that Kestrel's managers may be overconfident about synergies, the winner's curse, and that investors may herd or overreact to the news, so the initial price move may partly reverse."
+ ],
+ "case_a": [
+  "NRV 16.5; P/E 27; DGM 23.6 (minority)",
+  "DCF equity 28.6; with synergies about 33.1",
+  "Open at 27, settle 28–30 with an earn-out",
+  "Price reacts at once; beware overconfidence"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, six marks: discuss the three forms of the efficient market hypothesis and their implications for a company's financial managers. Pause and plan your answer.",
+   "About two marks for each form, with implications. Weak form: prices reflect all past price information, so technical analysis can't earn abnormal returns. Semi-strong form: prices reflect all public information and react at once to announcements, so fundamental analysis of public data can't either; evidence supports this in major markets. Strong form: prices reflect all information, including private information; the evidence rejects it, since insiders can profit. Implications for managers: the share price reflects the value of their decisions, so focus on positive NPV projects; there's no point timing share issues; creative accounting won't fool the market; and clear, consistent communication matters."
+  ],
+  [
+   "Question two, two marks. A company's shares are expected to pay a dividend of thirty cents next year. Dividends will grow at four per cent a year, and the cost of equity is eleven per cent. Calculate the share price. Pause and calculate.",
+   "Because thirty cents is next year's dividend, don't multiply by one plus g again. The price is thirty cents divided by eleven minus four per cent, point oh seven: four dollars twenty-nine."
+  ]
+ ],
+ "close": "Here are the takeaways. One: businesses are valued for takeovers, listings, share sales and tax, and valuation gives a range, not one right answer. Two: asset values ignore future earnings and intangibles, so treat net realisable value as the sellers' floor. Three: the P/E method is simple, but the proxy's P/E must be adjusted for size, risk and marketability, and earnings must be maintainable. Four: the dividend growth model suits minority stakes, while DCF of free cash flows values the whole business, and is very sensitive to growth and the terminal value. Five: debt, preference shares and convertibles are worth the present value of what investors receive, at their required return. And six: in a semi-strong efficient market, prices react to news immediately, but control premiums, marketability and behavioural biases all affect the price that's actually paid. Do the Lecture 12 exercises next. In Lecture 13 we turn to risk management, starting with foreign currency risk, and Kestrel's euro sales to European dealers. Thanks for watching."
+}

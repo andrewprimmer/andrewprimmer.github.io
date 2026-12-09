@@ -1,0 +1,513 @@
+{
+ "intro": "Welcome to Lecture 4, on managing inventory, receivables and payables, learning outcomes C2c to C2e. In Lecture 3 we measured working capital. Now we manage it, element by element. This is one of the most examined parts of the syllabus: the economic order quantity, the cost of early settlement discounts and the evaluation of factoring all appear regularly in section C, so you'll need to calculate them accurately and discuss them sensibly. At Kestrel, Hannah Okafor wants to release eight million dollars from working capital, and her credit controller, Chloe Barnes, has some ideas.",
+ "outcomes": "By the end of this lecture you'll be able to calculate and apply the economic order quantity, evaluate bulk purchase discounts and set reorder levels, discuss and evaluate just-in-time inventory, explain how to assess, manage and collect receivables, evaluate early settlement discounts, factoring and invoice discounting, and explain how to use trade credit and manage foreign receivables and payables.",
+ "warmup": [
+  "Here's the warm-up. You buy coffee beans for your café. Each delivery costs forty dollars, however much you order, and storing a bag for a year costs two dollars, once you count the space, the loss of freshness and the cash tied up. You use sixteen hundred bags a year. Would you order a hundred bags at a time, or eight hundred? Pause and work it out.",
+  "With a hundred bags, you need sixteen deliveries, costing six hundred and forty dollars, and your average stock is fifty bags, costing a hundred dollars to hold: seven hundred and forty in total. With eight hundred bags, two deliveries cost eighty dollars, but your average stock of four hundred bags costs eight hundred to hold: eight hundred and eighty. So a hundred is better than eight hundred, but the best answer is somewhere in between. There's a formula that finds it exactly, and it's where we start."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: the economic order quantity. Learning outcome C2c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Costs of holding inventory",
+     "cols": [
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Purchase cost",
+       "The price paid for the items"
+      ],
+      [
+       "Ordering costs",
+       "Admin, delivery, inspection per order"
+      ],
+      [
+       "Holding costs",
+       "Storage, insurance, finance, obsolescence"
+      ],
+      [
+       "Stock-out costs",
+       "Lost sales, idle production"
+      ]
+     ],
+     "say": "Inventory brings four kinds of cost. The purchase cost is the price of the items. Ordering costs arise each time an order is placed: administration, delivery and inspection. Holding costs arise from keeping stock: storage space, insurance, deterioration, obsolescence and, importantly, the cost of the money tied up. And stock-out costs arise from running out: lost sales, idle production lines and unhappy customers. The economic order quantity balances ordering and holding costs."
+    },
+    {
+     "type": "formula",
+     "heading": "The EOQ formula",
+     "big": "EOQ = √(2 × Co × D ÷ Ch)",
+     "sub": [
+      "Co: cost of placing one order",
+      "D: annual demand in units",
+      "Ch: cost of holding one unit for a year"
+     ],
+     "say": "The EOQ formula is given in the exam. It's the square root of two times the cost per order times annual demand, all divided by the holding cost per unit per year. It assumes demand is constant and known, the lead time is constant, the purchase price doesn't change with order size, and there are no stock-outs. When an order arrives, stock jumps to the order quantity, then falls steadily to zero, so average stock is half the order quantity."
+    },
+    {
+     "type": "table",
+     "heading": "Total cost at different order sizes",
+     "rows": [
+      [
+       "Order size",
+       "Ordering + holding = total"
+      ],
+      [
+       "1,000",
+       "$10,000 + $2,500 = $12,500"
+      ],
+      [
+       "2,000 (EOQ)",
+       "$5,000 + $5,000 = $10,000",
+       "total"
+      ],
+      [
+       "4,000",
+       "$2,500 + $10,000 = $12,500"
+      ]
+     ],
+     "say": "Let's prove it with Kestrel's battery packs: forty thousand a year, two hundred and fifty dollars per order, five dollars to hold a pack for a year. Order a thousand at a time: forty orders cost ten thousand, and average stock of five hundred costs two and a half thousand to hold, twelve and a half thousand in total. Order four thousand: ten orders cost two and a half thousand, but holding two thousand on average costs ten thousand, again twelve and a half thousand. At the EOQ of two thousand, both costs are five thousand, for a total of ten thousand. That's the minimum."
+    },
+    {
+     "type": "key",
+     "big": "At the EOQ, ordering cost = holding cost",
+     "sub": [
+      "A useful check on your answer"
+     ],
+     "say": "Notice that at the EOQ, the annual ordering cost equals the annual holding cost. That's always true when the formula's assumptions hold, and it's a quick check on your arithmetic in the exam. Also notice the total cost curve is quite flat near the EOQ, so ordering a little more or less than the exact figure, to fit a pallet size say, makes very little difference."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel uses eighteen thousand motors a year. Each order costs a hundred and eighty dollars to place and receive, and holding one motor for a year costs ten dollars. Calculate the EOQ, the number of orders a year, and the total ordering and holding cost. Pause the video.",
+    "The EOQ is the square root of two times a hundred and eighty times eighteen thousand, over ten. That's the square root of six hundred and forty-eight thousand: about eight hundred and five motors. That's about twenty-two point four orders a year, costing around four thousand and twenty-five dollars. Average stock is about four hundred and two, costing the same four thousand and twenty-five to hold. So the total is about eight thousand and fifty dollars a year."
+   ]
+  },
+  {
+   "open": "Topic two: bulk discounts and reorder levels. Learning outcome C2c.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Evaluating a bulk purchase discount",
+     "paras": [
+      "The EOQ ignores purchase price, so a discount for large orders needs a separate test.",
+      "Calculate total annual cost (purchases + ordering + holding) at the EOQ.",
+      "Repeat at the minimum order size for each discount.",
+      "Choose the lowest total cost."
+     ],
+     "say": "The EOQ formula ignores the purchase price, because it assumes the price doesn't change with order size. When a supplier offers a discount for larger orders, we have to test it separately. Calculate the total annual cost, purchases plus ordering plus holding, at the EOQ. Then calculate it at the minimum order size needed for the discount. Choose whichever is lower. If there are several discount levels, test each one at its minimum quantity."
+    },
+    {
+     "type": "table",
+     "heading": "Battery packs: EOQ v 5,000 with 1% off",
+     "rows": [
+      [
+       "Purchases",
+       8000000,
+       7920000
+      ],
+      [
+       "Ordering",
+       5000,
+       2000
+      ],
+      [
+       "Holding",
+       5000,
+       12500
+      ],
+      [
+       "Total",
+       8010000,
+       7934500,
+       "total"
+      ]
+     ],
+     "say": "Here's Kestrel's test, side by side.",
+     "cols": [
+      "At 2,000",
+      "At 5,000"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "The decision",
+     "paras": [
+      "Saving: $8,010,000 − $7,934,500 = $75,500 a year.",
+      "The purchase saving of $80,000 outweighs $4,500 of extra ordering and holding cost.",
+      "Check: storage space, shelf life of batteries, risk of model changes, cash available."
+     ],
+     "say": "At the EOQ, the total is eight million and ten thousand. At five thousand packs with one per cent off, purchases fall by eighty thousand to seven point nine two million, ordering falls to two thousand, but holding rises to twelve and a half thousand: total seven million, nine hundred and thirty-four thousand, five hundred. That's a saving of seventy-five thousand five hundred a year, so Kestrel should take the discount. But it should check the practical issues. Lithium batteries slowly lose charge in storage, the warehouse needs space for five thousand packs, and a change in bike design could leave old packs unusable. If the holding cost depended on the price, you'd recalculate it at the lower price too."
+    },
+    {
+     "type": "formula",
+     "heading": "Reorder level and buffer stock",
+     "big": "Reorder level = usage × lead time (+ buffer)",
+     "sub": [
+      "Maximum usage × maximum lead time",
+      "avoids stock-outs when both vary"
+     ],
+     "say": "The EOQ tells Kestrel how much to order; the reorder level tells it when. With constant usage of a hundred and sixty packs a day and a five-day lead time, Kestrel should reorder when stock falls to eight hundred packs, so the new order arrives just as stock runs out. If usage and lead time vary, a business holds buffer, or safety, stock. A common rule is to set the reorder level at maximum usage times maximum lead time, which avoids stock-outs, at the cost of holding more inventory on average."
+    }
+   ],
+   "act": [
+    "Activity time. The motor supplier charges a hundred and twenty dollars a motor and offers two per cent off orders of three thousand or more. Using the figures from the last activity, should Kestrel accept? Pause the video.",
+    "At the EOQ, purchases are eighteen thousand times a hundred and twenty, two point one six million, plus about eight thousand and fifty of ordering and holding costs: two million, one hundred and sixty-eight thousand and fifty. At three thousand motors, the price falls to a hundred and seventeen sixty, so purchases are two million, one hundred and sixteen thousand eight hundred. Six orders cost one thousand and eighty, and average stock of fifteen hundred costs fifteen thousand to hold. That's a total of two million, one hundred and thirty-two thousand, eight hundred and eighty: a saving of about thirty-five thousand dollars. Accept, as long as there's storage space."
+   ]
+  },
+  {
+   "open": "Topic three: just-in-time. Learning outcome C2c.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Just-in-time",
+     "sub": [
+      "A system where materials are bought and goods",
+      "made only as needed, aiming for zero inventory"
+     ],
+     "say": "Just-in-time is a philosophy as well as a technique. It aims to eliminate inventory by buying materials only when they're needed for production, and producing only when there's a customer order. It came from Japanese car makers, and its idea is that inventory hides problems: if you have plenty of stock, you never notice that a machine breaks down often or a supplier delivers poor parts."
+    },
+    {
+     "type": "list",
+     "heading": "Requirements for JIT",
+     "items": [
+      "Close partnership with few, reliable suppliers",
+      "Suppliers located nearby",
+      "Frequent, small, punctual deliveries",
+      "Total quality: no defects",
+      "Flexible workforce and quick machine set-ups",
+      "Stable and predictable demand"
+     ],
+     "say": "JIT has demanding requirements. A company needs close, long-term partnerships with a small number of reliable suppliers, ideally located nearby. Deliveries must be frequent, small and on time. Quality must be near perfect, because there's no spare stock to replace faulty parts. The workforce must be flexible and machines quick to set up, so production can switch between products. And demand should be stable enough to plan around."
+    },
+    {
+     "type": "compare",
+     "heading": "Benefits and costs of JIT",
+     "cols": [
+      "Benefits",
+      "Costs and risks"
+     ],
+     "rows": [
+      [
+       "Inventory",
+       "Lower holding costs",
+       "Stock-outs stop production"
+      ],
+      [
+       "Cash",
+       "Less tied up",
+       "Supplier may raise prices"
+      ],
+      [
+       "Quality",
+       "Problems exposed",
+       "Needs investment in quality"
+      ],
+      [
+       "Supply",
+       "Strong partnerships",
+       "Disruption hits instantly"
+      ]
+     ],
+     "say": "The benefits are lower holding costs, less cash tied up, less obsolete stock, less space needed, and better quality because problems are exposed and fixed. The costs and risks are that any supply interruption stops production immediately, suppliers may charge more for frequent small deliveries, the business loses bulk discounts, and it needs investment in quality and systems. Global supply disruptions in recent years have led many companies to rethink pure JIT and hold more buffer stock for critical parts."
+    },
+    {
+     "type": "key",
+     "big": "A mixed approach",
+     "sub": [
+      "JIT where supply is local and reliable;",
+      "buffer stock where it is distant or fragile"
+     ],
+     "say": "That's what Kestrel does. Frames come from a supplier ten miles away, who delivers twice a day: perfect for JIT. Battery packs come from South Korea, with a six-week shipping time and a risk of delays at sea, so Kestrel keeps buffer stock. Choosing the right approach for each item is part of good inventory management."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel is considering JIT for battery packs, which are shipped from South Korea with a six-week lead time. Give two reasons why JIT may not suit them, and one way to make it work. Pause the video.",
+    "First, the lead time is long and uncertain: shipping can be delayed by weather, port congestion or customs. Second, the supplier is far away and probably serves many customers, so it can't respond quickly. Exchange rate movements add further complications. To make it work, Kestrel could ask the supplier to hold consignment stock in a warehouse near Coventry, owned by the supplier until Kestrel uses it, or find a local assembler for the packs."
+   ]
+  },
+  {
+   "open": "Topic four: managing receivables. Learning outcomes C2d i to iii.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Assessing creditworthiness",
+     "items": [
+      "Bank references",
+      "Trade references from other suppliers",
+      "Credit rating agency reports",
+      "Published accounts: liquidity and profitability",
+      "Sales staff visits",
+      "Payment history for existing customers"
+     ],
+     "say": "Before giving credit, assess the customer's creditworthiness. Bank references give a general view. Trade references come from other suppliers. Credit rating agencies provide scores based on payment records and public information. A customer's published accounts show its liquidity and profitability. Sales staff can visit. And for existing customers, the best guide is how they've paid in the past. The aim isn't to avoid all risk, but to give credit sensibly."
+    },
+    {
+     "type": "compare",
+     "heading": "Elements of credit policy",
+     "cols": [
+      "Kestrel"
+     ],
+     "rows": [
+      [
+       "Credit period",
+       "30 days UK, 60 days Europe"
+      ],
+      [
+       "Credit limits",
+       "Set for each dealer, reviewed yearly"
+      ],
+      [
+       "Discounts",
+       "Whether to offer early payment discounts"
+      ],
+      [
+       "Collection procedures",
+       "Clear escalation for overdue debts"
+      ]
+     ],
+     "say": "A credit policy sets the credit period, credit limits for each customer, whether to offer discounts for early payment, and the collection procedures for overdue debts. The policy reflects industry norms: if all bike makers give dealers sixty days, Kestrel would struggle to demand thirty. It also reflects the trade-off: generous credit wins sales but costs money in financing and bad debts."
+    },
+    {
+     "type": "list",
+     "heading": "Managing receivables day to day",
+     "items": [
+      "Invoice promptly and accurately",
+      "Send statements regularly",
+      "Use an aged receivables listing",
+      "Monitor against credit limits",
+      "Act quickly on overdue accounts"
+     ],
+     "say": "Day-to-day management starts with invoicing promptly and accurately, because a customer won't pay a disputed invoice. Statements should go out regularly. An aged receivables listing shows each customer's balance split by age: under thirty days, thirty to sixty, over sixty, and so on. That makes it easy to spot problems. Balances should be monitored against credit limits, and overdue accounts chased immediately."
+    },
+    {
+     "type": "text",
+     "heading": "Collecting overdue debts",
+     "paras": [
+      "Reminder letter or email, then a phone call.",
+      "Stop further supplies until the account is paid.",
+      "Pass to a debt collection agency.",
+      "Legal action as a last resort.",
+      "Weigh the cost of collection against the amount owed."
+     ],
+     "say": "Collection should follow a clear, escalating process: a reminder, then a phone call, then stopping supplies, then a collection agency, and finally legal action. Each step costs more and damages the relationship more, so the cost of collection must be weighed against the amount owed. Many companies also use retention of title clauses, so they still own goods until they're paid for, and charge interest on late payments where the law allows."
+    }
+   ],
+   "act": [
+    "Activity time. A new dealer in Lyon wants four hundred thousand dollars of credit. List four pieces of information Kestrel should obtain, and two terms it might set. Pause the video.",
+    "Kestrel should get a bank reference, trade references from other suppliers, a credit agency report, and the dealer's latest accounts. A visit by Kestrel's sales manager would help too. It might set a lower initial credit limit, say two hundred thousand, rising once the dealer has proved reliable; a shorter credit period at first; payment by direct debit; a retention of title clause; or it might insure the debt. If the dealer won't accept any of that, Kestrel could ask for a letter of credit."
+   ]
+  },
+  {
+   "open": "Topic five: early settlement discounts, factoring and invoice discounting. Learning outcomes C2d iv and v.",
+   "deep": [
+    {
+     "type": "formula",
+     "heading": "Cost of an early settlement discount",
+     "big": "(100 ÷ (100 − d))^(365 ÷ t) − 1",
+     "sub": [
+      "d = discount %",
+      "t = days earlier the customer pays"
+     ],
+     "say": "Offering a discount for early payment gets cash in sooner, but at a price. The annual cost is a hundred over a hundred minus the discount percentage, raised to the power of three sixty-five over the number of days earlier the money arrives, minus one. The number of days is the difference between when customers pay now and when they'd pay with the discount. Compare the result with the cost of the finance the business would otherwise use, usually the overdraft."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "Kestrel offers 1.5% for payment within 15 days. Dealers pay in 60. Is it worthwhile if the overdraft costs 7%?",
+     "a": "(100 ÷ 98.5)^(365 ÷ 45) − 1 = 13.0%, more than 7%: not worthwhile on cost alone.",
+     "say": "A worked example. Kestrel is thinking of offering one and a half per cent for payment within fifteen days. Dealers currently pay in sixty. Is it worthwhile, if the overdraft costs seven per cent? Pause and try it.",
+     "reveal": "A hundred over ninety-eight point five is one point zero one five two. The money arrives forty-five days earlier, so the power is three sixty-five over forty-five, eight point one one. That gives one point one three, so the annual cost is thirteen per cent. It's cheaper to keep using the overdraft at seven per cent. There may be other benefits, like lower bad debts and less admin, but on cost alone it's too expensive. You can also work out the cost in dollars: compare the discount given with the interest saved on the cash received earlier."
+    },
+    {
+     "type": "table",
+     "heading": "Factoring: is it worth it? $m",
+     "rows": [
+      [
+       "Current: finance 14.79 × 7%",
+       1.036
+      ],
+      [
+       "Current: admin",
+       0.4
+      ],
+      [
+       "Current: bad debts 1%",
+       0.9
+      ],
+      [
+       "Current total",
+       2.336,
+       "total"
+      ],
+      [
+       "Factor: fee 1.75%",
+       1.575
+      ],
+      [
+       "Factor: 80% advance 8.88 × 9%",
+       0.799
+      ],
+      [
+       "Factor: rest 2.22 × 7%",
+       0.155
+      ],
+      [
+       "Factor total",
+       2.529,
+       "total"
+      ]
+     ],
+     "say": "Now factoring. Kestrel's UK credit sales are ninety million, collected in sixty days, so receivables are fourteen point seven nine million, financed by the overdraft at seven per cent: about one point oh four million. Admin costs four hundred thousand and bad debts are one per cent of sales, nine hundred thousand. Total: two point three four million. A factor offers non-recourse factoring for a fee of one point seven five per cent of sales, and will collect in forty-five days, so receivables fall to eleven point one million. It advances eighty per cent at nine per cent: about eight hundred thousand. The rest is on the overdraft: a hundred and fifty-five thousand. Admin and bad debts disappear. Total: two point five three million. So factoring costs about a hundred and ninety thousand dollars a year more."
+    },
+    {
+     "type": "compare",
+     "heading": "Factoring v invoice discounting",
+     "cols": [
+      "Factoring",
+      "Invoice discounting"
+     ],
+     "rows": [
+      [
+       "Sales ledger",
+       "Run by the factor",
+       "Kept by the company"
+      ],
+      [
+       "Cash advance",
+       "Up to 80% of invoices",
+       "Up to 80% of invoices"
+      ],
+      [
+       "Confidential?",
+       "No: customers pay factor",
+       "Usually yes"
+      ],
+      [
+       "Bad debt cover",
+       "If non-recourse",
+       "No"
+      ]
+     ],
+     "say": "Factoring is more than finance. The factor takes over the sales ledger, collects debts, and can provide bad debt insurance if it's without recourse. That saves admin and can help a growing business. But customers know a factor is involved, which some firms worry signals cash problems. Invoice discounting is purely finance: the company keeps control of its sales ledger, gets an advance against selected invoices, and customers usually don't know. Even where factoring costs more, as here, it might be chosen to free management time or to fund fast growth."
+    }
+   ],
+   "act": [
+    "Activity time. A customer is offered two per cent for paying in ten days instead of thirty. Calculate the annual cost of this discount, and explain why some customers would take it and others wouldn't. Pause the video.",
+    "A hundred over ninety-eight is one point oh two oh four. The power is three sixty-five over twenty, eighteen point two five. That gives about one point four four six, so the annual cost is about forty-four point six per cent. For the customer, that's the return on paying early. A customer with spare cash or a cheap overdraft would take it eagerly. One that's short of cash, or can't borrow, might not be able to, even though it's a great deal. For the seller, it's a very expensive way to get cash."
+   ]
+  },
+  {
+   "open": "Topic six: payables and foreign trade. Learning outcomes C2d vi and C2e.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Trade credit as a source of finance",
+     "paras": [
+      "Trade credit is the main source of short-term finance for most businesses.",
+      "It appears free, but taking longer than agreed has costs: lost discounts, higher prices, poor credit rating, lost supplies.",
+      "Good practice: pay on the agreed date, taking worthwhile discounts."
+     ],
+     "say": "Trade credit, the credit suppliers give, is the most important source of short-term finance for most businesses. It looks free: no interest, no application. But stretching it beyond the agreed terms has costs. The business loses early payment discounts, suppliers may raise prices or demand cash with order, its credit rating suffers, and in the end supplies may stop. Good practice is to pay on the agreed date, not before and not after, unless there's a discount worth taking."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "A supplier offers 2% for payment in 10 days instead of 40. Kestrel buys $12m a year. Should it borrow on the overdraft at 7% to take the discount?",
+     "a": "(100 ÷ 98)^(365 ÷ 30) − 1 = 27.9% > 7%: take it. Discount $240,000 v extra interest about $69,000.",
+     "say": "A worked example. Kestrel's motor supplier offers two per cent for payment in ten days instead of forty, and Kestrel buys twelve million dollars of motors a year. Should it borrow on its overdraft at seven per cent to take the discount? Pause and try it.",
+     "reveal": "Use the same formula from the buyer's side. A hundred over ninety-eight, to the power of three sixty-five over thirty, minus one: twenty-seven point nine per cent. That's the annual return on paying early, far more than seven per cent, so Kestrel should borrow and take it. In dollars: the discount is two per cent of twelve million, two hundred and forty thousand. Paying thirty days earlier means borrowing about a million dollars more, which at seven per cent costs about sixty-nine thousand. A clear gain of about a hundred and seventy thousand a year."
+    },
+    {
+     "type": "compare",
+     "heading": "Risks in foreign receivables",
+     "cols": [
+      "Why"
+     ],
+     "rows": [
+      [
+       "Credit risk",
+       "Harder to check foreign customers"
+      ],
+      [
+       "Longer cycle",
+       "Shipping and slower payment"
+      ],
+      [
+       "Legal risk",
+       "Different laws, harder to sue"
+      ],
+      [
+       "Currency risk",
+       "Exchange rates move before payment"
+      ],
+      [
+       "Political risk",
+       "Exchange controls, instability"
+      ]
+     ],
+     "say": "Selling abroad, as Kestrel does to European dealers, adds risks. It's harder to assess foreign customers. The cycle is longer, because of shipping and often longer credit terms. Different laws and languages make it harder to chase debts. Exchange rates may move between the sale and payment, which we'll cover in Lecture 13. And there can be political risks, like exchange controls."
+    },
+    {
+     "type": "compare",
+     "heading": "Managing foreign receivables",
+     "cols": [
+      "How it works"
+     ],
+     "rows": [
+      [
+       "Letter of credit",
+       "Buyer's bank guarantees payment"
+      ],
+      [
+       "Bills of exchange",
+       "Buyer accepts a dated IOU"
+      ],
+      [
+       "Export credit insurance",
+       "Insurer covers non-payment"
+      ],
+      [
+       "Export factoring",
+       "Factor collects overseas debts"
+      ],
+      [
+       "Forfaiting",
+       "Bank buys guaranteed notes, no recourse"
+      ]
+     ],
+     "say": "There are several tools. A documentary letter of credit is a promise by the buyer's bank to pay, as long as the exporter presents the right shipping documents. It's secure but costly. Bills of exchange are dated promises to pay that can be discounted with a bank. Export credit insurance covers non-payment. Export factoring uses a factor with overseas expertise. And forfaiting is used for large capital goods sold on medium-term credit: a bank buys the buyer's promissory notes, guaranteed by its bank, without recourse. For foreign payables, Kestrel should check it understands the terms, and manage its currency risk."
+    }
+   ],
+   "act": [
+    "Activity time. A supplier offers one and a half per cent for payment within ten days instead of forty-five. Kestrel's overdraft costs seven per cent. Should Kestrel take the discount? Pause the video.",
+    "The money is paid thirty-five days early. A hundred over ninety-eight point five, to the power of three sixty-five over thirty-five, minus one, is about seventeen point one per cent. That's much more than seven per cent, so Kestrel should borrow on its overdraft and take the discount, as long as it has room under its overdraft limit."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: tightening up. Hannah Okafor wants eight million dollars released from working capital. Chloe Barnes, the credit controller, has three proposals. First, offer European dealers one per cent discount for paying in twenty days rather than sixty; she expects half of them, by value, to take it. Second, take a supplier's two per cent discount for paying for motors in ten days rather than forty, on twelve million dollars of purchases a year. Third, cut the buffer of battery packs from ten weeks to six. European credit sales are seventy-two million a year, battery packs cost eight million a year, and the overdraft costs seven per cent. Four questions. One: calculate the annual cost of the dealer discount, and decide whether to offer it. Two: should Kestrel take the supplier's discount? Three: how much cash does the battery change release? Four: what risks and other factors should Hannah weigh? Pause the video and work through them.",
+  "Question one. The annual cost of one per cent for forty days is a hundred over ninety-nine, to the power of three sixty-five over forty, minus one: nine point six per cent. That's more than the overdraft's seven per cent, so on cost alone it isn't worth it. In dollars: half of seventy-two million is thirty-six million paid forty days earlier, releasing three point nine million of cash and saving about two hundred and seventy-six thousand of interest. But the discount costs one per cent of thirty-six million, three hundred and sixty thousand. So it costs about eighty-four thousand a year net. It might still be worth it if it cuts bad debts or currency risk.",
+  "Question two. Yes. The return on taking the supplier's discount is twenty-seven point nine per cent, well above seven. Kestrel gains two hundred and forty thousand of discount, for about sixty-nine thousand of extra interest. But note that this one uses cash rather than releasing it: about a million dollars, which works against Hannah's target.",
+  "Question three. Battery packs cost eight million a year. Cutting the buffer by four weeks releases eight million times four over fifty-two: about six hundred and twenty thousand dollars.",
+  "Question four. These proposals release only about three and a half million net, well short of eight million, so Hannah needs more ideas, like tightening credit control on overdue European debts or cutting Trail bike inventory. On risks: a smaller battery buffer increases the chance that a shipping delay stops production. Dealers might take the discount and still pay late. And the relationships with dealers and suppliers matter. She should also consider currency risk on the euro receivables."
+ ],
+ "case_a": [
+  "9.6% > 7%: net cost about $84,000; reject on cost",
+  "27.9% > 7%: take it, but it uses about $1m of cash",
+  "$8m × 4 ÷ 52 ≈ $0.62m released",
+  "Supply risk, late payers, relationships; still short of $8m"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the factors a company should consider before introducing a just-in-time inventory system. Pause and plan your answer.",
+   "One mark for each well-explained factor. The reliability and location of suppliers, because there's no buffer stock if they let you down. The quality of supplies, because faulty parts stop production. The cost of frequent small deliveries, and the loss of bulk discounts. Whether demand is predictable enough and production flexible enough. You could also discuss the IT links needed, the need for close relationships with suppliers, and the risk of disruption."
+  ],
+  [
+   "Question two, two marks. A company offers a two per cent discount for payment within fifteen days. Customers currently pay in fifty days. Calculate the annual cost of the discount to two decimal places. Pause the video.",
+   "Customers pay thirty-five days earlier. A hundred over ninety-eight is one point oh two oh four oh eight. Raise it to the power of three sixty-five over thirty-five, which is ten point four three, and you get one point two three four five. Subtract one: twenty-three point four five per cent."
+  ]
+ ],
+ "close": "Here are the takeaways. One: the economic order quantity is the square root of two times the order cost times demand, over the holding cost. Two: to evaluate a bulk discount, compare total purchase, ordering and holding costs. Three: just-in-time cuts inventory but needs reliable suppliers and high quality. Four: manage receivables by assessing customers, setting limits, invoicing promptly and chasing debts. Five: the annual cost of a discount is a hundred over a hundred minus the discount, to the power of three sixty-five over the days saved, minus one, and factoring must be compared on total cost. And six: trade credit is valuable free finance if used well, and foreign trade risks can be reduced with letters of credit and export credit insurance. Do the Lecture 4 exercises next. In Lecture 5 we turn to cash: forecasting it, managing it, and funding working capital. Thanks for watching."
+}

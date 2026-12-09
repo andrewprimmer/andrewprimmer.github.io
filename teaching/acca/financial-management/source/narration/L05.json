@@ -1,0 +1,508 @@
+{
+ "intro": "Welcome to Lecture 5, the last of three on working capital, learning outcomes C2f and C3b. We've managed inventory, receivables and payables. Now we turn to cash itself: why businesses hold it, how they forecast it, how much to keep using the Baumol and Miller-Orr models, how a treasury department manages it, and finally how working capital as a whole should be financed. Cash flow forecasts and the two cash models are calculation favourites, and funding strategy is a common discussion question. Spring is the busy season for bikes, and Kestrel's treasurer, Raj Mehta, is worried about the cash.",
+ "outcomes": "By the end of this lecture you'll be able to explain the reasons for holding cash and the role of cash flow forecasts, prepare a cash flow forecast, apply the Baumol cash management model, apply the Miller-Orr cash management model, explain centralised treasury management and short-term investment, and evaluate working capital funding strategies.",
+ "warmup": [
+  "Here's the warm-up. You're paid three thousand dollars at the start of each month and spend it steadily through the month. Your savings account pays interest, but each transfer to your current account is a bit of effort. Would you transfer the whole three thousand at once, or seven hundred and fifty a week? And what would change your answer? Pause and think.",
+  "If you transfer it all at once, it's easy, but all that money sits in your current account earning nothing. Weekly transfers keep more money earning interest, but take more effort. If interest rates were higher, you'd lean towards smaller, more frequent transfers, because idle cash costs more. If each transfer was expensive, you'd make fewer, bigger ones. That's exactly the logic of the Baumol model, which we'll meet in topic three."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why hold cash, and cash flow forecasts. Learning outcome C2f.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "The three motives",
+     "cols": [
+      "Kestrel example"
+     ],
+     "rows": [
+      [
+       "Transactions",
+       "Payroll, suppliers, rent, tax"
+      ],
+      [
+       "Precautionary",
+       "Late payment, emergency repairs"
+      ],
+      [
+       "Speculative",
+       "Buy a supplier or stock cheaply"
+      ]
+     ],
+     "say": "The economist John Maynard Keynes identified three motives for holding cash. The transactions motive is the need to pay day-to-day bills: Kestrel pays three and a half million in wages and overheads every month. The precautionary motive is a cushion against the unexpected, like a big dealer paying late or a battery shipment being delayed. And the speculative motive is keeping cash ready for opportunities, like buying a struggling supplier at a bargain price."
+    },
+    {
+     "type": "text",
+     "heading": "The balance to strike",
+     "paras": [
+      "Too little cash: missed payments, lost discounts, damaged credit rating, emergency borrowing at high rates.",
+      "Too much cash: lost interest and investment returns; shareholders may prefer it returned.",
+      "Cash management aims for enough, but not too much, at the lowest cost."
+     ],
+     "say": "Holding cash is a balance. With too little, a business misses payments, loses supplier discounts, damages its credit rating, and may have to borrow at high rates in a hurry. With too much, it loses the return it could earn by investing the money, repaying debt or returning it to shareholders. Cash management aims to have enough cash, at the right time, at the lowest cost."
+    },
+    {
+     "type": "define",
+     "big": "Cash flow forecast",
+     "sub": [
+      "A detailed forecast of cash receipts and payments,",
+      "period by period, and the resulting balance"
+     ],
+     "say": "The most important cash management tool is the cash flow forecast, sometimes called a cash budget. It shows expected cash receipts and payments, period by period, usually monthly, and the cash balance at the end of each period. It's built from the sales and purchases budgets, with assumptions about when customers pay and when suppliers are paid."
+    },
+    {
+     "type": "list",
+     "heading": "What goes in",
+     "items": [
+      "Receipts: cash sales, receivables collected, asset sales, new finance",
+      "Payments: suppliers, wages, overheads, interest",
+      "Capital spending, tax, dividends, loan repayments",
+      "Exclude: depreciation, provisions, accruals",
+      "Watch timing: when cash actually moves"
+     ],
+     "say": "The rule is that only cash goes in, at the time it moves. Receipts include cash sales, amounts collected from credit customers, proceeds from selling assets, and new loans or share issues. Payments include suppliers, wages, overheads and interest, plus capital spending, tax, dividends and loan repayments. Non-cash items like depreciation and provisions are excluded. And timing matters: a sale in January paid for in March is a March receipt."
+    }
+   ],
+   "act": [
+    "Activity time. Give one example of each motive for holding cash at Kestrel, and explain the cost of holding too much. Pause the video.",
+    "Transactions: the monthly payroll and supplier payments. Precautionary: a cushion in case a battery shipment is delayed and Kestrel has to air-freight packs at short notice, or a big dealer pays late. Speculative: cash available to buy a struggling supplier cheaply. The cost of holding too much is the return lost: the interest it could earn, or the interest saved by repaying debt, or the value shareholders would get if it were paid as a dividend."
+   ]
+  },
+  {
+   "open": "Topic two: preparing a cash flow forecast. Learning outcome C2f.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Kestrel's assumptions",
+     "paras": [
+      "Sales ($m): Nov 12, Dec 10, Jan 14, Feb 16, Mar 20.",
+      "Customers pay two months after the sale.",
+      "Purchases are 60% of each month's sales, paid one month later.",
+      "Wages and overheads $3.5m a month; robot $2.0m in March.",
+      "Opening cash balance on 1 January: $4.0m."
+     ],
+     "say": "Here are Kestrel's assumptions for the first quarter. Sales are twelve million in November, ten in December, then rising: fourteen in January, sixteen in February and twenty in March as spring approaches. Customers pay two months after the sale. Purchases are sixty per cent of each month's sales, and paid the following month. Wages and overheads are three and a half million a month, and a new welding robot costs two million in March. Kestrel starts January with four million in the bank."
+    },
+    {
+     "type": "table",
+     "heading": "Working out the timing, $m",
+     "rows": [
+      [
+       "Receipts: sales two months earlier",
+       "Nov 12, Dec 10, Jan 14"
+      ],
+      [
+       "Purchases: 60% of previous month's sales",
+       "Dec 6.0, Jan 8.4, Feb 9.6"
+      ],
+      [
+       "Wages and overheads",
+       "3.5 each month"
+      ],
+      [
+       "Robot",
+       "March 2.0"
+      ]
+     ],
+     "say": "Work out the timing first. January's receipts are November's sales, twelve million. February's are December's, ten. March's are January's, fourteen. For purchases, January pays for December's purchases: sixty per cent of ten, six million. February pays sixty per cent of January's fourteen: eight point four. March pays sixty per cent of February's sixteen: nine point six."
+    },
+    {
+     "type": "table",
+     "heading": "Cash flow forecast, $m",
+     "rows": [
+      [
+       "Receipts",
+       12.0,
+       10.0,
+       14.0
+      ],
+      [
+       "Purchases",
+       -6.0,
+       -8.4,
+       -9.6
+      ],
+      [
+       "Wages and overheads",
+       -3.5,
+       -3.5,
+       -3.5
+      ],
+      [
+       "Robot",
+       "",
+       "",
+       -2.0
+      ],
+      [
+       "Net cash flow",
+       2.5,
+       -1.9,
+       -1.1,
+       "total"
+      ],
+      [
+       "Opening balance",
+       4.0,
+       6.5,
+       4.6
+      ],
+      [
+       "Closing balance",
+       6.5,
+       4.6,
+       3.5,
+       "total"
+      ]
+     ],
+     "say": "Now lay it out. January: receipts of twelve, payments of nine and a half, a net inflow of two and a half, so the balance rises from four to six and a half. February: receipts of ten, payments of eleven point nine, a net outflow of one point nine, closing at four point six. March: receipts of fourteen, payments of fifteen point one including the robot, a net outflow of one point one, closing at three and a half million.",
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "What the forecast tells Kestrel",
+     "paras": [
+      "Sales grow by 43% from January to March, but cash falls.",
+      "Receipts lag sales by two months; purchases follow within one.",
+      "April and May, the peak, will be worse: arrange an overdraft now.",
+      "Test sensitivity: what if dealers pay a month later?"
+     ],
+     "say": "The striking thing is that sales grow by forty-three per cent over the quarter, but the cash balance falls. That's because receipts lag sales by two months, while purchases follow within one. As sales rise, cash goes out faster than it comes in. April and May, the peak of the bike season, will be worse still. So the forecast tells Raj Mehta to arrange overdraft facilities now, before he needs them, when the bank will be much more willing. He should also test what happens if things go wrong, like dealers paying a month late, using a spreadsheet to change the assumptions."
+    }
+   ],
+   "act": [
+    "Activity time. Extend the forecast to April. April sales are twenty-two million, purchases are still sixty per cent of sales paid the following month, wages and overheads are three and a half million, and Kestrel pays a two point nine million dollar dividend. What's the April closing balance? Pause the video.",
+    "April's receipts are February's sales, sixteen million. Purchases paid are sixty per cent of March's twenty million, twelve million. Add wages of three and a half and the dividend of two point nine, and payments total eighteen point four. The net outflow is two point four, so the balance falls from three and a half to one point one million. Kestrel is close to running out of cash at its busiest time, so it needs an overdraft in place, or should consider delaying the dividend."
+   ]
+  },
+  {
+   "open": "Topic three: the Baumol model. Learning outcome C2f.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The problem Baumol solves",
+     "paras": [
+      "A company holds most of its surplus in interest-earning investments.",
+      "It sells investments to top up its current account as cash is used.",
+      "Each transfer has a fixed cost; holding cash loses interest.",
+      "How much should it transfer each time?"
+     ],
+     "say": "William Baumol noticed that managing cash is like managing inventory. A company keeps its surplus in investments that earn interest. As it uses cash, it sells some investments and transfers the money to its current account. Each transfer has a fixed cost, like a dealing fee or admin time. But cash sitting in the current account earns nothing. So, like ordering inventory, there's a trade-off between frequent small transfers and infrequent large ones."
+    },
+    {
+     "type": "formula",
+     "heading": "The Baumol formula",
+     "big": "Q = √(2 × Co × S ÷ i)",
+     "sub": [
+      "Co: cost of each transfer",
+      "S: cash used in the year",
+      "i: interest rate lost on cash held"
+     ],
+     "say": "The formula looks just like the EOQ: the optimal transfer, Q, is the square root of two times the cost per transfer, times the annual cash requirement, divided by the interest rate. The interest rate is the opportunity cost of holding cash, often the difference between what investments earn and what the current account pays."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "Kestrel uses $25m of cash a year. Each transfer costs $200, and investments earn 4%. Find the optimal transfer, the number of transfers and the total cost.",
+     "a": "Q = √(2 × 200 × 25,000,000 ÷ 0.04) = $500,000; 50 transfers × $200 = $10,000; average 250,000 × 4% = $10,000; total $20,000.",
+     "say": "A worked example. Kestrel's UK business uses twenty-five million dollars of cash a year, spread evenly. Each transfer from its investments costs two hundred dollars, and investments earn four per cent. Find the optimal transfer, the number of transfers a year, and the total cost. Pause and try it.",
+     "reveal": "Two times two hundred times twenty-five million, over point oh four, is two hundred and fifty billion. Its square root is five hundred thousand dollars. That's fifty transfers a year, costing ten thousand dollars. Average cash held is half the transfer, two hundred and fifty thousand, and at four per cent that's ten thousand dollars of interest lost. The total is twenty thousand, and just as with the EOQ, the two costs are equal at the optimum."
+    },
+    {
+     "type": "list",
+     "heading": "Limitations of Baumol",
+     "items": [
+      "Assumes cash is used at a steady, known rate",
+      "Ignores cash receipts during the period",
+      "Assumes no uncertainty, so no buffer",
+      "Transfer costs and interest rates may vary"
+     ],
+     "say": "The Baumol model has limitations. It assumes cash is spent at a steady, predictable rate, which is rarely true. It ignores cash coming in during the period, from customers for example. It allows for no uncertainty, so there's no buffer. And transfer costs and interest rates can change. It's most useful for a business, or a division, that has regular, predictable cash outflows."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's German subsidiary needs nine million euros a year, spent evenly. Each transfer from investments costs a hundred and fifty euros, and investments earn three per cent. Calculate the Baumol transfer size, the number of transfers and the total cost. Pause the video.",
+    "Two times a hundred and fifty times nine million, over point oh three, is ninety billion. The square root is three hundred thousand euros. That's thirty transfers a year, costing four thousand five hundred euros. Average cash is a hundred and fifty thousand, losing four thousand five hundred euros of interest at three per cent. Total cost: nine thousand euros a year."
+   ]
+  },
+  {
+   "open": "Topic four: the Miller-Orr model. Learning outcome C2f.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Cash flows are not steady",
+     "paras": [
+      "Real daily cash flows go up and down unpredictably.",
+      "Miller and Orr let the balance wander between two limits.",
+      "Hit the upper limit: buy investments, back to the return point.",
+      "Hit the lower limit: sell investments, back to the return point."
+     ],
+     "say": "Baumol's big weakness is the assumption of steady cash flows. Real cash flows bounce up and down from day to day. Miller and Orr developed a model for that. The cash balance is allowed to move freely between a lower and an upper limit. If it rises to the upper limit, the company buys enough investments to bring the balance back down to a return point. If it falls to the lower limit, the company sells investments to bring it back up to the return point. In between, it does nothing."
+    },
+    {
+     "type": "formula",
+     "heading": "The Miller-Orr formulas",
+     "big": "Spread = 3 × (¾ × transaction cost × variance ÷ interest rate)^⅓",
+     "sub": [
+      "Upper limit = lower limit + spread",
+      "Return point = lower limit + spread ÷ 3"
+     ],
+     "say": "The formulas are on your formula sheet. The spread between the limits is three times the cube root of: three quarters times the transaction cost, times the variance of daily cash flows, divided by the daily interest rate. The upper limit is the lower limit plus the spread. And the return point is the lower limit plus one third of the spread. The lower limit itself is set by management, as a safety minimum. Make sure the variance and the interest rate are both on a daily basis."
+    },
+    {
+     "type": "ask",
+     "tag": "WORKED EXAMPLE",
+     "q": "Kestrel's lower limit is $200,000. A transaction costs $40, the variance of daily cash flows is $80m, and the daily interest rate is 0.03%. Find the spread, upper limit and return point.",
+     "a": "¾ × 40 × 80,000,000 ÷ 0.0003 = 8 × 10¹²; cube root 20,000; spread $60,000; upper $260,000; return point $220,000.",
+     "say": "A worked example. Kestrel sets a lower limit of two hundred thousand dollars. Each transaction costs forty dollars, the variance of daily cash flows is eighty million, and the daily interest rate is point oh three per cent. Find the spread, the upper limit and the return point. Pause and try it.",
+     "reveal": "Three quarters times forty is thirty. Thirty times eighty million is two point four billion. Divided by point oh oh oh three, that's eight trillion. The cube root of eight trillion is twenty thousand, and three times that is a spread of sixty thousand dollars. So the upper limit is two hundred and sixty thousand, and the return point is two hundred thousand plus twenty thousand: two hundred and twenty thousand. Notice the return point is closer to the lower limit, because that keeps average cash lower while still giving a cushion."
+    },
+    {
+     "type": "compare",
+     "heading": "What drives the spread",
+     "cols": [
+      "Effect on spread"
+     ],
+     "rows": [
+      [
+       "Higher variance of cash flows",
+       "Wider: more room to move"
+      ],
+      [
+       "Higher transaction cost",
+       "Wider: fewer trades"
+      ],
+      [
+       "Higher interest rate",
+       "Narrower: idle cash costs more"
+      ]
+     ],
+     "say": "The model's logic is intuitive. If daily cash flows are more volatile, the spread is wider, otherwise Kestrel would be trading constantly. If each transaction costs more, the spread is wider, to cut the number of trades. And if interest rates are higher, the spread is narrower, because holding cash costs more. The model's limitations are that it assumes cash flows are random, and it needs an estimate of the variance, which may not be stable."
+    }
+   ],
+   "act": [
+    "Activity time. Spoke and Sprocket, a small bike-parts start-up, sets a minimum cash balance of ten thousand dollars. Its transaction cost is twenty-five dollars, the variance of daily cash flows is one point four four million, and the daily interest rate is point oh two five per cent. Calculate the spread, the upper limit and the return point. Pause the video.",
+    "Three quarters times twenty-five, times one point four four million, divided by point oh oh oh two five, is a hundred and eight billion. Its cube root is about four thousand seven hundred and sixty-two, so the spread is three times that: fourteen thousand two hundred and eighty-six dollars. The upper limit is twenty-four thousand two hundred and eighty-six, and the return point is ten thousand plus four thousand seven hundred and sixty-two: fourteen thousand seven hundred and sixty-two dollars."
+   ]
+  },
+  {
+   "open": "Topic five: treasury and short-term investment. Learning outcomes C2f ii and iv.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Treasury management",
+     "sub": [
+      "Managing the organisation's liquidity, funding,",
+      "investments and financial risks"
+     ],
+     "say": "Treasury management is the management of a company's cash, funding, short-term investments and financial risks, such as currency and interest rate risk. In a large company it's a specialist department, led by a treasurer: at Kestrel, that's Raj Mehta. A key question for a group with several companies is whether to run treasury centrally or let each company manage its own cash."
+    },
+    {
+     "type": "compare",
+     "heading": "Centralised treasury",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Netting",
+       "Surpluses offset deficits",
+       "Local needs may be missed"
+      ],
+      [
+       "Scale",
+       "Better rates, lower fees",
+       "Head office overhead"
+      ],
+      [
+       "Expertise",
+       "Specialist staff, one policy",
+       "Local managers lose control"
+      ],
+      [
+       "Risk",
+       "Group view of currency risk",
+       "Slower decisions"
+      ]
+     ],
+     "say": "A centralised treasury pools the cash of all group companies. The biggest advantage is netting: if Kestrel's German company has a surplus and its Dutch company a deficit, they offset, so the group borrows less and pays less interest. Bigger sums get better rates. Specialist staff can manage risks for the whole group, and hedge only the group's net currency exposure. The disadvantages are that local managers lose control and motivation, local needs may be missed, decisions can be slower, and there's a head office overhead."
+    },
+    {
+     "type": "list",
+     "heading": "Criteria for short-term investments",
+     "items": [
+      "Liquidity: can the cash be recovered when needed?",
+      "Safety: is there a risk of default or price falls?",
+      "Return: interest or yield earned",
+      "Maturity: matched to when cash is needed",
+      "Diversification: don't rely on one bank"
+     ],
+     "say": "When a company has a temporary surplus, the treasurer chooses investments using five criteria. Liquidity: can the money be recovered when needed? Safety: what's the risk of losing some of it, through default or a fall in price? Return: what does it earn? Maturity: does it come back when the cash is needed? And diversification: spreading cash across several banks reduces the risk if one fails. For short-term surpluses, liquidity and safety come first."
+    },
+    {
+     "type": "compare",
+     "heading": "Short-term investment options",
+     "cols": [
+      "Features"
+     ],
+     "rows": [
+      [
+       "Bank deposits",
+       "Safe; fixed term; may not be early access"
+      ],
+      [
+       "Certificates of deposit",
+       "Saleable; slightly lower rate"
+      ],
+      [
+       "Treasury bills",
+       "Government; very safe and liquid"
+      ],
+      [
+       "Money market funds",
+       "Pooled; instant access"
+      ],
+      [
+       "Commercial paper",
+       "Higher yield; credit risk"
+      ]
+     ],
+     "say": "The main options are bank deposits, certificates of deposit, Treasury bills, money market funds, and commercial paper issued by other companies. Shares and long-dated bonds aren't suitable for short-term cash, because their prices can fall just when the cash is needed. Remember the lesson from Lecture 2: higher return means higher risk."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel will have five million dollars spare for four months before a big tax payment. Recommend where to invest it, and why. Pause the video.",
+    "Kestrel knows when it needs the money, so a four-month bank deposit is a good choice: safe, simple, and matched to the tax date. Certificates of deposit are an alternative if there's a chance the cash will be needed early, because they can be sold. Treasury bills are safest of all. A money market fund gives instant access. Kestrel should avoid shares or long-dated bonds, whose prices could fall, and should spread the money across more than one bank."
+   ]
+  },
+  {
+   "open": "Topic six: funding working capital. Learning outcome C3b.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Permanent and fluctuating current assets",
+     "cols": [
+      "Kestrel"
+     ],
+     "rows": [
+      [
+       "Non-current assets",
+       "$96m: factory, machinery"
+      ],
+      [
+       "Permanent current assets",
+       "$45m: the year-round minimum"
+      ],
+      [
+       "Fluctuating current assets",
+       "Up to $15m: the spring peak"
+      ]
+     ],
+     "say": "To decide how to finance working capital, split current assets into two parts. Permanent current assets are the minimum level a business always holds: Kestrel never has less than forty-five million in inventory and receivables. Fluctuating current assets are the temporary extra, which for Kestrel peaks at fifteen million in spring. As the business grows, the permanent level grows too."
+    },
+    {
+     "type": "compare",
+     "heading": "Short-term v long-term finance",
+     "cols": [
+      "Short-term",
+      "Long-term"
+     ],
+     "rows": [
+      [
+       "Cost",
+       "Usually cheaper (yield curve)",
+       "Usually dearer"
+      ],
+      [
+       "Refinancing risk",
+       "Must be renewed",
+       "Secure for years"
+      ],
+      [
+       "Interest rate risk",
+       "Rate can change",
+       "Often fixed"
+      ],
+      [
+       "Flexibility",
+       "Pay only when used",
+       "Pay even if idle"
+      ]
+     ],
+     "say": "Short-term finance, like an overdraft, is usually cheaper, because lenders normally charge more for lending long; we'll see why when we look at the yield curve in Lecture 14. It's flexible: you pay only for what you use. But it's risky: it must be renewed, an overdraft can be withdrawn on demand, and its interest rate can change. Long-term finance is secure, often at a fixed rate, but is usually dearer, and you pay for it even when you don't need it."
+    },
+    {
+     "type": "compare",
+     "heading": "Three funding policies",
+     "cols": [
+      "Finance used",
+      "Risk and cost"
+     ],
+     "rows": [
+      [
+       "Matching",
+       "Long-term = permanent; short = fluctuating",
+       "Balanced"
+      ],
+      [
+       "Conservative",
+       "Long-term covers some fluctuating too",
+       "Low risk, higher cost"
+      ],
+      [
+       "Aggressive",
+       "Short-term covers some permanent too",
+       "High risk, lower cost"
+      ]
+     ],
+     "say": "There are three funding policies. The matching principle says finance assets with funds of a similar duration: long-term finance for non-current and permanent current assets, short-term finance for fluctuating ones. A conservative policy uses long-term finance for all the permanent assets and some of the fluctuating ones too: low risk, but higher cost, and surplus cash sits idle in quiet months. An aggressive policy uses short-term finance for the fluctuating assets and some permanent ones: cheaper, but with more refinancing and interest rate risk."
+    },
+    {
+     "type": "list",
+     "heading": "What decides the policy",
+     "items": [
+      "Management's attitude to risk",
+      "Previous funding decisions and existing debt",
+      "Size: small firms struggle to get long-term finance",
+      "Cost and availability of each source",
+      "Industry and seasonality"
+     ],
+     "say": "Which policy a company chooses depends on several things. Management's attitude to risk. Previous funding decisions: if it already has lots of long-term debt, it may have to use short-term finance. Its size: small firms often can't get long-term finance, so they're pushed into an aggressive policy whether they like it or not. The relative cost and availability of each source at the time. And how seasonal its business is."
+    }
+   ],
+   "act": [
+    "Activity time. Kestrel's non-current assets are ninety-six million, its permanent current assets forty-five million, and fluctuating current assets up to fifteen million. It has a hundred and twenty-five million of long-term finance. Is its policy aggressive, conservative or matching? What would change it? Pause the video.",
+    "Non-current plus permanent current assets total a hundred and forty-one million, but Kestrel has only a hundred and twenty-five million of long-term finance. So sixteen million of its permanent current assets, and all the fluctuating ones, are funded short term. That's an aggressive policy. To move to a matching policy, Kestrel would need about sixteen million more long-term finance, from a share issue or a term loan."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: surviving spring. Kestrel's cash forecast shows the balance falling below zero in April and May, as spring sales peak, before recovering in July. The bank will extend the overdraft to ten million dollars at eight per cent. Alternatively, Kestrel could take a five-year fifteen million dollar loan at six and a half per cent, holding any surplus cash in deposits earning three and a half per cent for the rest of the year. Raj Mehta must recommend a funding approach and a way to manage daily cash. Four questions. One: explain why the forecast shows a shortfall even though sales are rising. Two: compare the overdraft and the term loan in cost and risk. Three: which funding policy would each represent? Four: how could Miller-Orr or a centralised treasury help day to day? Pause the video and work through them.",
+  "Question one. Kestrel's customers pay two months after the sale, but its purchases, wages and capital spending are paid sooner. So as sales rise, cash goes out faster than it comes in. Growth uses cash, and the peak of the season is when the gap is widest.",
+  "Question two. The overdraft is charged only on what's used, and only for the months it's needed, so if the shortfall lasts two or three months, it's probably cheaper, even at eight per cent. But it's repayable on demand, the bank could withdraw it, and the rate can rise. The loan is secure and fixed for five years, but Kestrel pays six and a half per cent on fifteen million all year, and when the cash isn't needed it earns only three and a half per cent on deposit, a net cost of three per cent on the idle money.",
+  "Question three. Using the overdraft for the seasonal peak is a matching policy: short-term finance for fluctuating current assets. Using a five-year loan to cover the peak is a conservative policy. Given Kestrel already funds some permanent current assets short term, Raj might take a smaller term loan to cover that permanent gap, and use the overdraft for the peak.",
+  "Question four. Miller-Orr would give Raj a lower limit, an upper limit and a return point for the daily balance, so the team knows exactly when to move money between the current account and deposits, without constant judgement calls. A centralised treasury would pool cash across the UK, German and Dutch companies, so surpluses in one offset shortfalls in another, reducing the overdraft needed and the interest paid."
+ ],
+ "case_a": [
+  "Receipts lag sales; payments don't: growth uses cash",
+  "Overdraft cheaper for a short peak but riskier; loan secure but costly when idle",
+  "Overdraft for peak = matching; loan for peak = conservative",
+  "Miller-Orr sets limits; central treasury nets group cash"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, six marks: explain the difference between conservative, aggressive and matching approaches to financing working capital. Pause and plan your answer.",
+   "One mark for distinguishing permanent current assets, the minimum always held, from fluctuating ones. Then up to two marks for each policy. Matching: non-current and permanent current assets financed long term, fluctuating current assets financed short term. Conservative: long-term finance for all permanent and some fluctuating current assets, which is safer but more expensive, as some long-term finance sits idle. Aggressive: short-term finance for the fluctuating and some permanent current assets, which is cheaper but riskier, because short-term finance must be renewed and its interest rate can change."
+  ],
+  [
+   "Question two, three marks. A company has a minimum cash balance of twenty thousand dollars, a transaction cost of thirty dollars, a variance of daily cash flows of two point two five million, and a daily interest rate of point oh three per cent. Calculate the Miller-Orr return point. Pause the video.",
+   "Three quarters times thirty, times two point two five million, divided by point oh oh oh three, is a hundred and sixty-eight point seven five billion. Its cube root is about five thousand five hundred and twenty-six, so the spread is three times that: sixteen thousand five hundred and seventy-nine dollars. The return point is the lower limit plus a third of the spread: twenty thousand plus five thousand five hundred and twenty-six, twenty-five thousand five hundred and twenty-six dollars."
+  ]
+ ],
+ "close": "Here are the takeaways. One: businesses hold cash for transactions, as a precaution, and to seize opportunities, but idle cash has a cost. Two: a cash flow forecast includes only cash, at the time it moves, and shows when to borrow or invest. Three: the Baumol model's transfer size is the square root of two times the transfer cost times the annual cash need, over the interest rate. Four: Miller-Orr sets a lower limit, an upper limit and a return point a third of the way up the spread. Five: a centralised treasury nets group cash, and short-term surpluses should be invested for safety and liquidity first. And six: the matching principle funds permanent assets long term and fluctuating assets short term; conservative and aggressive policies trade cost against risk. Do the Lecture 5 exercises next. In Lecture 6 we begin investment appraisal: payback, accounting rate of return and net present value. Thanks for watching."
+}

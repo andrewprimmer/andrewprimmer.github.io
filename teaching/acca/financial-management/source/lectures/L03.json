@@ -1,0 +1,682 @@
+{
+ "meta": {
+  "n": 3,
+  "short": "Working capital and the cycle",
+  "title": "Working capital and the cash operating cycle",
+  "week": 3,
+  "ch": "C1a–C2b, C3a",
+  "part": "Working capital management",
+  "summary": "The nature and elements of working capital, the conflict between liquidity and profitability, overtrading, the cash operating cycle, inventory, receivables and payables days, current and quick ratios, sales to net working capital, and the investment in working capital and what drives it."
+ },
+ "videos": [
+  {
+   "id": "3.1",
+   "title": "What working capital is",
+   "lecture": "Lecture 3 · Working capital and the cash operating cycle",
+   "take": "Working capital is current assets less current liabilities: the money tied up in running the business day to day",
+   "read": "Syllabus C1a, C1c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Before Kestrel sells a single bike, it has to buy motors, pay staff and wait for customers to pay. That needs money."
+    },
+    {
+     "type": "formula",
+     "heading": "Working capital",
+     "big": "Current assets − current liabilities",
+     "sub": [
+      "Inventory + receivables + cash",
+      "less payables and short-term debt"
+     ],
+     "say": "Working capital is current assets less current liabilities. Current assets are inventory, receivables and cash. Current liabilities are payables and short-term borrowing."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's working capital, $m",
+     "rows": [
+      [
+       "Inventory",
+       25.2
+      ],
+      [
+       "Receivables",
+       29.6
+      ],
+      [
+       "Cash",
+       4.0
+      ],
+      [
+       "Current assets",
+       58.8,
+       "total"
+      ],
+      [
+       "Payables",
+       -15.5
+      ],
+      [
+       "Other current liabilities",
+       -14.5
+      ],
+      [
+       "Net working capital",
+       28.8,
+       "total"
+      ]
+     ],
+     "say": "Kestrel has twenty-five point two million of inventory, twenty-nine point six million of receivables and four million of cash. Less payables and other current liabilities, net working capital is twenty-eight point eight million."
+    },
+    {
+     "type": "key",
+     "big": "Why it matters",
+     "sub": [
+      "Too little: can't pay bills",
+      "Too much: cash earning nothing"
+     ],
+     "say": "Getting it right matters. Too little working capital, and Kestrel can't pay its bills. Too much, and cash is tied up earning nothing."
+    },
+    {
+     "type": "list",
+     "heading": "Central to financial management",
+     "items": [
+      "Most of a manager's time",
+      "Daily decisions, not one-off",
+      "Failures cause most business collapses"
+     ],
+     "say": "Working capital takes up much of a finance team's time, because the decisions are daily. And running out of cash, not making losses, is what kills most businesses."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is a current liability?",
+     "opts": [
+      "Inventory",
+      "Trade receivables",
+      "Trade payables",
+      "Cash"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which of these is a current liability? Pause and pick.",
+     "reveal": "It's C, trade payables: money Kestrel owes its suppliers."
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "title": "Liquidity versus profitability",
+   "lecture": "Lecture 3 · Working capital and the cash operating cycle",
+   "take": "Holding more working capital improves liquidity but cuts profitability; holding too little risks running out of cash",
+   "read": "Syllabus C1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel could keep a mountain of motors in stock and never run out. Why doesn't it?"
+    },
+    {
+     "type": "compare",
+     "heading": "The two objectives",
+     "cols": [
+      "Liquidity",
+      "Profitability"
+     ],
+     "rows": [
+      [
+       "Aim",
+       "Pay bills when due",
+       "Earn a good return"
+      ],
+      [
+       "Wants",
+       "More cash and stock",
+       "Less money tied up"
+      ],
+      [
+       "Risk if ignored",
+       "Insolvency",
+       "Low returns"
+      ]
+     ],
+     "say": "Working capital management has two objectives that pull against each other. Liquidity means being able to pay bills when they fall due. Profitability means earning a good return, which means not tying up money unnecessarily."
+    },
+    {
+     "type": "key",
+     "big": "The conflict",
+     "sub": [
+      "More inventory and cash: safer,",
+      "but costs money to finance"
+     ],
+     "say": "More inventory and more cash make Kestrel safer, but that money has to be financed, and it earns little or nothing."
+    },
+    {
+     "type": "define",
+     "big": "Overtrading",
+     "sub": [
+      "Growing sales too fast",
+      "for the working capital available"
+     ],
+     "say": "The opposite danger is overtrading: growing sales too fast for the working capital available. Profits look good, but the business runs out of cash."
+    },
+    {
+     "type": "list",
+     "heading": "Signs of overtrading",
+     "items": [
+      "Rapid growth in revenue",
+      "Rising receivables and inventory",
+      "Payables paid later and later",
+      "Overdraft at its limit"
+     ],
+     "say": "Signs of overtrading include rapid sales growth, rising receivables and inventory, paying suppliers later and later, and an overdraft at its limit."
+    },
+    {
+     "type": "quiz",
+     "q": "A company's sales doubled, its overdraft is at its limit and suppliers are chasing payment. It is probably…",
+     "opts": [
+      "Overcapitalised",
+      "Overtrading",
+      "Highly liquid",
+      "Under-geared"
+     ],
+     "answer": 1,
+     "say": "Quick check. Sales doubled, the overdraft is at its limit, and suppliers are chasing payment. What's happening? Pause and pick.",
+     "reveal": "It's B, overtrading."
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "title": "The cash operating cycle",
+   "lecture": "Lecture 3 · Working capital and the cash operating cycle",
+   "take": "The cash operating cycle is the time between paying suppliers and receiving cash from customers",
+   "read": "Syllabus C2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel pays for its motors long before a customer pays for the bike. How long is the gap?"
+    },
+    {
+     "type": "flow",
+     "heading": "The cycle",
+     "items": [
+      "Buy materials on credit",
+      "Hold in inventory",
+      "Sell on credit",
+      "Customer pays"
+     ],
+     "say": "Kestrel buys materials on credit, holds them in inventory while it makes and stores bikes, sells on credit, and then waits for the customer to pay."
+    },
+    {
+     "type": "formula",
+     "heading": "Cash operating cycle",
+     "big": "Inventory days + receivables days − payables days",
+     "sub": [
+      "The gap Kestrel must finance"
+     ],
+     "say": "The cash operating cycle is inventory days plus receivables days, minus payables days. It's the gap between paying suppliers and receiving cash, and Kestrel must finance it."
+    },
+    {
+     "type": "key",
+     "big": "Payables help",
+     "sub": [
+      "Every day of supplier credit",
+      "shortens the gap"
+     ],
+     "say": "Trade payables help, because suppliers are financing Kestrel for the credit period. Every extra day of credit shortens the gap."
+    },
+    {
+     "type": "key",
+     "big": "Receivables hurt",
+     "sub": [
+      "Every day customers take",
+      "lengthens the gap"
+     ],
+     "say": "Receivables do the opposite. Every day customers take to pay lengthens the cycle."
+    },
+    {
+     "type": "quiz",
+     "q": "Inventory 50 days, receivables 40 days, payables 30 days. What is the cash operating cycle?",
+     "opts": [
+      "20 days",
+      "60 days",
+      "80 days",
+      "120 days"
+     ],
+     "answer": 1,
+     "say": "Quick check. Inventory fifty days, receivables forty, payables thirty. What's the cycle? Pause and pick.",
+     "reveal": "It's B. Fifty plus forty minus thirty is sixty days."
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "title": "Calculating the cycle",
+   "lecture": "Lecture 3 · Working capital and the cash operating cycle",
+   "take": "Inventory days use cost of sales, receivables days use credit sales, payables days use credit purchases",
+   "read": "Syllabus C2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Let's calculate Kestrel's cash operating cycle from its accounts."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's figures, $m",
+     "rows": [
+      [
+       "Revenue (all on credit)",
+       180.0
+      ],
+      [
+       "Cost of sales",
+       126.0
+      ],
+      [
+       "Credit purchases",
+       94.3
+      ],
+      [
+       "Inventory",
+       25.2
+      ],
+      [
+       "Receivables",
+       29.6
+      ],
+      [
+       "Payables",
+       15.5
+      ]
+     ],
+     "say": "Revenue is a hundred and eighty million, all on credit. Cost of sales is a hundred and twenty-six million, and credit purchases ninety-four point three million. Inventory, receivables and payables are as before."
+    },
+    {
+     "type": "table",
+     "heading": "The ratios",
+     "rows": [
+      [
+       "Inventory: 25.2 ÷ 126 × 365",
+       "73 days"
+      ],
+      [
+       "Receivables: 29.6 ÷ 180 × 365",
+       "60 days"
+      ],
+      [
+       "Payables: 15.5 ÷ 94.3 × 365",
+       "60 days"
+      ]
+     ],
+     "say": "Inventory days: inventory over cost of sales, times three sixty-five: seventy-three days. Receivables days: receivables over credit sales: sixty days. Payables days: payables over credit purchases: sixty days."
+    },
+    {
+     "type": "formula",
+     "heading": "Kestrel's cycle",
+     "big": "73 + 60 − 60 = 73 days",
+     "sub": [
+      "Cost of sales is used if purchases aren't given"
+     ],
+     "say": "So the cycle is seventy-three plus sixty minus sixty: seventy-three days. If purchases aren't given, use cost of sales instead."
+    },
+    {
+     "type": "key",
+     "big": "Compare",
+     "sub": [
+      "Last year 65 days, rivals 55:",
+      "Kestrel's cycle is too long"
+     ],
+     "say": "Last year the cycle was sixty-five days, and rivals manage fifty-five. Kestrel's cycle is getting longer, which ties up more cash."
+    },
+    {
+     "type": "quiz",
+     "q": "Receivables are $3m and credit sales $24m. What are receivables days?",
+     "opts": [
+      "8 days",
+      "30 days",
+      "46 days",
+      "73 days"
+     ],
+     "answer": 2,
+     "say": "Quick check. Receivables are three million and credit sales twenty-four million. How many receivables days? Pause and pick.",
+     "reveal": "It's C. Three over twenty-four, times three sixty-five, is about forty-six days."
+    }
+   ]
+  },
+  {
+   "id": "3.5",
+   "title": "Liquidity ratios",
+   "lecture": "Lecture 3 · Working capital and the cash operating cycle",
+   "take": "The current ratio compares current assets with current liabilities; the quick ratio leaves out inventory",
+   "read": "Syllabus C2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Can Kestrel pay its bills? Two ratios give a quick answer."
+    },
+    {
+     "type": "formula",
+     "heading": "Current ratio",
+     "big": "Current assets ÷ current liabilities",
+     "sub": [
+      "58.8 ÷ 30.0 = 1.96"
+     ],
+     "say": "The current ratio is current assets over current liabilities. Kestrel's is fifty-eight point eight over thirty: one point nine six."
+    },
+    {
+     "type": "formula",
+     "heading": "Quick ratio (acid test)",
+     "big": "(Current assets − inventory) ÷ current liabilities",
+     "sub": [
+      "33.6 ÷ 30.0 = 1.12"
+     ],
+     "say": "The quick ratio leaves out inventory, because it takes time to sell. Kestrel's is thirty-three point six over thirty: one point one two."
+    },
+    {
+     "type": "formula",
+     "heading": "Sales to net working capital",
+     "big": "Revenue ÷ net working capital",
+     "sub": [
+      "180 ÷ 28.8 = 6.25 times"
+     ],
+     "say": "Sales to net working capital shows how many dollars of sales each dollar of working capital supports: six point two five times for Kestrel."
+    },
+    {
+     "type": "key",
+     "big": "No single right answer",
+     "sub": [
+      "A supermarket can run below 1;",
+      "a manufacturer needs more"
+     ],
+     "say": "There's no single right level. Supermarkets sell for cash and hold fast-moving stock, so their current ratio can be below one. A manufacturer like Kestrel needs more."
+    },
+    {
+     "type": "quiz",
+     "q": "Current assets $12m including inventory $5m; current liabilities $8m. What is the quick ratio?",
+     "opts": [
+      "0.63",
+      "0.88",
+      "1.50",
+      "2.40"
+     ],
+     "answer": 1,
+     "say": "Quick check. Current assets twelve million, including inventory of five million. Current liabilities eight million. What's the quick ratio? Pause and pick.",
+     "reveal": "It's B. Seven over eight is point eight eight."
+    }
+   ]
+  },
+  {
+   "id": "3.6",
+   "title": "The investment in working capital",
+   "lecture": "Lecture 3 · Working capital and the cash operating cycle",
+   "take": "Working capital investment depends on the cycle, credit terms, policy and industry; cutting it releases cash",
+   "read": "Syllabus C3a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "If Kestrel's customers paid 15 days faster, how much cash would that release?"
+    },
+    {
+     "type": "formula",
+     "heading": "Receivables investment",
+     "big": "Credit sales × days ÷ 365",
+     "sub": [
+      "$180m × 60 ÷ 365 = $29.6m"
+     ],
+     "say": "The investment in receivables is credit sales times the collection period over three sixty-five: twenty-nine point six million."
+    },
+    {
+     "type": "table",
+     "heading": "Cutting receivables days to 45, $m",
+     "rows": [
+      [
+       "Receivables at 60 days",
+       29.6
+      ],
+      [
+       "Receivables at 45 days",
+       22.2
+      ],
+      [
+       "Cash released",
+       7.4,
+       "total"
+      ],
+      [
+       "Saving at 8% interest",
+       0.59,
+       "total"
+      ]
+     ],
+     "say": "Cut the period to forty-five days, and receivables fall to twenty-two point two million. That releases seven point four million of cash. At eight per cent, that saves about five hundred and ninety thousand a year in interest."
+    },
+    {
+     "type": "list",
+     "heading": "What drives the investment",
+     "items": [
+      "Length of the cycle and terms of trade",
+      "Policy: aggressive or conservative",
+      "The industry",
+      "Growth in sales"
+     ],
+     "say": "How much a business invests in working capital depends on the length of its cycle and its credit terms, its policy on how much to hold, its industry, and how fast it's growing."
+    },
+    {
+     "type": "table",
+     "heading": "Investment policies",
+     "rows": [
+      [
+       "Conservative",
+       "High: safe, but costly"
+      ],
+      [
+       "Moderate",
+       "In between"
+      ],
+      [
+       "Aggressive",
+       "Low: cheap, but risky"
+      ]
+     ],
+     "say": "A conservative policy holds lots of current assets: safe but costly. An aggressive policy holds as little as possible: cheap but risky."
+    },
+    {
+     "type": "quiz",
+     "q": "Credit sales are $73m and the collection period falls from 50 to 40 days. How much cash is released?",
+     "opts": [
+      "$1m",
+      "$2m",
+      "$10m",
+      "$20m"
+     ],
+     "answer": 1,
+     "say": "Quick check. Credit sales are seventy-three million, and the collection period falls from fifty to forty days. How much cash is released? Pause and pick.",
+     "reveal": "It's B. Seventy-three million times ten over three sixty-five is two million."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "A market stall buys flowers for $2 each on 30 days' credit, sells them for $5 in cash two days later, and is very profitable. A wholesaler buys the same flowers for cash and sells them to hotels on 60 days' credit. Which needs more money to run, and why?",
+   "The wholesaler. The stall is paid before it pays its supplier, so suppliers finance it. The wholesaler pays out on day 0 and gets cash on day 60, so it must finance 60 days of sales. Introduces working capital and the cash operating cycle."
+  ],
+  "acts": [
+   [
+    "From Kestrel's balance sheet (inventory $25.2m, receivables $29.6m, cash $4m, payables $15.5m, other current liabilities $14.5m), calculate net working capital. Name one way Kestrel could reduce it without harming sales.",
+    "58.8 − 30.0 = $28.8m. E.g. collect receivables faster with better credit control; hold less inventory (JIT for motors); negotiate longer supplier terms."
+   ],
+   [
+    "Kestrel's revenue grew 45% this year. Receivables days rose from 52 to 68, the overdraft is at its $8m limit and the bank is asking questions. Explain what is happening and suggest two remedies.",
+    "Overtrading: growth faster than working capital finance. Remedies: raise long-term finance (equity or loan) to fund working capital; slow growth; tighten credit control; factor receivables; reduce inventory."
+   ],
+   [
+    "Explain why the cash operating cycle of a supermarket is often negative, while Kestrel's is positive.",
+    "Supermarket: fast-moving inventory (a few days), cash sales (0 receivables days), long supplier credit (30–60 days): cycle negative, suppliers finance it. Kestrel: long manufacturing and storage, credit sales to dealers: cycle positive."
+   ],
+   [
+    "Last year Kestrel had revenue $150m, cost of sales $105m, purchases $80m, inventory $19m, receivables $21m, payables $12m. Calculate last year's cash operating cycle and compare with this year's 73 days.",
+    "Inventory 19 ÷ 105 × 365 = 66 days; receivables 21 ÷ 150 × 365 = 51 days; payables 12 ÷ 80 × 365 = 55 days. Cycle 62 days. It has lengthened by 11 days: inventory +7, receivables +9, payables +5."
+   ],
+   [
+    "Kestrel's current ratio is 1.96 and quick ratio 1.12. A rival has 1.4 and 0.6. Comment on what these tell you, and their limitations.",
+    "Kestrel is more liquid: lower risk, but possibly too much tied up (lower profitability). Limitations: one date only, can be window-dressed, ignore timing of cash flows, industry norms differ, inventory may be slow-moving."
+   ],
+   [
+    "If Kestrel cut inventory days from 73 to 60 and receivables days from 60 to 50, how much cash would be released? What is the annual saving at 8%?",
+    "Inventory: 126 × 13 ÷ 365 = $4.49m. Receivables: 180 × 10 ÷ 365 = $4.93m. Total $9.42m; saving $0.75m a year."
+   ]
+  ],
+  "case": [
+   "Where did the cash go?",
+   "Kestrel made a record profit of $12m this year, yet its cash fell from $9m to $4m and it had to agree a bigger overdraft. Daniel Reeve can't understand it. Revenue rose from $150m to $180m. Inventory days rose from 66 to 73 after Kestrel stocked up on Trail bikes, receivables days from 51 to 60 after new European dealers were given longer terms, and payables days rose from 55 to 60.",
+   [
+    "Calculate how much extra cash is tied up in inventory and receivables because of the longer periods (at this year's activity).",
+    "Explain to Daniel why a profitable company can run short of cash.",
+    "Is Kestrel at risk of overtrading?",
+    "Recommend three actions."
+   ],
+   "Inventory: 126 × 7 ÷ 365 = $2.4m; receivables: 180 × 9 ÷ 365 = $4.4m; total $6.8m, partly offset by payables 94.3 × 5 ÷ 365 = $1.3m. Profit is not cash: growth and longer cycles absorb cash into working capital; capital spending, dividends and tax also use cash. Some signs (rapid growth, longer cycle, bigger overdraft) but liquidity ratios still healthy; watch it. Actions: tighten European credit terms and chase overdue debts (Lecture 4); cut Trail inventory; consider invoice finance; fund growth with long-term finance (Lecture 5)."
+  ],
+  "exam": [
+   [
+    "Explain the conflict between liquidity and profitability in working capital management.",
+    4,
+    "Liquidity: holding enough current assets to pay liabilities as they fall due (1). Profitability: current assets earn little, and must be financed, so holding more reduces return (1). More inventory, cash and generous credit improve liquidity and sales but cost money; less improves returns but raises risk of stock-outs, lost sales and insolvency (2)."
+   ],
+   [
+    "A company has revenue of $40m (all credit), cost of sales $28m, purchases $20m, inventory $4.2m, receivables $6.0m and payables $2.5m. Calculate the cash operating cycle in days.",
+    3,
+    "Inventory 4.2 ÷ 28 × 365 = 54.8; receivables 6 ÷ 40 × 365 = 54.8; payables 2.5 ÷ 20 × 365 = 45.6. Cycle = 64 days (1 each)."
+   ]
+  ],
+  "outcomes": [
+   "Describe the nature and elements of working capital",
+   "Discuss the conflict between liquidity and profitability, and overtrading",
+   "Explain the cash operating cycle",
+   "Calculate inventory, receivables and payables days",
+   "Calculate and interpret liquidity ratios",
+   "Calculate the investment in working capital and its drivers"
+  ],
+  "take": [
+   "Working capital = current assets − current liabilities",
+   "Liquidity v profitability; beware overtrading",
+   "Cycle = inventory + receivables − payables days",
+   "Days = balance ÷ annual flow × 365",
+   "Current and quick ratios measure liquidity",
+   "Shorter cycle releases cash"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Current asset or current liability?",
+   "cats": [
+    "Current asset",
+    "Current liability"
+   ],
+   "items": [
+    [
+     "Inventory of motors",
+     0
+    ],
+    [
+     "Trade payables",
+     1
+    ],
+    [
+     "Bank overdraft",
+     1
+    ],
+    [
+     "Trade receivables",
+     0
+    ],
+    [
+     "Cash at bank",
+     0
+    ]
+   ],
+   "why": "Assets the business owns; liabilities it owes within a year.",
+   "video": "3.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is a sign of overtrading?",
+   "opts": [
+    "Falling revenue",
+    "Large cash balances",
+    "Rapid sales growth with rising overdraft",
+    "Paying suppliers early"
+   ],
+   "a": 2,
+   "why": "Growth outruns the working capital to finance it.",
+   "video": "3.2"
+  },
+  {
+   "type": "num",
+   "q": "Inventory days 45, receivables days 38, payables days 30. What is the cash operating cycle in days?",
+   "a": 53,
+   "unit": "days",
+   "why": "45 + 38 − 30 = 53.",
+   "video": "3.3"
+  },
+  {
+   "type": "num",
+   "q": "Inventory is $6m and cost of sales is $36.5m. What are inventory days?",
+   "a": 60,
+   "unit": "days",
+   "why": "6 ÷ 36.5 × 365 = 60.",
+   "video": "3.4",
+   "tol": 0.5
+  },
+  {
+   "type": "num",
+   "q": "Payables are $4m and credit purchases $29.2m. What are payables days?",
+   "a": 50,
+   "unit": "days",
+   "why": "4 ÷ 29.2 × 365 = 50.",
+   "video": "3.4",
+   "tol": 0.5
+  },
+  {
+   "type": "num",
+   "q": "Current assets $9m including inventory $3m; current liabilities $5m. What is the quick ratio?",
+   "a": 1.2,
+   "unit": "",
+   "why": "(9 − 3) ÷ 5 = 1.2.",
+   "video": "3.5",
+   "tol": 0.01
+  },
+  {
+   "type": "num",
+   "q": "Credit sales are $36.5m. Receivables days fall from 55 to 45. How much cash is released, in $m?",
+   "a": 1,
+   "unit": "$m",
+   "why": "36.5 × 10 ÷ 365 = $1m.",
+   "video": "3.6",
+   "tol": 0.01
+  },
+  {
+   "type": "match",
+   "q": "Match each policy to its description.",
+   "pairs": [
+    [
+     "Conservative",
+     "High current assets: safe but costly"
+    ],
+    [
+     "Aggressive",
+     "Low current assets: cheap but risky"
+    ],
+    [
+     "Overtrading",
+     "Too little working capital for the sales"
+    ],
+    [
+     "Negative cycle",
+     "Suppliers finance the business"
+    ]
+   ],
+   "why": "How much working capital to hold.",
+   "video": "3.6"
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "meta": {
+  "n": 10,
+  "short": "The cost of capital",
+  "title": "The cost of capital",
+  "week": 10,
+  "ch": "E2a–E2c",
+  "part": "Business finance",
+  "summary": "The cost of equity using the dividend growth model, estimating dividend growth, systematic and unsystematic risk and portfolio theory, the capital asset pricing model, the cost of irredeemable, redeemable and convertible debt, preference shares and bank debt, and the weighted average cost of capital using market and book values."
+ },
+ "videos": [
+  {
+   "id": "10.1",
+   "title": "The dividend growth model",
+   "lecture": "Lecture 10 · The cost of capital",
+   "take": "Ke = D0(1 + g) ÷ P0 + g: the dividend yield on next year's dividend, plus growth",
+   "read": "Syllabus E2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "What return do Kestrel's shareholders want? Their share price tells us."
+    },
+    {
+     "type": "key",
+     "big": "Cost = required return",
+     "sub": [
+      "The cost of each source of finance",
+      "is the return its investors require"
+     ],
+     "say": "The cost of each source of finance is the return its investors require. For equity, we can work it out from the share price and dividends."
+    },
+    {
+     "type": "formula",
+     "heading": "Dividend growth model",
+     "big": "Ke = D0(1 + g) ÷ P0 + g",
+     "sub": [
+      "D0 = dividend just paid, P0 = ex-div share price,",
+      "g = annual growth rate"
+     ],
+     "say": "The dividend growth model says the cost of equity is next year's dividend divided by the share price, plus the growth rate. Next year's dividend is this year's times one plus g."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's cost of equity",
+     "rows": [
+      [
+       "Dividend just paid (D0)",
+       "12c"
+      ],
+      [
+       "Growth (g)",
+       "8.5%"
+      ],
+      [
+       "Share price ex div (P0)",
+       "$4.20"
+      ],
+      [
+       "D1: 12 × 1.085",
+       "13.02c"
+      ],
+      [
+       "Ke: 13.02 ÷ 420 + 8.5%",
+       "11.6%",
+       "total"
+      ]
+     ],
+     "say": "Kestrel just paid twelve cents, expects growth of eight and a half per cent, and its shares are four dollars twenty. Next year's dividend is thirteen point oh two cents. That's a yield of three point one per cent, plus growth of eight point five: eleven point six per cent."
+    },
+    {
+     "type": "list",
+     "heading": "Assumptions",
+     "items": [
+      "Dividends grow at a constant rate forever",
+      "Growth is below the cost of equity",
+      "Share price is ex dividend",
+      "Investors value shares on dividends"
+     ],
+     "say": "The model assumes constant growth forever, growth below the cost of equity, an ex-dividend share price, and that investors value shares by their dividends."
+    },
+    {
+     "type": "quiz",
+     "q": "A 20c dividend has just been paid, growth is 5% and the share price is $3.00. What is Ke?",
+     "opts": [
+      "6.7%",
+      "7.0%",
+      "11.7%",
+      "12.0%"
+     ],
+     "answer": 3,
+     "say": "Quick check. A twenty-cent dividend was just paid, growth is five per cent, and the share price is three dollars. What's the cost of equity? Pause and pick.",
+     "reveal": "It's D. Twenty-one cents over three dollars is seven per cent, plus five: twelve per cent."
+    }
+   ]
+  },
+  {
+   "id": "10.2",
+   "title": "Estimating dividend growth",
+   "lecture": "Lecture 10 · The cost of capital",
+   "take": "Estimate g from past dividends, (latest ÷ earliest)^(1/n) − 1, or from Gordon's model, g = b × r",
+   "read": "Syllabus E2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The model needs a growth rate. Where does 8.5% come from?"
+    },
+    {
+     "type": "formula",
+     "heading": "From past dividends",
+     "big": "g = (D0 ÷ Dn)^(1/n) − 1",
+     "sub": [
+      "(12.0 ÷ 8.7)^(1/4) − 1 = 8.4%"
+     ],
+     "say": "One way is to look at the past. Four years ago Kestrel paid eight point seven cents; now it pays twelve. Twelve over eight point seven, to the power of a quarter, minus one, gives eight point four per cent a year."
+    },
+    {
+     "type": "formula",
+     "heading": "Gordon's growth model",
+     "big": "g = b × r",
+     "sub": [
+      "b = proportion retained, r = return on reinvested funds",
+      "0.6 × 14.1% = 8.5%"
+     ],
+     "say": "Another is Gordon's model. Growth comes from reinvestment: the proportion of profit retained, times the return earned on it. Kestrel retains sixty per cent and earns fourteen point one per cent on equity: eight and a half per cent."
+    },
+    {
+     "type": "key",
+     "big": "Two estimates agree",
+     "sub": [
+      "8.4% and 8.5%:",
+      "use about 8.5%"
+     ],
+     "say": "The two estimates agree closely, so eight and a half per cent looks reasonable."
+    },
+    {
+     "type": "list",
+     "heading": "Problems",
+     "items": [
+      "The past may not repeat",
+      "Constant growth forever is unrealistic",
+      "Small changes in g change Ke a lot"
+     ],
+     "say": "But the past may not repeat, constant growth forever is unrealistic, and small changes in the growth rate make a big difference to the answer."
+    },
+    {
+     "type": "quiz",
+     "q": "A company retains 40% of earnings and earns 15% on them. What is g by Gordon's model?",
+     "opts": [
+      "4%",
+      "6%",
+      "9%",
+      "15%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Forty per cent retained, earning fifteen per cent. What's the growth rate? Pause and pick.",
+     "reveal": "It's B. Point four times fifteen is six per cent."
+    }
+   ]
+  },
+  {
+   "id": "10.3",
+   "title": "Systematic risk and portfolio theory",
+   "lecture": "Lecture 10 · The cost of capital",
+   "take": "Diversification removes unsystematic risk; only systematic, market-wide risk is rewarded",
+   "read": "Syllabus E2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Why don't Kestrel's shareholders get paid for every risk Kestrel faces?"
+    },
+    {
+     "type": "compare",
+     "heading": "Two kinds of risk",
+     "cols": [
+      "Unsystematic",
+      "Systematic"
+     ],
+     "rows": [
+      [
+       "Source",
+       "Company-specific",
+       "Whole economy"
+      ],
+      [
+       "Kestrel example",
+       "A factory fire",
+       "A recession"
+      ],
+      [
+       "Diversifiable?",
+       "Yes",
+       "No"
+      ]
+     ],
+     "say": "Total risk has two parts. Unsystematic risk is specific to one company, like a fire at Kestrel's factory. Systematic risk affects all companies, like a recession or a rise in interest rates."
+    },
+    {
+     "type": "key",
+     "big": "Diversification",
+     "sub": [
+      "Hold 20 or more shares and",
+      "unsystematic risk almost disappears"
+     ],
+     "say": "Portfolio theory shows that by holding a spread of shares, investors can remove almost all unsystematic risk. Bad luck at one company is offset by good luck at another."
+    },
+    {
+     "type": "key",
+     "big": "Only systematic risk is rewarded",
+     "sub": [
+      "Investors won't be paid",
+      "for risk they can remove"
+     ],
+     "say": "Because unsystematic risk can be removed for free, the market only rewards investors for systematic risk. That's the key insight behind the CAPM."
+    },
+    {
+     "type": "define",
+     "big": "Beta",
+     "sub": [
+      "A share's systematic risk",
+      "relative to the market (β = 1)"
+     ],
+     "say": "Beta measures a share's systematic risk relative to the market. A beta of one moves with the market. Above one, it's riskier; below one, less risky."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is an example of systematic risk?",
+     "opts": [
+      "A product recall",
+      "The chief executive resigns",
+      "A rise in interest rates",
+      "A strike at one factory"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which is systematic risk? Pause and pick.",
+     "reveal": "It's C. A rise in interest rates affects all companies."
+    }
+   ]
+  },
+  {
+   "id": "10.4",
+   "title": "The capital asset pricing model",
+   "lecture": "Lecture 10 · The cost of capital",
+   "take": "Ke = Rf + β(E(Rm) − Rf): the risk-free rate plus a premium for systematic risk",
+   "read": "Syllabus E2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "There's a second way to find Kestrel's cost of equity: from its beta."
+    },
+    {
+     "type": "formula",
+     "heading": "CAPM",
+     "big": "E(ri) = Rf + βi(E(rm) − Rf)",
+     "sub": [
+      "Rf = risk-free rate, E(rm) = market return,",
+      "(E(rm) − Rf) = market risk premium"
+     ],
+     "say": "The capital asset pricing model says the required return on a share is the risk-free rate plus beta times the market risk premium."
+    },
+    {
+     "type": "table",
+     "heading": "Kestrel's CAPM",
+     "rows": [
+      [
+       "Risk-free rate",
+       "4%"
+      ],
+      [
+       "Market return",
+       "10%"
+      ],
+      [
+       "Market risk premium",
+       "6%"
+      ],
+      [
+       "Kestrel's beta",
+       1.25
+      ],
+      [
+       "Ke: 4% + 1.25 × 6%",
+       "11.5%",
+       "total"
+      ]
+     ],
+     "say": "The risk-free rate is four per cent and the market return ten, so the premium is six. Kestrel's beta is one point two five. Its cost of equity is four plus one point two five times six: eleven and a half per cent, close to the dividend growth estimate."
+    },
+    {
+     "type": "compare",
+     "heading": "CAPM",
+     "cols": [
+      "Strengths",
+      "Weaknesses"
+     ],
+     "rows": [
+      [
+       "Risk",
+       "Only systematic risk",
+       "Beta from past data"
+      ],
+      [
+       "Use",
+       "Works with no dividends",
+       "Assumes perfect markets"
+      ],
+      [
+       "Projects",
+       "Project-specific rates",
+       "One period only"
+      ]
+     ],
+     "say": "CAPM focuses on the right risk, works for companies that don't pay dividends, and lets us find a rate for each project. But betas come from past data, and it assumes perfect markets and a single period."
+    },
+    {
+     "type": "key",
+     "big": "Beta 1.25",
+     "sub": [
+      "Kestrel's shares swing 25% more",
+      "than the market"
+     ],
+     "say": "A beta of one point two five means Kestrel's shares tend to move twenty-five per cent more than the market."
+    },
+    {
+     "type": "quiz",
+     "q": "Rf 3%, market return 9%, beta 0.8. What is Ke?",
+     "opts": [
+      "7.2%",
+      "7.8%",
+      "9.0%",
+      "10.2%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Risk-free three per cent, market nine, beta point eight. What's the cost of equity? Pause and pick.",
+     "reveal": "It's B. Three plus point eight times six is seven point eight per cent."
+    }
+   ]
+  },
+  {
+   "id": "10.5",
+   "title": "The cost of debt",
+   "lecture": "Lecture 10 · The cost of capital",
+   "take": "Irredeemable: I(1 − T) ÷ P0; redeemable: the IRR of the after-tax cash flows; bank debt: interest × (1 − T)",
+   "read": "Syllabus E2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's 6% loan notes trade at $96. What do they cost?"
+    },
+    {
+     "type": "formula",
+     "heading": "Irredeemable debt",
+     "big": "Kd = I(1 − T) ÷ P0",
+     "sub": [
+      "$6 × 0.75 ÷ $96 = 4.7%"
+     ],
+     "say": "Irredeemable debt is never repaid, so its after-tax cost is the interest after tax over the market price. Six dollars times point seven five, over ninety-six: four point seven per cent."
+    },
+    {
+     "type": "table",
+     "heading": "Redeemable: Kestrel's 6% notes, 5 years, $",
+     "rows": [
+      [
+       "Year 0: market price",
+       -96,
+       -96,
+       -96
+      ],
+      [
+       "Years 1–5: interest after tax",
+       4.5,
+       19.48,
+       18.95
+      ],
+      [
+       "Year 5: redemption",
+       100,
+       78.4,
+       74.7
+      ],
+      [
+       "NPV",
+       "",
+       1.88,
+       -2.35,
+       "total"
+      ]
+     ],
+     "say": "Kestrel's notes are redeemable at par in five years. Find the IRR of paying ninety-six, receiving four fifty after-tax interest a year, and a hundred at the end. At five per cent the NPV is plus one point eight eight; at six, minus two point three five.",
+     "cols": [
+      "Cash",
+      "PV 5%",
+      "PV 6%"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Interpolate",
+     "big": "5 + 1.88 ÷ 4.23 = 5.44%",
+     "sub": [
+      "After-tax cost of the loan notes"
+     ],
+     "say": "Interpolating, the after-tax cost of the loan notes is five point four four per cent."
+    },
+    {
+     "type": "table",
+     "heading": "Other sources",
+     "rows": [
+      [
+       "Bank loan",
+       "7% × 0.75 = 5.25%"
+      ],
+      [
+       "Preference shares",
+       "Dividend ÷ price"
+      ],
+      [
+       "Convertibles",
+       "IRR, higher of cash/shares"
+      ]
+     ],
+     "say": "A bank loan costs its interest rate times one minus tax: five point two five per cent. Preference shares cost their dividend over their price, with no tax relief. Convertibles use the IRR, with the higher of the redemption value or the value of the shares."
+    },
+    {
+     "type": "quiz",
+     "q": "8% preference shares with $1 nominal value trade at $1.60. What is their cost?",
+     "opts": [
+      "4.0%",
+      "5.0%",
+      "8.0%",
+      "12.8%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Eight per cent preference shares, one dollar nominal, trade at one sixty. What's their cost? Pause and pick.",
+     "reveal": "It's B. Eight cents over a dollar sixty is five per cent."
+    }
+   ]
+  },
+  {
+   "id": "10.6",
+   "title": "The weighted average cost of capital",
+   "lecture": "Lecture 10 · The cost of capital",
+   "take": "WACC weights each source's cost by its market value; use it to discount projects of similar risk and finance",
+   "read": "Syllabus E2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel uses equity, loan notes and a bank loan. What does its finance cost overall?"
+    },
+    {
+     "type": "table",
+     "heading": "Market values and costs",
+     "rows": [
+      [
+       "Equity: 40m × $4.20",
+       "$168.0m at 11.5%"
+      ],
+      [
+       "Loan notes: $30m × 0.96",
+       "$28.8m at 5.44%"
+      ],
+      [
+       "Bank loan",
+       "$10.0m at 5.25%"
+      ],
+      [
+       "Total",
+       "$206.8m",
+       "total"
+      ]
+     ],
+     "say": "Equity is worth a hundred and sixty-eight million and costs eleven and a half per cent. Loan notes are worth twenty-eight point eight million at five point four four. The bank loan is ten million at five point two five."
+    },
+    {
+     "type": "formula",
+     "heading": "WACC",
+     "big": "(168 × 11.5 + 28.8 × 5.44 + 10 × 5.25) ÷ 206.8",
+     "sub": [
+      "= 10.4%"
+     ],
+     "say": "Weight each cost by its market value: that's ten point four per cent. Kestrel's weighted average cost of capital."
+    },
+    {
+     "type": "compare",
+     "heading": "Market or book values?",
+     "cols": [
+      "Market values",
+      "Book values"
+     ],
+     "rows": [
+      [
+       "Reflect",
+       "Current investor view",
+       "History"
+      ],
+      [
+       "Kestrel WACC",
+       "10.4%",
+       "9.5%"
+      ],
+      [
+       "Preferred?",
+       "Yes",
+       "Only if no market"
+      ]
+     ],
+     "say": "Use market values, because they reflect what investors would pay today. Book values give a lower nine point five per cent, but they're history."
+    },
+    {
+     "type": "key",
+     "big": "Average v marginal",
+     "sub": [
+      "WACC suits projects like the business;",
+      "new finance may cost more"
+     ],
+     "say": "WACC is an average. It's the right discount rate only for projects with the same risk as the business, financed in the same mix. The marginal cost of new finance may be different."
+    },
+    {
+     "type": "quiz",
+     "q": "Equity $60m at 12%, debt $40m at 5% after tax. What is WACC?",
+     "opts": [
+      "8.5%",
+      "9.2%",
+      "9.5%",
+      "17%"
+     ],
+     "answer": 1,
+     "say": "Quick check. Equity sixty million at twelve per cent, debt forty million at five per cent after tax. What's the WACC? Pause and pick.",
+     "reveal": "It's B. Seven point two plus two is nine point two per cent."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You could buy a government bond paying 4%, or shares in Kestrel. What return would you want from Kestrel shares, and why more? Would you want even more if you owned only Kestrel and nothing else?",
+   "More than 4%, because shares are riskier. But much of Kestrel's risk (a fire, a bad product) can be diversified away by owning many shares; a diversified investor only needs paying for the risk that can't be removed (recession, rates). An undiversified investor would want more, but the market price is set by diversified investors. Introduces required return, cost of equity and CAPM."
+  ],
+  "acts": [
+   [
+    "A company's shares are $2.50 ex div. It has just paid a dividend of 15c, which has grown from 11c four years ago. Calculate g and Ke.",
+    "g = (15 ÷ 11)^(1/4) − 1 = 8.06%. Ke = 15 × 1.0806 ÷ 250 + 8.06% = 6.48% + 8.06% = 14.5%."
+   ],
+   [
+    "Kestrel's shares are $4.30 cum div, with a 12c dividend about to be paid. Explain why you must adjust the price before using the DGM, and recalculate Ke (g 8.5%).",
+    "The DGM needs the ex-div price, because a buyer at cum-div price receives the imminent dividend too. P0 = 4.30 − 0.12 = 4.18. Ke = 13.02 ÷ 418 + 8.5% = 3.11% + 8.5% = 11.6%."
+   ],
+   [
+    "Explain, with a Kestrel example, the difference between systematic and unsystematic risk, and why only systematic risk affects the cost of equity.",
+    "Unsystematic: a battery recall, a strike at Coventry. Systematic: recession, interest rate rises, a stronger currency affecting all exporters. Diversified investors remove unsystematic risk at no cost, so the market doesn't pay a premium for it; only systematic risk, measured by beta, is priced."
+   ],
+   [
+    "The risk-free rate is 3.5% and the market risk premium 6.5%. Calculate Ke for betas of 0.7, 1.0 and 1.4. Which might be a supermarket, a utility, and a luxury car maker?",
+    "0.7: 8.05%; 1.0: 10%; 1.4: 12.6%. Low beta (0.7) utility or supermarket (defensive); 1.0 the market; 1.4 the luxury car maker (cyclical)."
+   ],
+   [
+    "8% loan notes are redeemable at par in 3 years and trade at $98. Tax is 25%. Calculate the after-tax cost of debt.",
+    "Interest after tax $6. At 6%: 6 × 2.673 + 100 × 0.840 − 98 = +2.04. At 7%: 6 × 2.624 + 100 × 0.816 − 98 = −0.66. Kd = 6 + 2.04 ÷ 2.70 = 6.76%."
+   ],
+   [
+    "Using book values (equity $85m, loan notes $30m, bank $10m) and the same costs (11.5%, 5.44%, 5.25%), calculate Kestrel's WACC. Why is it different from the market-value WACC of 10.4%?",
+    "(85 × 11.5 + 30 × 5.44 + 10 × 5.25) ÷ 125 = 9.55%. Book value of equity (85) is far below market value (168), so equity, the dearest source, gets less weight. Market values reflect current investor opportunity cost, so use them."
+   ]
+  ],
+  "case": [
+   "What should Kestrel's hurdle rate be?",
+   "Kestrel's board has used 10% as its discount rate for years without knowing where it came from. Raj Mehta has gathered: 40m shares at $4.20 ex div; dividend just paid 12c, 8.7c four years ago; retention 60%, ROE 14.1%; beta 1.25; risk-free 4%; market return 10%; $30m of 6% loan notes redeemable at par in 5 years, trading at $96; $10m bank loan at 7%; tax 25%.",
+   [
+    "Estimate Kestrel's cost of equity using the DGM and the CAPM.",
+    "Calculate the after-tax cost of the loan notes and the bank loan.",
+    "Calculate the WACC using market values.",
+    "Can Kestrel use the WACC to appraise all its projects?"
+   ],
+   "DGM: g ≈ 8.4–8.5%; Ke = 13.02 ÷ 420 + 8.5% = 11.6%. CAPM: 4 + 1.25 × 6 = 11.5%. Loan notes: IRR of −96, 4.5 × 5, +100: 5.44%; bank 7% × 0.75 = 5.25%. WACC (market): (168 × 11.5 + 28.8 × 5.44 + 10 × 5.25) ÷ 206.8 = 10.4%. Only for projects with similar business risk to Kestrel's current operations and financed in the same proportions; for different risks (e.g. the Gulf expansion or a battery plant) use a project-specific CAPM rate (Lecture 11)."
+  ],
+  "exam": [
+   [
+    "Discuss whether the capital asset pricing model is a better method than the dividend growth model for estimating the cost of equity.",
+    5,
+    "CAPM: considers only systematic risk, consistent with diversified investors (1); usable when no dividends or erratic growth (1); can give project-specific rates (1). Limitations: beta, Rf and market premium are hard to estimate; single-period; assumes perfect markets (1). DGM: simple, uses market price, but assumes constant growth forever, sensitive to g, unusable if no dividends (1)."
+   ],
+   [
+    "A company has equity with market value $80m and cost 13%, and redeemable debt with market value $20m and after-tax cost 6%. Calculate the WACC.",
+    2,
+    "(80 × 13 + 20 × 6) ÷ 100 = (10.4 + 1.2) = 11.6%."
+   ]
+  ],
+  "outcomes": [
+   "Calculate the cost of equity using the dividend growth model",
+   "Estimate dividend growth from past dividends and Gordon's model",
+   "Explain systematic and unsystematic risk and portfolio theory",
+   "Calculate the cost of equity using the CAPM and discuss its assumptions",
+   "Calculate the cost of irredeemable, redeemable and convertible debt, preference shares and bank debt",
+   "Calculate the WACC using market and book values"
+  ],
+  "take": [
+   "Ke = D0(1 + g) ÷ P0 + g",
+   "g = (D0 ÷ Dn)^(1/n) − 1 or b × r",
+   "Diversification removes unsystematic risk",
+   "Ke = Rf + β(E(rm) − Rf)",
+   "Redeemable Kd = IRR of after-tax flows",
+   "WACC uses market values"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "Dividend just paid 25c, growth 4%, ex-div share price $2.60. What is Ke, to one decimal place?",
+   "a": 14.0,
+   "unit": "%",
+   "why": "26 ÷ 260 + 4% = 10% + 4% = 14.0%.",
+   "video": "10.1",
+   "tol": 0.05
+  },
+  {
+   "type": "num",
+   "q": "A dividend grew from 20c to 29.3c over 5 years. What is the annual growth rate, to one decimal place?",
+   "a": 7.9,
+   "unit": "%",
+   "why": "(29.3 ÷ 20)^(1/5) − 1 = 7.9%.",
+   "video": "10.2",
+   "tol": 0.1
+  },
+  {
+   "type": "num",
+   "q": "Retention ratio 70%, return on reinvestment 12%. What is g?",
+   "a": 8.4,
+   "unit": "%",
+   "why": "0.7 × 12 = 8.4%.",
+   "video": "10.2",
+   "tol": 0.01
+  },
+  {
+   "type": "sort",
+   "q": "Systematic or unsystematic risk?",
+   "cats": [
+    "Systematic",
+    "Unsystematic"
+   ],
+   "items": [
+    [
+     "A recession",
+     0
+    ],
+    [
+     "A fire at the company's warehouse",
+     1
+    ],
+    [
+     "A rise in interest rates",
+     0
+    ],
+    [
+     "Loss of a key customer",
+     1
+    ],
+    [
+     "A strike at one factory",
+     1
+    ]
+   ],
+   "why": "Systematic affects the whole market; unsystematic is company-specific.",
+   "video": "10.3"
+  },
+  {
+   "type": "num",
+   "q": "Rf 4%, market return 11%, beta 1.2. What is Ke by CAPM, to one decimal place?",
+   "a": 12.4,
+   "unit": "%",
+   "why": "4 + 1.2 × 7 = 12.4%.",
+   "video": "10.4",
+   "tol": 0.05
+  },
+  {
+   "type": "num",
+   "q": "10% irredeemable debt trades at $125. Tax is 25%. What is the after-tax cost, as a %?",
+   "a": 6,
+   "unit": "%",
+   "why": "10 × 0.75 ÷ 125 = 6%.",
+   "video": "10.5",
+   "tol": 0.01
+  },
+  {
+   "type": "mcq",
+   "q": "The cost of redeemable debt is found by…",
+   "opts": [
+    "Dividing interest by the market price",
+    "Calculating the IRR of the after-tax cash flows",
+    "Using the CAPM",
+    "Adding growth to the yield"
+   ],
+   "a": 1,
+   "why": "Interest and redemption are discounted to equal today's price.",
+   "video": "10.5"
+  },
+  {
+   "type": "num",
+   "q": "Equity $150m at 11%, debt $50m at 5% after tax. What is the WACC, to one decimal place?",
+   "a": 9.5,
+   "unit": "%",
+   "why": "(150 × 11 + 50 × 5) ÷ 200 = 9.5%.",
+   "video": "10.6",
+   "tol": 0.05
+  }
+ ]
+}

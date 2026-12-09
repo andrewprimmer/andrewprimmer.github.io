@@ -1,0 +1,722 @@
+{
+ "meta": {
+  "n": 8,
+  "short": "Risk and special decisions",
+  "title": "Risk, uncertainty and specific investment decisions",
+  "week": 8,
+  "ch": "D3a–D4c",
+  "part": "Investment appraisal",
+  "summary": "Risk and uncertainty in investment appraisal, sensitivity analysis, expected NPV and probability analysis, simulation, adjusted payback and risk-adjusted discount rates, lease or buy decisions, asset replacement using equivalent annual cost, and single-period capital rationing with profitability indexes."
+ },
+ "videos": [
+  {
+   "id": "8.1",
+   "title": "Sensitivity analysis",
+   "lecture": "Lecture 8 · Risk, uncertainty and specific investment decisions",
+   "take": "Sensitivity = NPV ÷ PV of the item: the % change in one estimate that would make the NPV zero",
+   "read": "Syllabus D3a–D3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The Cargo line's NPV is $913,000. How wrong could the forecasts be before it turns negative?"
+    },
+    {
+     "type": "compare",
+     "heading": "Risk and uncertainty",
+     "cols": [
+      "Risk",
+      "Uncertainty"
+     ],
+     "rows": [
+      [
+       "Outcomes",
+       "Known range",
+       "Not all known"
+      ],
+      [
+       "Probabilities",
+       "Can be estimated",
+       "Can't be estimated"
+      ],
+      [
+       "Over time",
+       "Grows with project life",
+       "Grows with project life"
+      ]
+     ],
+     "say": "Risk means we can estimate probabilities for the possible outcomes. Uncertainty means we can't. Both grow the further into the future a project runs."
+    },
+    {
+     "type": "formula",
+     "heading": "Sensitivity",
+     "big": "NPV ÷ PV of the cash flow affected",
+     "sub": [
+      "The % change that makes NPV zero"
+     ],
+     "say": "Sensitivity analysis changes one estimate at a time. The sensitivity of an item is the NPV divided by the present value of that item: the percentage change that would wipe out the NPV."
+    },
+    {
+     "type": "table",
+     "heading": "Cargo line sensitivities",
+     "rows": [
+      [
+       "Investment: 0.913 ÷ 5.0",
+       "18.3%"
+      ],
+      [
+       "Cash inflows: 0.913 ÷ 5.913",
+       "15.4%"
+      ],
+      [
+       "Discount rate: IRR 17% v 10%",
+       "70%"
+      ]
+     ],
+     "say": "The investment could rise by eighteen point three per cent before NPV hits zero. The inflows could fall by fifteen point four per cent. The discount rate could rise from ten per cent to the IRR of about seventeen, a seventy per cent increase."
+    },
+    {
+     "type": "key",
+     "big": "Focus on the critical estimates",
+     "sub": [
+      "Inflows are most sensitive:",
+      "check the sales forecast"
+     ],
+     "say": "The inflows are the most sensitive, so Kestrel should check its sales forecast for Cargo bikes most carefully."
+    },
+    {
+     "type": "quiz",
+     "q": "NPV is $200,000 and the PV of sales revenue is $2.5m. What is the sensitivity to sales?",
+     "opts": [
+      "0.8%",
+      "8%",
+      "12.5%",
+      "80%"
+     ],
+     "answer": 1,
+     "say": "Quick check. NPV is two hundred thousand, and the PV of sales is two and a half million. What's the sensitivity to sales? Pause and pick.",
+     "reveal": "It's B. Two hundred over two and a half thousand is eight per cent."
+    }
+   ]
+  },
+  {
+   "id": "8.2",
+   "title": "Expected NPV",
+   "lecture": "Lecture 8 · Risk, uncertainty and specific investment decisions",
+   "take": "Expected NPV weights each outcome's NPV by its probability; also look at the spread and the chance of a loss",
+   "read": "Syllabus D3c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Cargo bike demand might be high, medium or low. What NPV should Kestrel expect?"
+    },
+    {
+     "type": "table",
+     "heading": "Cargo line NPV by demand, $m",
+     "rows": [
+      [
+       "High demand (p 0.3)",
+       2.1
+      ],
+      [
+       "Medium demand (p 0.5)",
+       0.9
+      ],
+      [
+       "Low demand (p 0.2)",
+       -1.2
+      ]
+     ],
+     "say": "Kestrel estimates the NPV under three levels of demand. High, with probability point three: two point one million. Medium, point five: point nine million. Low, point two: minus one point two million."
+    },
+    {
+     "type": "formula",
+     "heading": "Expected NPV",
+     "big": "Σ (probability × NPV)",
+     "sub": [
+      "0.63 + 0.45 − 0.24 = $0.84m"
+     ],
+     "say": "The expected NPV is each NPV times its probability, added up: point six three plus point four five minus point two four, eight hundred and forty thousand dollars."
+    },
+    {
+     "type": "list",
+     "heading": "Beyond the average",
+     "items": [
+      "20% chance of a $1.2m loss",
+      "Range from −1.2m to +2.1m",
+      "EV is a long-run average"
+     ],
+     "say": "But look beyond the average. There's a twenty per cent chance of losing one point two million. The expected value is a long-run average, so it suits repeated decisions better than a one-off."
+    },
+    {
+     "type": "key",
+     "big": "Attitude to risk matters",
+     "sub": [
+      "Could Kestrel survive",
+      "the worst case?"
+     ],
+     "say": "So the board should ask whether it could live with the worst case."
+    },
+    {
+     "type": "quiz",
+     "q": "NPVs of $500k (p 0.6) and −$100k (p 0.4). What is the expected NPV?",
+     "opts": [
+      "$200k",
+      "$260k",
+      "$300k",
+      "$400k"
+     ],
+     "answer": 1,
+     "say": "Quick check. NPVs of five hundred thousand with probability point six, or minus a hundred thousand with point four. What's the expected NPV? Pause and pick.",
+     "reveal": "It's B. Three hundred minus forty is two hundred and sixty thousand."
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "title": "Simulation, adjusted payback and risk-adjusted rates",
+   "lecture": "Lecture 8 · Risk, uncertainty and specific investment decisions",
+   "take": "Simulation varies many estimates at once; adjusted payback and risk-adjusted discount rates build risk into simpler methods",
+   "read": "Syllabus D3d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Sensitivity changes one thing at a time. What if everything changes together?"
+    },
+    {
+     "type": "define",
+     "big": "Simulation",
+     "sub": [
+      "Many runs, each with random values for",
+      "every uncertain variable, give a spread of NPVs"
+     ],
+     "say": "Simulation, often called Monte Carlo simulation, gives each uncertain variable a probability distribution, picks random values for all of them, works out the NPV, and repeats thousands of times. The result is a picture of the whole range of NPVs."
+    },
+    {
+     "type": "compare",
+     "heading": "Simulation",
+     "cols": [
+      "Strengths",
+      "Weaknesses"
+     ],
+     "rows": [
+      [
+       "Variables",
+       "Many at once",
+       "Needs distributions"
+      ],
+      [
+       "Output",
+       "Range and chance of loss",
+       "No single answer"
+      ],
+      [
+       "Cost",
+       "Easy with software",
+       "Can look falsely precise"
+      ]
+     ],
+     "say": "It handles many variables at once and shows the probability of a loss. But it needs good probability estimates and doesn't give a single decision."
+    },
+    {
+     "type": "list",
+     "heading": "Adjusted payback",
+     "items": [
+      "Shorten the target for riskier projects",
+      "Or use discounted payback"
+     ],
+     "say": "Adjusted payback deals with risk by setting a shorter payback target for riskier projects, or by using discounted payback."
+    },
+    {
+     "type": "formula",
+     "heading": "Risk-adjusted discount rate",
+     "big": "Discount rate = cost of capital + risk premium",
+     "sub": [
+      "Cargo: 10% + 4% = 14%"
+     ],
+     "say": "A risk-adjusted discount rate adds a premium for risk. If the Cargo line is riskier than Kestrel's usual business, it might be discounted at fourteen per cent instead of ten. Lecture 11 shows how to estimate this properly."
+    },
+    {
+     "type": "quiz",
+     "q": "Which technique varies many uncertain inputs at the same time?",
+     "opts": [
+      "Sensitivity analysis",
+      "Simulation",
+      "Payback",
+      "Expected value"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which technique varies many uncertain inputs at once? Pause and pick.",
+     "reveal": "It's B, simulation."
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "title": "Lease or buy",
+   "lecture": "Lecture 8 · Risk, uncertainty and specific investment decisions",
+   "take": "Compare the PV of buying (cost less tax savings) with the PV of leasing (payments less tax relief), at the after-tax cost of borrowing",
+   "read": "Syllabus D4a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel needs a $1.2m welding robot. Should it borrow to buy it, or lease it?"
+    },
+    {
+     "type": "key",
+     "big": "The financing decision",
+     "sub": [
+      "The robot's worth having:",
+      "now find the cheapest way to pay"
+     ],
+     "say": "Kestrel has already decided the robot is worth having. Now it's a financing decision: buying with a loan, or leasing. So discount at the after-tax cost of borrowing: eight per cent times point seven five, six per cent."
+    },
+    {
+     "type": "table",
+     "heading": "Buy: PV of costs, $",
+     "rows": [
+      [
+       "Purchase price",
+       1200000
+      ],
+      [
+       "Tax saved on allowances, years 1–4",
+       -307000
+      ],
+      [
+       "PV of tax saved at 6%",
+       -256462
+      ],
+      [
+       "PV cost of buying",
+       943538,
+       "total"
+      ]
+     ],
+     "say": "Buying costs one point two million now, but tax-allowable depreciation saves tax each year. At six per cent, those savings are worth two hundred and fifty-six thousand. The PV cost of buying is nine hundred and forty-three thousand."
+    },
+    {
+     "type": "table",
+     "heading": "Lease: PV of costs, $",
+     "rows": [
+      [
+       "Lease payment a year, years 1–4",
+       330000
+      ],
+      [
+       "Less tax relief at 25%",
+       -82500
+      ],
+      [
+       "After-tax payment",
+       247500
+      ],
+      [
+       "× 4-year annuity factor at 6%: 3.465",
+       857588,
+       "total"
+      ]
+     ],
+     "say": "Leasing costs three hundred and thirty thousand a year, but lease payments are tax-deductible, so the after-tax cost is two hundred and forty-seven thousand five hundred. Over four years at six per cent, that's eight hundred and fifty-seven thousand."
+    },
+    {
+     "type": "key",
+     "big": "Lease is cheaper",
+     "sub": [
+      "By about $86,000 in PV terms"
+     ],
+     "say": "Leasing is about eighty-six thousand dollars cheaper, so Kestrel should lease."
+    },
+    {
+     "type": "quiz",
+     "q": "A loan costs 10% before tax and tax is 30%. What discount rate should a lease or buy decision use?",
+     "opts": [
+      "3%",
+      "7%",
+      "10%",
+      "13%"
+     ],
+     "answer": 1,
+     "say": "Quick check. A loan costs ten per cent before tax, and tax is thirty per cent. What rate should a lease or buy decision use? Pause and pick.",
+     "reveal": "It's B, the after-tax cost of borrowing: seven per cent."
+    }
+   ]
+  },
+  {
+   "id": "8.5",
+   "title": "Asset replacement",
+   "lecture": "Lecture 8 · Risk, uncertainty and specific investment decisions",
+   "take": "Choose the replacement cycle with the lowest equivalent annual cost: PV of costs ÷ annuity factor",
+   "read": "Syllabus D4b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's delivery vans get dearer to run as they age. Replace them every year, two years, or three?"
+    },
+    {
+     "type": "table",
+     "heading": "A van, $",
+     "rows": [
+      [
+       "Cost",
+       60000
+      ],
+      [
+       "Running Y1/Y2/Y3 ($000)",
+       "8 / 12 / 18"
+      ],
+      [
+       "Resale yr 1/2/3 ($000)",
+       "40 / 28 / 15"
+      ],
+      [
+       "Cost of capital",
+       "10%"
+      ]
+     ],
+     "say": "A van costs sixty thousand. Running costs rise from eight thousand to eighteen thousand a year, while its resale value falls from forty thousand to fifteen."
+    },
+    {
+     "type": "formula",
+     "heading": "Equivalent annual cost",
+     "big": "EAC = PV of costs ÷ annuity factor",
+     "sub": [
+      "Turns each cycle into a cost a year"
+     ],
+     "say": "We can't compare the cycles directly, because they last different lengths of time. So we turn each one into an equivalent annual cost: the PV of its costs divided by the annuity factor for its length."
+    },
+    {
+     "type": "table",
+     "heading": "EAC by cycle, $",
+     "rows": [
+      [
+       "1 year: 30,912 ÷ 0.909",
+       34007
+      ],
+      [
+       "2 years: 54,056 ÷ 1.736",
+       31138,
+       "total"
+      ],
+      [
+       "3 years: 79,437 ÷ 2.487",
+       31941
+      ]
+     ],
+     "say": "The PV of costs for a one-year cycle is thirty thousand nine hundred and twelve, an EAC of thirty-four thousand. For two years, fifty-four thousand and fifty-six, an EAC of thirty-one thousand one hundred and thirty-eight. For three years, thirty-one thousand nine hundred and forty-one."
+    },
+    {
+     "type": "key",
+     "big": "Replace every two years",
+     "sub": [
+      "The lowest equivalent annual cost"
+     ],
+     "say": "Replacing every two years has the lowest equivalent annual cost, so that's Kestrel's best policy."
+    },
+    {
+     "type": "quiz",
+     "q": "A machine's PV of costs over a 4-year cycle is $90,000; the 4-year annuity factor is 3.170. What is the EAC?",
+     "opts": [
+      "$22,500",
+      "$28,391",
+      "$90,000",
+      "$285,300"
+     ],
+     "answer": 1,
+     "say": "Quick check. PV of costs ninety thousand over four years, annuity factor three point one seven. What's the EAC? Pause and pick.",
+     "reveal": "It's B. Ninety thousand over three point one seven is about twenty-eight thousand four hundred."
+    }
+   ]
+  },
+  {
+   "id": "8.6",
+   "title": "Capital rationing",
+   "lecture": "Lecture 8 · Risk, uncertainty and specific investment decisions",
+   "take": "With limited capital, rank divisible projects by profitability index; for indivisible ones, test combinations",
+   "read": "Syllabus D4c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel has four good projects but only $8m to spend this year. Which should it choose?"
+    },
+    {
+     "type": "table",
+     "heading": "Four projects, $m",
+     "rows": [
+      [
+       "A: cost 4, NPV 1.2",
+       "PI 0.30"
+      ],
+      [
+       "B: cost 3, NPV 1.05",
+       "PI 0.35"
+      ],
+      [
+       "C: cost 5, NPV 1.0",
+       "PI 0.20"
+      ],
+      [
+       "D: cost 2, NPV 0.5",
+       "PI 0.25"
+      ]
+     ],
+     "say": "Four projects, all with positive NPVs, cost fourteen million in total. The profitability index is NPV per dollar invested. B is best at point three five, then A, D and C."
+    },
+    {
+     "type": "table",
+     "heading": "Divisible: rank by PI, $m",
+     "rows": [
+      [
+       "B: all",
+       3,
+       1.05
+      ],
+      [
+       "A: all",
+       4,
+       1.2
+      ],
+      [
+       "D: half",
+       1,
+       0.25
+      ],
+      [
+       "Total",
+       8,
+       2.5,
+       "total"
+      ]
+     ],
+     "say": "If projects can be done in part, rank them by PI. Do all of B, all of A, and half of D. Total NPV: two and a half million.",
+     "cols": [
+      "Cost",
+      "NPV"
+     ]
+    },
+    {
+     "type": "key",
+     "big": "Indivisible: test combinations",
+     "sub": [
+      "A + B uses $7m: NPV $2.25m,",
+      "the best combination"
+     ],
+     "say": "If they can't be split, test every combination that fits the budget. A and B together use seven million, for an NPV of two point two five million: the best."
+    },
+    {
+     "type": "table",
+     "heading": "Why capital is rationed",
+     "rows": [
+      [
+       "Hard rationing",
+       "Imposed by lenders"
+      ],
+      [
+       "Soft rationing",
+       "Set by managers"
+      ]
+     ],
+     "say": "Hard rationing is imposed from outside: banks or investors won't provide more. Soft rationing is imposed by the company itself, for example to avoid diluting control or to keep growth manageable."
+    },
+    {
+     "type": "quiz",
+     "q": "Project X costs $2m with NPV $0.6m; Y costs $5m with NPV $1.0m. Which ranks higher by profitability index?",
+     "opts": [
+      "X, PI 0.3",
+      "Y, PI 0.2",
+      "Y, higher NPV",
+      "They are equal"
+     ],
+     "answer": 0,
+     "say": "Quick check. X costs two million with NPV point six. Y costs five million with NPV one million. Which ranks higher by PI? Pause and pick.",
+     "reveal": "It's A. X earns thirty cents of NPV per dollar, Y only twenty."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "A friend's forecast says your new food stall will make $10,000 a year. What would you want to know before believing it? What could go wrong, and which estimate worries you most?",
+   "How was it estimated? What if sales are 20% lower, or costs higher? What's the worst case? Which estimate matters most (probably sales)? You'd want a range of outcomes and their likelihood. Introduces sensitivity, probability and simulation."
+  ],
+  "acts": [
+   [
+    "The Cargo line has NPV $0.913m at 10%. The PV of its inflows is $5.913m, of which operating costs make up $3.2m (PV) within a total PV of revenue of $9.113m. Calculate the sensitivity of NPV to the investment, to sales revenue and to operating costs. Which is most critical?",
+    "Investment 0.913 ÷ 5 = 18.3%; sales revenue 0.913 ÷ 9.113 = 10.0%; operating costs 0.913 ÷ 3.2 = 28.5%. Sales revenue is most critical: a 10% fall wipes out the NPV."
+   ],
+   [
+    "The Cargo line's NPV is $2.1m (p 0.3), $0.9m (p 0.5) or −$1.2m (p 0.2). Calculate the expected NPV, and discuss whether Kestrel should go ahead.",
+    "ENPV = 0.63 + 0.45 − 0.24 = $0.84m: positive, so accept on expected value. But 20% chance of a $1.2m loss; one-off decision so EV is less meaningful; check whether Kestrel could absorb the loss; probabilities are estimates."
+   ],
+   [
+    "Explain how Kestrel could use simulation to appraise the Cargo line, and what extra information it would give over sensitivity analysis.",
+    "Identify uncertain variables (volume, price, costs, life); give each a probability distribution; assign random numbers; run thousands of trials with a spreadsheet; build a distribution of NPV. Gives the mean, spread and probability of negative NPV, allowing for variables changing together, unlike one-at-a-time sensitivity."
+   ],
+   [
+    "Kestrel can buy delivery equipment for $400,000, with 25% reducing balance allowances and zero scrap after 3 years, or lease it for $150,000 a year in arrears. Tax is 25%, paid in the same year; the pre-tax cost of borrowing is 8%. Which is cheaper?",
+    "Rate 6%. Buy: TAD 100,000, 75,000, BA 225,000; tax saved 25,000, 18,750, 56,250; PV 23,575 + 16,688 + 47,250 = 87,513; PV cost 312,487. Lease: 150,000 × 0.75 = 112,500 × 2.673 = 300,713. Lease cheaper by about $11,800."
+   ],
+   [
+    "A machine costs $50,000. Running costs are $5,000 in year 1 and $9,000 in year 2. Resale is $30,000 after 1 year or $18,000 after 2. At 10%, should it be replaced every year or every two years?",
+    "1 year: 50,000 + 4,545 − 27,270 = 27,275 ÷ 0.909 = 30,005. 2 years: 50,000 + 4,545 + 7,434 − 14,868 = 47,111 ÷ 1.736 = 27,138. Replace every two years."
+   ],
+   [
+    "With $8m and projects A–D (A: 4/1.2, B: 3/1.05, C: 5/1.0, D: 2/0.5, $m cost/NPV), what is the best plan if (a) projects are divisible; (b) indivisible? What reasons might Kestrel have for soft rationing?",
+    "(a) B, A, half D: NPV 2.5. (b) Combinations within 8: A+B 2.25; B+C 2.05; A+D 1.7; B+D 1.55; C+D 1.5 → A+B. Soft: avoid issuing equity (dilution), keep gearing under covenant, management capacity, encourage only the best projects."
+   ]
+  ],
+  "case": [
+   "Too many good ideas",
+   "Kestrel's board has $8m of capital this year after the bank refused more lending. Projects: A, battery assembly ($4m, NPV $1.2m); B, Cargo line ($3m, NPV $1.05m, but sensitivity to sales only 10%); C, a German warehouse ($5m, NPV $1.0m); D, a service app ($2m, NPV $0.5m, divisible). Kestrel also needs a $1.2m welding robot: buy with a loan (8% pre-tax) or lease at $330,000 a year for four years. Tax is 25%.",
+   [
+    "Is this hard or soft capital rationing? Why does it matter?",
+    "Recommend the projects to undertake, assuming A, B and C are indivisible and D is divisible.",
+    "Should Kestrel lease or buy the robot?",
+    "How should risk affect the board's choice?"
+   ],
+   "Hard: imposed externally by the bank. Matters because the constraint may last; consider other sources (equity, leasing, delaying). With D divisible: best is A + B ($7m, NPV 2.25) plus $1m of D (NPV 0.25) = $2.5m; alternatives B + C = 2.05. Lease: PV cost $857,588 v buy $943,538 at 6%: lease (and leasing doesn't use the $8m). Risk: B's NPV is very sensitive to sales; A's battery supply benefits may reduce risk elsewhere; consider expected NPV and worst cases, and strategic value."
+  ],
+  "exam": [
+   [
+    "Discuss the usefulness of sensitivity analysis in investment appraisal.",
+    4,
+    "Shows how much each estimate can change before NPV becomes zero (1); identifies critical variables for management attention and further research (1). Limitations: changes one variable at a time, but variables are often linked (1); doesn't give probabilities, so doesn't measure risk (1); doesn't give a decision rule."
+   ],
+   [
+    "A company has $10m to invest. Divisible projects: P cost $6m NPV $1.8m; Q cost $4m NPV $1.4m; R cost $5m NPV $1.25m. What is the maximum NPV?",
+    3,
+    "PIs: P 0.30, Q 0.35, R 0.25. Q in full ($4m, 1.4), then P in full ($6m, 1.8): total $3.2m."
+   ]
+  ],
+  "outcomes": [
+   "Distinguish risk and uncertainty and apply sensitivity analysis",
+   "Apply expected NPV and probability analysis",
+   "Explain simulation, adjusted payback and risk-adjusted discount rates",
+   "Evaluate leasing against borrowing to buy",
+   "Evaluate asset replacement using equivalent annual cost",
+   "Evaluate single-period capital rationing"
+  ],
+  "take": [
+   "Sensitivity = NPV ÷ PV of item",
+   "ENPV = Σ p × NPV; check the worst case",
+   "Simulation varies everything at once",
+   "Lease or buy: after-tax cost of borrowing",
+   "Lowest EAC wins",
+   "Rank by PI; test combinations if indivisible"
+  ]
+ },
+ "ex": [
+  {
+   "type": "num",
+   "q": "NPV is $150,000 and the PV of the initial investment is $1.2m. What is the sensitivity to the investment, to one decimal place?",
+   "a": 12.5,
+   "unit": "%",
+   "why": "150 ÷ 1,200 = 12.5%.",
+   "video": "8.1",
+   "tol": 0.1
+  },
+  {
+   "type": "mcq",
+   "q": "A key weakness of sensitivity analysis is that it…",
+   "opts": [
+    "Uses probabilities",
+    "Changes one variable at a time",
+    "Ignores the time value of money",
+    "Gives too many answers"
+   ],
+   "a": 1,
+   "why": "Variables often change together, which sensitivity ignores.",
+   "video": "8.1"
+  },
+  {
+   "type": "num",
+   "q": "NPVs: $800k (p 0.25), $300k (p 0.5), −$200k (p 0.25). What is the expected NPV in $000?",
+   "a": 300,
+   "unit": "$000",
+   "why": "200 + 150 − 50 = 300.",
+   "video": "8.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each technique to what it does.",
+   "pairs": [
+    [
+     "Simulation",
+     "Varies many inputs at once with random values"
+    ],
+    [
+     "Adjusted payback",
+     "Shorter payback target for riskier projects"
+    ],
+    [
+     "Risk-adjusted rate",
+     "Adds a premium to the discount rate"
+    ],
+    [
+     "Expected NPV",
+     "Probability-weighted average NPV"
+    ]
+   ],
+   "why": "Ways to handle risk in appraisal.",
+   "video": "8.3"
+  },
+  {
+   "type": "mcq",
+   "q": "In a lease or buy decision, the discount rate should be…",
+   "opts": [
+    "The WACC",
+    "The pre-tax cost of borrowing",
+    "The after-tax cost of borrowing",
+    "The cost of equity"
+   ],
+   "a": 2,
+   "why": "It's a financing decision, compared with borrowing to buy, after tax.",
+   "video": "8.4"
+  },
+  {
+   "type": "num",
+   "q": "The PV of costs of a 3-year replacement cycle is $75,000 and the 3-year annuity factor is 2.487. What is the EAC, to the nearest $?",
+   "a": 30157,
+   "unit": "$",
+   "why": "75,000 ÷ 2.487 = 30,157.",
+   "video": "8.5",
+   "tol": 2
+  },
+  {
+   "type": "num",
+   "q": "A project costs $2.5m and has an NPV of $0.75m. What is its profitability index (NPV ÷ investment)?",
+   "a": 0.3,
+   "unit": "",
+   "why": "0.75 ÷ 2.5 = 0.30.",
+   "video": "8.6",
+   "tol": 0.001
+  },
+  {
+   "type": "sort",
+   "q": "Hard or soft capital rationing?",
+   "cats": [
+    "Hard",
+    "Soft"
+   ],
+   "items": [
+    [
+     "Bank refuses further lending",
+     0
+    ],
+    [
+     "Directors limit spending to avoid issuing shares",
+     1
+    ],
+    [
+     "Stock market unwilling to fund a small firm",
+     0
+    ],
+    [
+     "Divisions given fixed budgets to encourage discipline",
+     1
+    ]
+   ],
+   "why": "Hard is external; soft is self-imposed.",
+   "video": "8.6"
+  }
+ ]
+}
