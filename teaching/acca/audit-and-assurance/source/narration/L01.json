@@ -1,0 +1,533 @@
+{
+ "intro": "Welcome to Lecture 1 of this course on ACCA Audit and Assurance. In this lecture we'll answer the most basic question of all: why do audits exist? We'll look at the agency problem, at what an assurance engagement is and its five elements, at the difference between reasonable and limited assurance, at how auditors are regulated, appointed and removed, and at the limits of what an audit can do. This lecture covers syllabus area A1 and most of A2. Throughout the course we'll follow one company, Brindley Bikes, an electric-bike maker in Stourbridge in the West Midlands, and its new auditor, Hollins Webb and Co, a firm of chartered certified accountants in Birmingham.",
+ "outcomes": "By the end of this lecture you'll be able to explain the agency problem and why audits exist, describe the five elements of an assurance engagement, compare reasonable and limited assurance, explain how auditors are regulated and the role of International Standards on Auditing, describe the rules on appointing and removing auditors and their rights and duties, and explain the limitations of an audit and the expectation gap.",
+ "warmup": [
+  "Here's the warm-up. You lend a friend five thousand dollars to start a market stall. A year later, they tell you it's going brilliantly, and show you a spreadsheet they made themselves. How confident are you that the business is doing well? And what would make you more confident? Pause and think.",
+  "Probably not very confident. The person reporting on the business is the person being judged by the report. You'd be much more confident if someone independent, someone competent, with full access to the records, had checked the spreadsheet and told you whether it was fair. That's exactly the logic of an external audit, and it's where we start."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why audits exist. Syllabus A1a and A1c.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Brindley Bikes",
+     "paras": [
+      "E-bike maker in Stourbridge: Canal commuter, Ridge mountain and new Cargo bikes.",
+      "Owners: Ellen Brindley, founder and chair, 60%; Ironbridge Capital, private equity, 40%.",
+      "Managers: Marcus Reid, managing director; Joanna Pike, finance director."
+     ],
+     "say": "Let's meet Brindley Bikes. It makes three electric bikes: the Canal, a commuter bike; the Ridge, an electric mountain bike; and the new Cargo bike for families and couriers. It sells to around a hundred and eighty independent bike shops, to two national chains, and direct online. Revenue this year is about forty-nine million dollars. The founder, Ellen Brindley, owns sixty per cent of the shares and chairs the board. A private equity firm, Ironbridge Capital, bought forty per cent three years ago. But neither of them runs the business day to day. That's the job of the managing director, Marcus Reid, and the finance director, Joanna Pike."
+    },
+    {
+     "type": "compare",
+     "heading": "Principals and agents",
+     "cols": [
+      "Who",
+      "What they want"
+     ],
+     "rows": [
+      [
+       "Principals",
+       "Ellen Brindley, Ironbridge",
+       "Growth, dividends, a good exit"
+      ],
+      [
+       "Agents",
+       "Marcus Reid, Joanna Pike",
+       "Bonuses, job security, an easy life"
+      ],
+      [
+       "Risk",
+       "Information gap",
+       "Managers report on themselves"
+      ]
+     ],
+     "say": "This is the agency relationship. The owners are the principals. The managers are their agents, employed to run the business in the owners' interests. The agency problem is that the interests of the two groups may differ. Ironbridge wants growth and a profitable exit in a few years. Managers may want bonuses, job security, or simply an easy life. And there's an information gap: the managers know far more about the business than the owners do, and the managers are the ones who prepare the financial statements that report on their own performance. If Marcus Reid's bonus depends on profit, he has an incentive to make profit look good."
+    },
+    {
+     "type": "list",
+     "heading": "Stewardship and accountability",
+     "items": [
+      "Stewardship: managers look after assets that belong to others",
+      "Accountability: they must explain how they used them",
+      "Financial statements: the managers' account to owners",
+      "External audit: an independent check on that account",
+      "Also useful to lenders, suppliers, tax authorities"
+     ],
+     "say": "Two ideas sit behind this. Stewardship: the managers look after resources that belong to someone else. Accountability: they have to account for how they used those resources. The annual financial statements are that account. An external audit is an independent check on it. It doesn't remove the agency problem, but it reduces it, because owners can rely on information that's been independently examined, and because managers know their figures will be checked. Others benefit too: Brindley's bank, Midshire Bank, lends it ten million dollars and reads the audited accounts; suppliers and tax authorities use them as well."
+    },
+    {
+     "type": "define",
+     "big": "The objective of an external audit",
+     "sub": [
+      "To obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement,",
+      "and to report an opinion: do they give a true and fair view?"
+     ],
+     "say": "Here's the formal objective, from ISA 200. The auditor's objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and so to express an opinion on whether they are prepared, in all material respects, in accordance with the applicable financial reporting framework. In the UK and many other countries, that opinion is expressed as whether the accounts give a true and fair view. Notice the key words: reasonable assurance, material misstatement, fraud or error, and opinion. We'll unpack each of them over the course."
+    }
+   ],
+   "act": [
+    "Activity time. Identify the principals and the agents at Brindley Bikes, and explain two ways in which an external audit reduces the agency problem. Pause the video.",
+    "The principals are the shareholders: Ellen Brindley, with sixty per cent, and Ironbridge Capital, with forty. The agents are the directors who run the business, especially Marcus Reid and Joanna Pike. Note that Ellen is both an owner and the chair, so she's closer to the business than Ironbridge is, which makes the audit especially valuable to Ironbridge. An audit reduces the agency problem in two ways. First, it gives the owners an independent opinion on the managers' account of their stewardship, so the owners can rely on the figures. Second, the knowledge that the accounts will be audited discourages managers from manipulating them in the first place."
+   ]
+  },
+  {
+   "open": "Topic two: assurance engagements and their five elements. Syllabus A1b, A1d and A1e.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Assurance engagement",
+     "sub": [
+      "An engagement in which a practitioner obtains sufficient appropriate evidence to express a conclusion",
+      "designed to enhance the confidence of the intended users about the outcome of evaluating a subject matter against criteria."
+     ],
+     "say": "An audit is one example of a wider family: assurance engagements. The definition, from the IAASB's framework, is an engagement in which a practitioner aims to obtain sufficient appropriate evidence in order to express a conclusion designed to enhance the degree of confidence of the intended users, other than the responsible party, about the subject matter information. Put simply: someone independent checks something against a yardstick, and tells the people who rely on it what they found."
+    },
+    {
+     "type": "compare",
+     "heading": "The three parties",
+     "cols": [
+      "Role",
+      "In Brindley's audit"
+     ],
+     "rows": [
+      [
+       "Practitioner",
+       "Gathers evidence, reports",
+       "Hollins Webb & Co"
+      ],
+      [
+       "Responsible party",
+       "Prepares the subject matter",
+       "Brindley's directors"
+      ],
+      [
+       "Intended users",
+       "Rely on the report",
+       "Shareholders, also the bank"
+      ]
+     ],
+     "say": "The first element is a three-party relationship. The practitioner is the person or firm doing the work: here, Hollins Webb. The responsible party is the party responsible for the subject matter: Brindley's directors, who prepare the financial statements. And the intended users are the people the report is for: legally, the shareholders, Ellen Brindley and Ironbridge, though in practice Midshire Bank and others read it too. The practitioner must be independent of the responsible party, otherwise the conclusion is worthless."
+    },
+    {
+     "type": "table",
+     "heading": "The other four elements",
+     "rows": [
+      [
+       "Subject matter",
+       "Financial statements"
+      ],
+      [
+       "Suitable criteria",
+       "IFRS Accounting Standards"
+      ],
+      [
+       "Sufficient appropriate evidence",
+       "Tests and procedures"
+      ],
+      [
+       "Written assurance report",
+       "Auditor's report"
+      ]
+     ],
+     "say": "The other four elements. The subject matter: here, Brindley's financial statements. Suitable criteria: the benchmark used to evaluate the subject matter, here IFRS Accounting Standards. Criteria must be relevant, complete, reliable, neutral and understandable. Sufficient appropriate evidence: enough, and good enough, evidence to support the conclusion. And a written assurance report, which here is the independent auditor's report. If any element is missing, it isn't an assurance engagement.",
+     "cols": [
+      "In Brindley's audit"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Development of assurance services",
+     "items": [
+      "Statutory audit of companies: since the 19th century",
+      "Reviews of interim financial statements",
+      "Sustainability and ESG assurance",
+      "Assurance on forecasts and prospective information",
+      "Grant claims, controls reports, IT systems"
+     ],
+     "say": "Audit has a long history, back to railway and joint-stock companies in the nineteenth century. Today the family has grown. Practitioners review half-year accounts, give assurance on sustainability and ESG reports, examine forecasts, check grant claims, and report on controls at service organisations. All of these share the same five elements. Ironbridge has asked Brindley for assurance on its first sustainability report, so this matters for our case."
+    }
+   ],
+   "act": [
+    "Activity time. Ironbridge wants assurance on Brindley's first sustainability report, which reports carbon emissions and battery recycling rates. Identify the five elements of that engagement. Pause the video.",
+    "First, the three parties: the practitioner, which might be Hollins Webb or a specialist firm; the responsible party, Brindley's directors, who prepare the report; and the intended users, Ironbridge and any other readers, such as customers and the bank. Second, the subject matter: the sustainability report, or specific measures in it, like emissions and recycling rates. Third, suitable criteria: whatever reporting framework Brindley uses, for example the ISSB standards or GRI, together with Brindley's own definitions. Fourth, sufficient appropriate evidence, such as meter readings, supplier data and recycling certificates. And fifth, a written assurance report stating the conclusion."
+   ]
+  },
+  {
+   "open": "Topic three: reasonable and limited assurance, and true and fair. Syllabus A1f and A1g.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Audit versus review",
+     "cols": [
+      "Audit",
+      "Review"
+     ],
+     "rows": [
+      [
+       "Assurance",
+       "Reasonable: high, not absolute",
+       "Limited: moderate"
+      ],
+      [
+       "Procedures",
+       "Controls tests and detail tests",
+       "Enquiry and analytics"
+      ],
+      [
+       "Opinion",
+       "Positive",
+       "Negative"
+      ],
+      [
+       "Cost and time",
+       "Higher",
+       "Lower"
+      ]
+     ],
+     "say": "Assurance engagements come at two levels. A reasonable assurance engagement, like an audit, gives a high, but not absolute, level of assurance. The practitioner tests controls and performs detailed substantive procedures, and expresses a positive opinion. A limited assurance engagement, like a review of interim financial statements, gives a moderate level of assurance. The work is mainly enquiry of management and analytical procedures, and the conclusion is expressed negatively. It's cheaper and quicker, but it gives the user less comfort."
+    },
+    {
+     "type": "text",
+     "heading": "The wording",
+     "paras": [
+      "Positive (audit): 'In our opinion, the financial statements give a true and fair view…'",
+      "Negative (review): 'Nothing has come to our attention that causes us to believe that the interim financial information is not prepared, in all material respects, in accordance with…'"
+     ],
+     "say": "Look at the wording. An audit opinion is positive: in our opinion, the financial statements give a true and fair view. A review conclusion is negative: nothing has come to our attention that causes us to believe the information is not prepared, in all material respects, in accordance with the framework. The negative form tells the reader that the practitioner did less work, and is only saying they didn't find anything wrong, not that they've confirmed it's right."
+    },
+    {
+     "type": "list",
+     "heading": "What 'true and fair' means",
+     "items": [
+      "True: factually accurate; complies with standards and law",
+      "Fair: clear, impartial, without bias, reflects the substance",
+      "Material: misstatements that would change users' decisions",
+      "Opinion, not certificate"
+     ],
+     "say": "The audit opinion is about a true and fair view. There's no legal definition, but true is generally taken to mean factually accurate, and in line with accounting standards and the law. Fair means presented clearly, impartially, without bias, and reflecting the commercial substance of transactions. The opinion is given in all material respects. Material means a misstatement big enough, or important enough, to change the decisions of users. And it's an opinion, a professional judgement, not a certificate of accuracy."
+    },
+    {
+     "type": "key",
+     "big": "Why never absolute?",
+     "sub": [
+      "Sampling, judgement, estimates, persuasive evidence,",
+      "concealed fraud, time and cost"
+     ],
+     "say": "Why can't an audit give absolute assurance? Because of the inherent limitations we'll meet in topic six: auditors test samples, the accounts contain estimates, evidence is persuasive rather than conclusive, fraud can be hidden, and there are limits on time and cost. Reasonable assurance is as good as it gets."
+    }
+   ],
+   "act": [
+    "Activity time. Compare the statutory audit of Brindley's annual financial statements with a review of its quarterly management accounts for Ironbridge. Cover the level of assurance, the work done and the wording of the conclusion. Pause the video.",
+    "The audit is a reasonable assurance engagement: a high but not absolute level of assurance. Hollins Webb will assess risk, test controls, and carry out detailed substantive procedures, such as attending the inventory count and confirming balances with the bank. The opinion is positive: the accounts give a true and fair view. The review is a limited assurance engagement. The work is mainly enquiry of Joanna Pike and her team, and analytical procedures, like comparing results with budget and with last quarter. The conclusion is negative: nothing has come to our attention that causes us to believe the accounts are materially misstated. It's quicker and cheaper, but Ironbridge gets less comfort."
+   ]
+  },
+  {
+   "open": "Topic four: regulating auditors, and International Standards on Auditing. Syllabus A2a, A2b, A2f and A2g.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Why auditors are regulated",
+     "items": [
+      "Users can't assess audit quality themselves",
+      "Audits serve the public interest: investors, lenders, markets",
+      "Ensures auditors are qualified and competent",
+      "Protects independence and ethics",
+      "Monitoring and discipline maintain confidence"
+     ],
+     "say": "Why regulate auditors at all? Because users can't see the audit work. Ironbridge can't tell a good audit from a bad one, so it has to trust the auditor's qualifications and standards. And audits serve the public interest: capital markets and banks depend on audited accounts. Regulation makes sure that auditors are qualified and competent, independent, and that firms are monitored and disciplined if they fall short. High-profile audit failures, like Carillion in the UK, have led to tighter regulation."
+    },
+    {
+     "type": "compare",
+     "heading": "Regulatory structure (UK example)",
+     "cols": [
+      "Body",
+      "Role"
+     ],
+     "rows": [
+      [
+       "Parliament",
+       "Companies Act 2006",
+       "Who must be audited, by whom"
+      ],
+      [
+       "FRC",
+       "Competent authority",
+       "Standards, oversight, inspections"
+      ],
+      [
+       "RSBs",
+       "ACCA, ICAEW",
+       "Register, monitor, discipline"
+      ],
+      [
+       "Firms",
+       "Registered auditors",
+       "Quality management"
+      ]
+     ],
+     "say": "In the UK, the Companies Act sets out which companies need an audit and who can be an auditor. The Financial Reporting Council is the competent authority: it issues the UK versions of auditing and ethical standards, and inspects the audits of public-interest entities. Recognised supervisory bodies, such as ACCA, register audit firms, monitor them, and discipline them. To be eligible, an auditor must be a member of a recognised supervisory body and hold an appropriate qualification, and must not be an officer or employee of the company being audited."
+    },
+    {
+     "type": "flow",
+     "heading": "How an ISA is made",
+     "items": [
+      "IAASB identifies need",
+      "Exposure draft issued",
+      "Public comment",
+      "Final ISA approved",
+      "Adopted nationally"
+     ],
+     "say": "International Standards on Auditing are issued by the International Auditing and Assurance Standards Board, the IAASB, part of IFAC. Each ISA goes through due process: the board identifies a need, drafts a standard, issues an exposure draft for public comment, considers the comments, and approves the final standard. The Public Interest Oversight Board checks that the process serves the public interest."
+    },
+    {
+     "type": "compare",
+     "heading": "ISAs and national standards",
+     "cols": [
+      "Approach",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Adopt as issued",
+       "Use ISAs unchanged",
+       "Many countries"
+      ],
+      [
+       "Adopt with additions",
+       "ISAs plus local rules",
+       "ISAs (UK)"
+      ],
+      [
+       "Own standards",
+       "Based on ISAs",
+       "Some large countries"
+      ],
+      [
+       "Conflict",
+       "Local law prevails",
+       "Auditor follows law"
+      ]
+     ],
+     "say": "Countries treat ISAs in different ways. Some adopt them unchanged. Some, like the UK, adopt them with local additions, giving the ISAs (UK). Some write their own standards based on ISAs. Where local law conflicts with an ISA, the auditor must follow the law. ISAs aren't law themselves; they gain their authority from national regulation and from professional bodies like ACCA requiring members to follow them."
+    }
+   ],
+   "act": [
+    "Activity time. Explain two reasons why only registered auditors may sign an audit report. Pause the video.",
+    "First, users can't check audit work themselves, so they need assurance that the auditor is competent: registration requires a recognised qualification and continuing professional development. Second, registration brings oversight: a supervisory body like ACCA monitors registered firms, inspects their audit files, and can discipline or deregister them. That protects audit quality, independence and the public interest. So when Ironbridge reads Hollins Webb's report, it can rely on the fact that the firm is regulated."
+   ]
+  },
+  {
+   "open": "Topic five: appointment, removal, resignation, and the auditor's rights and duties. Syllabus A2c and A2d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Who appoints the auditor?",
+     "rows": [
+      [
+       "First auditor",
+       "Directors"
+      ],
+      [
+       "Casual vacancy",
+       "Directors"
+      ],
+      [
+       "Each subsequent year",
+       "Shareholders, ordinary resolution"
+      ],
+      [
+       "If no one appoints",
+       "Secretary of State (UK)"
+      ]
+     ],
+     "say": "Let's take the UK Companies Act as our example. The directors appoint the company's first auditor, and they can fill a casual vacancy, which is what happened when Fenwick and Co resigned from Brindley. After that, the shareholders appoint the auditor by ordinary resolution at the general meeting where the accounts are laid, or for private companies within a set period after the accounts are sent out. If no auditor is appointed, the Secretary of State can appoint one.",
+     "cols": [
+      "Appointed by"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Removing an auditor",
+     "items": [
+      "Ordinary resolution of shareholders",
+      "Special notice (28 days) to the company",
+      "Auditor may make written representations",
+      "Auditor may speak at the meeting",
+      "Statement of circumstances on leaving"
+     ],
+     "say": "Shareholders can remove an auditor at any time by ordinary resolution, but special notice, of twenty-eight days, must be given. The auditor has the right to make written representations, which are circulated to members, and to speak at the meeting. These protections matter: without them, directors could get rid of an auditor who was about to criticise them."
+    },
+    {
+     "type": "list",
+     "heading": "Resigning",
+     "items": [
+      "Written notice to the company's registered office",
+      "Statement of circumstances connected with leaving",
+      "Or a statement that there are none (where allowed)",
+      "May requisition a meeting to explain",
+      "Copy to the regulator where required"
+     ],
+     "say": "An auditor can resign by written notice. On leaving office, for whatever reason, the auditor must deposit a statement of the circumstances connected with ceasing to hold office, or, where the rules allow, a statement that there are no such circumstances. The auditor can also requisition a general meeting to explain the circumstances. Fenwick and Co's statement said there were no matters it needed to bring to members' or creditors' attention. Hollins Webb will still contact Fenwick before accepting, as we'll see in Lecture 4."
+    },
+    {
+     "type": "compare",
+     "heading": "Rights and duties",
+     "cols": [
+      "Rights",
+      "Duties"
+     ],
+     "rows": [
+      [
+       "Records",
+       "Access at all times",
+       "Form an opinion on the accounts"
+      ],
+      [
+       "Explanations",
+       "From officers and staff",
+       "Report to the members"
+      ],
+      [
+       "Meetings",
+       "Notice, attend and speak",
+       "Report by exception"
+      ],
+      [
+       "Resolutions",
+       "Receive written resolutions",
+       "Consider other information"
+      ]
+     ],
+     "say": "Auditors have statutory rights to do the job: access to the books, records and vouchers at all times; to require information and explanations from officers and employees; to receive notice of, attend and speak at general meetings; and to receive copies of written resolutions. Their main duty is to report to the members whether the financial statements give a true and fair view. They also report by exception: for example, if adequate accounting records haven't been kept, if the accounts disagree with the records, or if they haven't received all the information and explanations they need."
+    }
+   ],
+   "act": [
+    "Activity time. Suppose Brindley's directors wanted to remove Hollins Webb part-way through its term. Explain the procedure, and the rights Hollins Webb would have. Pause the video.",
+    "The directors can't remove the auditor themselves. The shareholders must pass an ordinary resolution at a general meeting, and special notice of twenty-eight days must be given to the company. Hollins Webb would be sent a copy, and would have the right to make written representations to members, which the company must circulate, and to attend and speak at the meeting. On leaving office, Hollins Webb would deposit a statement of any circumstances connected with its removal that members or creditors should know about. These rules protect the auditor's independence."
+   ]
+  },
+  {
+   "open": "Topic six: the limitations of an audit, and the expectation gap. Syllabus A2e.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Inherent limitations",
+     "rows": [
+      [
+       "Sampling",
+       "Not every item is tested"
+      ],
+      [
+       "Estimates",
+       "Judgements, e.g. provisions"
+      ],
+      [
+       "Evidence",
+       "Persuasive, not conclusive"
+      ],
+      [
+       "Fraud",
+       "Collusion, forgery, override"
+      ],
+      [
+       "Representations",
+       "Reliance on management"
+      ],
+      [
+       "Time and cost",
+       "Must be reasonable"
+      ]
+     ],
+     "say": "ISA 200 lists the inherent limitations of an audit. Auditors test samples, so errors in untested items may be missed. The accounts are full of estimates, like Brindley's warranty provision for faulty batteries, which no one can know for certain. Most evidence is persuasive rather than conclusive. Fraud may be concealed by collusion, forgery, or management overriding controls. Auditors must rely to some extent on what management tells them. And the audit must be completed in a reasonable time at a reasonable cost.",
+     "cols": [
+      "Why it limits assurance"
+     ]
+    },
+    {
+     "type": "define",
+     "big": "The expectation gap",
+     "sub": [
+      "The gap between what users believe auditors do",
+      "and what auditors actually do"
+     ],
+     "say": "These limits create the expectation gap: the difference between what the public expects of an audit and what auditors actually do. It has two parts. A reasonableness gap, where users expect things that no audit could do, like guaranteeing every figure. And a performance gap, where auditors fall short of what they should do, through poor work or weak standards."
+    },
+    {
+     "type": "compare",
+     "heading": "Myths and reality",
+     "cols": [
+      "Belief",
+      "Reality"
+     ],
+     "rows": [
+      [
+       "Accuracy",
+       "Every figure is checked",
+       "Material items, samples"
+      ],
+      [
+       "Fraud",
+       "All fraud is found",
+       "Reasonable assurance"
+      ],
+      [
+       "Going concern",
+       "Company is safe",
+       "No guarantee"
+      ],
+      [
+       "Authorship",
+       "Auditor wrote accounts",
+       "Directors prepare them"
+      ]
+     ],
+     "say": "Here are four common beliefs. That the auditor checks every figure: no, they test material items on a sample basis. That the auditor finds all fraud: no, they're responsible for obtaining reasonable assurance that the accounts are free from material misstatement, whether caused by fraud or error, and directors are responsible for preventing and detecting fraud. That a clean audit means the company is safe: no, it isn't a guarantee of future survival. And that the auditor prepared the accounts: no, the directors did."
+    },
+    {
+     "type": "list",
+     "heading": "Narrowing the gap",
+     "items": [
+      "Longer auditor's reports: responsibilities set out",
+      "Key audit matters for listed companies",
+      "Clear engagement letters",
+      "Better regulation and inspection",
+      "Education of users"
+     ],
+     "say": "How is the gap narrowed? The auditor's report now sets out the responsibilities of directors and auditors in detail. Listed company reports describe key audit matters, the areas the auditor focused on most. Engagement letters set out what the audit covers. Tighter regulation narrows the performance gap. And education of users, including courses like this one, helps too."
+    }
+   ],
+   "act": [
+    "Activity time. A local newspaper writes: 'Brindley's auditors should guarantee its accounts are correct, and catch any fraud.' Explain why this reflects the expectation gap. Pause the video.",
+    "The newspaper misunderstands what an audit does. An audit gives reasonable, not absolute, assurance, and only on material matters. Auditors use sampling and judgement, and the accounts contain estimates that no one can know precisely, so they can't guarantee the accounts are correct. On fraud, the directors are responsible for preventing and detecting it; the auditor's responsibility is to obtain reasonable assurance that the accounts are free of material misstatement, whether from fraud or error. Fraud concealed by collusion or forgery may not be found. So the comment is a classic example of the reasonableness part of the expectation gap."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: a new auditor for Brindley. Brindley Bikes is owned sixty per cent by its founder, Ellen Brindley, and forty per cent by Ironbridge Capital. Managers run the business day to day. Its auditor, Fenwick and Co, resigned in January 2027, and the directors appointed Hollins Webb and Co to fill the casual vacancy. Ironbridge has also asked for a review of the quarterly management accounts, and for assurance on Brindley's first sustainability report. Ellen Brindley says: now we've got a proper audit firm, I'll know every number is right. Five questions.",
+  "Question one: how does an external audit help Ellen Brindley and Ironbridge? It addresses the agency problem. The managers prepare accounts on their own stewardship, and they may have incentives to flatter results. An independent, competent auditor's opinion gives the owners confidence in those accounts, and the prospect of the audit discourages manipulation. It matters most to Ironbridge, which isn't involved day to day.",
+  "Question two: the five elements of the sustainability assurance engagement. A three-party relationship: the practitioner, Brindley's directors as the responsible party, and Ironbridge and other readers as intended users. The subject matter: the sustainability report. Suitable criteria: the reporting framework Brindley follows. Sufficient appropriate evidence. And a written assurance report.",
+  "Question three: the audit gives reasonable assurance, a high but not absolute level, from detailed testing, with a positive opinion that the accounts give a true and fair view. The quarterly review gives limited assurance, mainly from enquiry and analytical procedures, with a negative conclusion: nothing has come to our attention.",
+  "Question four: Fenwick and Co should have given written notice to Brindley's registered office, and deposited a statement of circumstances connected with its resignation, or a statement that there were none. The directors can fill a casual vacancy, but Hollins Webb's appointment must then be confirmed, or a new auditor appointed, by the shareholders, by ordinary resolution at the next general meeting where accounts are laid or the equivalent for a private company.",
+  "Question five: Ellen's comment shows the expectation gap. An audit gives reasonable, not absolute, assurance, and only on material matters. Auditors test samples and the accounts include estimates. The directors, not the auditors, are responsible for preparing the accounts and for preventing fraud. Hollins Webb should explain this, and the engagement letter will set it out in writing."
+ ],
+ "case_a": [
+  "Reduces agency problem: independent opinion on stewardship",
+  "Parties, subject matter, criteria, evidence, report",
+  "Audit: reasonable, positive; review: limited, negative",
+  "Written notice and statement of circumstances; shareholders confirm",
+  "Expectation gap: reasonable assurance, material matters, directors responsible"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, five marks: explain the five elements of an assurance engagement. Pause and plan your answer.",
+   "One mark for each element, explained. A three-party relationship: a practitioner, a responsible party, and intended users. An appropriate subject matter, such as financial statements. Suitable criteria against which to evaluate it, such as a financial reporting framework. Sufficient appropriate evidence to support the conclusion. And a written assurance report, containing the conclusion in the form appropriate to a reasonable or a limited assurance engagement."
+  ],
+  [
+   "Question two, four marks: explain four limitations of an external audit. Pause the video.",
+   "One mark for each, explained. Auditors use sampling, so not every transaction is tested. Financial statements contain judgements and estimates, which are uncertain. Much audit evidence is persuasive rather than conclusive. Fraud may be concealed by collusion, forgery or management override. Auditors rely on representations from management. And an audit must be done within a reasonable time and cost. Any four, explained, score the marks."
+  ]
+ ],
+ "close": "Here are the six takeaways from Lecture 1. One: audits exist to reduce the agency problem, by giving owners an independent opinion on the managers' account of their stewardship. Two: every assurance engagement has five elements: three parties, a subject matter, suitable criteria, sufficient appropriate evidence, and a written report. Three: an audit gives reasonable assurance with a positive opinion; a review gives limited assurance with a negative conclusion. Four: only registered, supervised auditors may sign audit reports, and they follow International Standards on Auditing issued by the IAASB. Five: shareholders appoint and remove auditors, and auditors have rights to information and to be heard. And six: audits have inherent limitations, which create the expectation gap. Next time, we'll look at audit quality and corporate governance. Do the Lecture 1 exercises, and I'll see you in Lecture 2."
+}

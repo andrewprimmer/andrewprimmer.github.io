@@ -1,0 +1,794 @@
+{
+ "meta": {
+  "n": 10,
+  "short": "Audit evidence, sampling and automated tools",
+  "title": "Audit evidence, sampling and automated tools",
+  "week": 10,
+  "ch": "D1a–D3d, D5a–D5c",
+  "part": "Audit evidence",
+  "summary": "Financial statement assertions, sufficient appropriate evidence and what makes it reliable, the main audit procedures, substantive analytical procedures, auditing accounting estimates, evidence in smaller entities, audit sampling and evaluating its results, and automated tools: audit software, test data and data analytics."
+ },
+ "videos": [
+  {
+   "id": "10.1",
+   "title": "Assertions",
+   "lecture": "Lecture 10 · Audit evidence, sampling and automated tools",
+   "take": "Every figure makes claims: it happened, it's complete, it's accurate, it's in the right period, it exists, it's ours",
+   "read": "Syllabus D1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "When Brindley reports inventory of $9.8 million, what exactly is it claiming?"
+    },
+    {
+     "type": "compare",
+     "heading": "Transactions and events",
+     "cols": [
+      "Assertion",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Occurrence",
+       "Happened, relates to entity",
+       "Sales really took place"
+      ],
+      [
+       "Completeness",
+       "All recorded",
+       "No sales missed"
+      ],
+      [
+       "Accuracy",
+       "Recorded correctly",
+       "Right amounts"
+      ],
+      [
+       "Cut-off",
+       "Right period",
+       "March sale in March"
+      ],
+      [
+       "Classification",
+       "Right accounts",
+       "Not in other income"
+      ]
+     ],
+     "say": "For transactions, the assertions are occurrence, completeness, accuracy, cut-off and classification, plus presentation. Did the sales happen? Are they all recorded? Correctly? In the right period? In the right account?"
+    },
+    {
+     "type": "compare",
+     "heading": "Balances at the year end",
+     "cols": [
+      "Assertion",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Existence",
+       "Assets and liabilities exist",
+       "Inventory is there"
+      ],
+      [
+       "Rights and obligations",
+       "Entity owns or owes it",
+       "Not consignment stock"
+      ],
+      [
+       "Completeness",
+       "All included",
+       "All payables recorded"
+      ],
+      [
+       "Valuation",
+       "Right amount",
+       "Lower of cost and NRV"
+      ],
+      [
+       "Classification",
+       "Right headings",
+       "Current v non-current"
+      ]
+     ],
+     "say": "For balances, they're existence, rights and obligations, completeness, accuracy, valuation and allocation, classification, and presentation."
+    },
+    {
+     "type": "key",
+     "big": "Direction matters",
+     "sub": [
+      "Assets: overstatement risk → existence",
+      "Liabilities: understatement → completeness"
+     ],
+     "say": "Direction matters. For assets, the main risk is overstatement, so test existence. For liabilities, it's understatement, so test completeness."
+    },
+    {
+     "type": "key",
+     "big": "Link risk to assertion",
+     "sub": [
+      "Obsolete batteries:",
+      "valuation of inventory"
+     ],
+     "say": "Link each risk to an assertion. Obsolete batteries? That's valuation."
+    },
+    {
+     "type": "quiz",
+     "q": "A March 2027 sale recorded in April 2027 affects which assertion?",
+     "opts": [
+      "Existence",
+      "Cut-off",
+      "Rights and obligations",
+      "Classification"
+     ],
+     "answer": 1,
+     "say": "Quick check. A March sale recorded in April affects which assertion? Pause and pick.",
+     "reveal": "It's B, cut-off: recorded in the wrong period."
+    }
+   ]
+  },
+  {
+   "id": "10.2",
+   "title": "Sufficient appropriate evidence",
+   "lecture": "Lecture 10 · Audit evidence, sampling and automated tools",
+   "take": "Sufficient is about quantity; appropriate is about relevance and reliability",
+   "read": "Syllabus D1c, D1d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "How much evidence is enough, and which evidence can Hollins Webb trust most?"
+    },
+    {
+     "type": "compare",
+     "heading": "Sufficient and appropriate",
+     "cols": [
+      "Meaning",
+      "Depends on"
+     ],
+     "rows": [
+      [
+       "Sufficient",
+       "Quantity",
+       "Risk, materiality, quality"
+      ],
+      [
+       "Appropriate",
+       "Quality",
+       "Relevance and reliability"
+      ]
+     ],
+     "say": "Sufficient means enough: the quantity depends on risk, materiality and the quality of evidence. Appropriate means good enough: relevant to the assertion, and reliable."
+    },
+    {
+     "type": "list",
+     "heading": "More reliable evidence is…",
+     "items": [
+      "From independent external sources",
+      "Obtained directly by the auditor",
+      "In documentary form",
+      "Original rather than copies",
+      "Generated under effective controls"
+     ],
+     "say": "Evidence is more reliable when it comes from independent external sources, is obtained directly by the auditor, is documentary, is original rather than a copy, and, for internal evidence, is produced under effective controls."
+    },
+    {
+     "type": "key",
+     "big": "Relevance",
+     "sub": [
+      "Tracing from despatch notes to invoices",
+      "tests completeness, not occurrence"
+     ],
+     "say": "Relevance depends on direction. Tracing from despatch notes to invoices tests completeness of sales. Vouching from invoices to despatch notes tests occurrence."
+    },
+    {
+     "type": "key",
+     "big": "Most reliable at Brindley",
+     "sub": [
+      "Bank confirmation, sent and received",
+      "directly by Hollins Webb"
+     ],
+     "say": "At Brindley, a bank confirmation sent and received directly by Hollins Webb is far more reliable than a bank statement Joanna hands over."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is the MOST reliable evidence of Brindley's bank balance?",
+     "opts": [
+      "Joanna's verbal assurance",
+      "A photocopied bank statement",
+      "A confirmation received directly from Midshire Bank",
+      "The ERP cash book"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which is the most reliable evidence of Brindley's bank balance? Pause and pick.",
+     "reveal": "It's C: external, obtained directly by the auditor."
+    }
+   ]
+  },
+  {
+   "id": "10.3",
+   "title": "Audit procedures",
+   "lecture": "Lecture 10 · Audit evidence, sampling and automated tools",
+   "take": "Inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, enquiry",
+   "read": "Syllabus D1b, D2a, D2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Seven procedures cover almost everything auditors do."
+    },
+    {
+     "type": "compare",
+     "heading": "Seven procedures",
+     "cols": [
+      "What",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Inspection",
+       "Examine records or assets",
+       "Inspect new racking"
+      ],
+      [
+       "Observation",
+       "Watch a process",
+       "Observe the count"
+      ],
+      [
+       "Confirmation",
+       "Third party replies",
+       "Bank, customers"
+      ],
+      [
+       "Recalculation",
+       "Check arithmetic",
+       "Depreciation"
+      ],
+      [
+       "Reperformance",
+       "Redo a control",
+       "Bank reconciliation"
+      ]
+     ],
+     "say": "Inspection of records or assets. Observation of a process. External confirmation from a third party. Recalculation of arithmetic. Reperformance of a control."
+    },
+    {
+     "type": "list",
+     "heading": "And two more",
+     "items": [
+      "Analytical procedures: compare with expectations",
+      "Enquiry: ask, then corroborate"
+     ],
+     "say": "Plus analytical procedures, comparing figures with expectations, and enquiry, which must be corroborated."
+    },
+    {
+     "type": "compare",
+     "heading": "Two kinds of test",
+     "cols": [
+      "Controls",
+      "Substantive"
+     ],
+     "rows": [
+      [
+       "Tests",
+       "Controls operated",
+       "Amounts correct"
+      ],
+      [
+       "Types",
+       "Inspect, observe, reperform",
+       "Tests of detail, analytics"
+      ]
+     ],
+     "say": "Tests of controls check that controls operated. Substantive procedures detect material misstatement in amounts: tests of detail, and substantive analytical procedures."
+    },
+    {
+     "type": "key",
+     "big": "Remember AEIOU",
+     "sub": [
+      "Analytics, Enquiry, Inspection,",
+      "Observation, recalcUlation, confirmation, reperformance"
+     ],
+     "say": "Some students remember them as AEIOU plus confirmation and reperformance."
+    },
+    {
+     "type": "quiz",
+     "q": "Ben checks the depreciation charge by recalculating it. Which procedure?",
+     "opts": [
+      "Inspection",
+      "Observation",
+      "Recalculation",
+      "Reperformance"
+     ],
+     "answer": 2,
+     "say": "Quick check. Ben recalculates the depreciation charge. Which procedure? Pause and pick.",
+     "reveal": "It's C, recalculation. Reperformance is redoing a control."
+    }
+   ]
+  },
+  {
+   "id": "10.4",
+   "title": "Analytics, estimates and small entities",
+   "lecture": "Lecture 10 · Audit evidence, sampling and automated tools",
+   "take": "Substantive analytics compare with a precise expectation; estimates need extra scepticism; small entities need more substantive work",
+   "read": "Syllabus D2b, D2c, D2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Can Hollins Webb audit Brindley's payroll cost just by building an expectation?"
+    },
+    {
+     "type": "flow",
+     "heading": "Substantive analytical procedure",
+     "items": [
+      "Develop an expectation",
+      "Set a tolerable difference",
+      "Compare with recorded amount",
+      "Investigate differences"
+     ],
+     "say": "A substantive analytical procedure: develop an expectation from reliable data, set a tolerable difference, compare it with the recorded amount, and investigate any difference that exceeds it."
+    },
+    {
+     "type": "key",
+     "big": "Payroll proof in total",
+     "sub": [
+      "Last year's cost × headcount change",
+      "× pay rise = expected cost"
+     ],
+     "say": "For payroll: last year's cost, adjusted for headcount and the pay rise, gives an expected cost to compare."
+    },
+    {
+     "type": "list",
+     "heading": "Accounting estimates",
+     "items": [
+      "Uncertainty and judgement",
+      "Risk of management bias",
+      "Test management's method and data",
+      "Develop an independent estimate",
+      "Review events after the year end"
+     ],
+     "say": "Accounting estimates, like the warranty provision, involve uncertainty and judgement, and a risk of bias. The auditor tests management's method and data, develops its own estimate, or uses events after the year end."
+    },
+    {
+     "type": "key",
+     "big": "Smaller entities",
+     "sub": [
+      "Few staff, owner dominance, weak segregation:",
+      "more substantive testing"
+     ],
+     "say": "Small entities often have few staff, weak segregation and a dominant owner. Controls may be limited, so the auditor relies mainly on substantive testing."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is a substantive analytical procedure?",
+     "opts": [
+      "Inspecting invoices for approval",
+      "Comparing interest expense with the loan balance × interest rate",
+      "Observing a count",
+      "Confirming receivables"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which is a substantive analytical procedure? Pause and pick.",
+     "reveal": "It's B: a precise expectation compared with the recorded figure."
+    }
+   ]
+  },
+  {
+   "id": "10.5",
+   "title": "Audit sampling",
+   "lecture": "Lecture 10 · Audit evidence, sampling and automated tools",
+   "take": "Test less than 100% so every item has a chance of selection; statistical or non-statistical; project the errors",
+   "read": "Syllabus D3a–D3d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley raised 14,000 sales invoices this year. Hollins Webb can't check them all."
+    },
+    {
+     "type": "define",
+     "big": "Audit sampling (ISA 530)",
+     "sub": [
+      "Applying procedures to less than 100% of a population",
+      "so every unit has a chance of selection"
+     ],
+     "say": "Audit sampling is applying procedures to less than a hundred per cent of a population, such that all units have a chance of selection, giving a reasonable basis for conclusions about the whole."
+    },
+    {
+     "type": "compare",
+     "heading": "Selection methods",
+     "cols": [
+      "How",
+      "Type"
+     ],
+     "rows": [
+      [
+       "Random",
+       "Random number generator",
+       "Statistical"
+      ],
+      [
+       "Systematic",
+       "Every nth item",
+       "Statistical"
+      ],
+      [
+       "Monetary unit",
+       "Every nth dollar",
+       "Statistical"
+      ],
+      [
+       "Haphazard",
+       "No conscious bias",
+       "Non-statistical"
+      ],
+      [
+       "Block",
+       "A run of items",
+       "Rarely appropriate"
+      ]
+     ],
+     "say": "Methods include random selection, systematic selection, monetary unit sampling, which weights selection to larger items, haphazard selection without conscious bias, and block selection, which is rarely appropriate."
+    },
+    {
+     "type": "key",
+     "big": "Statistical v non-statistical",
+     "sub": [
+      "Statistical: random selection and",
+      "probability theory to evaluate"
+     ],
+     "say": "Statistical sampling uses random selection and probability theory to evaluate results. Non-statistical relies on judgement."
+    },
+    {
+     "type": "formula",
+     "heading": "Projecting errors",
+     "big": "Projected error = sample error ÷ sample value × population",
+     "sub": [
+      "e.g. $4,000 ÷ $400,000 × $7.9m = $79,000"
+     ],
+     "say": "Errors found must be projected to the population: four thousand dollars of errors in a four hundred thousand dollar sample of a seven point nine million population projects to seventy-nine thousand."
+    },
+    {
+     "type": "quiz",
+     "q": "Which method is NOT appropriate for statistical sampling?",
+     "opts": [
+      "Random selection",
+      "Systematic selection",
+      "Monetary unit selection",
+      "Haphazard selection"
+     ],
+     "answer": 3,
+     "say": "Quick check. Which selection method is not appropriate for statistical sampling? Pause and pick.",
+     "reveal": "It's D. Haphazard selection is non-statistical."
+    }
+   ]
+  },
+  {
+   "id": "10.6",
+   "title": "Automated tools and techniques",
+   "lecture": "Lecture 10 · Audit evidence, sampling and automated tools",
+   "take": "Audit software, test data and data analytics let auditors test whole populations and systems",
+   "read": "Syllabus D5a–D5c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley's ERP holds every transaction. How can Hollins Webb use that?"
+    },
+    {
+     "type": "compare",
+     "heading": "Automated tools",
+     "cols": [
+      "What it does",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Audit software",
+       "Interrogates client data",
+       "Recalculate receivables ageing"
+      ],
+      [
+       "Test data",
+       "Feeds test transactions in",
+       "Order over credit limit"
+      ],
+      [
+       "Data analytics",
+       "Analyses whole populations",
+       "All journals at year end"
+      ]
+     ],
+     "say": "Audit software interrogates the client's data, like recalculating the receivables ageing. Test data puts dummy transactions through the system, like an order over a credit limit. Data analytics analyses entire populations, like every journal posted around the year end."
+    },
+    {
+     "type": "list",
+     "heading": "Examples",
+     "items": [
+      "Duplicate payments",
+      "Gaps in invoice sequences",
+      "Journals posted at weekends or by senior staff",
+      "Matching employees' and suppliers' bank details",
+      "Stratifying receivables for sampling"
+     ],
+     "say": "Examples: finding duplicate payments, gaps in sequences, unusual journals, employees and suppliers with the same bank details, and stratifying populations."
+    },
+    {
+     "type": "compare",
+     "heading": "Benefits and challenges",
+     "cols": [
+      "Benefits",
+      "Challenges"
+     ],
+     "rows": [
+      [
+       "Coverage",
+       "100% of population",
+       "Data must be complete"
+      ],
+      [
+       "Speed",
+       "Fast once set up",
+       "Set-up cost, first year"
+      ],
+      [
+       "Insight",
+       "Spots patterns",
+       "Needs IT skills"
+      ],
+      [
+       "Quality",
+       "Fewer manual errors",
+       "Confidentiality, security"
+      ]
+     ],
+     "say": "Benefits: testing whole populations, speed once set up, spotting patterns, and fewer manual errors. Challenges: getting complete data, set-up costs, the need for IT skills, and data security."
+    },
+    {
+     "type": "quiz",
+     "q": "Matching employee bank details to supplier bank details is an example of…",
+     "opts": [
+      "Test data",
+      "Data analytics",
+      "Observation",
+      "External confirmation"
+     ],
+     "answer": 1,
+     "say": "Quick check. Matching employees' and suppliers' bank details is an example of what? Pause and pick.",
+     "reveal": "It's B, data analytics across whole populations, here looking for fictitious suppliers."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "A friend says they ran a 10k in 40 minutes. What evidence would convince you? Rank: their word; a screenshot of a running app; the official race results website.",
+   "The race results: independent, external, obtained by you. The screenshot is documentary but supplied by the person making the claim. Their word is weakest. Auditors rank evidence exactly the same way."
+  ],
+  "acts": [
+   [
+    "For Brindley's inventory, explain the relevant assertions and the risk to each.",
+    "Existence (items not there; new site); rights (consignment or customer-owned bikes); completeness (goods at third-party sites omitted); valuation (obsolete batteries above NRV); presentation (disclosure of policies, write-downs)."
+   ],
+   [
+    "Rank and explain: bank confirmation; Brindley's bank reconciliation; Joanna's explanation of a reconciling item; supplier statement held by Brindley.",
+    "Bank confirmation (external, direct); supplier statement (external but via client); bank reconciliation (internal, produced by client); Joanna's explanation (oral, internal, needs corroboration)."
+   ],
+   [
+    "Give a procedure of each type that Hollins Webb could use at Brindley.",
+    "Inspection: purchase invoice for racking; observation: count; confirmation: receivables; recalculation: depreciation; reperformance: bank reconciliation; analytics: payroll proof; enquiry: about the recall, corroborated."
+   ],
+   [
+    "Design a substantive analytical procedure for Brindley's interest expense.",
+    "Expectation: average loan $10m × interest rate (e.g. 7%) + overdraft interest ≈ $0.9m; tolerable difference below PM; compare; investigate and corroborate any difference."
+   ],
+   [
+    "Ben finds errors of $4,000 in a sample of receivables worth $400,000 from a population of $7.9m. Evaluate.",
+    "Projected error $79,000; below PM $120k but significant; consider with other errors; investigate nature; if systematic, extend testing; discuss with management."
+   ],
+   [
+    "Suggest four ways Hollins Webb could use data analytics on Brindley's ERP.",
+    "Journal entries at year end/by senior staff; duplicate supplier payments; gaps in despatch note sequences; employee v supplier bank details; receivables ageing recalculation; inventory with no movements in 6 months."
+   ]
+  ],
+  "case": [
+   "Evidence at Brindley's final audit",
+   "At the final audit in May 2027, Sam Lowe plans the evidence for Brindley's balances. The ERP contains 14,000 sales invoices, 9,000 purchase invoices and 3,600 journals. Joanna Pike has given Sam copies of bank statements and a schedule of the warranty provision ($600,000) based on her estimate of future claims. Hollins Webb has data analytics software but has not used it on Brindley before.",
+   [
+    "Explain the assertions relevant to Brindley's revenue and receivables.",
+    "Explain the factors that affect the reliability of audit evidence, using examples from the scenario.",
+    "Explain how the warranty provision should be audited.",
+    "Describe how sampling could be used for testing sales invoices, and how errors would be evaluated.",
+    "Discuss the benefits and challenges of using data analytics at Brindley."
+   ],
+   "Revenue: occurrence, completeness, accuracy, cut-off, classification; receivables: existence, rights, completeness, valuation. Reliability: external > internal; direct > indirect; original > copies (copy bank statements less reliable; obtain confirmation). Warranty: understand method, test data (recall volumes, cost per claim), independent estimate, after-date claims, prior estimates v outcome, bias. Sampling: random or MUS; sample size by risk and PM; project errors; compare with tolerable misstatement. Analytics: 100% testing, journals, duplicates; challenges: first year, data extraction, skills, security."
+  ],
+  "exam": [
+   [
+    "Explain the factors that determine the reliability of audit evidence.",
+    4,
+    "1 mark each: independent external source more reliable; obtained directly by auditor; documentary rather than oral; original rather than copies; internal evidence more reliable under effective controls."
+   ],
+   [
+    "Describe the benefits and limitations of using data analytics in an audit.",
+    4,
+    "Benefits (1 each, max 2): test entire populations; faster; identify patterns/anomalies; reduce manual error. Limitations (1 each, max 2): set-up cost; data integrity and completeness; skills needed; security and confidentiality; may produce many false positives."
+   ]
+  ],
+  "outcomes": [
+   "Explain financial statement assertions",
+   "Explain sufficient appropriate evidence and reliability",
+   "Describe audit procedures, and tests of controls versus substantive procedures",
+   "Apply substantive analytics, and audit estimates and small entities",
+   "Explain audit sampling and evaluate results",
+   "Explain automated tools and their benefits and challenges"
+  ],
+  "take": [
+   "Assertions: what each figure claims",
+   "Sufficient = enough; appropriate = relevant and reliable",
+   "Seven procedures; enquiry needs corroboration",
+   "Analytics need a precise expectation; estimates need scepticism",
+   "Sample so every item has a chance; project errors",
+   "Analytics test 100% of the data"
+  ]
+ },
+ "ex": [
+  {
+   "type": "match",
+   "q": "Match each risk to the assertion.",
+   "pairs": [
+    [
+     "Batteries worth less than cost",
+     "Valuation"
+    ],
+    [
+     "Bikes held for a customer counted as inventory",
+     "Rights and obligations"
+    ],
+    [
+     "Unrecorded supplier invoices",
+     "Completeness"
+    ],
+    [
+     "Fictitious year-end sales",
+     "Occurrence"
+    ],
+    [
+     "March sale recorded in April",
+     "Cut-off"
+    ]
+   ],
+   "why": "Each risk links to a specific assertion.",
+   "video": "10.1"
+  },
+  {
+   "type": "order",
+   "q": "Rank this evidence from MOST to LEAST reliable.",
+   "items": [
+    "Bank confirmation received directly by the auditor",
+    "Supplier statement held by the client",
+    "Client's own bank reconciliation",
+    "Finance director's verbal explanation"
+   ],
+   "why": "External and direct beats internal and oral.",
+   "video": "10.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each procedure to an example.",
+   "pairs": [
+    [
+     "Inspection",
+     "Examine the purchase invoice for new racking"
+    ],
+    [
+     "Observation",
+     "Watch the inventory count"
+    ],
+    [
+     "External confirmation",
+     "Letter from Midshire Bank"
+    ],
+    [
+     "Recalculation",
+     "Recompute depreciation"
+    ],
+    [
+     "Reperformance",
+     "Redo the bank reconciliation"
+    ]
+   ],
+   "why": "Seven procedures in ISA 500.",
+   "video": "10.3"
+  },
+  {
+   "type": "mcq",
+   "q": "Tracing a sample of despatch notes to sales invoices tests which assertion?",
+   "opts": [
+    "Occurrence",
+    "Completeness",
+    "Existence",
+    "Valuation"
+   ],
+   "a": 1,
+   "why": "From source documents to records tests completeness.",
+   "video": "10.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Which step comes FIRST in a substantive analytical procedure?",
+   "opts": [
+    "Investigate differences",
+    "Develop an expectation",
+    "Compare with the recorded amount",
+    "Set sample size"
+   ],
+   "a": 1,
+   "why": "Expectation, threshold, comparison, investigation.",
+   "video": "10.4"
+  },
+  {
+   "type": "num",
+   "q": "Errors of $4,000 were found in a sample worth $400,000. The population is $7,900,000. What is the projected error?",
+   "a": 79000,
+   "unit": "$",
+   "why": "4,000 ÷ 400,000 × 7,900,000 = 79,000.",
+   "video": "10.5"
+  },
+  {
+   "type": "sort",
+   "q": "Statistical or non-statistical selection?",
+   "cats": [
+    "Statistical",
+    "Non-statistical"
+   ],
+   "items": [
+    [
+     "Random selection",
+     0
+    ],
+    [
+     "Monetary unit sampling",
+     0
+    ],
+    [
+     "Haphazard selection",
+     1
+    ],
+    [
+     "Systematic selection with random start",
+     0
+    ],
+    [
+     "Selecting items the auditor finds interesting",
+     1
+    ]
+   ],
+   "why": "Statistical methods give every item a known chance and use probability theory.",
+   "video": "10.5"
+  },
+  {
+   "type": "sort",
+   "q": "Audit software / data analytics, or test data?",
+   "cats": [
+    "Software or analytics",
+    "Test data"
+   ],
+   "items": [
+    [
+     "Search all journals posted on Sundays",
+     0
+    ],
+    [
+     "Enter an order over a credit limit to see if it's blocked",
+     1
+    ],
+    [
+     "Find duplicate supplier payments",
+     0
+    ],
+    [
+     "Input 70 hours to test the payroll range check",
+     1
+    ]
+   ],
+   "why": "Software interrogates data; test data tests system controls.",
+   "video": "10.6"
+  }
+ ]
+}

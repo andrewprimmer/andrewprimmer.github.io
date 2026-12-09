@@ -1,0 +1,727 @@
+{
+ "meta": {
+  "n": 8,
+  "short": "Tests of controls and reporting deficiencies",
+  "title": "Tests of controls and reporting deficiencies",
+  "week": 8,
+  "ch": "C3b–C4c",
+  "part": "Internal control",
+  "summary": "Control objectives, controls and tests of controls in the sales, purchases, payroll, inventory, bank and cash, and non-current asset cycles, and how auditors report significant deficiencies to management and those charged with governance."
+ },
+ "videos": [
+  {
+   "id": "8.1",
+   "title": "Tests of controls and the sales cycle",
+   "lecture": "Lecture 8 · Tests of controls and reporting deficiencies",
+   "take": "Test whether controls operated all year; in sales, the aim is genuine, complete, accurate and collectable sales",
+   "read": "Syllabus C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley sells to 180 bike shops on 60-day credit. What should control those sales, and how would an auditor test it?"
+    },
+    {
+     "type": "list",
+     "heading": "How to test a control",
+     "items": [
+      "Inspect evidence: signature, system log",
+      "Observe the control being performed",
+      "Enquire, with corroboration",
+      "Reperform the control"
+     ],
+     "say": "Tests of controls check that controls operated effectively throughout the period. Auditors inspect evidence like signatures or system logs, observe the control, enquire with corroboration, and reperform it."
+    },
+    {
+     "type": "list",
+     "heading": "Sales: control objectives",
+     "items": [
+      "Goods sold only to creditworthy customers",
+      "All despatches invoiced",
+      "Invoices at correct prices",
+      "Sales recorded in the right period",
+      "Cash collected promptly"
+     ],
+     "say": "In the sales cycle, objectives include: sell only to creditworthy customers; invoice every despatch; use correct prices; record sales in the right period; and collect cash promptly."
+    },
+    {
+     "type": "compare",
+     "heading": "Sales: control and test",
+     "cols": [
+      "Control",
+      "Test of control"
+     ],
+     "rows": [
+      [
+       "Credit",
+       "Credit limits checked by ERP",
+       "Try an order over limit"
+      ],
+      [
+       "Completeness",
+       "Despatch notes sequenced",
+       "Sequence check; match to invoices"
+      ],
+      [
+       "Pricing",
+       "Price list locked and approved",
+       "Inspect change log approvals"
+      ]
+     ],
+     "say": "For example: the ERP blocks orders over a customer's credit limit; test by trying an order over the limit with test data. Despatch notes are sequentially numbered and matched to invoices; test by sequence checks. Price changes are approved; inspect the change log for approval."
+    },
+    {
+     "type": "key",
+     "big": "Exam technique",
+     "sub": [
+      "Control first, then a test",
+      "that shows it operated"
+     ],
+     "say": "In the exam, link each test to a specific control. A test of control is about the control, not the balance."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is a TEST OF CONTROL in sales?",
+     "opts": [
+      "Confirm receivables balances",
+      "Inspect credit applications for the sales director's approval",
+      "Recalculate the allowance for doubtful debts",
+      "Analytical review of revenue"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which is a test of control in the sales cycle? Pause and pick.",
+     "reveal": "It's B. It tests whether the authorisation control operated. The others are substantive procedures."
+    }
+   ]
+  },
+  {
+   "id": "8.2",
+   "title": "The purchases cycle",
+   "lecture": "Lecture 8 · Tests of controls and reporting deficiencies",
+   "take": "Only genuine, authorised purchases; all liabilities recorded; correct amounts; paid properly",
+   "read": "Syllabus C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley buys batteries, frames and motors from suppliers in Asia and Europe. What controls should protect those purchases?"
+    },
+    {
+     "type": "list",
+     "heading": "Purchases: control objectives",
+     "items": [
+      "Purchases only for business, authorised",
+      "Goods received checked",
+      "Invoices match orders and goods",
+      "All liabilities recorded",
+      "Only real suppliers paid"
+     ],
+     "say": "Purchases objectives: buy only authorised goods for the business, check goods received, match invoices to orders and goods, record all liabilities, and pay only genuine suppliers."
+    },
+    {
+     "type": "compare",
+     "heading": "Purchases: control and test",
+     "cols": [
+      "Control",
+      "Test of control"
+     ],
+     "rows": [
+      [
+       "Orders",
+       "Orders over $10k approved",
+       "Inspect orders for approval"
+      ],
+      [
+       "Matching",
+       "ERP three-way match",
+       "Test data: mismatched invoice"
+      ],
+      [
+       "Suppliers",
+       "New suppliers approved",
+       "Inspect supplier set-up forms"
+      ],
+      [
+       "Statements",
+       "Monthly reconciliations",
+       "Inspect, reperform one"
+      ]
+     ],
+     "say": "Controls and tests: orders over ten thousand approved, so inspect a sample for approval. The ERP matches invoices to orders and goods received notes; test with a mismatched invoice. New suppliers are approved independently; inspect set-up forms. Supplier statements are reconciled monthly; inspect and reperform."
+    },
+    {
+     "type": "key",
+     "big": "Brindley's weakness",
+     "sub": [
+      "Purchasing clerk can add suppliers",
+      "and process payments"
+     ],
+     "say": "At Brindley, the purchasing clerk can add new suppliers and process payments. That's a segregation weakness: they could set up a fake supplier and pay it."
+    },
+    {
+     "type": "quiz",
+     "q": "Which control best prevents payments to fictitious suppliers?",
+     "opts": [
+      "Monthly bank reconciliation",
+      "Independent approval of new suppliers",
+      "Sequential order numbers",
+      "Cut-off testing"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which control best prevents payments to fictitious suppliers? Pause and pick.",
+     "reveal": "It's B. Someone independent must approve any new supplier before it can be paid."
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "title": "The payroll cycle",
+   "lecture": "Lecture 8 · Tests of controls and reporting deficiencies",
+   "take": "Pay only real employees, for work done, at the right rates, with correct deductions",
+   "read": "Syllabus C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley pays 260 staff, most weekly. How could payroll go wrong?"
+    },
+    {
+     "type": "list",
+     "heading": "Payroll: control objectives",
+     "items": [
+      "Only genuine employees paid",
+      "Paid for hours actually worked",
+      "Correct rates of pay",
+      "Correct deductions, paid to tax authority",
+      "Joiners and leavers processed on time"
+     ],
+     "say": "Payroll objectives: pay only genuine employees, for hours actually worked, at correct rates, with correct tax deductions, and process joiners and leavers promptly."
+    },
+    {
+     "type": "compare",
+     "heading": "Payroll: control and test",
+     "cols": [
+      "Control",
+      "Test of control"
+     ],
+     "rows": [
+      [
+       "Hours",
+       "Clock cards, supervisor review",
+       "Inspect sign-off on timesheets"
+      ],
+      [
+       "Rates",
+       "HR approves pay changes",
+       "Agree changes to approved forms"
+      ],
+      [
+       "Joiners",
+       "HR set up, separate from payroll",
+       "Inspect joiner forms"
+      ],
+      [
+       "Total",
+       "FD reviews payroll before paying",
+       "Inspect evidence of review"
+      ]
+     ],
+     "say": "Controls and tests: supervisors approve hours, so inspect timesheets for sign-off. HR authorises pay changes, so agree a sample to approved forms. HR, not payroll, sets up joiners. And the finance director reviews the payroll before payment; inspect evidence of the review."
+    },
+    {
+     "type": "key",
+     "big": "Ghost employees",
+     "sub": [
+      "Leaver left on payroll;",
+      "pay diverted to someone's bank account"
+     ],
+     "say": "The classic payroll fraud is a ghost employee: a leaver who stays on the payroll, with pay diverted to someone else's account."
+    },
+    {
+     "type": "quiz",
+     "q": "Which test addresses the risk of ghost employees?",
+     "opts": [
+      "Recalculate tax deductions",
+      "Trace a sample of employees on the payroll to HR records and observe a pay-out",
+      "Review overtime trends",
+      "Agree net pay to bank"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which test addresses the risk of ghost employees? Pause and pick.",
+     "reveal": "It's B. Checking employees exist, against independent HR records, addresses ghost employees."
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "title": "Inventory, bank and cash",
+   "lecture": "Lecture 8 · Tests of controls and reporting deficiencies",
+   "take": "Protect and record inventory accurately; control cash with authorisation, segregation and reconciliation",
+   "read": "Syllabus C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley holds $9.8 million of inventory and pays suppliers by bank transfer. What controls matter?"
+    },
+    {
+     "type": "compare",
+     "heading": "Inventory: control and test",
+     "cols": [
+      "Control",
+      "Test of control"
+     ],
+     "rows": [
+      [
+       "Access",
+       "Locked stores, CCTV",
+       "Observe restrictions"
+      ],
+      [
+       "Movements",
+       "All movements recorded in ERP",
+       "Trace goods to records"
+      ],
+      [
+       "Counts",
+       "Independent rolling counts",
+       "Inspect count records, reperform"
+      ],
+      [
+       "Obsolescence",
+       "Slow-moving report reviewed",
+       "Inspect review evidence"
+      ]
+     ],
+     "say": "Inventory: physical security like locked stores; all movements recorded in the ERP; rolling counts by staff independent of the stores; and review of slow-moving reports. Test by observation, inspection of records, and reperforming counts."
+    },
+    {
+     "type": "compare",
+     "heading": "Bank and cash: control and test",
+     "cols": [
+      "Control",
+      "Test of control"
+     ],
+     "rows": [
+      [
+       "Payments",
+       "Two authorisers on bank system",
+       "Inspect bank system settings"
+      ],
+      [
+       "Reconciliation",
+       "Monthly, reviewed",
+       "Inspect, reperform"
+      ],
+      [
+       "Receipts",
+       "Cash banked daily",
+       "Agree receipts to bank"
+      ]
+     ],
+     "say": "Bank and cash: payments need two authorisers in the bank's system; monthly bank reconciliations are reviewed; and cash is banked daily. Test by inspecting bank settings, reperforming reconciliations, and agreeing receipts to bank."
+    },
+    {
+     "type": "key",
+     "big": "Brindley's online sales",
+     "sub": [
+      "Card receipts settle via payment provider:",
+      "reconcile provider reports to bank"
+     ],
+     "say": "For Brindley's online sales, card receipts come through a payment provider, so the provider's reports should be reconciled to the bank."
+    },
+    {
+     "type": "quiz",
+     "q": "A test of control over the bank reconciliation is to…",
+     "opts": [
+      "Obtain a bank confirmation",
+      "Inspect reconciliations for evidence of review and reperform one",
+      "Count petty cash",
+      "Agree the year-end balance to the ledger"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which is a test of control over the bank reconciliation? Pause and pick.",
+     "reveal": "It's B. It tests whether the control operated. A bank confirmation is substantive."
+    }
+   ]
+  },
+  {
+   "id": "8.5",
+   "title": "Non-current assets",
+   "lecture": "Lecture 8 · Tests of controls and reporting deficiencies",
+   "take": "Purchases and disposals authorised, assets recorded in a register, physically checked and depreciated properly",
+   "read": "Syllabus C3b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley spent heavily on the Brierley Hill warehouse. What controls protect non-current assets?"
+    },
+    {
+     "type": "list",
+     "heading": "NCA: control objectives",
+     "items": [
+      "Capital spending authorised",
+      "Assets recorded completely and accurately",
+      "Assets safeguarded and exist",
+      "Disposals authorised and recorded",
+      "Depreciation appropriate"
+     ],
+     "say": "Objectives: capital spending authorised; assets recorded completely; assets safeguarded; disposals authorised; and appropriate depreciation."
+    },
+    {
+     "type": "compare",
+     "heading": "NCA: control and test",
+     "cols": [
+      "Control",
+      "Test of control"
+     ],
+     "rows": [
+      [
+       "Capex",
+       "Board approves capex over $50k",
+       "Inspect board minutes"
+      ],
+      [
+       "Register",
+       "Register reconciled to ledger",
+       "Inspect, reperform"
+      ],
+      [
+       "Existence",
+       "Annual check of assets",
+       "Inspect check records"
+      ],
+      [
+       "Disposals",
+       "Disposal forms authorised",
+       "Inspect forms"
+      ]
+     ],
+     "say": "Controls and tests: the board approves capital spending over fifty thousand, so inspect minutes. The asset register is reconciled to the ledger; reperform it. Assets are physically checked annually; inspect the records. And disposals need authorised forms."
+    },
+    {
+     "type": "key",
+     "big": "Brierley Hill fit-out",
+     "sub": [
+      "$3.4m of racking and equipment:",
+      "board approved? on the register?"
+     ],
+     "say": "The Brierley Hill fit-out cost three point four million: Hollins Webb tests that it was board-approved and properly recorded."
+    },
+    {
+     "type": "quiz",
+     "q": "A test of control over capital expenditure is to…",
+     "opts": [
+      "Physically inspect new racking",
+      "Inspect board minutes for approval of the warehouse project",
+      "Recalculate depreciation",
+      "Agree additions to invoices"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which is a test of control over capital expenditure? Pause and pick.",
+     "reveal": "It's B. It tests the authorisation control. The others are substantive."
+    }
+   ]
+  },
+  {
+   "id": "8.6",
+   "title": "Reporting deficiencies",
+   "lecture": "Lecture 8 · Tests of controls and reporting deficiencies",
+   "take": "Report significant deficiencies in writing to those charged with governance: deficiency, implication, recommendation",
+   "read": "Syllabus C4a, C4b, C4c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Hollins Webb has found weaknesses at Brindley. How does it tell the board?"
+    },
+    {
+     "type": "compare",
+     "heading": "ISA 265 requirements",
+     "cols": [
+      "To whom",
+      "How"
+     ],
+     "rows": [
+      [
+       "Significant deficiencies",
+       "Those charged with governance",
+       "In writing, timely"
+      ],
+      [
+       "Other deficiencies",
+       "Management",
+       "Writing or orally"
+      ]
+     ],
+     "say": "ISA 265 requires the auditor to communicate significant deficiencies in writing to those charged with governance, on a timely basis. Other deficiencies worth management's attention go to management, in writing or orally."
+    },
+    {
+     "type": "table",
+     "heading": "Report format",
+     "rows": [
+      [
+       "Deficiency",
+       "All staff are super-users"
+      ],
+      [
+       "Implication",
+       "Unauthorised changes, fraud"
+      ],
+      [
+       "Recommendation",
+       "Access by role; log use"
+      ]
+     ],
+     "say": "The report sets out each deficiency, its implication, and a recommendation. For example: all finance staff have super-user access; they could make unauthorised changes or commit fraud; restrict access by role and log super-user activity.",
+     "cols": [
+      "Example"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Also in the letter",
+     "items": [
+      "Purpose: audit, not a full review of controls",
+      "Not all deficiencies may be identified",
+      "For the company's use only",
+      "Management's responses"
+     ],
+     "say": "The letter also explains that the audit wasn't designed to find all deficiencies, that it's only for the company's use, and may include management's responses."
+    },
+    {
+     "type": "key",
+     "big": "ISA 260",
+     "sub": [
+      "Communicate with TCWG: scope and timing,",
+      "findings, independence"
+     ],
+     "say": "More widely, ISA 260 requires communication with those charged with governance about the auditor's responsibilities, the planned scope and timing, significant findings, and independence."
+    },
+    {
+     "type": "quiz",
+     "q": "How must significant deficiencies be communicated?",
+     "opts": [
+      "Orally to staff",
+      "In writing to those charged with governance",
+      "In the auditor's report",
+      "Only if management asks"
+     ],
+     "answer": 1,
+     "say": "Quick check. How must significant deficiencies be communicated? Pause and pick.",
+     "reveal": "It's B: in writing to those charged with governance, on a timely basis."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You give your teenager a debit card with a $100 monthly limit and ask for receipts. How would you check the rules were actually followed all month, not just on the day you set them up?",
+   "Look at the statements for any month, see whether receipts match, and check whether the limit ever blocked a payment. That's testing whether a control operated over the period, not just whether it exists: a test of controls."
+  ],
+  "acts": [
+   [
+    "For Brindley's sales cycle, give two control objectives, a control for each and a test of control.",
+    "Creditworthy customers: ERP credit limit check; test with test data or inspect blocked orders log. All despatches invoiced: sequential despatch notes matched to invoices; sequence check and match a sample."
+   ],
+   [
+    "Brindley's purchasing clerk sets up suppliers and processes payments. Explain the deficiency, implication, recommendation and test of control.",
+    "No segregation; fictitious supplier could be set up and paid; independent approval of new suppliers by FD/controller; test: inspect supplier master changes for approval."
+   ],
+   [
+    "For payroll, describe controls over joiners, leavers and rates, and how to test them.",
+    "HR sets up joiners and removes leavers with authorised forms, separate from payroll; rate changes approved by HR manager; test: agree sample of joiners/leavers/changes to authorised forms and timing; compare payroll to HR records."
+   ],
+   [
+    "Describe controls and tests over Brindley's inventory at Brierley Hill.",
+    "Locked stores and CCTV (observe); all movements recorded (trace); independent rolling counts (inspect, reperform); slow-moving review (inspect evidence)."
+   ],
+   [
+    "Describe controls and tests over Brindley's capital expenditure on the warehouse.",
+    "Board approval (inspect minutes); purchase orders and invoices matched (inspect); register updated and reconciled (reperform); annual physical verification (inspect records)."
+   ],
+   [
+    "Draft one point of a report to those charged with governance on Brierley Hill segregation.",
+    "Deficiency: manager receives, stores, despatches and records inventory. Implication: theft concealed, inventory misstated. Recommendation: separate recording from custody; independent rolling counts; CCTV; review adjustments."
+   ]
+  ],
+  "case": [
+   "Brindley's interim audit",
+   "At the December 2026 interim, Sam Lowe documented: (1) the ERP checks credit limits, but the sales manager can override them without approval; (2) the purchasing clerk sets up new suppliers and processes payments; (3) supervisors approve overtime, but 15% of sampled timesheets had no approval; (4) the Brierley Hill manager receives, stores and despatches batteries and records movements; (5) bank reconciliations are done monthly but not reviewed; (6) the Brierley Hill fit-out ($3.4m) was approved by Marcus Reid only, not the board.",
+   [
+    "For each issue, explain the deficiency and its implication, and recommend a control.",
+    "Describe a test of control the auditor could perform for each recommended control.",
+    "Explain the requirements for reporting these deficiencies and the format of the report."
+   ],
+   "1 override of credit limits: bad debts; require approval and report overrides. 2 supplier set-up and payment: fictitious suppliers; independent approval. 3 unapproved overtime: overpayment; enforce approval, ERP blocks unapproved hours. 4 warehouse: theft; segregation, independent counts. 5 unreviewed bank recs: errors and fraud undetected; independent review and sign-off. 6 capex approval: unauthorised spending; board approval above threshold. Tests: inspect logs and forms, reperform, test data. Report: significant deficiencies in writing to TCWG; deficiency, implication, recommendation; disclaimers; management responses."
+  ],
+  "exam": [
+   [
+    "Identify and explain FOUR deficiencies in Brindley's systems and recommend a control for each.",
+    8,
+    "1 mark per deficiency explained (with implication), 1 mark per recommendation: credit limit override; supplier set-up and payment; unapproved overtime; warehouse segregation; unreviewed bank reconciliations; capex approval."
+   ],
+   [
+    "Describe tests of controls for Brindley's purchases cycle.",
+    4,
+    "1 mark each: inspect orders for approval; use test data to test three-way match; inspect new supplier forms for independent approval; inspect supplier statement reconciliations for review and reperform; inspect payment runs for authorisation."
+   ]
+  ],
+  "outcomes": [
+   "Describe tests of controls and apply them to the sales cycle",
+   "Explain controls and tests in the purchases cycle",
+   "Explain controls and tests in the payroll cycle",
+   "Explain controls and tests for inventory, bank and cash",
+   "Explain controls and tests for non-current assets",
+   "Report significant deficiencies to those charged with governance"
+  ],
+  "take": [
+   "Tests of controls: inspect, observe, enquire, reperform",
+   "Purchases: approve, match, record all liabilities",
+   "Payroll: real people, real hours, right rates",
+   "Protect and count inventory; reconcile bank",
+   "Authorise capex; keep a register",
+   "Deficiency, implication, recommendation, in writing"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Test of control or substantive procedure?",
+   "cats": [
+    "Test of control",
+    "Substantive"
+   ],
+   "items": [
+    [
+     "Inspect orders for evidence of approval",
+     0
+    ],
+    [
+     "Confirm receivable balances with customers",
+     1
+    ],
+    [
+     "Reperform a bank reconciliation review",
+     0
+    ],
+    [
+     "Recalculate depreciation",
+     1
+    ],
+    [
+     "Observe the cash banking procedure",
+     0
+    ]
+   ],
+   "why": "Tests of controls test controls; substantive procedures test amounts.",
+   "video": "8.1"
+  },
+  {
+   "type": "match",
+   "q": "Match each purchases control to its test.",
+   "pairs": [
+    [
+     "Orders over $10k approved",
+     "Inspect orders for approval"
+    ],
+    [
+     "Three-way match in ERP",
+     "Test data with a mismatched invoice"
+    ],
+    [
+     "New suppliers approved",
+     "Inspect supplier set-up forms"
+    ],
+    [
+     "Supplier statement reconciliations",
+     "Inspect and reperform"
+    ]
+   ],
+   "why": "Each test gives evidence that the control operated.",
+   "video": "8.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Which deficiency creates the greatest risk of a ghost employee?",
+   "opts": [
+    "Overtime approved by supervisors",
+    "Payroll staff can add new employees without HR approval",
+    "Tax tables updated annually",
+    "Payslips emailed to staff"
+   ],
+   "a": 1,
+   "why": "Payroll staff who can add employees could create fictitious ones.",
+   "video": "8.3"
+  },
+  {
+   "type": "mcq",
+   "q": "The best control over battery theft at Brierley Hill is…",
+   "opts": [
+    "Monthly profit review",
+    "Independent rolling counts compared with ERP records",
+    "Annual audit",
+    "Sales targets"
+   ],
+   "a": 1,
+   "why": "Independent counts detect differences between physical and recorded inventory.",
+   "video": "8.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Brindley's warehouse fit-out was approved only by the MD. The best recommendation is…",
+   "opts": [
+    "Capex over a threshold approved by the board",
+    "Depreciate faster",
+    "Count the racking",
+    "No change needed"
+   ],
+   "a": 0,
+   "why": "Significant capital spending should be authorised at board level.",
+   "video": "8.5"
+  },
+  {
+   "type": "order",
+   "q": "Put the three parts of each point in a deficiency report in order.",
+   "items": [
+    "Deficiency",
+    "Implication",
+    "Recommendation"
+   ],
+   "why": "Describe the weakness, why it matters, and what to do.",
+   "video": "8.6"
+  },
+  {
+   "type": "mcq",
+   "q": "Under ISA 265, significant deficiencies are communicated…",
+   "opts": [
+    "Orally to the FD",
+    "In writing to those charged with governance",
+    "In the auditor's report",
+    "To the regulator"
+   ],
+   "a": 1,
+   "why": "In writing, on a timely basis.",
+   "video": "8.6"
+  },
+  {
+   "type": "match",
+   "q": "Match each cycle to a key control objective.",
+   "pairs": [
+    [
+     "Sales",
+     "Sell only to creditworthy customers"
+    ],
+    [
+     "Purchases",
+     "Record all liabilities"
+    ],
+    [
+     "Payroll",
+     "Pay only genuine employees"
+    ],
+    [
+     "Non-current assets",
+     "Capital spending authorised"
+    ]
+   ],
+   "why": "Each cycle has its own control objectives.",
+   "video": "8.1"
+  }
+ ]
+}

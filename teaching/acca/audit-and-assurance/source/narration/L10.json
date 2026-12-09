@@ -1,0 +1,642 @@
+{
+ "intro": "Welcome to Lecture 10, the start of Part 4: audit evidence. Everything an auditor concludes must rest on evidence. In this lecture we'll look at what the financial statements claim, through assertions; what makes evidence sufficient and appropriate; the procedures auditors use; substantive analytical procedures, accounting estimates and smaller entities; audit sampling; and automated tools such as data analytics. That covers syllabus D1, D2, D3 and D5. It's Hollins Webb's final audit of Brindley in May 2027, and Sam Lowe is planning the evidence.",
+ "outcomes": "By the end of this lecture you'll be able to explain financial statement assertions, explain sufficient appropriate evidence and the factors affecting reliability, describe the main audit procedures and distinguish tests of controls from substantive procedures, apply substantive analytical procedures and explain how estimates and small entities are audited, explain audit sampling and evaluate its results, and explain automated tools and their benefits and challenges.",
+ "warmup": [
+  "Here's the warm-up. A friend says they ran a ten kilometre race in forty minutes. What evidence would convince you? Rank these: their word; a screenshot of their running app; or the official race results website. Pause and think.",
+  "The official results are most convincing: they're independent and external, and you looked them up yourself. The screenshot is documentary, but it came from the person making the claim, and screenshots can be edited. Their word alone is weakest. Auditors rank evidence in exactly the same way, and ISA 500 sets out the principles."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: assertions. Syllabus D1a.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Assertions (ISA 315)",
+     "sub": [
+      "Representations by management, explicit or otherwise, embodied in the financial statements,",
+      "used by the auditor to consider the different types of potential misstatement"
+     ],
+     "say": "Assertions are representations by management, explicit or otherwise, that are embodied in the financial statements, and used by the auditor to consider the different types of potential misstatement. When Brindley reports inventory of nine point eight million dollars, it's implicitly saying: this inventory exists, we own it, it's all included, it's valued correctly, and it's properly classified and disclosed. Each of those claims could be wrong in a different way, and needs different evidence."
+    },
+    {
+     "type": "table",
+     "heading": "Assertions about classes of transactions and events",
+     "rows": [
+      [
+       "Occurrence",
+       "Transactions happened and relate to the entity"
+      ],
+      [
+       "Completeness",
+       "All transactions that should be recorded are"
+      ],
+      [
+       "Accuracy",
+       "Amounts recorded appropriately"
+      ],
+      [
+       "Cut-off",
+       "Recorded in the correct period"
+      ],
+      [
+       "Classification",
+       "Recorded in the proper accounts"
+      ],
+      [
+       "Presentation",
+       "Aggregated, described and disclosed clearly"
+      ]
+     ],
+     "say": "For classes of transactions and events, like revenue or purchases, the assertions are: occurrence, the transactions happened and relate to the entity; completeness, all transactions that should have been recorded have been; accuracy, amounts and other data have been recorded appropriately; cut-off, transactions are recorded in the correct accounting period; classification, transactions are recorded in the proper accounts; and presentation, they're appropriately aggregated or disaggregated, clearly described, and disclosures are relevant and understandable.",
+     "cols": [
+      "Meaning"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Assertions about account balances",
+     "rows": [
+      [
+       "Existence",
+       "Assets, liabilities, equity exist"
+      ],
+      [
+       "Rights and obligations",
+       "Entity holds rights to assets; liabilities are its obligations"
+      ],
+      [
+       "Completeness",
+       "All that should be recorded are"
+      ],
+      [
+       "Accuracy, valuation, allocation",
+       "Appropriate amounts; adjustments recorded"
+      ],
+      [
+       "Classification",
+       "Recorded in the proper accounts"
+      ],
+      [
+       "Presentation",
+       "Described and disclosed appropriately"
+      ]
+     ],
+     "say": "For account balances at the period end, they're: existence, assets, liabilities and equity interests exist; rights and obligations, the entity holds or controls the rights to assets, and liabilities are its obligations; completeness, all that should have been recorded have been; accuracy, valuation and allocation, they're included at appropriate amounts and any valuation adjustments are recorded; classification; and presentation.",
+     "cols": [
+      "Meaning"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Applying assertions at Brindley",
+     "cols": [
+      "Risk",
+      "Assertion"
+     ],
+     "rows": [
+      [
+       "Obsolete batteries",
+       "Worth less than cost",
+       "Valuation"
+      ],
+      [
+       "Bikes held for customers",
+       "Not Brindley's inventory",
+       "Rights and obligations"
+      ],
+      [
+       "Fictitious March sales",
+       "Didn't happen",
+       "Occurrence"
+      ],
+      [
+       "Unrecorded invoices",
+       "Liabilities missing",
+       "Completeness"
+      ],
+      [
+       "Loan split",
+       "Current v non-current",
+       "Classification"
+      ]
+     ],
+     "say": "Linking risks to assertions focuses the work. Obsolete batteries are a valuation risk. Bikes that customers have paid for but not collected, held in Brindley's warehouse, are a rights and obligations risk: they're not Brindley's inventory. Fictitious March sales are an occurrence risk. Unrecorded supplier invoices are a completeness risk. And if the Midshire loan isn't split correctly between current and non-current, that's classification. As a rule of thumb, assets and income tend to be overstated, so existence and occurrence matter most; liabilities and expenses tend to be understated, so completeness matters most."
+    }
+   ],
+   "act": [
+    "Activity time. For Brindley's inventory, explain the relevant assertions, and the specific risk to each. Pause the video.",
+    "Existence: inventory recorded in the ERP may not physically exist, especially at the new Brierley Hill warehouse, where theft has been alleged. Rights and obligations: some bikes in the warehouse may belong to customers who have already paid, or batteries may be held on consignment from suppliers. Completeness: inventory held at third parties, such as bikes on sale-or-return at dealers, or goods in transit from Asia, may be omitted. Valuation: obsolete or superseded batteries may be valued above net realisable value, and overheads may be wrongly absorbed into cost. And presentation: the accounting policy and any material write-downs must be disclosed properly."
+   ]
+  },
+  {
+   "open": "Topic two: sufficient appropriate audit evidence. Syllabus D1c and D1d.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Sufficiency and appropriateness (ISA 500)",
+     "cols": [
+      "Meaning",
+      "Affected by"
+     ],
+     "rows": [
+      [
+       "Sufficiency",
+       "Quantity of evidence",
+       "Risk; materiality; quality of evidence"
+      ],
+      [
+       "Appropriateness",
+       "Quality: relevance and reliability",
+       "Source; nature; how obtained"
+      ]
+     ],
+     "say": "ISA 500 requires the auditor to obtain sufficient appropriate audit evidence. Sufficiency is the measure of quantity. The more risk of misstatement, and the more material the item, the more evidence is needed; but the higher the quality, the less may be needed. Appropriateness is the measure of quality: its relevance, and its reliability. The two interact: more evidence doesn't make up for poor-quality evidence. A hundred photocopies of documents Joanna supplied aren't as good as one confirmation direct from the bank."
+    },
+    {
+     "type": "table",
+     "heading": "Reliability: the general rules",
+     "rows": [
+      [
+       "Source",
+       "External independent > internal"
+      ],
+      [
+       "How obtained",
+       "Directly by auditor > indirectly or by inference"
+      ],
+      [
+       "Form",
+       "Documentary > oral"
+      ],
+      [
+       "Original v copy",
+       "Originals > photocopies, faxes, scans"
+      ],
+      [
+       "Internal evidence",
+       "More reliable when controls are effective"
+      ]
+     ],
+     "say": "ISA 500 gives general rules on reliability, subject to exceptions. Evidence is more reliable when it's obtained from independent sources outside the entity. Evidence obtained directly by the auditor, for example by observation, is more reliable than evidence obtained indirectly or by inference. Documentary evidence is more reliable than oral. Original documents are more reliable than photocopies or scans. And evidence generated internally is more reliable when the related controls are effective. The auditor must also consider whether information produced by the entity is accurate and complete.",
+     "cols": [
+      "More reliable"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Relevance: direction of testing",
+     "cols": [
+      "Direction",
+      "Assertion tested"
+     ],
+     "rows": [
+      [
+       "Vouching",
+       "Ledger → source document",
+       "Occurrence, existence"
+      ],
+      [
+       "Tracing",
+       "Source document → ledger",
+       "Completeness"
+      ]
+     ],
+     "say": "Relevance means the evidence relates to the assertion being tested. Direction matters. Vouching starts from the accounting records and goes back to the source document: selecting sales invoices from the ledger and checking them to despatch notes tests occurrence, did the sales happen? Tracing starts from the source documents and goes forward to the records: selecting despatch notes and checking they've been invoiced and recorded tests completeness. The same documents, tested in the wrong direction, give no evidence about the assertion at risk."
+    },
+    {
+     "type": "key",
+     "big": "At Brindley",
+     "sub": [
+      "Joanna's photocopied bank statements:",
+      "obtain a confirmation direct from Midshire Bank"
+     ],
+     "say": "In our case, Joanna has given Sam copies of the bank statements. They're external in origin, but they came through the client, and they're copies, so they're less reliable. Sam should send a bank confirmation request, and receive the reply directly from Midshire Bank. Similarly, the warranty provision schedule is internally generated, by the person whose bonus depends on profit, so it needs corroboration with external and independent evidence."
+    }
+   ],
+   "act": [
+    "Activity time. Rank these four items of evidence from most to least reliable, and explain why: a bank confirmation received directly from Midshire Bank; Brindley's own bank reconciliation; Joanna Pike's oral explanation of a reconciling item; and a supplier statement held in Brindley's files. Pause the video.",
+    "Most reliable is the bank confirmation: it's from an independent external source, and obtained directly by the auditor. Next, the supplier statement: it's external in origin, but it's passed through Brindley's hands, so it could have been altered or a different one substituted. Then Brindley's own bank reconciliation: it's internally generated, and its reliability depends on controls, which we know are weak because reconciliations aren't reviewed. Least reliable is Joanna's oral explanation: it's oral, internal, and comes from someone with an incentive to present things favourably, so it must be corroborated."
+   ]
+  },
+  {
+   "open": "Topic three: audit procedures, and tests of controls versus substantive procedures. Syllabus D1b, D2a and D2e.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Procedures for obtaining evidence (ISA 500)",
+     "rows": [
+      [
+       "Inspection",
+       "Records, documents or tangible assets"
+      ],
+      [
+       "Observation",
+       "Watching a process or procedure"
+      ],
+      [
+       "External confirmation",
+       "Direct written response from a third party"
+      ],
+      [
+       "Recalculation",
+       "Checking mathematical accuracy"
+      ],
+      [
+       "Reperformance",
+       "Independently executing a control"
+      ],
+      [
+       "Analytical procedures",
+       "Analysing plausible relationships"
+      ],
+      [
+       "Enquiry",
+       "Seeking information; must be corroborated"
+      ]
+     ],
+     "say": "ISA 500 lists the procedures. Inspection: examining records or documents, like a purchase invoice, or tangible assets, like the new racking. Observation: watching a process, like the inventory count; it's limited to the time it happens, and people may behave differently when watched. External confirmation: a direct written response from a third party, like a bank or customer. Recalculation: checking the mathematical accuracy of documents or records, like depreciation. Reperformance: independently executing procedures or controls, like the bank reconciliation. Analytical procedures, which we've met. And enquiry: seeking information from knowledgeable people inside or outside the entity; on its own, enquiry isn't sufficient evidence.",
+     "cols": [
+      "What it is"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Tests of controls and substantive procedures",
+     "cols": [
+      "Tests of controls",
+      "Substantive procedures"
+     ],
+     "rows": [
+      [
+       "Objective",
+       "Controls operated effectively",
+       "Detect material misstatement"
+      ],
+      [
+       "Types",
+       "Inspect, observe, enquire, reperform",
+       "Tests of detail; substantive analytics"
+      ],
+      [
+       "When",
+       "If planning to rely on controls",
+       "Always, for material items"
+      ],
+      [
+       "Example",
+       "Inspect orders for approval",
+       "Agree additions to invoices"
+      ]
+     ],
+     "say": "Procedures are used in two kinds of test. Tests of controls evaluate whether controls operated effectively throughout the period, and are performed when the auditor plans to rely on controls, or when substantive procedures alone can't give enough evidence, for example in highly automated systems. Substantive procedures are designed to detect material misstatements at the assertion level. They're either tests of detail, on individual transactions and balances, or substantive analytical procedures. ISA 330 requires substantive procedures for each material class of transactions, account balance and disclosure, whatever the assessed risk."
+    },
+    {
+     "type": "list",
+     "heading": "Writing a good procedure",
+     "items": [
+      "Verb: inspect, agree, recalculate, confirm",
+      "What: a sample of additions over $50k",
+      "To what: purchase invoices",
+      "Why: to verify cost and existence",
+      "One procedure, one assertion"
+     ],
+     "say": "In the exam, procedures must be specific enough to follow. A good procedure has a verb, what's being tested, what it's being compared with, and ideally why. For example: for a sample of additions over fifty thousand dollars, agree the cost to purchase invoices, to verify accuracy and existence. Avoid vague procedures like 'check additions'. Each well-described procedure usually earns one mark."
+    }
+   ],
+   "act": [
+    "Activity time. Give one procedure of each type that Hollins Webb could use at Brindley: inspection, observation, external confirmation, recalculation, reperformance, analytical procedures and enquiry. Pause the video.",
+    "Inspection: inspect the purchase invoices for the Brierley Hill racking to verify cost, and inspect the racking itself to confirm existence. Observation: observe the year-end count at both sites. External confirmation: send confirmation requests to a sample of bike shops for their year-end balances. Recalculation: recalculate the depreciation charge for each asset category. Reperformance: reperform the March bank reconciliation. Analytical procedures: compare payroll cost with an expectation based on headcount and pay rates. Enquiry: ask Joanna about the status of the battery recall, and corroborate her answer with claims data and correspondence with the regulator."
+   ]
+  },
+  {
+   "open": "Topic four: substantive analytical procedures, accounting estimates and smaller entities. Syllabus D2b, D2c and D2d.",
+   "deep": [
+    {
+     "type": "flow",
+     "heading": "Substantive analytical procedures (ISA 520)",
+     "items": [
+      "Suitability for the assertion",
+      "Reliability of the data",
+      "Develop a precise expectation",
+      "Set acceptable difference",
+      "Compare and investigate"
+     ],
+     "say": "Analytical procedures can be used as substantive procedures, to obtain evidence about a balance. ISA 520 requires the auditor to: determine whether the procedure is suitable for the assertion, since it works best for large volumes of predictable transactions; evaluate the reliability of the data used; develop an expectation that's precise enough to identify a material misstatement; determine the amount of difference from the expectation that's acceptable without further investigation; and investigate differences above that, by enquiring of management and obtaining corroborating evidence."
+    },
+    {
+     "type": "table",
+     "heading": "Example: Brindley's interest expense",
+     "rows": [
+      [
+       "Average loan balance",
+       "$10.0m"
+      ],
+      [
+       "Interest rate (base + margin)",
+       "7.0%"
+      ],
+      [
+       "Expected loan interest",
+       "$700,000"
+      ],
+      [
+       "Overdraft and lease interest (estimated)",
+       "$190,000"
+      ],
+      [
+       "Expected finance costs",
+       "$890,000"
+      ],
+      [
+       "Recorded finance costs",
+       "$900,000"
+      ],
+      [
+       "Difference",
+       "$10,000: acceptable"
+      ]
+     ],
+     "say": "Here's an example for Brindley's finance costs. The Midshire loan averaged ten million dollars during the year, at an interest rate of seven per cent, giving expected loan interest of seven hundred thousand. Add estimated overdraft and lease interest of a hundred and ninety thousand, and the expectation is eight hundred and ninety thousand. The recorded figure is nine hundred thousand. The difference of ten thousand is well within the acceptable difference, so no further investigation is needed. Payroll is another good candidate: last year's cost, adjusted for changes in headcount and the annual pay rise.",
+     "cols": [
+      "Amount"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Auditing accounting estimates (ISA 540)",
+     "items": [
+      "Understand how management makes the estimate",
+      "Test management's method, assumptions and data",
+      "Or develop an independent point estimate or range",
+      "Or use events up to the date of the report",
+      "Review prior-year estimates against outcomes",
+      "Look for indicators of management bias"
+     ],
+     "say": "Accounting estimates, like Brindley's warranty provision, inventory write-downs, depreciation lives and the allowance for doubtful debts, are inherently uncertain and judgemental, and vulnerable to management bias. ISA 540 requires the auditor to understand how management makes them, and then to use one or more of three approaches: test how management made the estimate, including its method, assumptions and data; develop the auditor's own point estimate or range; or obtain evidence from events occurring up to the date of the auditor's report, such as claims received after the year end. The auditor also compares last year's estimates with what actually happened, and looks for indicators of bias, such as estimates always falling at the end of the range that flatters profit."
+    },
+    {
+     "type": "compare",
+     "heading": "Smaller entities",
+     "cols": [
+      "Characteristics",
+      "Effect on the audit"
+     ],
+     "rows": [
+      [
+       "Ownership",
+       "Owner-manager dominates",
+       "Override risk; but owner oversight"
+      ],
+      [
+       "Controls",
+       "Few staff; weak segregation",
+       "Mainly substantive approach"
+      ],
+      [
+       "Records",
+       "Simple, sometimes informal",
+       "More reliance on third-party evidence"
+      ],
+      [
+       "Representations",
+       "From the owner",
+       "Corroborate where possible"
+      ]
+     ],
+     "say": "The syllabus also asks about smaller entities. They typically have an owner-manager who dominates, few staff, limited segregation of duties, and less formal records. The owner's close involvement can be a strong control, but it also creates a risk of override. With few controls to rely on, auditors of small entities mainly use substantive procedures, often on a hundred per cent of material items, and rely more on third-party evidence. Written representations from the owner are common, but must be corroborated where possible."
+    }
+   ],
+   "act": [
+    "Activity time. Explain how Hollins Webb should audit Brindley's warranty provision of six hundred thousand dollars. Pause the video.",
+    "First, understand how Joanna made the estimate: the method, which is likely the number of affected batteries still expected to be claimed, times the cost per replacement; the assumptions, such as the claim rate; and the data. Second, test that: agree the number of 2025 Ridge batteries sold to sales records; compare the assumed claim rate with actual claims to date; and agree the cost per replacement to recent supplier invoices and labour costs. Third, use events after the year end: review claims received in April and May and their cost. Fourth, compare last year's provisions with the actual claims, to judge Joanna's accuracy. Fifth, consider developing an independent range. And throughout, look for bias, given Joanna's bonus and the covenant."
+   ]
+  },
+  {
+   "open": "Topic five: audit sampling. Syllabus D3a to D3d.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Audit sampling (ISA 530)",
+     "sub": [
+      "The application of audit procedures to less than 100% of items within a population,",
+      "such that all sampling units have a chance of selection, to provide a reasonable basis for conclusions about the entire population"
+     ],
+     "say": "ISA 530 defines audit sampling as the application of audit procedures to less than a hundred per cent of items within a population of audit relevance, such that all sampling units have a chance of selection, in order to provide the auditor with a reasonable basis on which to draw conclusions about the entire population. Sampling is needed because testing every item is usually impractical and uneconomic, and reasonable assurance doesn't require it. But not every selection is sampling: testing all items over a hundred and twenty thousand dollars, for example, is selecting specific items, which gives no evidence about the rest."
+    },
+    {
+     "type": "table",
+     "heading": "Selection methods",
+     "rows": [
+      [
+       "Random",
+       "Random number generator; statistical"
+      ],
+      [
+       "Systematic",
+       "Every nth item after a random start"
+      ],
+      [
+       "Monetary unit",
+       "Every nth dollar; favours large items"
+      ],
+      [
+       "Haphazard",
+       "No conscious bias; non-statistical"
+      ],
+      [
+       "Block",
+       "Consecutive items; rarely appropriate"
+      ],
+      [
+       "Specific items",
+       "All high-value or key items; not sampling"
+      ]
+     ],
+     "say": "The main selection methods. Random selection, using a random number generator, gives every item an equal chance. Systematic selection picks every nth item after a random start; it's risky if the population has a pattern. Monetary unit sampling treats each dollar as a sampling unit, so larger items are more likely to be selected, which suits testing for overstatement. Haphazard selection picks items without conscious bias, but isn't statistical. Block selection, a run of consecutive items, is rarely appropriate because one block isn't representative. And selecting specific items, such as all high-value items, isn't sampling at all.",
+     "cols": [
+      "How it works"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Statistical and non-statistical sampling",
+     "cols": [
+      "Statistical",
+      "Non-statistical"
+     ],
+     "rows": [
+      [
+       "Selection",
+       "Random or systematic",
+       "Judgement; haphazard"
+      ],
+      [
+       "Evaluation",
+       "Probability theory",
+       "Judgement"
+      ],
+      [
+       "Benefit",
+       "Sampling risk measured",
+       "Simpler; flexible"
+      ],
+      [
+       "Drawback",
+       "Needs expertise, software",
+       "Sampling risk not measured"
+      ]
+     ],
+     "say": "Statistical sampling uses random selection and probability theory to evaluate the results, including measuring sampling risk. Non-statistical sampling uses the auditor's judgement to select items and evaluate results. Statistical sampling is more objective, and the sampling risk can be quantified, but it needs expertise and software. Non-statistical sampling is simpler and more flexible, but sampling risk can't be measured. Both are acceptable under ISA 530. Sample size depends on the assessed risk, tolerable misstatement, the expected misstatement, the population size and stratification."
+    },
+    {
+     "type": "formula",
+     "heading": "Evaluating results",
+     "big": "Projected error = sample error ÷ sample value × population",
+     "sub": [
+      "Brindley receivables: 4,000 ÷ 400,000 × 7,900,000 = $79,000"
+     ],
+     "say": "When the auditor finds misstatements, it must investigate their nature and cause, and project them to the population. For example, if Ben finds four thousand dollars of errors in a sample of receivables worth four hundred thousand, from a population of seven point nine million, the projected misstatement is seventy-nine thousand dollars. He compares that with tolerable misstatement, here performance materiality of a hundred and twenty thousand. Seventy-nine thousand is below it, but not by much, and it must be added to other misstatements. If errors are systematic, like a pricing error affecting all invoices, the auditor should extend testing or ask management to correct the whole population. And an anomaly, a genuinely one-off error, may be excluded from projection, but only with strong evidence."
+    }
+   ],
+   "act": [
+    "Activity time. Ben tests receivables. In a sample worth four hundred thousand dollars from a population of seven point nine million, he finds errors of four thousand dollars, all due to an old price list being used for one bike shop chain. Evaluate the results. Pause the video.",
+    "First, project the error: four thousand over four hundred thousand, times seven point nine million, gives seventy-nine thousand dollars. That's below performance materiality of a hundred and twenty thousand, but it's significant, and must be added to other misstatements. Second, consider the cause. Using an old price list for one chain suggests a systematic error, probably from the ERP migration, affecting all that chain's invoices. So rather than just project, Ben should identify all invoices to that chain and quantify the actual error, and ask Brindley to correct it. He should also consider whether other customers' prices were migrated wrongly, which may require extending the sample."
+   ]
+  },
+  {
+   "open": "Topic six: automated tools and techniques. Syllabus D5a to D5c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Types of automated tool",
+     "rows": [
+      [
+       "Audit software",
+       "Interrogates client data: extract, recalculate, compare"
+      ],
+      [
+       "Test data",
+       "Dummy transactions processed by client system"
+      ],
+      [
+       "Data analytics",
+       "Analyse and visualise whole populations"
+      ],
+      [
+       "Robotic process automation",
+       "Automates repetitive audit tasks"
+      ],
+      [
+       "AI tools",
+       "Pattern recognition, document review"
+      ]
+     ],
+     "say": "Automated tools and techniques, sometimes called CAATs, use technology in the audit. Audit software interrogates the client's data: it can extract samples, recalculate figures, and compare files. Test data means processing dummy transactions through the client's system, to test whether its controls work. Data analytics is the analysis of entire populations of data, often with visualisations, to identify patterns, trends and anomalies. Firms increasingly also use robotic process automation for repetitive tasks, and AI-based tools for reviewing documents.",
+     "cols": [
+      "What it does"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Examples at Brindley",
+     "rows": [
+      [
+       "Journals",
+       "All posted 25 March–10 April, at weekends, by Joanna"
+      ],
+      [
+       "Payments",
+       "Duplicate invoice numbers or amounts"
+      ],
+      [
+       "Sequences",
+       "Gaps in despatch note and invoice numbers"
+      ],
+      [
+       "Fraud",
+       "Employee bank details matching suppliers"
+      ],
+      [
+       "Receivables",
+       "Recalculate ageing; stratify for sampling"
+      ],
+      [
+       "Inventory",
+       "Items with no movement for 6 months"
+      ]
+     ],
+     "say": "At Brindley, Hollins Webb could extract every journal entry and select those posted around the year end, at weekends, or by senior staff, for management override testing. It could search for duplicate supplier payments. It could check for gaps in despatch note and invoice sequences, for completeness. It could match employee bank details with supplier bank details, looking for fictitious suppliers. It could recalculate the receivables ageing, and stratify receivables for sampling. And it could list inventory items with no movement for six months, to target net realisable value testing. Test data could check the ERP's credit limit and three-way matching controls.",
+     "cols": [
+      "Analytic"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Benefits and challenges",
+     "cols": [
+      "Benefits",
+      "Challenges"
+     ],
+     "rows": [
+      [
+       "Coverage",
+       "Test 100% of the population",
+       "Is the data complete and accurate?"
+      ],
+      [
+       "Efficiency",
+       "Fast once set up; reusable",
+       "Set-up cost, especially year 1"
+      ],
+      [
+       "Quality",
+       "Spot anomalies; fewer manual errors",
+       "False positives to follow up"
+      ],
+      [
+       "Skills",
+       "Frees staff for judgement",
+       "Specialist IT skills needed"
+      ],
+      [
+       "Data",
+       "Works directly on client data",
+       "Security, confidentiality, compatibility"
+      ]
+     ],
+     "say": "Benefits: the auditor can test the entire population rather than a sample; once set up, tools are fast and can be reused each year; they spot anomalies humans miss, and reduce manual errors; and they free staff for judgemental work. Challenges: the auditor must be sure the data extracted is complete and accurate, for example by reconciling it to the trial balance; set-up costs are high, especially in a first-year audit like Brindley's; analytics can produce many false positives that need following up; specialist IT skills are needed; and client data must be kept secure and confidential, and may be in incompatible formats. Test data has its own risk: dummy transactions must be removed from the client's live records afterwards."
+    }
+   ],
+   "act": [
+    "Activity time. Suggest four ways Hollins Webb could use data analytics on Brindley's ERP data, and one challenge it will face. Pause the video.",
+    "First, extract all journal entries and select those posted around the year end, at weekends, by Joanna Pike, or with round amounts, to test for management override. Second, search for duplicate supplier invoices or payments. Third, match employee bank details from payroll with supplier bank details, to identify possible fictitious suppliers. Fourth, list inventory lines with no movements for six months, to target testing of net realisable value. Others would be checking despatch note sequences for gaps, and recalculating receivables ageing. A challenge: this is a first-year audit, and the ERP migration wasn't reconciled, so Hollins Webb must first make sure the data it extracts is complete and accurate, by reconciling it to the trial balance."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: evidence at Brindley's final audit. In May 2027, Sam Lowe plans the evidence for Brindley's balances. The ERP contains fourteen thousand sales invoices, nine thousand purchase invoices and three thousand six hundred journals. Joanna Pike has given Sam copies of the bank statements, and a schedule of the warranty provision of six hundred thousand dollars, based on her estimate of future claims. Hollins Webb has data analytics software, but hasn't used it on Brindley before. Five questions.",
+  "Question one: for revenue, the assertions are occurrence, completeness, accuracy, cut-off, classification and presentation. For receivables, they're existence, rights and obligations, completeness, accuracy, valuation and allocation, classification and presentation. The highest risks are occurrence and cut-off of revenue, and valuation of receivables.",
+  "Question two: evidence is more reliable when it's external, obtained directly by the auditor, documentary and original, and when internal evidence is produced under effective controls. Joanna's copied bank statements are less reliable than a confirmation received directly from Midshire Bank, and her warranty schedule is internal and prepared by someone with an incentive to understate it.",
+  "Question three: audit the warranty provision by understanding and testing Joanna's method, assumptions and data, developing an independent estimate or range, reviewing claims after the year end, comparing past estimates with outcomes, and considering bias.",
+  "Question four: sales invoices could be sampled randomly or by monetary unit sampling, with the size based on risk and performance materiality. Errors found are investigated and projected to the population, and compared with tolerable misstatement; systematic errors lead to extended testing.",
+  "Question five: data analytics would let Hollins Webb test all fourteen thousand invoices and three thousand six hundred journals, identify anomalies, and improve efficiency in future years. The challenges are set-up cost in the first year, making sure the data is complete after the unreconciled migration, specialist skills, false positives, and data security."
+ ],
+ "case_a": [
+  "Revenue: occurrence, completeness, cut-off…; receivables: existence, valuation…",
+  "External, direct, documentary, original; confirmation beats copies",
+  "Test method and data; independent estimate; after-date claims; bias",
+  "Random or MUS; project errors; compare with tolerable",
+  "100% testing, anomalies; cost, data integrity, skills, security"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the factors that determine the reliability of audit evidence. Pause and plan your answer.",
+   "One mark for each factor, explained. Evidence from independent sources outside the entity is more reliable than internal evidence. Evidence obtained directly by the auditor is more reliable than evidence obtained indirectly or by inference. Documentary evidence is more reliable than oral evidence. Original documents are more reliable than photocopies or scans. And internally generated evidence is more reliable when the related controls are effective."
+  ],
+  [
+   "Question two, four marks: describe the benefits and limitations of using data analytics in an audit. Pause the video.",
+   "Up to two marks for benefits: the auditor can test entire populations rather than samples; testing is faster once set up; anomalies and patterns can be identified that manual testing might miss; and manual errors are reduced. Up to two marks for limitations: set-up costs can be high; the auditor must verify that the data is complete and accurate; specialist skills are needed; there may be security and confidentiality risks; and analytics can generate many false positives to investigate."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 10. One: assertions are the claims each figure makes, such as occurrence, completeness, cut-off, existence, rights and obligations, and valuation; link every risk to an assertion. Two: evidence must be sufficient, which is about quantity, and appropriate, which means relevant and reliable; external, direct, documentary and original evidence is best. Three: the procedures are inspection, observation, external confirmation, recalculation, reperformance, analytical procedures and enquiry, used in tests of controls and substantive procedures. Four: substantive analytics need a precise expectation; estimates need extra scepticism; and small entities need mainly substantive work. Five: sampling gives every item a chance of selection, and errors must be investigated and projected. And six: automated tools, including data analytics, let auditors test whole populations, but need complete data and the right skills. Next time: auditing receivables, inventory, and bank and cash. Do the Lecture 10 exercises, and I'll see you in Lecture 11."
+}

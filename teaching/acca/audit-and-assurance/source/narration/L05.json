@@ -1,0 +1,586 @@
+{
+ "intro": "Welcome to Lecture 5, on materiality, understanding the entity, and analytical procedures. In Lecture 4 we described Brindley's audit risks. But how do we decide which errors are big enough to matter, and how does the auditor find out where the risks are in the first place? This lecture covers syllabus B3c and B3d, on materiality, and B4, on understanding the entity and using analytical procedures, including the key ratios. These are among the few calculations in the AA exam, so we'll work through them carefully with Brindley's draft figures.",
+ "outcomes": "By the end of this lecture you'll be able to explain materiality and its quantitative and qualitative aspects, calculate materiality using appropriate benchmarks, explain and set performance materiality, describe what the auditor must understand about the entity under ISA 315, explain the use of analytical procedures at the planning stage, and compute and interpret key ratios to identify audit risks.",
+ "warmup": [
+  "Here's the warm-up. You're checking a friend's holiday expenses before splitting the bill. The total is three thousand dollars. Would you query a fifty cent difference? A forty dollar one? What about a five dollar bottle of something you'd both agreed not to buy? Pause and think.",
+  "You wouldn't query fifty cents: life's too short. You'd probably query forty dollars. And you'd definitely mention the five dollar bottle, not because of the amount, but because it breaks what you agreed. That's materiality in a nutshell: size relative to the total, and the nature of the item. Auditors make exactly the same judgements, just more formally."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: what materiality means. Syllabus B3c.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Materiality (ISA 320)",
+     "sub": [
+      "Misstatements, including omissions, are material if, individually or in aggregate,",
+      "they could reasonably be expected to influence the economic decisions of users taken on the basis of the financial statements"
+     ],
+     "say": "ISA 320 says misstatements, including omissions, are considered material if, individually or in aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of the financial statements. Notice three things. Omissions count: leaving out a disclosure can be a misstatement. Aggregation counts: lots of small errors can add up to a material one. And it's about users: the auditor considers users as a group, such as shareholders and lenders, who have a reasonable knowledge of business and study the accounts with reasonable diligence."
+    },
+    {
+     "type": "compare",
+     "heading": "Quantitative and qualitative",
+     "cols": [
+      "Meaning",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Size",
+       "Large relative to a benchmark",
+       "A $300,000 inventory error"
+      ],
+      [
+       "Nature",
+       "Sensitive whatever the size",
+       "Loan to Marcus Reid"
+      ],
+      [
+       "Context",
+       "Changes a key trend or ratio",
+       "Error that breaches covenant"
+      ],
+      [
+       "Disclosure",
+       "Omitted or misleading",
+       "No note on battery recall"
+      ]
+     ],
+     "say": "Materiality has quantitative and qualitative aspects. Quantitatively, a misstatement is material if it's large relative to a benchmark, like profit. Qualitatively, some items are material by nature whatever their size: directors' remuneration, related party transactions, or anything illegal. Context matters too: a small error that turns a profit into a loss, or that tips Brindley below its interest cover covenant, is material even if it's below the numerical threshold. And missing or misleading disclosures can be material, like failing to describe the battery recall."
+    },
+    {
+     "type": "table",
+     "heading": "Materiality through the audit",
+     "rows": [
+      [
+       "Planning",
+       "Set overall and performance materiality"
+      ],
+      [
+       "Planning",
+       "Decide nature, timing, extent of tests"
+      ],
+      [
+       "Fieldwork",
+       "Sample sizes; which items to test"
+      ],
+      [
+       "Fieldwork",
+       "Revise if new information"
+      ],
+      [
+       "Completion",
+       "Evaluate uncorrected misstatements"
+      ],
+      [
+       "Reporting",
+       "Decide on the opinion"
+      ]
+     ],
+     "say": "The auditor uses materiality throughout. At planning, to set overall and performance materiality, and decide the nature, timing and extent of procedures. During fieldwork, to set sample sizes and decide which items to test, and to revise materiality if new information comes to light. And at completion, to evaluate whether uncorrected misstatements, individually or together, are material, and so decide on the opinion.",
+     "cols": [
+      "Use"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. Explain why each of these might be material for Brindley, even though neither exceeds a numerical threshold of a hundred and sixty thousand dollars. One: an undisclosed loan of fifty thousand dollars from Brindley to Marcus Reid. Two: a hundred and forty thousand dollar understatement of the warranty provision. Pause the video.",
+    "One: the loan to Marcus is material by nature. Transactions with directors must be disclosed by law and under IAS 24, and users are interested in them because they raise questions about governance and stewardship, whatever the amount. Two: a hundred and forty thousand is below overall materiality, but it isn't trivial. It's above performance materiality, so it may combine with other errors to exceed materiality. And it's material in context: it reduces profit and so reduces interest cover, which is already close to the covenant. It could also suggest bias in Joanna's estimates more generally."
+   ]
+  },
+  {
+   "open": "Topic two: calculating materiality. Syllabus B3d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Benchmarks and typical percentages",
+     "rows": [
+      [
+       "Profit before tax",
+       "5%–10%"
+      ],
+      [
+       "Revenue",
+       "½%–1%"
+      ],
+      [
+       "Total assets",
+       "1%–2%"
+      ],
+      [
+       "Gross profit, equity, expenses",
+       "Sometimes used"
+      ]
+     ],
+     "say": "ISA 320 says the auditor applies a percentage to a chosen benchmark, but doesn't set the percentages. The ones used in the AA exam, and by many firms, are: five to ten per cent of profit before tax; half to one per cent of revenue; and one to two per cent of total assets. Other benchmarks, like gross profit, equity, or total expenses, are used when they're more relevant, for example total expenses for a charity.",
+     "cols": [
+      "Typical range"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Brindley's calculation",
+     "rows": [
+      [
+       "PBT $3.2m × 5%",
+       "$160,000"
+      ],
+      [
+       "PBT $3.2m × 10%",
+       "$320,000"
+      ],
+      [
+       "Revenue $48.6m × ½%",
+       "$243,000"
+      ],
+      [
+       "Revenue $48.6m × 1%",
+       "$486,000"
+      ],
+      [
+       "Total assets $36.4m × 1%",
+       "$364,000"
+      ],
+      [
+       "Total assets $36.4m × 2%",
+       "$728,000"
+      ]
+     ],
+     "say": "Let's apply them to Brindley. Profit before tax is three point two million: five per cent is a hundred and sixty thousand, ten per cent three hundred and twenty thousand. Revenue is forty-eight point six million: half a per cent is two hundred and forty-three thousand, one per cent four hundred and eighty-six thousand. Total assets are thirty-six point four million: one per cent is three hundred and sixty-four thousand, two per cent seven hundred and twenty-eight thousand.",
+     "cols": [
+      "Amount"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Choosing the benchmark",
+     "items": [
+      "What do users focus on? Ironbridge and the bank: profit",
+      "Is the benchmark stable? PBT fell 18%, still positive",
+      "Risk: first year, covenant, bonus → low end",
+      "If profit is volatile or near zero: use revenue or assets"
+     ],
+     "say": "Which to choose? Start with what users focus on. Ironbridge cares about profit and its exit value; Midshire Bank cares about interest cover, which is profit-based. So profit before tax is the most relevant benchmark. It has fallen, but it's still a reasonable, positive figure. If profit were close to zero or very volatile, revenue or total assets would be better. Then where in the range? Risk is high: it's a first-year audit, there's a covenant, and the finance director's bonus depends on profit. So choose the low end."
+    },
+    {
+     "type": "key",
+     "big": "Recommendation: $160,000",
+     "sub": [
+      "5% of profit before tax;",
+      "low end because of high risk and profit-focused users"
+     ],
+     "say": "So Hollins Webb sets overall materiality at a hundred and sixty thousand dollars, five per cent of profit before tax. In the exam, you'll get marks for the calculations, for choosing a benchmark, and for justifying both the benchmark and the point in the range. There's no single right answer, so the justification is what scores."
+    }
+   ],
+   "act": [
+    "Activity time. Suppose Brindley's draft profit before tax had been just four hundred thousand dollars, because of a large one-off write-off. Would you still use profit before tax as the benchmark? Pause the video.",
+    "Probably not. Five per cent of four hundred thousand is just twenty thousand dollars, which would be an extremely low materiality for a business with nearly fifty million of revenue, and would lead to a huge, inefficient amount of testing. When profit is unusually low or volatile, auditors often use a more stable benchmark, such as revenue or total assets, or normalise profit by adding back the one-off item. Here, half a per cent of revenue, two hundred and forty-three thousand, or profit before the one-off write-off, would be more sensible, with a lower figure for the write-off itself because of its sensitivity."
+   ]
+  },
+  {
+   "open": "Topic three: performance materiality and the clearly trivial threshold. Syllabus B3c and B3d.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Performance materiality",
+     "sub": [
+      "The amount set by the auditor at less than materiality for the financial statements as a whole,",
+      "to reduce to an acceptably low level the probability that the aggregate of uncorrected and undetected misstatements exceeds materiality"
+     ],
+     "say": "ISA 320 defines performance materiality as the amount set at less than materiality for the financial statements as a whole, to reduce to an appropriately low level the probability that the aggregate of uncorrected and undetected misstatements exceeds materiality. Why? Because the auditor tests samples, there will always be some misstatements it doesn't find. If it tested to the full hundred and sixty thousand in every area, errors just below that in several areas could add up to far more than materiality."
+    },
+    {
+     "type": "table",
+     "heading": "Brindley's thresholds",
+     "rows": [
+      [
+       "Overall materiality",
+       "$160,000"
+      ],
+      [
+       "Performance materiality",
+       "$120,000 (75%)"
+      ],
+      [
+       "Specific: directors' remuneration",
+       "Lower; disclosure tested in full"
+      ],
+      [
+       "Specific: covenant items",
+       "Lower: interest, finance costs"
+      ],
+      [
+       "Clearly trivial",
+       "$8,000 (5%)"
+      ]
+     ],
+     "say": "Hollins Webb sets performance materiality at seventy-five per cent of overall materiality: a hundred and twenty thousand dollars. Firms typically use fifty to seventy-five per cent: lower where risk is higher or many errors are expected. Seventy-five per cent is at the higher end, but given this is a first-year audit, some might argue for sixty. The auditor may also set lower specific materiality for sensitive items, like directors' remuneration and related party disclosures. And there's a clearly trivial threshold, here eight thousand dollars, five per cent of materiality. Misstatements below it are inconsequential and needn't be accumulated.",
+     "cols": [
+      "Amount"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Revising materiality",
+     "items": [
+      "Final figures differ from the draft",
+      "New information, e.g. a major customer fails",
+      "Change in circumstances, e.g. a disposal",
+      "If revised down: is more work needed?",
+      "Document the revision and reason"
+     ],
+     "say": "Materiality isn't fixed at planning. ISA 320 requires it to be revised if the auditor becomes aware of information that would have led to a different amount: for example, if final profit is much lower than the draft, or circumstances change, like a decision to sell a division. If materiality is revised downwards, the auditor must consider whether performance materiality also needs revising, and whether the nature, timing and extent of further procedures are still appropriate. Everything is documented: materiality, performance materiality, and any revision and the reason."
+    }
+   ],
+   "act": [
+    "Activity time. Explain to Ben Carter how he'll use performance materiality and the clearly trivial threshold when he tests Brindley's purchases. Pause the video.",
+    "Performance materiality of a hundred and twenty thousand dollars helps decide how much to test: it's used in setting sample sizes, and as a rule, Ben should test all individual purchases above a hundred and twenty thousand, and sample the rest. Because it's below overall materiality, it allows for errors in the untested items. The clearly trivial threshold of eight thousand dollars tells Ben which misstatements to record. Any error he finds above eight thousand goes onto the schedule of misstatements, so the team can see the total at the end. Errors below eight thousand are clearly inconsequential and needn't be accumulated, unless they indicate a bigger problem, like fraud."
+   ]
+  },
+  {
+   "open": "Topic four: understanding the entity, its environment and the framework. Syllabus B4a.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "What the auditor must understand (ISA 315)",
+     "rows": [
+      [
+       "The entity",
+       "Structure, ownership, governance, business model"
+      ],
+      [
+       "Environment",
+       "Industry, regulation, economy"
+      ],
+      [
+       "Performance",
+       "Measures used internally and externally"
+      ],
+      [
+       "Framework",
+       "Accounting policies and changes"
+      ],
+      [
+       "Inherent risk factors",
+       "Complexity, subjectivity, change, uncertainty, bias"
+      ],
+      [
+       "Internal control",
+       "Five components (Lecture 7)"
+      ]
+     ],
+     "say": "ISA 315 requires the auditor to obtain an understanding of three things. First, the entity and its environment: its organisational structure, ownership and governance; its business model, including use of IT; industry, regulatory and other external factors; and the measures used to assess financial performance, internally and externally. Second, the applicable financial reporting framework, its accounting policies, and the reasons for any changes. And third, the entity's system of internal control, which we'll study in Lecture 7. The auditor then considers how inherent risk factors, like complexity, subjectivity, change, uncertainty, and susceptibility to bias, affect the accounts.",
+     "cols": [
+      "What to understand"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Brindley: what Hollins Webb learns",
+     "cols": [
+      "Finding",
+      "Accounting risk"
+     ],
+     "rows": [
+      [
+       "Ownership",
+       "Ironbridge seeks exit",
+       "Pressure for results"
+      ],
+      [
+       "Operations",
+       "Two sites, new warehouse",
+       "Inventory existence"
+      ],
+      [
+       "Industry",
+       "Fast battery tech change",
+       "Obsolescence"
+      ],
+      [
+       "Regulation",
+       "Battery safety rules, recall",
+       "Provisions, disclosure"
+      ],
+      [
+       "Performance",
+       "FD bonus on profit",
+       "Management bias"
+      ]
+     ],
+     "say": "Here's what Hollins Webb learns about Brindley, and why it matters. Ownership: Ironbridge wants a profitable exit, perhaps through the listing, which puts pressure on results. Operations: inventory is now at two sites, including the new Brierley Hill warehouse, so existence and cut-off are riskier. Industry: battery technology is changing fast, so older batteries become obsolete. Regulation: battery safety rules led to the recall, which needs a provision and disclosure. Performance measures: Joanna's bonus is based on profit, so there's a risk of bias."
+    },
+    {
+     "type": "table",
+     "heading": "Risk assessment procedures",
+     "rows": [
+      [
+       "Enquiry",
+       "Directors, staff, sales, legal, internal audit"
+      ],
+      [
+       "Analytical procedures",
+       "Draft v prior year, budget, industry"
+      ],
+      [
+       "Observation",
+       "Production line, warehouse operations"
+      ],
+      [
+       "Inspection",
+       "Minutes, business plan, contracts, ERP manuals"
+      ],
+      [
+       "Team discussion",
+       "Where could fraud or error occur?"
+      ],
+      [
+       "Prior knowledge",
+       "Fenwick's files, previous accounts"
+      ]
+     ],
+     "say": "How does the auditor get this understanding? Through risk assessment procedures. Enquiries of management and others, including people outside finance, like the sales director, in-house lawyers or warehouse staff, who may have a different view. Analytical procedures, which we'll look at next. Observation, such as watching the production line and warehouse operations. Inspection of documents, like board minutes, the business plan, major contracts, loan agreements and ERP manuals. A discussion among the engagement team about where the accounts are susceptible to misstatement, including fraud. And for continuing audits, prior knowledge; for Brindley, Fenwick's files and the previous accounts.",
+     "cols": [
+      "Example at Brindley"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. List what Hollins Webb should understand about Brindley under ISA 315, and suggest where it would find each piece of information. Pause the video.",
+    "Ownership and governance: the shareholder register, articles of association, board minutes, and the Ironbridge investment agreement. Business model and operations: a tour of the Stourbridge factory and Brierley Hill warehouse, and discussions with Marcus Reid. Industry and regulation: trade press, battery safety regulations, and the recall notices. Performance measures: monthly management accounts, KPIs reported to the board and Ironbridge, and the terms of Joanna's bonus. Framework and accounting policies: the prior year financial statements, Fenwick's files, and discussions with Joanna about any changes, such as capitalising Cargo development costs. Internal control: walkthroughs and documentation of the new ERP system."
+   ]
+  },
+  {
+   "open": "Topic five: analytical procedures at the planning stage. Syllabus B4b.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Analytical procedures (ISA 520)",
+     "sub": [
+      "Evaluations of financial information through analysis of plausible relationships among both financial and non-financial data,",
+      "and investigation of fluctuations or relationships that are inconsistent with other information or differ from expected values"
+     ],
+     "say": "ISA 520 defines analytical procedures as evaluations of financial information through analysis of plausible relationships among both financial and non-financial data. They also include investigating identified fluctuations or relationships that are inconsistent with other relevant information or that differ significantly from expected values. In plain terms: work out what the figures should look like, and investigate where they don't."
+    },
+    {
+     "type": "table",
+     "heading": "Sources of comparison",
+     "rows": [
+      [
+       "Prior periods",
+       "2027 draft v 2026 audited"
+      ],
+      [
+       "Budgets and forecasts",
+       "Actual v Brindley's budget"
+      ],
+      [
+       "Industry data",
+       "Margins at other e-bike makers"
+      ],
+      [
+       "Non-financial data",
+       "Bikes sold × average price"
+      ],
+      [
+       "Related figures",
+       "Payroll v headcount; interest v loan"
+      ]
+     ],
+     "say": "What can you compare with? Prior periods: this year's draft against last year's audited figures. Budgets and forecasts. Industry data: are Brindley's margins in line with competitors? Non-financial information: for example, the number of bikes sold times the average price should approximate revenue. And relationships between figures: payroll cost against headcount, interest against the loan balance, depreciation against assets.",
+     "cols": [
+      "Brindley example"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Brindley: draft v prior year",
+     "rows": [
+      [
+       "Revenue",
+       "$48.6m v $41.2m (+18%)"
+      ],
+      [
+       "Cost of sales",
+       "$33.5m v $27.2m (+23%)"
+      ],
+      [
+       "Profit before tax",
+       "$3.2m v $3.9m (−18%)"
+      ],
+      [
+       "Inventory",
+       "$9.8m v $6.1m (+61%)"
+      ],
+      [
+       "Trade receivables",
+       "$7.9m v $5.0m (+58%)"
+      ],
+      [
+       "Trade payables",
+       "$6.4m v $4.9m (+31%)"
+      ]
+     ],
+     "say": "Here are Brindley's draft and prior year figures. Revenue is up eighteen per cent. Cost of sales is up twenty-three per cent, faster than revenue. Profit before tax is down eighteen per cent. Inventory is up sixty-one per cent, receivables fifty-eight, and payables thirty-one. Every one of those movements needs explaining. The balances have grown much faster than revenue, which is the main signal of risk.",
+     "cols": [
+      "2027 v 2026"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Analytical procedures at each stage",
+     "items": [
+      "Planning: required, to identify risks (ISA 315)",
+      "Fieldwork: optional, as substantive procedures (ISA 520)",
+      "Completion: required, overall review (ISA 520)",
+      "Investigate: enquire, then corroborate"
+     ],
+     "say": "Analytical procedures are used at three stages. At planning, they're required as a risk assessment procedure, to help the auditor understand the business and identify risks. During fieldwork, they can be used as substantive procedures, to provide evidence on a balance, as we'll see in Lecture 10. And at completion, they're required as part of the overall review, to check the final accounts make sense. When a fluctuation is found, the auditor asks management for an explanation, and then corroborates it with evidence."
+    }
+   ],
+   "act": [
+    "Activity time. Using Brindley's draft figures, identify three unusual movements and the audit risks they suggest. Pause the video.",
+    "First, inventory is up sixty-one per cent, compared with eighteen per cent growth in revenue. That suggests slow-moving or obsolete inventory, especially batteries, which may be valued above net realisable value; or possible existence problems at the new Brierley Hill site. Second, receivables are up fifty-eight per cent: customers may be paying more slowly, so the allowance for doubtful debts may be understated, or some sales may be fictitious or recorded in the wrong period. Third, cost of sales grew faster than revenue, cutting the gross margin from thirty-four to thirty-one per cent: costs may be misclassified, inventory may be misstated, or there may be cut-off errors. And profit falling eighteen per cent raises covenant pressure, increasing the risk of bias."
+   ]
+  },
+  {
+   "open": "Topic six: computing and interpreting key ratios. Syllabus B4c.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Profitability ratios",
+     "rows": [
+      [
+       "Gross margin",
+       "Gross profit ÷ revenue"
+      ],
+      [
+       "Brindley 2027",
+       "15.1 ÷ 48.6 = 31%"
+      ],
+      [
+       "Brindley 2026",
+       "14.0 ÷ 41.2 = 34%"
+      ],
+      [
+       "Operating margin",
+       "PBIT ÷ revenue"
+      ],
+      [
+       "Brindley 2027",
+       "4.1 ÷ 48.6 = 8.4%"
+      ],
+      [
+       "Brindley 2026",
+       "4.6 ÷ 41.2 = 11.2%"
+      ]
+     ],
+     "say": "Let's compute the key ratios. Gross margin is gross profit over revenue. Brindley's gross profit is forty-eight point six less thirty-three point five, which is fifteen point one million, so the margin is thirty-one per cent, down from thirty-four. Operating margin is profit before interest and tax over revenue. Profit before tax of three point two plus finance costs of nought point nine gives four point one million, so eight point four per cent, down from eleven point two. Falling margins could reflect genuine cost pressures, or misstatement: costs misclassified, cut-off errors, or inventory write-downs.",
+     "cols": [
+      "Calculation"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Working capital ratios",
+     "rows": [
+      [
+       "Receivables days",
+       "7.9 ÷ 48.6 × 365 = 59 (PY 44)"
+      ],
+      [
+       "Inventory days",
+       "9.8 ÷ 33.5 × 365 = 107 (PY 82)"
+      ],
+      [
+       "Payables days",
+       "6.4 ÷ 33.5 × 365 = 70 (PY 66)"
+      ],
+      [
+       "Current ratio",
+       "1.4 (PY 1.6)"
+      ]
+     ],
+     "say": "Now working capital. Receivables days: receivables over revenue, times three six five. Seven point nine over forty-eight point six, times three six five, is fifty-nine days, up from forty-four. Inventory days: inventory over cost of sales, times three six five: a hundred and seven days, up from eighty-two. Payables days: payables over cost of sales, times three six five: seventy days, up from sixty-six. Strictly, payables days should use purchases, but cost of sales is the usual proxy. And the current ratio has fallen from one point six to one point four.",
+     "cols": [
+      "Calculation"
+     ]
+    },
+    {
+     "type": "formula",
+     "heading": "Interest cover",
+     "big": "PBIT ÷ finance costs",
+     "sub": [
+      "Brindley: 4.1 ÷ 0.9 = 4.6× (PY 4.6 ÷ 0.7 = 6.6×); covenant 3×"
+     ],
+     "say": "Interest cover: profit before interest and tax, over finance costs. Brindley: four point one over nought point nine is four point six times, down from six point six. The covenant requires at least three times. There's still headroom, but it has shrunk sharply, and if profit fell by about a third, Brindley would breach. That gives management an incentive to overstate profit, and it's an early sign to keep in mind for going concern in Lecture 13."
+    },
+    {
+     "type": "compare",
+     "heading": "Interpreting the ratios",
+     "cols": [
+      "Change",
+      "Audit risk"
+     ],
+     "rows": [
+      [
+       "Receivables days",
+       "44 → 59",
+       "Allowance understated"
+      ],
+      [
+       "Inventory days",
+       "82 → 107",
+       "Obsolete stock above NRV"
+      ],
+      [
+       "Payables days",
+       "66 → 70",
+       "Cash pressure; unrecorded liabilities"
+      ],
+      [
+       "Gross margin",
+       "34% → 31%",
+       "Misclassification, cut-off"
+      ],
+      [
+       "Interest cover",
+       "6.6× → 4.6×",
+       "Bias; going concern"
+      ]
+     ],
+     "say": "Here's the interpretation, which is where the marks are. Receivables days up from forty-four to fifty-nine: customers are slower to pay, so some debts may be irrecoverable and the allowance understated. Inventory days up from eighty-two to a hundred and seven: inventory is moving more slowly, so some may be obsolete and above net realisable value. Payables days up: Brindley may be stretching suppliers because cash is tight, and there's a risk of unrecorded liabilities. Gross margin down: costs or cut-off may be misstated. And interest cover down: an incentive for bias, and a possible going concern issue."
+    }
+   ],
+   "act": [
+    "Activity time. Calculate Brindley's receivables days, inventory days and interest cover for both years, and explain what each means for the audit. Use: revenue forty-eight point six million, previously forty-one point two; cost of sales thirty-three point five, previously twenty-seven point two; receivables seven point nine, previously five; inventory nine point eight, previously six point one; profit before interest and tax four point one, previously four point six; finance costs nought point nine, previously nought point seven. Pause the video.",
+    "Receivables days are fifty-nine, up from forty-four. Collection is slower, so there's a risk that receivables are overstated because irrecoverable debts haven't been written off or provided for. Inventory days are a hundred and seven, up from eighty-two. Inventory is moving more slowly, suggesting obsolete or slow-moving items valued above net realisable value. Interest cover is four point six times, down from six point six, against a covenant of three. Headroom has narrowed, which gives management an incentive to overstate profit, so the team should be alert to bias in estimates like the warranty provision, and should consider going concern."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: materiality and analytics for Brindley. Grace Okafor is planning the audit. Draft figures for the year ended thirty-one March 2027, with 2026 in brackets: revenue forty-eight point six million dollars, forty-one point two; cost of sales thirty-three point five million, twenty-seven point two; profit before tax three point two million, three point nine; finance costs nought point nine million, nought point seven; inventory nine point eight million, six point one; trade receivables seven point nine million, five; trade payables six point four million, four point nine; and total assets thirty-six point four million. The loan covenant requires interest cover of at least three times. Four questions.",
+  "Question one: a misstatement is material if, individually or in aggregate, it could reasonably be expected to influence the economic decisions of users. Materiality has size and nature aspects. It's used at planning to decide the scope of work, during fieldwork to set samples, and at completion to evaluate uncorrected misstatements and decide the opinion.",
+  "Question two: five to ten per cent of profit before tax gives a hundred and sixty to three hundred and twenty thousand; half to one per cent of revenue gives two hundred and forty-three to four hundred and eighty-six thousand; one to two per cent of total assets gives three hundred and sixty-four to seven hundred and twenty-eight thousand. Recommend a hundred and sixty thousand, five per cent of profit before tax: users focus on profit, and risk is high, so the low end is appropriate.",
+  "Question three: performance materiality is set below overall materiality to allow for the aggregation of undetected and uncorrected misstatements. Recommend seventy-five per cent, a hundred and twenty thousand, or lower, say sixty per cent, because it's a first-year audit with high risk.",
+  "Question four: gross margin thirty-one against thirty-four per cent: costs, cut-off or write-downs may be misstated. Receivables days fifty-nine against forty-four: the allowance may be understated. Inventory days a hundred and seven against eighty-two: obsolete inventory may be above net realisable value. Payables days seventy against sixty-six: cash pressure and possible unrecorded liabilities. And interest cover four point six against six point six times: reduced covenant headroom, an incentive for bias, and a going concern consideration."
+ ],
+ "case_a": [
+  "Could influence users; size and nature; planning, fieldwork, completion",
+  "$160k–$320k, $243k–$486k, $364k–$728k; recommend $160k",
+  "Below materiality for aggregation; $120k (or lower)",
+  "Margin, receivables days, inventory days, payables days, interest cover"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the concepts of materiality and performance materiality. Pause and plan your answer.",
+   "Materiality: misstatements, including omissions, are material if individually or in aggregate they could reasonably be expected to influence the economic decisions of users; one mark. It's a matter of professional judgement, affected by both the size and the nature of a misstatement; one mark. Performance materiality is set at an amount below overall materiality; one mark. Its purpose is to reduce to an appropriately low level the probability that the aggregate of uncorrected and undetected misstatements exceeds overall materiality; one mark."
+  ],
+  [
+   "Question two, six marks: using Brindley's draft figures, calculate three ratios, and describe the audit risk each suggests. Pause the video.",
+   "One mark for each ratio calculated for both years, and one mark for each risk. For example: gross margin, thirty-one per cent against thirty-four: costs may be misclassified, or there may be cut-off errors or unrecognised write-downs. Receivables days, fifty-nine against forty-four: collection has slowed, so irrecoverable debts may not be provided for and receivables may be overstated. Inventory days, a hundred and seven against eighty-two: slow-moving or obsolete inventory may be valued above net realisable value. Payables days, seventy against sixty-six: there may be cash flow pressure and a risk of unrecorded liabilities."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 5. One: a misstatement is material if it could reasonably influence users' economic decisions, judged by size, nature and context. Two: calculate materiality from benchmarks: five to ten per cent of profit before tax, half to one per cent of revenue, one to two per cent of total assets, and justify your choice. Three: performance materiality is set lower, to allow for errors that add up, and a clearly trivial threshold sets which errors are recorded. Four: under ISA 315, the auditor must understand the entity, its environment, its framework and its controls, using enquiry, analytics, observation and inspection. Five: analytical procedures at planning reveal unexpected movements that point to risk. And six: calculate the key ratios, then interpret them in terms of how the accounts could be misstated. Next time: fraud, laws and regulations, and audit planning and documentation. Do the Lecture 5 exercises, and I'll see you in Lecture 6."
+}

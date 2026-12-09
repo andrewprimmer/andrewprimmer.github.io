@@ -1,0 +1,565 @@
+{
+ "intro": "Welcome to Lecture 7, the start of Part 3: internal control. Section B of the AA exam regularly includes a question on internal control, usually asking you to identify deficiencies in a system, explain them, recommend improvements, and describe tests of controls. This lecture lays the foundations: why auditors study internal control, its five components, types of control activity, how to record systems, how to evaluate deficiencies, and IT controls. It covers syllabus C1, C2 and C3a. At Brindley, the new ERP system went live on the first of October, and the migration didn't go entirely smoothly.",
+ "outcomes": "By the end of this lecture you'll be able to explain why the auditor must understand internal control, describe the five components of internal control, identify types of control activity, compare methods of recording systems, evaluate deficiencies and explain the limitations of internal control, and distinguish general IT controls from information processing controls.",
+ "warmup": [
+  "Here's the warm-up. You share a flat and have a joint bank account for bills. What rules would you put in place to stop one flatmate spending the money on themselves, or to make sure mistakes don't go unnoticed? Pause and think.",
+  "You might say: two signatures for any big payment. Everyone gets to see the statements. A different person checks the account against the bills each month. And there's an agreed list of regular bills, so anything else stands out. That's authorisation, reconciliation, segregation of duties and monitoring: the building blocks of internal control. Companies do exactly the same, just at scale."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: why auditors need to understand internal control. Syllabus C1a.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Internal control (ISA 315)",
+     "sub": [
+      "The system designed, implemented and maintained by those charged with governance, management and other personnel",
+      "to provide reasonable assurance about the achievement of objectives: reliable financial reporting, effective and efficient operations, and compliance with laws"
+     ],
+     "say": "ISA 315 defines the system of internal control as the system designed, implemented and maintained by those charged with governance, management and other personnel, to provide reasonable assurance about the achievement of an entity's objectives with regard to the reliability of financial reporting, the effectiveness and efficiency of operations, and compliance with applicable laws and regulations. Notice that, like an audit, internal control only gives reasonable assurance."
+    },
+    {
+     "type": "list",
+     "heading": "Why the auditor needs the understanding",
+     "items": [
+      "ISA 315 requires it, for every audit",
+      "Identify types of potential misstatement",
+      "Assess control risk, and so the risk of material misstatement",
+      "Decide whether to test and rely on controls",
+      "Design the nature, timing and extent of further procedures",
+      "Identify deficiencies to communicate"
+     ],
+     "say": "The auditor must understand the components of internal control relevant to the preparation of the financial statements. Why? It helps the auditor identify the types of misstatement that could occur, and the factors that affect the risk of material misstatement. It's needed to assess control risk. It tells the auditor whether it might be able to rely on controls, which would mean testing them. It helps design the nature, timing and extent of further procedures. And it identifies deficiencies that should be communicated to management and those charged with governance."
+    },
+    {
+     "type": "compare",
+     "heading": "Controls-based or substantive approach",
+     "cols": [
+      "Controls-based",
+      "Substantive"
+     ],
+     "rows": [
+      [
+       "When",
+       "Controls well designed",
+       "Controls weak, or testing inefficient"
+      ],
+      [
+       "Work",
+       "Test controls, reduce detail",
+       "Extensive substantive procedures"
+      ],
+      [
+       "Brindley",
+       "Payroll: stable system",
+       "Inventory: new site, ERP"
+      ],
+      [
+       "Always",
+       "Some substantive work",
+       "Understanding of controls"
+      ]
+     ],
+     "say": "This leads to a choice of approach for each area. If controls appear well designed and implemented, the auditor may choose a controls-based approach: test that the controls operated effectively throughout the period, and then reduce substantive testing. If controls are weak, or testing them would be inefficient, the auditor takes a substantive approach. At Brindley, a controls-based approach may suit payroll, which runs on a well-established bureau system, while inventory, with a new site and new ERP, probably needs a substantive approach. But ISA 330 requires some substantive procedures for every material class of transactions, balance and disclosure, whatever the approach. And the auditor must understand controls in every case."
+    }
+   ],
+   "act": [
+    "Activity time. Joanna Pike says: 'You're doing a fully substantive audit, so why are you asking about our controls?' Explain to her why Hollins Webb must understand Brindley's internal control. Pause the video.",
+    "First, ISA 315 requires the auditor to understand the components of internal control relevant to the financial statements on every audit, whatever the approach. Second, that understanding shows where misstatements are likely: for example, the ERP migration without a reconciliation tells Hollins Webb where to focus. Third, it's needed to assess control risk, and so the risk of material misstatement, which drives the extent of substantive testing. Fourth, it helps design effective procedures, such as knowing which reports the ERP can produce. And fifth, Hollins Webb must communicate any significant deficiencies it identifies to the board, which helps Brindley improve."
+   ]
+  },
+  {
+   "open": "Topic two: the five components of internal control. Syllabus C1b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "The five components (ISA 315)",
+     "rows": [
+      [
+       "Control environment",
+       "Governance, management's attitude, culture"
+      ],
+      [
+       "Risk assessment process",
+       "How the entity identifies and responds to risks"
+      ],
+      [
+       "Monitoring of controls",
+       "Ongoing and separate evaluations"
+      ],
+      [
+       "Information system and communication",
+       "Recording, processing, reporting"
+      ],
+      [
+       "Control activities",
+       "Specific controls over transactions"
+      ]
+     ],
+     "say": "ISA 315 describes five components. The control environment: governance, and management's attitude to, awareness of, and actions on controls. The entity's risk assessment process: how it identifies business risks relevant to financial reporting and decides how to respond. The entity's process to monitor the system of internal control: how it checks controls are working, and fixes them. The information system and communication: how transactions are initiated, recorded, processed and reported, and how roles and responsibilities are communicated. And control activities: the specific controls over transactions and balances. The first three are mostly indirect controls; the last two include direct controls over transactions.",
+     "cols": [
+      "What it covers"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "The control environment",
+     "items": [
+      "Integrity and ethical values: code of conduct",
+      "Oversight by those charged with governance",
+      "Organisational structure and assignment of authority",
+      "Commitment to competence: hiring, training",
+      "Accountability: performance measures, incentives"
+     ],
+     "say": "The control environment is the foundation, sometimes called the tone at the top. It includes how management communicates and enforces integrity and ethical values; oversight by those charged with governance, independent of management; the organisational structure, and how authority and responsibility are assigned; the commitment to competence, in hiring and training; and how individuals are held accountable. A strong control environment doesn't prevent misstatements on its own, but a weak one can undermine every other control. If the managing director routinely overrides procedures, staff learn that controls don't matter."
+    },
+    {
+     "type": "compare",
+     "heading": "Brindley's five components",
+     "cols": [
+      "Assessment",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Control environment",
+       "Weak",
+       "Executive chair; no committees"
+      ],
+      [
+       "Risk assessment",
+       "Informal",
+       "Only Ironbridge's register"
+      ],
+      [
+       "Monitoring",
+       "Weak",
+       "No internal audit; profit only"
+      ],
+      [
+       "Information system",
+       "New, unproven",
+       "ERP live 1 October"
+      ],
+      [
+       "Control activities",
+       "Mixed",
+       "Gaps at warehouse"
+      ]
+     ],
+     "say": "Let's assess Brindley. The control environment is weak: an executive chair who's also the majority owner, no audit committee, and a finance director whose bonus depends on profit. The risk assessment process is informal: the only risk register is the one Ironbridge asks for. Monitoring is weak: there's no internal audit function, and the board reviews only monthly profit, not whether controls are working. The information system is new and unproven: the ERP went live in October. And control activities are mixed: purchases approval looks reasonable, but there are clear gaps at the Brierley Hill warehouse."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each of these Brindley features into one of the five components of internal control. One: a code of ethics signed by all staff. Two: the board's review of monthly reports on overdue reconciliations. Three: the ERP's sales order module. Four: the finance director's approval of payments over twenty thousand dollars. Five: Ironbridge's quarterly risk register. Pause the video.",
+    "One, the code of ethics, is part of the control environment: it communicates integrity and ethical values. Two, the board reviewing reports on overdue reconciliations, is monitoring: checking whether controls are being performed. Three, the ERP sales order module, is part of the information system: how transactions are initiated and recorded. Four, approval of payments over twenty thousand, is a control activity: an authorisation control. And five, Ironbridge's risk register, is part of the entity's risk assessment process."
+   ]
+  },
+  {
+   "open": "Topic three: control activities. Syllabus C1b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Types of control activity",
+     "rows": [
+      [
+       "Authorisation and approval",
+       "Credit limits; payment approval"
+      ],
+      [
+       "Reconciliations",
+       "Bank, payables, receivables control"
+      ],
+      [
+       "Verifications",
+       "Invoice v order v goods received"
+      ],
+      [
+       "Physical or logical controls",
+       "Locks, passwords, counts"
+      ],
+      [
+       "Segregation of duties",
+       "Authorise, record, custody apart"
+      ],
+      [
+       "Information processing",
+       "Edit checks, matching (see topic 6)"
+      ]
+     ],
+     "say": "Control activities are the policies and procedures that help make sure management's directives are carried out. ISA 315 groups them as: authorisations and approvals, such as approval of credit limits or payments; reconciliations, comparing two or more data elements, like the bank reconciliation or the receivables control account; verifications, comparing items with each other or with policy, like matching a supplier invoice to the order and goods received note; physical or logical controls over assets, like locked stores, passwords, and periodic counts compared with records; and segregation of duties.",
+     "cols": [
+      "Brindley example"
+     ]
+    },
+    {
+     "type": "define",
+     "big": "Segregation of duties",
+     "sub": [
+      "Assign different people the responsibilities of authorising transactions, recording transactions,",
+      "and maintaining custody of assets, so no single person can both commit and conceal an error or fraud"
+     ],
+     "say": "Segregation of duties deserves special attention. It means assigning different people the responsibilities of authorising transactions, recording them, and maintaining custody of the related assets. The aim is to reduce the opportunity for any one person to both commit and conceal errors or fraud in the normal course of their duties. At Brindley's Brierley Hill warehouse, the manager receives batteries, stores them, despatches them, and updates the inventory records. He has custody and recording together, so he could take batteries and adjust the records to hide it. That's exactly the risk raised in the anonymous email."
+    },
+    {
+     "type": "compare",
+     "heading": "Direct and indirect; preventive and detective",
+     "cols": [
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Direct",
+       "Address a specific risk",
+       "Three-way match"
+      ],
+      [
+       "Indirect",
+       "Support other controls",
+       "Board oversight, IT access"
+      ],
+      [
+       "Preventive",
+       "Stop misstatements occurring",
+       "Credit check before sale"
+      ],
+      [
+       "Detective",
+       "Find and correct afterwards",
+       "Monthly reconciliation"
+      ]
+     ],
+     "say": "Controls can be classified in two other ways. Direct controls are precise enough to address a specific risk of misstatement, like three-way matching of purchase invoices. Indirect controls support other controls, like the control environment or general IT controls. Controls can also be preventive, stopping misstatements before they happen, like a credit check before accepting an order, or detective, finding and correcting misstatements afterwards, like a monthly supplier statement reconciliation. A good system has both."
+    }
+   ],
+   "act": [
+    "Activity time. Identify the type of control in each case. One: the sales director approves credit limits for new bike shops. Two: the financial controller reconciles the bank account monthly. Three: the battery store is locked, and only two people have keys. Four: one clerk raises purchase orders, and a different clerk processes payments. Pause the video.",
+    "One is authorisation: approval of credit limits before credit is extended, a preventive control. Two is a reconciliation, a detective control: it finds errors and unauthorised transactions after they've occurred. Three is a physical control over assets: it restricts access to valuable batteries. And four is segregation of duties: the person who initiates a purchase isn't the person who pays for it, so one person can't create and pay a fictitious order."
+   ]
+  },
+  {
+   "open": "Topic four: recording systems: narrative notes, flowcharts and questionnaires. Syllabus C2a.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Narrative notes and flowcharts",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Narrative notes",
+       "Simple; flexible; any system",
+       "Long; hard to follow; gaps hidden"
+      ],
+      [
+       "Flowcharts",
+       "Visual; shows flow and segregation",
+       "Slow to draw; hard to amend"
+      ]
+     ],
+     "say": "The auditor must document its understanding of the system. There are three main methods. Narrative notes describe the system in words. They're simple to record and can describe any system, but for complex systems they become long and hard to follow, and missing controls are hard to spot. Flowcharts show the system as a diagram, with documents and the flow of information between departments. They're easy to follow, show segregation of duties well, and make gaps visible, but they take time to draw, need skill, and are awkward to update when the system changes."
+    },
+    {
+     "type": "compare",
+     "heading": "Questionnaires",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "ICQ",
+       "Comprehensive; quick; standard",
+       "Mechanical; may miss unusual controls"
+      ],
+      [
+       "ICEQ",
+       "Targets key control objectives",
+       "Harder to draft; still mechanical"
+      ]
+     ],
+     "say": "Questionnaires are the third method. An internal control questionnaire, or ICQ, asks a series of questions about whether specific controls exist, usually needing a yes or no answer, where no indicates a weakness. An internal control evaluation questionnaire, or ICEQ, asks whether key control objectives could fail, for example, can liabilities be incurred but not recorded? ICQs are comprehensive, quick to complete from standard templates, and make missing controls obvious. But they can be answered mechanically, they may not fit unusual systems, the client may overstate how controls work, and a yes doesn't prove the control operates."
+    },
+    {
+     "type": "table",
+     "heading": "Sample ICQ: purchases",
+     "rows": [
+      [
+       "Are purchase orders authorised before being placed?",
+       "Yes / No"
+      ],
+      [
+       "Are goods received notes raised for all deliveries?",
+       "Yes / No"
+      ],
+      [
+       "Are invoices matched to orders and GRNs?",
+       "Yes / No"
+      ],
+      [
+       "Are new suppliers approved by someone independent?",
+       "Yes / No"
+      ],
+      [
+       "Are supplier statements reconciled monthly?",
+       "Yes / No"
+      ]
+     ],
+     "say": "Here's what part of an ICQ for Brindley's purchases cycle might look like. Are purchase orders authorised before being placed? Are goods received notes raised for all deliveries? Are invoices matched to orders and goods received notes? Are new suppliers approved by someone independent of the purchasing team? Are supplier statements reconciled monthly? Each no points to a possible deficiency for the auditor to evaluate.",
+     "cols": [
+      "Answer"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Confirming the record: walkthroughs",
+     "items": [
+      "Select one transaction",
+      "Follow it from initiation to the ledger",
+      "Inspect documents; observe controls; enquire",
+      "Confirms documentation accurate and controls implemented",
+      "Doesn't show controls operated all year"
+     ],
+     "say": "However the system is recorded, the auditor must confirm the record is accurate and that controls have been implemented. The usual way is a walkthrough: selecting a transaction and following it through the system from initiation to the general ledger, inspecting documents, observing controls and asking staff what they do. A walkthrough confirms design and implementation at a point in time. It doesn't show that the control operated throughout the year: that needs tests of controls, which we'll see in Lecture 8."
+    }
+   ],
+   "act": [
+    "Activity time. Recommend how Hollins Webb should document Brindley's purchases cycle in the new ERP system, and explain why. Pause the video.",
+    "A combination works best. Flowcharts would show how purchase orders, goods received notes and invoices flow through the ERP and between departments, and make segregation of duties clear. A standard ICQ would make sure no key control is missed, such as approval of new suppliers. Narrative notes could supplement the flowchart where an explanation is needed, such as how the ERP handles price differences. Then Sam should perform a walkthrough of one purchase from order to payment, to confirm the documentation is accurate and the controls exist, since the system is new and staff may not be following the designed procedures."
+   ]
+  },
+  {
+   "open": "Topic five: evaluating deficiencies, and the limitations of internal control. Syllabus C2b and C2c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Deficiency and significant deficiency (ISA 265)",
+     "cols": [
+      "Definition",
+      "Brindley"
+     ],
+     "rows": [
+      [
+       "Deficiency",
+       "Control missing, or can't prevent or detect",
+       "Price changes not reviewed"
+      ],
+      [
+       "Significant deficiency",
+       "Merits TCWG's attention",
+       "Super-user access for all"
+      ]
+     ],
+     "say": "ISA 265 defines a deficiency in internal control as existing when a control is designed, implemented or operated in such a way that it's unable to prevent, or detect and correct, misstatements on a timely basis; or when a control necessary to do so is missing. A significant deficiency is a deficiency, or combination of deficiencies, that in the auditor's professional judgement is of sufficient importance to merit the attention of those charged with governance."
+    },
+    {
+     "type": "table",
+     "heading": "Factors in judging significance",
+     "rows": [
+      [
+       "Likelihood",
+       "Could it lead to material misstatement?"
+      ],
+      [
+       "Magnitude",
+       "How big could the misstatement be?"
+      ],
+      [
+       "Fraud",
+       "Is the asset or area susceptible to fraud?"
+      ],
+      [
+       "Subjectivity",
+       "Complex or judgemental area?"
+      ],
+      [
+       "Compensating controls",
+       "Do other controls cover it?"
+      ],
+      [
+       "Frequency",
+       "Has it already caused errors?"
+      ]
+     ],
+     "say": "Which deficiencies are significant? It's a matter of judgement. The auditor considers: the likelihood that the deficiency will lead to material misstatement; the potential magnitude; how susceptible the asset or liability is to loss or fraud; the subjectivity and complexity of the amounts involved; whether other controls compensate; and whether exceptions have already been found. At Brindley, three deficiencies look significant: the unreconciled ERP migration, which affects every balance; super-user access for all finance staff, which allows unauthorised changes; and the lack of segregation at Brierley Hill, where the inventory is material and there's an allegation of theft.",
+     "cols": [
+      "Question"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Limitations of internal control",
+     "items": [
+      "Human error and mistakes in judgement",
+      "Collusion between two or more people",
+      "Management override",
+      "Cost of controls v benefit",
+      "Controls designed for routine, not unusual, transactions",
+      "Controls may become outdated"
+     ],
+     "say": "Even a well-designed system has inherent limitations. Human judgement can be faulty, and people make mistakes, through tiredness or misunderstanding. Controls can be circumvented by collusion between two or more people, which defeats segregation of duties. Management can override controls, for example by posting manual journals. The cost of a control shouldn't exceed its benefit, so some risks are accepted. Controls are designed for routine transactions, so unusual transactions may slip through. And controls can become outdated as the business changes, as Brindley's did when it opened a second site. That's why internal control only gives reasonable assurance, and why the auditor always does some substantive work."
+    }
+   ],
+   "act": [
+    "Activity time. Evaluate whether the arrangements at the Brierley Hill warehouse are a significant deficiency. The manager receives, stores and despatches batteries, and updates the inventory records himself. Pause the video.",
+    "There's a clear deficiency: no segregation of duties between custody of inventory and recording it, so the manager could steal batteries and adjust the records to conceal it, or errors could go undetected. Is it significant? The likelihood of misstatement is real, given the anonymous email. The magnitude could be large: inventory is nine point eight million dollars, much of it high-value batteries at Brierley Hill. Batteries are portable and easy to sell, so they're highly susceptible to theft. And there's no compensating control, such as independent counts. So in my judgement, it's a significant deficiency, and must be communicated in writing to those charged with governance."
+   ]
+  },
+  {
+   "open": "Topic six: general IT controls and information processing controls. Syllabus C3a.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Two levels of IT control",
+     "cols": [
+      "Scope",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "General IT controls",
+       "The whole IT environment",
+       "Systems run reliably and securely"
+      ],
+      [
+       "Information processing",
+       "Individual applications, transactions",
+       "Complete, accurate, valid data"
+      ]
+     ],
+     "say": "With most controls now automated, ISA 315 distinguishes two levels. General IT controls are controls over the IT processes that support the continued proper operation of the IT environment, including the effective functioning of information processing controls and the integrity of information. Information processing controls, often called application controls, relate to the processing of information in IT applications, and directly address risks to the integrity of individual transactions. General IT controls are indirect controls; processing controls are often direct."
+    },
+    {
+     "type": "table",
+     "heading": "General IT controls",
+     "rows": [
+      [
+       "Access security",
+       "Passwords; role-based rights; leavers removed"
+      ],
+      [
+       "Program change",
+       "Changes tested, approved, logged"
+      ],
+      [
+       "System development",
+       "New systems tested; users trained"
+      ],
+      [
+       "Data migration",
+       "Reconcile old and new balances"
+      ],
+      [
+       "Operations",
+       "Backups; disaster recovery; job monitoring"
+      ],
+      [
+       "Physical",
+       "Server room locked; environmental controls"
+      ]
+     ],
+     "say": "General IT controls include: access security, such as unique passwords, user access rights restricted according to job role, and prompt removal of leavers; program change controls, so changes are tested, approved and logged before going live; system development controls, so new systems are tested and users trained; data migration controls, such as reconciling balances between old and new systems; IT operations controls, like regular backups, a tested disaster recovery plan, and monitoring of processing; and physical controls over hardware.",
+     "cols": [
+      "Examples"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Information processing controls",
+     "rows": [
+      [
+       "Input: validity",
+       "Customer must exist on master file"
+      ],
+      [
+       "Input: range/limit",
+       "Hours worked < 60 a week"
+      ],
+      [
+       "Input: sequence",
+       "Missing or duplicate invoice numbers flagged"
+      ],
+      [
+       "Processing: matching",
+       "Automated three-way match"
+      ],
+      [
+       "Processing: control totals",
+       "Batch totals agree"
+      ],
+      [
+       "Output: exception reports",
+       "Reviewed and followed up"
+      ]
+     ],
+     "say": "Information processing controls include: input controls, such as validity checks, so a sales invoice is rejected for a customer not on the master file; range or limit checks, like rejecting more than sixty hours worked in a week; and sequence checks that flag missing or duplicate document numbers. Processing controls, like automated three-way matching of purchase orders, goods received notes and invoices, and control totals. And output controls, like exception reports that are reviewed and followed up. Processing controls only work if general IT controls are effective: if anyone can change the program or the master file, the matching control can be switched off.",
+     "cols": [
+      "Example"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Brindley's ERP: deficiencies and fixes",
+     "cols": [
+      "Deficiency",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "Migration",
+       "No reconciliation documented",
+       "Reconcile all balances; review"
+      ],
+      [
+       "Access",
+       "All finance staff are super-users",
+       "Role-based access; log super-users"
+      ],
+      [
+       "Changes",
+       "Consultant changes live system",
+       "Change control: test and approve"
+      ],
+      [
+       "Backups",
+       "Not tested since go-live",
+       "Test restore regularly"
+      ]
+     ],
+     "say": "Back to Brindley's ERP. The migration wasn't reconciled: Brindley should reconcile every migrated balance to the old system and have the reconciliation reviewed; Hollins Webb will need to test this too. All finance staff have super-user access: access should be restricted by role, with super-user rights limited to one or two IT staff and their activity logged and reviewed. The consultant changes the live system directly: introduce change control, with changes tested and approved. And backups haven't been tested since go-live: Brindley should test restoring data regularly."
+    }
+   ],
+   "act": [
+    "Activity time. List two general IT controls and two information processing controls that should exist in Brindley's new ERP system. Pause the video.",
+    "General IT controls: first, access rights based on job role, with each user having a unique password, and super-user access restricted to IT staff and logged. Second, change management: all changes to the ERP tested and approved before going live, with a log of changes. Others would be a reconciliation of migrated balances, and regular, tested backups. Information processing controls: first, automated three-way matching of purchase orders, goods received notes and invoices before payment. Second, a credit limit check that blocks sales orders for bike shops over their limit. Others would be sequence checks on invoice numbers and exception reports reviewed by the financial controller."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Brindley's new ERP. The ERP went live on the first of October 2026, replacing an old accounting package. Balances were migrated over a weekend by Joanna Pike and an external consultant, and no reconciliation of the migrated balances was documented. All finance staff have super-user access, so they can fix problems quickly. At Brierley Hill, the warehouse manager receives, stores and despatches batteries, and updates the inventory records. The board has no internal audit function, and reviews only monthly profit. Four questions.",
+  "Question one: Hollins Webb must understand internal control because ISA 315 requires it; it helps identify where misstatements could occur and assess control risk; it informs the decision whether to rely on controls; it helps design further procedures; and it identifies deficiencies to report.",
+  "Question two: the five components. The control environment is weak: a dominant executive chair, no audit committee, and a profit-based finance director bonus. The risk assessment process is informal. Monitoring is weak: no internal audit, and the board reviews only profit. The information system is new, with an unreconciled migration. And control activities are mixed, with a clear segregation failure at the warehouse.",
+  "Question three: three deficiencies, all likely significant. The unreconciled migration means balances may be incomplete or inaccurate, affecting every area. Super-user access lets staff make unauthorised changes to data and controls, enabling fraud and error. And the warehouse manager has both custody and recording of inventory, enabling theft and concealment of a material, attractive asset. Each should be communicated in writing to those charged with governance.",
+  "Question four: general IT controls to recommend: reconcile all migrated balances, with independent review; restrict access by role and log and review super-user activity; introduce change control, with changes tested and approved; and implement and test regular backups and a disaster recovery plan."
+ ],
+ "case_a": [
+  "ISA 315; risks; control risk; reliance; design; deficiencies",
+  "Weak environment, informal risk assessment, weak monitoring, new system, gaps",
+  "Migration, super-user access, warehouse segregation: significant",
+  "Reconcile migration; role-based access; change control; backups"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, five marks: describe the five components of an entity's system of internal control. Pause and plan your answer.",
+   "One mark for each component, described. The control environment: governance and management's attitudes, awareness and actions concerning internal control, including integrity and ethical values. The entity's risk assessment process: how it identifies, assesses and responds to business risks relevant to financial reporting. The entity's process to monitor the system of internal control: ongoing and separate evaluations, and correcting deficiencies. The information system and communication: how transactions are initiated, recorded, processed and reported, and how responsibilities are communicated. And control activities: controls over transactions, such as authorisation, reconciliations, verification, physical controls and segregation of duties."
+  ],
+  [
+   "Question two, four marks: explain the advantages and disadvantages of using internal control questionnaires to document systems. Pause the video.",
+   "Up to two marks for advantages: ICQs are comprehensive, so key controls are less likely to be missed; they're quick to prepare, using standard templates; and missing controls are obvious from the no answers. Up to two marks for disadvantages: they can be completed mechanically without real thought; they may not fit unusual or complex systems; staff may overstate how well controls work; and they show whether controls exist, not whether they operated effectively."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 7. One: the auditor must understand internal control on every audit, to identify risks, assess control risk, decide whether to rely on controls, and design procedures. Two: internal control has five components: the control environment, the risk assessment process, monitoring, the information system and communication, and control activities, and the control environment is the foundation. Three: the main control activities are authorisation, reconciliation, verification, physical controls and segregation of duties. Four: systems are recorded with narrative notes, flowcharts and questionnaires, and confirmed with walkthroughs. Five: a deficiency is a missing or failing control; a significant deficiency merits the attention of those charged with governance; and all controls have limits, like collusion and management override. And six: general IT controls protect the IT environment, while information processing controls check individual transactions. Next time: tests of controls in each cycle, and how to report deficiencies. Do the Lecture 7 exercises, and I'll see you in Lecture 8."
+}

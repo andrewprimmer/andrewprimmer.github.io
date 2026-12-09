@@ -1,0 +1,682 @@
+{
+ "meta": {
+  "n": 9,
+  "short": "Internal audit",
+  "title": "Internal audit",
+  "week": 9,
+  "ch": "C5a–C6e",
+  "part": "Internal control",
+  "summary": "When an organisation needs internal audit, how a good internal audit function is structured, how internal and external audit differ, the scope and limitations of internal audit, outsourcing, the main types of internal audit assignment including value for money and fraud investigations, and internal audit reports."
+ },
+ "videos": [
+  {
+   "id": "9.1",
+   "title": "Does Brindley need internal audit?",
+   "lecture": "Lecture 9 · Internal audit",
+   "take": "Size, complexity, control problems, risk, governance expectations and cost decide whether internal audit is needed",
+   "read": "Syllabus C5a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Before listing on AIM, Brindley's board asks: do we need an internal audit function?"
+    },
+    {
+     "type": "define",
+     "big": "Internal audit",
+     "sub": [
+      "An independent, objective assurance and consulting activity",
+      "that adds value and improves operations"
+     ],
+     "say": "Internal auditing is an independent, objective assurance and consulting activity designed to add value and improve an organisation's operations, by evaluating and improving risk management, control and governance."
+    },
+    {
+     "type": "list",
+     "heading": "Factors to consider",
+     "items": [
+      "Size and complexity: two sites, 260 staff",
+      "Control problems: ERP, warehouse",
+      "Changes: new systems, new sites",
+      "Fraud risk: anonymous allegation",
+      "Governance: listing, audit committee",
+      "Cost versus benefit"
+     ],
+     "say": "Factors include the size and complexity of the business, known control problems, recent changes like the ERP, fraud risks, governance expectations for listed companies, and cost versus benefit."
+    },
+    {
+     "type": "key",
+     "big": "Brindley: yes",
+     "sub": [
+      "New systems, theft allegation, listing:",
+      "a strong case for internal audit"
+     ],
+     "say": "For Brindley, with a new ERP, a theft allegation, weak monitoring and a planned listing, the case is strong."
+    },
+    {
+     "type": "key",
+     "big": "Governance codes",
+     "sub": [
+      "Audit committee reviews the need",
+      "for internal audit every year"
+     ],
+     "say": "Under the UK Code, if there's no internal audit function, the audit committee should consider annually whether one is needed, and explain its reasons in the annual report."
+    },
+    {
+     "type": "quiz",
+     "q": "Which factor most strongly suggests Brindley needs internal audit?",
+     "opts": [
+      "Profit fell 18%",
+      "Control problems with the new ERP and the warehouse",
+      "Ellen owns 60%",
+      "It sells online"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which factor most strongly suggests Brindley needs an internal audit function? Pause and pick.",
+     "reveal": "It's B. Known control problems are a key reason to have internal audit monitoring controls."
+    }
+   ]
+  },
+  {
+   "id": "9.2",
+   "title": "Best practice for internal audit",
+   "lecture": "Lecture 9 · Internal audit",
+   "take": "Independent of management, reporting to the audit committee, with enough resources and an approved charter",
+   "read": "Syllabus C5b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley appoints Omar Haddad as head of internal audit. How should the function be set up?"
+    },
+    {
+     "type": "list",
+     "heading": "Best practice",
+     "items": [
+      "Reports to the audit committee, not the FD",
+      "Charter sets purpose, authority, scope",
+      "Unrestricted access to records and people",
+      "Adequate resources and skills",
+      "Risk-based annual plan",
+      "Follows professional standards (IIA)"
+     ],
+     "say": "Best practice: the head of internal audit reports functionally to the audit committee, not the finance director. A charter sets purpose, authority and scope. It has unrestricted access, enough resources and skills, a risk-based plan, and follows the Institute of Internal Auditors' standards."
+    },
+    {
+     "type": "key",
+     "big": "Independence",
+     "sub": [
+      "Don't audit areas you manage;",
+      "rotate staff; no operational role"
+     ],
+     "say": "Independence matters. Internal auditors shouldn't audit areas they manage or used to work in, and shouldn't take operational roles."
+    },
+    {
+     "type": "key",
+     "big": "Brindley's plan",
+     "sub": [
+      "Omar to report to Joanna Pike:",
+      "a threat to independence"
+     ],
+     "say": "Brindley plans for Omar to report to Joanna Pike. That's a threat: he'd be auditing the finance director's own area. He should report to the audit committee."
+    },
+    {
+     "type": "quiz",
+     "q": "To whom should Omar Haddad report?",
+     "opts": [
+      "Joanna Pike, FD",
+      "The audit committee",
+      "Hollins Webb",
+      "The warehouse manager"
+     ],
+     "answer": 1,
+     "say": "Quick check. To whom should the head of internal audit report? Pause and pick.",
+     "reveal": "It's B. Reporting to the audit committee protects independence."
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "title": "Internal v external audit",
+   "lecture": "Lecture 9 · Internal audit",
+   "take": "External auditors report to shareholders on the accounts; internal auditors report to management and the audit committee on controls and operations",
+   "read": "Syllabus C5c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Omar Haddad and Grace Okafor both call themselves auditors. How do their jobs differ?"
+    },
+    {
+     "type": "compare",
+     "heading": "Internal and external audit",
+     "cols": [
+      "Internal audit",
+      "External audit"
+     ],
+     "rows": [
+      [
+       "Objective",
+       "Improve controls, operations",
+       "Opinion on accounts"
+      ],
+      [
+       "Reports to",
+       "Management, audit committee",
+       "Shareholders"
+      ],
+      [
+       "Scope",
+       "Set by management",
+       "Set by law and ISAs"
+      ],
+      [
+       "Appointed by",
+       "Management or committee",
+       "Shareholders"
+      ],
+      [
+       "Independence",
+       "Employee of company",
+       "Independent of company"
+      ]
+     ],
+     "say": "Internal audit aims to improve controls and operations, and reports to management and the audit committee, with a scope set by them. External audit gives an opinion on the accounts to shareholders, with a scope set by law and ISAs. Internal auditors are usually employees; external auditors must be independent."
+    },
+    {
+     "type": "key",
+     "big": "Working together",
+     "sub": [
+      "External auditor may use",
+      "internal audit's work (ISA 610)"
+     ],
+     "say": "They can work together: the external auditor may use internal audit's work, under ISA 610, as we'll see in Lecture 13."
+    },
+    {
+     "type": "key",
+     "big": "Not a substitute",
+     "sub": [
+      "Internal audit doesn't replace",
+      "the statutory audit"
+     ],
+     "say": "But internal audit doesn't replace the statutory audit."
+    },
+    {
+     "type": "quiz",
+     "q": "Who appoints the external auditor of a company?",
+     "opts": [
+      "The head of internal audit",
+      "The shareholders",
+      "The audit committee alone",
+      "The finance director"
+     ],
+     "answer": 1,
+     "say": "Quick check. Who appoints the external auditor? Pause and pick.",
+     "reveal": "It's B. The shareholders, though the audit committee recommends."
+    }
+   ]
+  },
+  {
+   "id": "9.4",
+   "title": "Scope, limitations and outsourcing",
+   "lecture": "Lecture 9 · Internal audit",
+   "take": "Internal audit can review almost anything, but has limits; outsourcing brings expertise at a cost",
+   "read": "Syllabus C6a, C6b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley could build its own team or hire a firm. What are the trade-offs?"
+    },
+    {
+     "type": "list",
+     "heading": "Scope",
+     "items": [
+      "Monitor and evaluate controls",
+      "Risk management review",
+      "Value for money",
+      "Compliance with laws and policies",
+      "Fraud investigation",
+      "Special projects"
+     ],
+     "say": "Internal audit's scope can cover monitoring controls, reviewing risk management, value for money, compliance, fraud investigations and special projects."
+    },
+    {
+     "type": "list",
+     "heading": "Limitations",
+     "items": [
+      "Not fully independent: employees",
+      "Scope set by management",
+      "Limited resources",
+      "Reports may be ignored"
+     ],
+     "say": "Its limitations: internal auditors are employees, so not fully independent; management may limit its scope; resources may be small; and its recommendations may be ignored."
+    },
+    {
+     "type": "compare",
+     "heading": "Outsourcing",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Skills",
+       "Specialist expertise",
+       "Less knowledge of business"
+      ],
+      [
+       "Cost",
+       "Pay for what you use",
+       "Can be expensive"
+      ],
+      [
+       "Independence",
+       "More independent",
+       "Threat if same as external auditor"
+      ],
+      [
+       "Flexibility",
+       "Scale up or down",
+       "Less control over staff"
+      ]
+     ],
+     "say": "Outsourcing gives access to specialists, flexible costs and more independence. But the provider knows less about the business, may cost more, and if it's also the external auditor, there's a self-review threat."
+    },
+    {
+     "type": "quiz",
+     "q": "Brindley asks Hollins Webb to provide internal audit. The main concern is…",
+     "opts": [
+      "Cost",
+      "Self-review threat to the external audit",
+      "Hollins Webb lacks staff",
+      "Internal audit is illegal"
+     ],
+     "answer": 1,
+     "say": "Quick check. Brindley asks Hollins Webb, its external auditor, to provide internal audit. What's the main concern? Pause and pick.",
+     "reveal": "It's B. The external auditor would be relying on its own internal audit work: a self-review threat."
+    }
+   ]
+  },
+  {
+   "id": "9.5",
+   "title": "Internal audit assignments",
+   "lecture": "Lecture 9 · Internal audit",
+   "take": "Value for money, IT, financial, regulatory compliance, fraud investigations and customer experience",
+   "read": "Syllabus C6c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Omar's first year plan has six assignments. What kind of work is each?"
+    },
+    {
+     "type": "compare",
+     "heading": "Assignment types",
+     "cols": [
+      "Purpose",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Value for money",
+       "Economy, efficiency, effectiveness",
+       "Battery purchasing"
+      ],
+      [
+       "IT",
+       "Controls over systems",
+       "ERP access review"
+      ],
+      [
+       "Financial",
+       "Controls and records",
+       "Payables processes"
+      ],
+      [
+       "Compliance",
+       "Laws and policies",
+       "Product safety rules"
+      ],
+      [
+       "Fraud",
+       "Investigate suspicions",
+       "Brierley Hill theft"
+      ]
+     ],
+     "say": "Value for money audits look at economy, efficiency and effectiveness, like battery purchasing. IT audits review system controls, like ERP access. Financial audits test controls and records. Compliance audits check laws and policies, like product safety. And fraud investigations follow up suspicions, like the Brierley Hill allegation."
+    },
+    {
+     "type": "formula",
+     "heading": "Value for money: the three Es",
+     "big": "Economy · Efficiency · Effectiveness",
+     "sub": [
+      "Spend less · Get more out · Achieve the goal"
+     ],
+     "say": "Value for money has three Es: economy, buying inputs at the lowest cost for the quality; efficiency, maximising outputs for inputs; and effectiveness, achieving the objectives."
+    },
+    {
+     "type": "key",
+     "big": "Customer experience",
+     "sub": [
+      "Reviews returns, complaints,",
+      "online service times"
+     ],
+     "say": "A customer experience audit could review returns, complaints and response times for Brindley's online customers."
+    },
+    {
+     "type": "quiz",
+     "q": "Checking whether Brindley gets batteries at the best price for the required quality tests…",
+     "opts": [
+      "Efficiency",
+      "Economy",
+      "Effectiveness",
+      "Compliance"
+     ],
+     "answer": 1,
+     "say": "Quick check. Checking whether Brindley buys batteries at the best price for the required quality tests which E? Pause and pick.",
+     "reveal": "It's B, economy: minimising the cost of inputs without sacrificing quality."
+    }
+   ]
+  },
+  {
+   "id": "9.6",
+   "title": "Operational audits and reports",
+   "lecture": "Lecture 9 · Internal audit",
+   "take": "Operational audits review how well a part of the business runs; reports give findings and practical recommendations",
+   "read": "Syllabus C6d, C6e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Omar investigates the Brierley Hill warehouse. How should he report what he finds?"
+    },
+    {
+     "type": "define",
+     "big": "Operational internal audit",
+     "sub": [
+      "Reviews the efficiency, effectiveness and",
+      "controls of an operation or department"
+     ],
+     "say": "An operational internal audit reviews how well a department or process works: its efficiency, effectiveness and controls, not just financial records."
+    },
+    {
+     "type": "list",
+     "heading": "Internal audit report",
+     "items": [
+      "Terms of reference",
+      "Executive summary",
+      "Scope and work performed",
+      "Findings: deficiency and implication",
+      "Recommendations, priority, owner, deadline",
+      "Management responses"
+     ],
+     "say": "An internal audit report usually has terms of reference, an executive summary, scope and work performed, findings with their implications, prioritised recommendations with owners and deadlines, and management's responses."
+    },
+    {
+     "type": "key",
+     "big": "Good recommendations",
+     "sub": [
+      "Specific, practical, cost-effective,",
+      "with an owner and a date"
+     ],
+     "say": "Good recommendations are specific, practical, cost-effective, and have an owner and a deadline."
+    },
+    {
+     "type": "key",
+     "big": "Follow-up",
+     "sub": [
+      "Internal audit checks later",
+      "whether actions were taken"
+     ],
+     "say": "And internal audit follows up later to check whether actions were taken."
+    },
+    {
+     "type": "quiz",
+     "q": "Which belongs in the internal audit report rather than the external auditor's report?",
+     "opts": [
+      "Opinion on true and fair view",
+      "Prioritised recommendations with owners and deadlines",
+      "Basis for opinion",
+      "Key audit matters"
+     ],
+     "answer": 1,
+     "say": "Quick check. Which belongs in an internal audit report rather than the external auditor's report? Pause and pick.",
+     "reveal": "It's B. Internal audit reports are about improving operations."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "A football club has a referee in every match, appointed by the league. It also has its own coaches who review every game on video. What's the difference between the two jobs?",
+   "The referee (external audit) is independent and judges whether rules were followed, reporting to the league. The video coaches (internal audit) work for the club, look at how to improve performance, and report to the manager. Both watch the same game for different reasons."
+  ],
+  "acts": [
+   [
+    "Evaluate whether Brindley needs an internal audit function.",
+    "Yes: two sites and 260 staff; new ERP with control problems; theft allegation; weak monitoring; AIM listing and governance code expectations; Ironbridge's interest. Cost to consider, but benefits likely exceed it."
+   ],
+   [
+    "Recommend how Brindley's internal audit function should be structured.",
+    "Head reports functionally to the audit committee (administratively to MD, not FD); charter approved by committee; unrestricted access; enough staff and IT skills; risk-based plan; IIA standards; no operational duties."
+   ],
+   [
+    "Compare Omar Haddad's role with Grace Okafor's.",
+    "Objective, reporting line, scope, appointment, independence, legal basis, focus (controls and operations v accounts)."
+   ],
+   [
+    "Evaluate outsourcing Brindley's internal audit to a specialist firm, and to Hollins Webb.",
+    "Specialist: expertise, flexible, independent; but cost, less business knowledge. Hollins Webb: self-review threat; for a listed client largely prohibited; safeguards or decline."
+   ],
+   [
+    "Classify Omar's planned assignments: battery purchasing prices; ERP user access; Brierley Hill theft; compliance with battery safety rules; time taken to answer online queries.",
+    "Value for money (economy); IT; fraud investigation; regulatory compliance; customer experience."
+   ],
+   [
+    "Draft the structure of Omar's report on the Brierley Hill warehouse.",
+    "Terms of reference; executive summary; scope and work; findings (segregation, counts, adjustments, CCTV); recommendations prioritised with owners and dates; management responses; follow-up date."
+   ]
+  ],
+  "case": [
+   "Internal audit at Brindley",
+   "In January 2027 Brindley appoints Omar Haddad as head of internal audit, with one assistant. He will report to Joanna Pike, and his first-year plan was drawn up by Marcus Reid. Ironbridge suggests outsourcing instead, perhaps to Hollins Webb. Omar's planned assignments: a review of battery purchasing prices; an ERP user access review; investigation of the Brierley Hill theft allegation; compliance with product safety rules; and online customer response times.",
+   [
+    "Explain the factors Brindley should have considered in deciding whether it needs internal audit.",
+    "Evaluate the proposed structure and recommend improvements.",
+    "Compare internal and external audit.",
+    "Discuss the advantages and disadvantages of outsourcing, including to Hollins Webb.",
+    "Classify Omar's assignments and describe the value for money review."
+   ],
+   "Factors: size, complexity, control problems, change, fraud risk, governance and listing, cost/benefit. Structure: reporting to FD and plan by MD threaten independence; report to audit committee, committee approves risk-based plan; more resources. Comparison: objective, reporting, scope, appointment, independence. Outsourcing: expertise v cost and knowledge; Hollins Webb self-review. Assignments: VFM, IT, fraud, compliance, customer experience; 3Es for battery purchasing."
+  ],
+  "exam": [
+   [
+    "Describe the factors a company should consider when deciding whether to establish an internal audit function.",
+    4,
+    "1 mark each: size and complexity; number and nature of control problems; changes in systems or structure; fraud risk; cost versus benefit; governance and regulatory requirements; management's need for assurance; existing monitoring."
+   ],
+   [
+    "Explain FOUR differences between internal and external audit.",
+    4,
+    "1 mark each: objective (improve operations v opinion on accounts); reporting (management/committee v shareholders); scope (set by management v law/ISAs); appointment (management v shareholders); independence (employees v independent); legal requirement."
+   ]
+  ],
+  "outcomes": [
+   "Explain the factors in deciding whether internal audit is needed",
+   "Describe best practice in structuring internal audit",
+   "Compare internal and external audit",
+   "Explain the scope and limitations of internal audit and outsourcing",
+   "Describe types of internal audit assignment, including value for money",
+   "Explain operational audits and the format of internal audit reports"
+  ],
+  "take": [
+   "Need depends on size, risk, controls, cost",
+   "Report to the audit committee, not the FD",
+   "Internal improves; external gives an opinion",
+   "Outsourcing: expertise v cost; not the external auditor",
+   "VFM: economy, efficiency, effectiveness",
+   "Reports: findings, prioritised recommendations, follow-up"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Factor in favour of internal audit at Brindley?",
+   "cats": [
+    "In favour",
+    "Not relevant"
+   ],
+   "items": [
+    [
+     "New ERP with control problems",
+     0
+    ],
+    [
+     "Theft allegation at a warehouse",
+     0
+    ],
+    [
+     "The company sells bikes in three colours",
+     1
+    ],
+    [
+     "Planned AIM listing",
+     0
+    ],
+    [
+     "The auditor's office is in Birmingham",
+     1
+    ]
+   ],
+   "why": "Complexity, control problems, fraud risk and governance drive the need.",
+   "video": "9.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which arrangement best protects internal audit's independence?",
+   "opts": [
+    "Reports to the finance director",
+    "Reports to the audit committee",
+    "Plan set by the managing director",
+    "Staff rotate from finance"
+   ],
+   "a": 1,
+   "why": "Functional reporting to the audit committee.",
+   "video": "9.2"
+  },
+  {
+   "type": "sort",
+   "q": "Internal or external audit?",
+   "cats": [
+    "Internal",
+    "External"
+   ],
+   "items": [
+    [
+     "Opinion on the financial statements",
+     1
+    ],
+    [
+     "Scope set by management",
+     0
+    ],
+    [
+     "Appointed by shareholders",
+     1
+    ],
+    [
+     "Reviews value for money",
+     0
+    ],
+    [
+     "Required by law for most companies",
+     1
+    ]
+   ],
+   "why": "Different objectives, reporting and appointment.",
+   "video": "9.3"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is a DISADVANTAGE of outsourcing internal audit?",
+   "opts": [
+    "Access to specialist skills",
+    "Flexible cost",
+    "Less knowledge of the business",
+    "Greater independence"
+   ],
+   "a": 2,
+   "why": "An outside provider may not understand the business as well.",
+   "video": "9.4"
+  },
+  {
+   "type": "match",
+   "q": "Match each assignment to its type.",
+   "pairs": [
+    [
+     "Battery purchase prices",
+     "Value for money"
+    ],
+    [
+     "ERP user access review",
+     "IT audit"
+    ],
+    [
+     "Brierley Hill theft allegation",
+     "Fraud investigation"
+    ],
+    [
+     "Battery safety rules",
+     "Regulatory compliance"
+    ],
+    [
+     "Online query response times",
+     "Customer experience"
+    ]
+   ],
+   "why": "Each assignment type has a different focus.",
+   "video": "9.5"
+  },
+  {
+   "type": "match",
+   "q": "Match each E to its meaning.",
+   "pairs": [
+    [
+     "Economy",
+     "Lowest cost inputs of the right quality"
+    ],
+    [
+     "Efficiency",
+     "Most output for the inputs"
+    ],
+    [
+     "Effectiveness",
+     "Achieving the objectives"
+    ]
+   ],
+   "why": "The three Es of value for money.",
+   "video": "9.5"
+  },
+  {
+   "type": "order",
+   "q": "Put the sections of an internal audit report in a sensible order.",
+   "items": [
+    "Terms of reference",
+    "Executive summary",
+    "Scope and work performed",
+    "Findings",
+    "Recommendations",
+    "Management responses"
+   ],
+   "why": "Purpose, summary, work, findings, actions, responses.",
+   "video": "9.6"
+  },
+  {
+   "type": "mcq",
+   "q": "An operational internal audit focuses on…",
+   "opts": [
+    "The true and fair view",
+    "How efficiently and effectively a process or department runs",
+    "Tax compliance only",
+    "Share capital"
+   ],
+   "a": 1,
+   "why": "Operational audits review operations, not just financial records.",
+   "video": "9.6"
+  }
+ ]
+}

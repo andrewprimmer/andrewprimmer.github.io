@@ -1,0 +1,637 @@
+{
+ "intro": "Welcome to Lecture 14, the final lecture of the course. We've accepted the Brindley engagement, planned it, tested controls and gathered evidence. Now we complete the audit and report. This lecture covers syllabus E3, written representations; E4, audit finalisation and the final review, including evaluating misstatements; and E5, the independent auditor's report: its elements, unmodified and modified opinions, and key audit matters, emphasis of matter and other matter paragraphs. It's June 2027, Ironbridge wants signed accounts, and the directors are refusing to correct two of Hollins Webb's adjustments.",
+ "outcomes": "By the end of this lecture you'll be able to explain the purpose and reliability of written representations, describe the overall review and evaluate uncorrected misstatements, describe the elements of the auditor's report and an unmodified opinion, explain the types of modified opinion and when each applies, explain key audit matters, emphasis of matter and other matter paragraphs, and apply the whole audit process to a scenario.",
+ "warmup": [
+  "Here's the warm-up. A food safety inspector checks three restaurant kitchens. The first is spotless, except for one fridge at the wrong temperature. The second has rats everywhere. The third won't let the inspector in. Should all three get the same report? Pause and think.",
+  "Of course not. The first gets 'good, except for the fridge'. The second fails outright. And for the third, the inspector can only say 'we can't give a view, because we weren't allowed in'. Those are, in audit terms, a qualified opinion, an adverse opinion, and a disclaimer of opinion. The auditor's report works in exactly the same way, as we'll see."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: written representations. Syllabus E3a to E3c.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Written representations (ISA 580)",
+     "sub": [
+      "A written statement by management provided to the auditor to confirm certain matters or to support other audit evidence.",
+      "They don't include the financial statements, assertions, or supporting books and records."
+     ],
+     "say": "ISA 580 defines a written representation as a written statement by management provided to the auditor to confirm certain matters or to support other audit evidence. It's usually a letter addressed to the auditor, signed by the managing director and finance director, and dated as near as practicable to, but not after, the date of the auditor's report. It covers all the periods in the report."
+    },
+    {
+     "type": "table",
+     "heading": "What's represented",
+     "rows": [
+      [
+       "Required (ISA 580)",
+       "Accounts prepared under the framework"
+      ],
+      [
+       "Required (ISA 580)",
+       "All information and access provided"
+      ],
+      [
+       "Required (ISA 580)",
+       "All transactions recorded and reflected"
+      ],
+      [
+       "Other ISAs",
+       "Fraud (240); laws (250); estimates (540)"
+      ],
+      [
+       "Other ISAs",
+       "Related parties (550); subsequent events (560)"
+      ],
+      [
+       "Other ISAs",
+       "Going concern plans (570); uncorrected misstatements (450)"
+      ],
+      [
+       "Specific",
+       "Intentions, e.g. Cargo launch; Ironbridge support"
+      ]
+     ],
+     "say": "Some representations are required by ISA 580: that management has fulfilled its responsibility for preparing the financial statements in line with the framework; that it has given the auditor all relevant information and access; and that all transactions have been recorded and reflected in the accounts. Other ISAs require more: on fraud, laws and regulations, accounting estimates, related parties, subsequent events, going concern plans, and the reasons uncorrected misstatements are immaterial. And the auditor may ask for specific representations where other evidence is limited, such as management's intention to launch the Cargo, which supports the capitalisation of development costs.",
+     "cols": [
+      "Representation"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Reliability and limitations",
+     "cols": [
+      "Strength",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Source",
+       "From people who know the facts",
+       "Internal; not independent"
+      ],
+      [
+       "Form",
+       "Written and signed",
+       "Self-serving: management judged"
+      ],
+      [
+       "Role",
+       "Confirms intentions, completeness",
+       "Never replaces other evidence"
+      ],
+      [
+       "Integrity",
+       "Reliable if management honest",
+       "Doubts undermine all of them"
+      ]
+     ],
+     "say": "How reliable are written representations? They come from the people who know the facts, and they're in writing, which is better than oral evidence. But they're internal and self-serving: management is confirming its own work. So ISA 580 says they're necessary information, but don't on their own provide sufficient appropriate evidence about any matter. If Joanna confirms that the warranty provision is adequate, that's useful, but Hollins Webb still needs the claims data, after-date claims and engineer's report. And if they're inconsistent with other evidence, or there are doubts about management's integrity, the auditor must reconsider the reliability of all the representations and evidence."
+    },
+    {
+     "type": "list",
+     "heading": "If representations are refused",
+     "items": [
+      "Discuss with management",
+      "Re-evaluate integrity of management",
+      "Effect on reliability of other evidence",
+      "Required representations refused: disclaim",
+      "Other refused: consider effect on opinion"
+     ],
+     "say": "What if management refuses? The auditor discusses the matter, re-evaluates management's integrity, and considers the effect on the reliability of other representations and evidence. If management refuses one of the required representations, or the auditor concludes they're unreliable, ISA 580 requires the auditor to disclaim an opinion, because the effect could be pervasive. At Brindley, Joanna has refused to confirm that all related party transactions have been disclosed. That's required by ISA 550, so Hollins Webb must find out why, discuss it with the board, and consider whether there are undisclosed related party transactions. If the refusal stands, the effect on the opinion could be severe."
+    }
+   ],
+   "act": [
+    "Activity time. List the written representations Hollins Webb should request from Brindley's directors, and explain the limitations of this evidence. Pause the video.",
+    "Required representations: the directors have prepared the accounts in line with IFRS; they've given Hollins Webb all relevant information and access; and all transactions are recorded. Other representations: they've disclosed all known fraud or suspected fraud, including the Brierley Hill allegation; all known non-compliance with laws, including the product safety issue; all related parties and transactions; all subsequent events; that significant estimates, like the warranty provision, are reasonable; their going concern plans, including Ironbridge's support; and their reasons for not correcting misstatements. Specific: the intention to launch the Cargo. Limitations: they're internal and self-serving, so can't replace other evidence; and if management's integrity is in doubt, they're unreliable."
+   ]
+  },
+  {
+   "open": "Topic two: the overall review, and evaluating misstatements. Syllabus E4a to E4d.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "The overall review",
+     "rows": [
+      [
+       "Analytical review",
+       "Final figures consistent with knowledge? (ISA 520)"
+      ],
+      [
+       "Compliance",
+       "IFRS and law: disclosure checklist"
+      ],
+      [
+       "Accounting policies",
+       "Appropriate, consistent, disclosed"
+      ],
+      [
+       "Presentation",
+       "Overall presentation, structure, content"
+      ],
+      [
+       "Other information",
+       "Consistent with the accounts? (ISA 720)"
+      ],
+      [
+       "Evidence",
+       "Sufficient and appropriate for each area?"
+      ],
+      [
+       "Review",
+       "Manager, partner and any EQR complete"
+      ],
+      [
+       "Up to date",
+       "Subsequent events, going concern, representations"
+      ]
+     ],
+     "say": "Before signing, the auditor steps back for an overall review. It performs final analytical procedures, required by ISA 520, to check the final accounts are consistent with its understanding of the business. It checks compliance with IFRS and company law, often using a disclosure checklist. It checks that accounting policies are appropriate, consistent and properly disclosed, and that the overall presentation is fair. It reads the other information in the annual report, like the directors' report, for consistency. It confirms that sufficient appropriate evidence has been obtained in every area. It makes sure the manager, partner and any engagement quality reviewer have completed their reviews. And it brings subsequent events, going concern and representations up to date. The overall review is important because individually sound pieces of evidence can still add up to accounts that are misleading as a whole.",
+     "cols": [
+      "Procedure"
+     ]
+    },
+    {
+     "type": "flow",
+     "heading": "Evaluating misstatements (ISA 450)",
+     "items": [
+      "Accumulate misstatements above 'clearly trivial'",
+      "Communicate to management; request correction",
+      "Reassess materiality",
+      "Evaluate uncorrected: individually and together",
+      "Communicate to TCWG; written representation"
+     ],
+     "say": "ISA 450 deals with misstatements. The auditor accumulates all misstatements found, except those that are clearly trivial. It communicates them to management on a timely basis and requests correction. Before evaluating, it reassesses materiality in the light of the final figures. Then it decides whether uncorrected misstatements are material, individually or in aggregate, considering their size, nature and circumstances. It communicates uncorrected misstatements and their effect to those charged with governance, and obtains a written representation about why management believes they're immaterial."
+    },
+    {
+     "type": "table",
+     "heading": "Brindley's misstatements",
+     "rows": [
+      [
+       "Draft profit before tax",
+       "$3.2m"
+      ],
+      [
+       "Chain write-down (corrected)",
+       "($990,000)"
+      ],
+      [
+       "Revised profit before tax",
+       "$2.2m (rounded)"
+      ],
+      [
+       "Revised materiality (5%)",
+       "$110,000"
+      ],
+      [
+       "Ridge battery NRV (uncorrected)",
+       "$180,000 = 164%"
+      ],
+      [
+       "Warranty shortfall (uncorrected)",
+       "$140,000 = 127%"
+      ],
+      [
+       "Total uncorrected",
+       "$320,000 = 291%"
+      ]
+     ],
+     "say": "Let's evaluate Brindley. Draft profit was three point two million. Brindley corrected the chain write-down of nine hundred and ninety thousand, bringing profit down to about two point two million. So materiality is reassessed: five per cent of two point two million is a hundred and ten thousand dollars. Two misstatements remain uncorrected. The Ridge battery write-down of a hundred and eighty thousand is a hundred and sixty-four per cent of materiality. The warranty shortfall of a hundred and forty thousand is a hundred and twenty-seven per cent. Each is material on its own, and together they're three hundred and twenty thousand, two hundred and ninety-one per cent of materiality. They'd also reduce profit by fifteen per cent, and bring interest cover closer to the covenant.",
+     "cols": [
+      "Amount"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Is it pervasive?",
+     "cols": [
+      "Brindley",
+      "Conclusion"
+     ],
+     "rows": [
+      [
+       "Confined?",
+       "Inventory and provisions only",
+       "Yes, specific elements"
+      ],
+      [
+       "Substantial part?",
+       "$320k of $36m assets",
+       "No"
+      ],
+      [
+       "Fundamental disclosure?",
+       "No",
+       "No"
+      ],
+      [
+       "Overall",
+       "Material, not pervasive",
+       "Qualified 'except for'"
+      ]
+     ],
+     "say": "Is it pervasive? ISA 705 says effects are pervasive if they're not confined to specific elements of the accounts; or, if confined, represent a substantial proportion of the accounts; or relate to disclosures fundamental to users' understanding. Brindley's misstatements are confined to inventory, cost of sales and provisions, they're a small part of the thirty-six million balance sheet, and they don't affect a fundamental disclosure. So they're material but not pervasive. If the directors won't correct them, the opinion will be qualified."
+    }
+   ],
+   "act": [
+    "Activity time. Hollins Webb's revised materiality is a hundred and ten thousand dollars. Uncorrected misstatements are a hundred and eighty thousand for the Ridge batteries, and a hundred and forty thousand for the warranty provision. Evaluate them and decide what Hollins Webb should do. Pause the video.",
+    "Each misstatement is individually material: a hundred and sixty-four per cent and a hundred and twenty-seven per cent of materiality. Together they're three hundred and twenty thousand, two hundred and ninety-one per cent. They overstate profit and net assets. They're confined to inventory and provisions, so they're not pervasive. Hollins Webb should first ask the directors again to correct them, explaining the effect on the report. It should communicate them to those charged with governance, the board, including the Ironbridge representative. If they're still not corrected, the opinion will be qualified on the grounds of material misstatement, and the basis for qualified opinion will describe and quantify both items."
+   ]
+  },
+  {
+   "open": "Topic three: the auditor's report, and the unmodified opinion. Syllabus E5a and E5b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Elements of the auditor's report (ISA 700)",
+     "rows": [
+      [
+       "Title",
+       "Independent auditor's report"
+      ],
+      [
+       "Addressee",
+       "To the members of Brindley Bikes Ltd"
+      ],
+      [
+       "Opinion",
+       "First section: true and fair view"
+      ],
+      [
+       "Basis for opinion",
+       "ISAs; independence; evidence sufficient"
+      ],
+      [
+       "Going concern",
+       "Conclusions, or material uncertainty section"
+      ],
+      [
+       "Key audit matters",
+       "Listed entities"
+      ],
+      [
+       "Other information",
+       "Read; consistent?"
+      ],
+      [
+       "Responsibilities",
+       "Management and TCWG; the auditor"
+      ],
+      [
+       "Signature, address, date",
+       "Engagement partner; firm; city"
+      ]
+     ],
+     "say": "ISA 700 sets out the elements of the auditor's report. A title that clearly indicates it's the report of an independent auditor. An addressee, normally the shareholders or members. Then the opinion section comes first, followed by the basis for opinion, which states the audit was conducted under ISAs, that the auditor is independent and has fulfilled its ethical responsibilities, and that the evidence obtained is sufficient and appropriate. Then, where relevant, going concern and key audit matters. A section on other information, such as the directors' report. The responsibilities of management and those charged with governance, including for going concern. The auditor's responsibilities, including a description of an audit. Other reporting responsibilities required by law. And the auditor's signature, address and the date.",
+     "cols": [
+      "Content"
+     ]
+    },
+    {
+     "type": "text",
+     "heading": "Unmodified opinion wording",
+     "paras": [
+      "Opinion: 'We have audited the financial statements of Brindley Bikes Ltd… In our opinion, the accompanying financial statements give a true and fair view of the financial position of the company as at 31 March 2027, and of its financial performance and its cash flows for the year then ended, in accordance with IFRS Accounting Standards.'"
+     ],
+     "say": "Here's the core of an unmodified opinion. We have audited the financial statements of Brindley Bikes Limited, which comprise the statement of financial position at thirty-one March 2027, and the statements of profit or loss, changes in equity and cash flows for the year then ended, and the notes. In our opinion, the accompanying financial statements give a true and fair view of the financial position of the company as at thirty-one March 2027, and of its financial performance and its cash flows for the year then ended, in accordance with IFRS Accounting Standards. The opinion is unmodified when the auditor concludes that the accounts are prepared, in all material respects, in accordance with the framework."
+    },
+    {
+     "type": "list",
+     "heading": "Dating the report",
+     "items": [
+      "Not before sufficient appropriate evidence obtained",
+      "Including evidence that all statements prepared",
+      "And that those with authority have approved them",
+      "Subsequent events procedures run to this date",
+      "Representations dated as near as possible, not after"
+     ],
+     "say": "The report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that all the statements have been prepared, and that those with the authority have taken responsibility for them, usually by the board approving them. The date matters: it's when the auditor's active subsequent events procedures end, and written representations are dated as close to it as possible, but not after it."
+    }
+   ],
+   "act": [
+    "Activity time. Outline the elements of an unmodified auditor's report for Brindley. Pause the video.",
+    "A title, Independent auditor's report. An addressee, the members of Brindley Bikes Limited. The opinion, first: that the financial statements give a true and fair view in accordance with IFRS Accounting Standards. The basis for opinion: the audit was conducted under ISAs, Hollins Webb is independent and has met its ethical responsibilities, and the evidence obtained is sufficient and appropriate. A section on going concern, where required. Key audit matters aren't required, as Brindley isn't listed. Other information. The responsibilities of the directors, and of the auditor. Any other legal reporting responsibilities. And David Hollins's signature, for and on behalf of Hollins Webb and Co, Birmingham, and the date."
+   ]
+  },
+  {
+   "open": "Topic four: modified opinions. Syllabus E5c and E5d.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "The ISA 705 grid",
+     "cols": [
+      "Material, not pervasive",
+      "Material and pervasive"
+     ],
+     "rows": [
+      [
+       "Material misstatement",
+       "Qualified opinion",
+       "Adverse opinion"
+      ],
+      [
+       "Unable to obtain evidence",
+       "Qualified opinion",
+       "Disclaimer of opinion"
+      ]
+     ],
+     "say": "ISA 705 covers modified opinions. There are two possible causes: the auditor concludes the financial statements are materially misstated; or the auditor is unable to obtain sufficient appropriate evidence, often called a limitation on scope. And there are two levels of severity: material but not pervasive, or material and pervasive. That gives a two by two grid. Material misstatement, not pervasive: a qualified opinion. Material misstatement, pervasive: an adverse opinion. Unable to obtain evidence, not pervasive: a qualified opinion. And unable to obtain evidence, pervasive: a disclaimer of opinion."
+    },
+    {
+     "type": "table",
+     "heading": "The wording",
+     "rows": [
+      [
+       "Qualified (misstatement)",
+       "'Except for the effects of the matter described…'"
+      ],
+      [
+       "Qualified (evidence)",
+       "'Except for the possible effects of the matter…'"
+      ],
+      [
+       "Adverse",
+       "'…do not give a true and fair view'"
+      ],
+      [
+       "Disclaimer",
+       "'We do not express an opinion…'"
+      ]
+     ],
+     "say": "The wording differs. A qualified opinion for misstatement says: except for the effects of the matter described in the basis for qualified opinion section, the financial statements give a true and fair view. For lack of evidence: except for the possible effects of the matter. An adverse opinion says: because of the significance of the matter, the financial statements do not give a true and fair view. And a disclaimer says: we do not express an opinion; because of the significance of the matter, we have not been able to obtain sufficient appropriate evidence to provide a basis for an audit opinion.",
+     "cols": [
+      "Key words"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Changes to the report",
+     "items": [
+      "Opinion heading: Qualified / Adverse / Disclaimer of opinion",
+      "'Basis for…' section describes the matter",
+      "Quantify the financial effect where practicable",
+      "Explain why evidence couldn't be obtained",
+      "Disclaimer: basis section and auditor's responsibilities amended"
+     ],
+     "say": "The report changes. The opinion heading becomes Qualified opinion, Adverse opinion, or Disclaimer of opinion. The basis section becomes Basis for qualified opinion, and so on, and describes the matter. For a misstatement, it quantifies the financial effect, if practicable, such as the effect on profit, inventory and provisions. For a lack of evidence, it explains why evidence couldn't be obtained. For a disclaimer, the statement that the auditor obtained sufficient appropriate evidence is removed, and the auditor's responsibilities section is amended."
+    },
+    {
+     "type": "text",
+     "heading": "Brindley: basis for qualified opinion",
+     "paras": [
+      "'Inventories are stated at $9.6m. This includes Ridge 2025 batteries carried at cost, $180,000 above their net realisable value. The warranty provision of $600,000 is understated by $140,000. Had these been corrected, profit before tax and net assets would each have been reduced by $320,000.'"
+     ],
+     "say": "Here's what Brindley's basis for qualified opinion might say. Inventories are carried at a figure that includes Ridge 2025 batteries at cost, which is a hundred and eighty thousand dollars above their net realisable value, contrary to IAS 2. And the warranty provision of six hundred thousand is understated by a hundred and forty thousand, contrary to IAS 37. Had these been corrected, profit before tax and net assets would each have been reduced by three hundred and twenty thousand dollars. The opinion then reads: except for the effects of the matters described in the basis for qualified opinion section, the financial statements give a true and fair view."
+    }
+   ],
+   "act": [
+    "Activity time. State the type of opinion in each case. One: uncorrected misstatements of three hundred and twenty thousand dollars, in inventory and provisions, with materiality of a hundred and ten thousand. Two: the auditor couldn't attend the only inventory count or verify inventory any other way, and inventory is sixty per cent of total assets. Three: the accounts are prepared on a going concern basis, but the company stopped trading in May and the bank has appointed receivers. Pause the video.",
+    "One: qualified, except for. It's a material misstatement, confined to specific balances, so not pervasive. Two: a disclaimer of opinion. It's an inability to obtain sufficient appropriate evidence, and inventory at sixty per cent of total assets affects a substantial part of the accounts, as well as cost of sales and profit, so it's pervasive. Three: adverse. Using the going concern basis when the company isn't a going concern is a material misstatement that affects the whole of the financial statements, so it's pervasive."
+   ]
+  },
+  {
+   "open": "Topic five: key audit matters, emphasis of matter and other matter paragraphs. Syllabus E5e.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Key audit matters (ISA 701)",
+     "cols": [
+      "Meaning",
+      "Example if Brindley listed"
+     ],
+     "rows": [
+      [
+       "What",
+       "Matters of most significance in the audit",
+       "Selected from TCWG matters"
+      ],
+      [
+       "Who",
+       "Listed entities; voluntary for others",
+       "After AIM listing"
+      ],
+      [
+       "Content",
+       "Why significant; how addressed",
+       "Recall provision; Cargo costs"
+      ],
+      [
+       "Not",
+       "A substitute for modification",
+       "No separate opinion on each"
+      ]
+     ],
+     "say": "Key audit matters, under ISA 701, are those matters that, in the auditor's professional judgement, were of most significance in the audit of the current period. They're selected from matters communicated to those charged with governance, considering areas of higher assessed risk, significant judgements, and significant events. They're required for listed entities, and can be included voluntarily for others. For each, the report explains why it was considered a key audit matter and how it was addressed in the audit. If Brindley were listed, likely key audit matters would be the warranty provision for the recall, and the capitalisation of Cargo development costs. Key audit matters aren't a substitute for a modified opinion, and they don't give separate opinions on individual items."
+    },
+    {
+     "type": "compare",
+     "heading": "Emphasis of matter (ISA 706)",
+     "cols": [
+      "Conditions",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Disclosed",
+       "Appropriately presented or disclosed",
+       "In the notes"
+      ],
+      [
+       "Fundamental",
+       "Fundamental to users' understanding",
+       "Major disaster; significant uncertainty"
+      ],
+      [
+       "Not",
+       "Material misstatement",
+       "Not instead of modification"
+      ],
+      [
+       "Wording",
+       "'Our opinion is not modified'",
+       "Refers to the note"
+      ]
+     ],
+     "say": "An emphasis of matter paragraph, under ISA 706, draws users' attention to a matter that's appropriately presented or disclosed in the financial statements, and that in the auditor's judgement is fundamental to users' understanding. Examples: the effect of a major catastrophe, like a fire that destroyed a main factory; an uncertainty about the outcome of major litigation; or early adoption of a new standard with a pervasive effect. The paragraph refers to the relevant note, and states that the opinion is not modified in respect of the matter. It must not be used where the matter is a key audit matter, or where there's a material misstatement. Going concern uncertainties have their own section, not an emphasis of matter."
+    },
+    {
+     "type": "compare",
+     "heading": "Other matter (ISA 706)",
+     "cols": [
+      "Conditions",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Not in accounts",
+       "Not presented or disclosed",
+       "Relevant to users"
+      ],
+      [
+       "Relevant",
+       "Understanding of audit or report",
+       "Prior year by other auditor"
+      ],
+      [
+       "Also",
+       "Restriction on distribution",
+       "Reports on two frameworks"
+      ],
+      [
+       "Brindley",
+       "Fenwick audited 2026",
+       "Unmodified opinion"
+      ]
+     ],
+     "say": "An other matter paragraph refers to a matter other than those presented or disclosed in the financial statements that, in the auditor's judgement, is relevant to users' understanding of the audit, the auditor's responsibilities or the auditor's report. The classic example applies to Brindley: the prior year's financial statements were audited by another auditor. The paragraph would say: the financial statements of Brindley Bikes Limited for the year ended thirty-one March 2026 were audited by another auditor, who expressed an unmodified opinion on those statements on a given date. Other examples include restrictions on the use of the report."
+    },
+    {
+     "type": "table",
+     "heading": "Brindley's final report",
+     "rows": [
+      [
+       "Opinion",
+       "Qualified: except for (inventory, warranty)"
+      ],
+      [
+       "Basis for qualified opinion",
+       "Describes and quantifies $320,000"
+      ],
+      [
+       "Going concern",
+       "Midshire waiver: no material uncertainty"
+      ],
+      [
+       "Key audit matters",
+       "Not required: not listed"
+      ],
+      [
+       "Emphasis of matter",
+       "None: no fundamental disclosed matter"
+      ],
+      [
+       "Other matter",
+       "Prior year audited by Fenwick & Co"
+      ]
+     ],
+     "say": "So here's Brindley's final report. A qualified, except for, opinion, because of the uncorrected inventory and warranty misstatements. A basis for qualified opinion section describing and quantifying them. Midshire Bank granted a covenant waiver on the tenth of June, and Ironbridge has committed extra funding, so after review Hollins Webb concludes there's no material uncertainty about going concern. Key audit matters aren't required, as Brindley isn't listed. No emphasis of matter is needed: the flood is disclosed, but isn't fundamental to understanding the accounts. And an other matter paragraph notes that Fenwick and Co audited the 2026 accounts. Unless, that is, Joanna's refusal to confirm related parties leads somewhere worse.",
+     "cols": [
+      "Brindley"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. For each of these, say whether it should be a key audit matter, an emphasis of matter, an other matter paragraph, or none of these, for Brindley's 2027 report. One: the prior year was audited by Fenwick and Co. Two: the warranty provision required significant auditor attention. Three: the flood at Brierley Hill, which is disclosed and caused a loss of about four hundred thousand dollars. Pause the video.",
+    "One: an other matter paragraph, because it's relevant to users' understanding of the audit but isn't presented in the accounts. Two: for a listed company, the warranty provision would be a key audit matter, but Brindley isn't listed, so key audit matters aren't required, though Hollins Webb could include them voluntarily. And because the warranty provision is materially misstated, it's dealt with in the basis for qualified opinion, not as a key audit matter. Three: none. The flood is properly disclosed as a non-adjusting event, but a four hundred thousand dollar loss isn't fundamental to users' understanding of the accounts, so an emphasis of matter isn't needed."
+   ]
+  },
+  {
+   "open": "Topic six: putting it all together, and looking ahead. Syllabus A to E.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Brindley's audit, start to finish",
+     "rows": [
+      [
+       "Lectures 1–3",
+       "Why audit; quality; governance; ethics"
+      ],
+      [
+       "Lectures 4–6",
+       "Acceptance; risk; materiality; fraud; planning"
+      ],
+      [
+       "Lectures 7–9",
+       "Internal control; tests of controls; internal audit"
+      ],
+      [
+       "Lectures 10–12",
+       "Evidence; sampling; analytics; specific balances"
+      ],
+      [
+       "Lectures 13–14",
+       "Others' work; subsequent events; going concern; reporting"
+      ]
+     ],
+     "say": "Let's look back over Brindley's audit. In Lectures 1 to 3, we saw why Ellen Brindley and Ironbridge need an audit, how Hollins Webb manages quality, the governance problems on Brindley's board, and the ethical threats Grace Okafor had to resolve. In Lectures 4 to 6, Hollins Webb accepted the engagement, assessed audit risk, set materiality at a hundred and sixty thousand, considered fraud and laws, and planned the audit. In Lectures 7 to 9, it evaluated the new ERP and warehouse controls, tested controls at the interim, and reported deficiencies, while Brindley set up internal audit. In Lectures 10 to 12, it gathered evidence on every balance. And in Lectures 13 and 14, it used experts, dealt with subsequent events and going concern, evaluated misstatements, and decided on a qualified opinion.",
+     "cols": [
+      "Covered"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Exam technique for Section B",
+     "items": [
+      "Read the requirement verb: describe, explain, evaluate",
+      "Use the scenario: quote facts, name the company",
+      "One mark per well-explained point: plan for the marks",
+      "Risks: fact, balance, how; responses: auditor's action",
+      "Procedures: verb + what + source + why",
+      "Reports: issue, materiality, type, effect on report"
+     ],
+     "say": "Some final exam technique. Read the requirement verb carefully: describe, explain and evaluate need different depths. Use the scenario: quote the facts and apply them, because generic answers score poorly. Plan for the marks: roughly one mark per well-explained point. For audit risks, give the fact, the balance and how it's misstated, and an auditor's response. For procedures, use a verb, what's tested, the source and the purpose. And for reporting questions, use a four-step structure: discuss the issue and the accounting treatment; calculate materiality; decide whether it's a misstatement or a lack of evidence, and whether it's pervasive; and describe the effect on the report, including the headings and wording."
+    },
+    {
+     "type": "compare",
+     "heading": "From September 2027: E3 Audit, Risk and Control",
+     "cols": [
+      "AA (to June 2027)",
+      "E3 (from September 2027)"
+     ],
+     "rows": [
+      [
+       "Level",
+       "Applied Skills",
+       "Expertise"
+      ],
+      [
+       "Section A",
+       "3 OT cases (30 marks)",
+       "15 OT questions (30 marks)"
+      ],
+      [
+       "Sections B / C",
+       "30 + 20 + 20 marks",
+       "3 OT cases + 2 × 20 marks"
+      ],
+      [
+       "Content",
+       "Areas A–E above",
+       "Same core; more sustainability and data"
+      ]
+     ],
+     "say": "Finally, looking ahead. Under ACCA's new qualification, Audit and Assurance is replaced by E3 Audit, Risk and Control, at the new Expertise level, from the September 2027 sitting. The last AA sitting is June 2027. Based on ACCA's published E3 study guide, the core content is much the same: audit framework and ethics, planning and risk assessment, internal control including governance, audit evidence including automated tools, and completion and reporting. E3 puts more emphasis on sustainability, for example sustainability-related risks and assurance on sustainability reports, and on data and technology. The exam format changes: fifteen objective test questions, three ten-mark objective test cases, and two twenty-mark constructed response questions. The course home page maps each lecture to E3, and the course will be updated as ACCA publishes more detail."
+    }
+   ],
+   "act": [
+    "Activity time, the last one. Describe the four steps you'd follow to answer a Section B question on the effect of an issue on the auditor's report, using Brindley's uncorrected battery write-down as an example. Pause the video.",
+    "Step one: discuss the issue and the correct accounting treatment. IAS 2 requires inventory at the lower of cost and net realisable value; Ridge 2025 batteries are carried at cost, a hundred and eighty thousand dollars above net realisable value, so inventory and profit are overstated. Step two: calculate materiality. A hundred and eighty thousand is a hundred and sixty-four per cent of revised materiality of a hundred and ten thousand, so it's material, and with the warranty shortfall, the total is two hundred and ninety-one per cent. Step three: decide the type. It's a material misstatement, confined to inventory, cost of sales and provisions, so not pervasive: a qualified opinion. Step four: the effect on the report: the opinion heading becomes Qualified opinion, with except for wording, and a Basis for qualified opinion section describes and quantifies the misstatements."
+   ]
+  }
+ ],
+ "case": [
+  "Now the final case study: signing Brindley's report. It's the fourteenth of June 2027. After the chain write-down of nine hundred and ninety thousand dollars, which has been corrected, Brindley's profit before tax is two point two million, and materiality has been revised to a hundred and ten thousand. The directors refuse to adjust the Ridge battery write-down of a hundred and eighty thousand, or the warranty shortfall of a hundred and forty thousand. Midshire Bank has agreed a covenant waiver for 2027-28. The 2026 accounts were audited by Fenwick and Co, with an unmodified opinion. Brindley isn't listed. And Joanna Pike has refused to sign a representation that all related party transactions have been disclosed. Five questions.",
+  "Question one: written representations confirm management's responsibilities and support other evidence, for example on intentions and completeness, though they can't replace other evidence. Joanna's refusal on related parties is serious: the representation is required by ISA 550. Hollins Webb should discuss it with the board, reassess management's integrity and the reliability of other representations, and perform further procedures to search for undisclosed related party transactions. If the refusal stands and Hollins Webb concludes management's representations are unreliable, it may need to disclaim an opinion.",
+  "Question two: the overall review: final analytical procedures; a disclosure checklist for compliance with IFRS and law; review of accounting policies and presentation; reading the other information; confirming sufficient appropriate evidence in each area; completing manager and partner reviews; and updating subsequent events, going concern and representations to the report date.",
+  "Question three: the uncorrected misstatements total three hundred and twenty thousand, two hundred and ninety-one per cent of materiality. Each is material individually. They're confined to inventory and provisions, so not pervasive. If not corrected, the opinion is qualified, except for.",
+  "Question four: the opinion heading becomes Qualified opinion, with except for wording, and the Basis for qualified opinion section describes the two misstatements and quantifies their effect: profit and net assets overstated by three hundred and twenty thousand dollars.",
+  "Question five: key audit matters aren't required, as Brindley isn't listed. No emphasis of matter is needed, as there's no fundamental disclosed matter, and going concern has been resolved by the waiver. An other matter paragraph should state that the 2026 accounts were audited by another auditor, who expressed an unmodified opinion."
+ ],
+ "case_a": [
+  "Support evidence; refusal: integrity, further work, possible disclaimer",
+  "Analytics, disclosure checklist, policies, other information, reviews",
+  "$320k = 291%; not pervasive; qualified",
+  "'Qualified opinion'; basis section quantifies $320k",
+  "No KAMs; no EoM; other matter for Fenwick"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the purpose of written representations and their reliability as audit evidence. Pause and plan your answer.",
+   "Up to two marks on purpose: written representations confirm that management has fulfilled its responsibilities for the financial statements and for giving the auditor information and access; and they support other evidence on specific matters, such as management's intentions or the completeness of information, where other evidence is limited. Up to two marks on reliability: they're internally generated and self-serving, so they don't on their own provide sufficient appropriate evidence; their reliability depends on management's integrity, and if that's in doubt, all representations are affected; and if they conflict with other evidence, the auditor must investigate."
+  ],
+  [
+   "Question two, six marks: explain the types of modified opinion, and when each is given. Pause the video.",
+   "There are three types. A qualified opinion is given when the auditor concludes that misstatements are material but not pervasive, or is unable to obtain sufficient appropriate evidence and the possible effects are material but not pervasive. The wording is 'except for'. An adverse opinion is given when misstatements are both material and pervasive: the financial statements do not give a true and fair view. A disclaimer of opinion is given when the auditor is unable to obtain sufficient appropriate evidence and the possible effects are both material and pervasive: the auditor does not express an opinion. Pervasive means not confined to specific elements, or a substantial proportion of the statements, or fundamental to users' understanding. A mark for each type and a mark for the circumstances."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 14, and from the course. One: written representations confirm management's responsibilities and support other evidence, but never replace it, and a refusal casts doubt on management's integrity. Two: the overall review checks that the accounts make sense as a whole, and uncorrected misstatements are evaluated against revised materiality, individually and together. Three: the auditor's report starts with the opinion, then the basis for opinion, and an unmodified opinion says the accounts give a true and fair view. Four: a modified opinion depends on the cause, misstatement or lack of evidence, and on whether the effect is pervasive: qualified, adverse or disclaimer. Five: key audit matters, emphasis of matter and other matter paragraphs communicate extra information without changing the opinion. And six: in the exam, discuss the issue, calculate materiality, decide the type, and describe the effect on the report. That's the end of the course. Thank you for following Brindley Bikes and Hollins Webb all the way through. Do the Lecture 14 exercises, then work through ACCA's past AA exams under timed conditions. And if you're sitting after June 2027, look at the E3 mapping on the course page. Good luck in the exam, and thanks for watching."
+}

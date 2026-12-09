@@ -1,0 +1,661 @@
+{
+ "intro": "Welcome to Lecture 13. We finish audit evidence, and start the final part of the syllabus, review and reporting. First, syllabus D6 and D7: when auditors rely on the work of others, experts, internal auditors and service organisations, and how audit techniques apply to not-for-profit organisations. Then E1 and E2: subsequent events, and going concern. It's May 2027 at Brindley, and things are moving fast: a big customer has gone into administration, there's been a flood at the Brierley Hill warehouse, and the latest forecast shows a covenant breach. We'll also visit a second client of Hollins Webb, Lyecroft Community Trust, a charity in Dudley.",
+ "outcomes": "By the end of this lecture you'll be able to explain how the auditor evaluates and uses the work of an expert; explain how it uses the work of internal audit; explain the audit of an entity that uses a service organisation; apply audit techniques to not-for-profit organisations; explain the auditor's responsibilities and procedures for subsequent events; and explain going concern indicators, procedures, disclosures and the effect on the auditor's report.",
+ "warmup": [
+  "Here's the warm-up. You're buying a house, and the surveyor you hired says the roof is fine. What would make you trust their opinion? And when would you still have doubts? Pause and think.",
+  "You'd trust them if they're qualified and experienced, independent of the seller, and you'd been clear about what you wanted checked. You'd have doubts if they turned out to be the seller's cousin, or if their report didn't fit what you could see with your own eyes, like water stains on the ceiling. That's exactly how auditors evaluate experts: competence, objectivity, scope, and whether the findings fit the other evidence."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: using the work of an expert. Syllabus D6a, D6b and D6d.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Auditor's expert and management's expert",
+     "cols": [
+      "Auditor's expert (ISA 620)",
+      "Management's expert (ISA 500)"
+     ],
+     "rows": [
+      [
+       "Engaged by",
+       "The auditor",
+       "The entity"
+      ],
+      [
+       "Purpose",
+       "Help the auditor get evidence",
+       "Help prepare the accounts"
+      ],
+      [
+       "Brindley",
+       "Battery engineer on recall",
+       "Valuer of the Stourbridge site"
+      ],
+      [
+       "Evaluate",
+       "Competence, capabilities, objectivity",
+       "Same, plus reliance as evidence"
+      ]
+     ],
+     "say": "Auditors often need expertise outside accounting and auditing. An auditor's expert, under ISA 620, is someone with expertise in another field whose work the auditor uses to obtain evidence: for Brindley, Hollins Webb has engaged a battery engineer to assess the likely failure rate behind the recall provision. A management's expert, under ISA 500, is used by the entity to help prepare the financial statements: Brindley might use a property valuer for its Stourbridge factory. In both cases, the auditor must evaluate the expert before relying on their work."
+    },
+    {
+     "type": "table",
+     "heading": "Before using an expert",
+     "rows": [
+      [
+       "Need",
+       "Is expertise needed? Material, complex, judgemental?"
+      ],
+      [
+       "Competence",
+       "Qualifications, professional body, experience"
+      ],
+      [
+       "Capabilities",
+       "Time and resources to do the work"
+      ],
+      [
+       "Objectivity",
+       "Financial, business or personal ties to client?"
+      ],
+      [
+       "Understanding",
+       "Enough of the field to evaluate the work"
+      ],
+      [
+       "Agreement",
+       "Scope, objectives, roles, timing, data, confidentiality"
+      ]
+     ],
+     "say": "Before relying on an auditor's expert, ISA 620 requires the auditor to evaluate whether the expert has the necessary competence, through qualifications, membership of a professional body and experience; the capabilities, meaning time and resources; and objectivity, considering any financial, business or personal relationships with the client. The auditor must understand the expert's field well enough to define their work and evaluate it. And it must agree in writing the nature, scope and objectives of the work, the respective roles, the nature and timing of communication, the form of the report, and confidentiality.",
+     "cols": [
+      "Consider"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Evaluating the expert's work",
+     "items": [
+      "Relevance and reasonableness of findings",
+      "Consistency with other audit evidence",
+      "Significant assumptions and methods: reasonable?",
+      "Source data: relevant, complete, accurate?",
+      "If inadequate: agree further work or do other procedures"
+     ],
+     "say": "When the work is complete, the auditor evaluates its adequacy: the relevance and reasonableness of the findings and conclusions, and their consistency with other evidence; the significant assumptions and methods used; and the relevance, completeness and accuracy of the source data. For the engineer, the source data includes Brindley's sales records of 2025 Ridge batteries and its claims data, which Hollins Webb has already tested. If the work isn't adequate, the auditor agrees further work with the expert, or performs other procedures."
+    },
+    {
+     "type": "key",
+     "big": "Reference in the auditor's report",
+     "sub": [
+      "Unmodified report: no reference to the expert;",
+      "modified report: may refer, if relevant, saying it doesn't reduce responsibility"
+     ],
+     "say": "Finally, the auditor has sole responsibility for the audit opinion, and that isn't reduced by using an expert. So an unmodified auditor's report must not refer to the expert's work. If the opinion is modified and reference to the expert is relevant to understanding the modification, the report may refer to it, but must say that this doesn't reduce the auditor's responsibility."
+    }
+   ],
+   "act": [
+    "Activity time. Hollins Webb plans to use a battery engineer to assess the failure rate behind Brindley's recall provision. Explain what Hollins Webb must do before and after the engineer's work. Pause the video.",
+    "Before: evaluate the engineer's competence, such as chartered status and experience with lithium battery failures; capabilities, whether they have the time to report before the deadline; and objectivity, checking they have no financial, business or personal links to Brindley, its battery supplier or its directors. Hollins Webb should agree in writing the scope, which is to estimate the expected failure rate for 2025 Ridge batteries, the data to be used, the timing, the form of the report and confidentiality. After: evaluate whether the findings are reasonable and consistent with claims data; whether the assumptions and methods are appropriate; and whether the source data is complete and accurate. And the unmodified report won't mention the engineer."
+   ]
+  },
+  {
+   "open": "Topic two: using the work of internal audit. Syllabus D6a and D6b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "ISA 610: can the work be used?",
+     "rows": [
+      [
+       "Objectivity",
+       "Status, reporting line, policies to avoid conflicts"
+      ],
+      [
+       "Competence",
+       "Qualifications, resources, training"
+      ],
+      [
+       "Systematic, disciplined approach",
+       "Documented procedures, quality control"
+      ],
+      [
+       "If any is lacking",
+       "Can't use the work"
+      ]
+     ],
+     "say": "ISA 610 sets out how the external auditor can use internal audit's work. First, it evaluates the function on three factors. Objectivity: the function's organisational status, its reporting line, and whether there are policies to avoid conflicts of interest. Competence: the qualifications, experience and resources of its staff. And whether it applies a systematic and disciplined approach, including quality control, documented procedures and supervision. If the function isn't objective or competent, or doesn't apply a systematic approach, the external auditor can't use its work.",
+     "cols": [
+      "What to evaluate"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Deciding how much to use",
+     "items": [
+      "Less use for high risk and significant judgement",
+      "Planned and performed work assessed by the auditor",
+      "Reperform some of the work",
+      "Read the reports; consistent with other evidence?",
+      "External auditor keeps sole responsibility"
+     ],
+     "say": "If the function passes, the external auditor decides which areas and how much. It makes less use of internal audit work where judgement is significant, where the assessed risk of material misstatement is higher, and where the function's objectivity is weaker. It reads the internal audit reports, evaluates the work, and reperforms some of it. And it must still do enough direct work itself, because it keeps sole responsibility for the opinion. The auditor's report doesn't refer to internal audit's work."
+    },
+    {
+     "type": "compare",
+     "heading": "Direct assistance",
+     "cols": [
+      "Allowed",
+      "Not allowed"
+     ],
+     "rows": [
+      [
+       "Tasks",
+       "Lower-risk procedures",
+       "Significant judgements"
+      ],
+      [
+       "Supervision",
+       "Directed and reviewed by external auditor",
+       "Unsupervised work"
+      ],
+      [
+       "Areas",
+       "Routine testing",
+       "Work internal audit did itself"
+      ],
+      [
+       "Law",
+       "Where permitted",
+       "Prohibited in some countries, e.g. UK"
+      ]
+     ],
+     "say": "Internal auditors can also provide direct assistance, working under the external auditor's direction, supervision and review. But only for tasks that don't involve significant judgement, high risk, or work the internal auditors were involved in, and only where law or regulation permits. In the UK, for example, using internal auditors for direct assistance is prohibited."
+    },
+    {
+     "type": "key",
+     "big": "Brindley",
+     "sub": [
+      "New function; Omar reports to the FD; one assistant:",
+      "objectivity doubtful; little or no use, and not at Brierley Hill"
+     ],
+     "say": "At Brindley, Omar Haddad's function is only a few months old, he reports to Joanna Pike, and he has one assistant. Objectivity is questionable, and there's little evidence yet of competence or a systematic approach. Hollins Webb should be cautious: it may read Omar's reports for information, but should rely on his count work only for low-risk sites, if at all, reperforming a sample. It certainly shouldn't use internal audit for Brierley Hill, where the risk and the theft allegation call for Hollins Webb's own work."
+    }
+   ],
+   "act": [
+    "Activity time. Evaluate whether Hollins Webb can use Omar Haddad's work on Brindley's rolling inventory counts. Pause the video.",
+    "Start with the three ISA 610 factors. Objectivity: Omar reports to the finance director, whose results the counts affect, and there's no audit committee yet, so objectivity is weak. Competence: he's experienced, but has only one assistant and the function is new; Hollins Webb should look at their qualifications and training. Systematic approach: there's no charter yet, and Hollins Webb should inspect his count programme, working papers and review. Even if he passes, inventory is a high-risk area, especially at Brierley Hill, so Hollins Webb should make limited use of the work, perhaps for the lower-risk Stourbridge counts, reperforming a sample, while doing its own work at Brierley Hill."
+   ]
+  },
+  {
+   "open": "Topic three: entities that use service organisations. Syllabus D6c.",
+   "deep": [
+    {
+     "type": "define",
+     "big": "Service organisation (ISA 402)",
+     "sub": [
+      "A third-party organisation that provides services to user entities",
+      "that are part of those entities' information systems relevant to financial reporting"
+     ],
+     "say": "ISA 402 defines a service organisation as a third party that provides services to user entities that are part of those entities' information systems relevant to financial reporting. Examples: payroll bureaux, outsourced accounting or IT, cloud hosting of the ERP, pension administrators, and fund managers. Brindley's payroll is run by PayRight Ltd: Brindley sends hours, joiners and leavers, and PayRight calculates pay, deductions and payslips and makes the payments."
+    },
+    {
+     "type": "table",
+     "heading": "Understanding the service",
+     "rows": [
+      [
+       "Nature of the services",
+       "What PayRight does for Brindley"
+      ],
+      [
+       "Materiality",
+       "Payroll is a major cost"
+      ],
+      [
+       "Contract terms",
+       "Responsibilities; auditor's access rights"
+      ],
+      [
+       "Brindley's controls",
+       "Over inputs and outputs: user controls"
+      ],
+      [
+       "PayRight's controls",
+       "Over processing"
+      ],
+      [
+       "Available evidence",
+       "Type 1 or type 2 report?"
+      ]
+     ],
+     "say": "The user auditor, Hollins Webb, must understand how Brindley uses PayRight: the nature and significance of the services; their materiality; the contract terms, including responsibilities and whether Hollins Webb has access rights; Brindley's own controls over what it sends and receives, sometimes called complementary user entity controls, like a supervisor approving hours and the finance director reviewing the payroll report; and PayRight's controls over processing. Sources include Brindley's records, the contract, PayRight's own documentation, and reports from PayRight's auditor.",
+     "cols": [
+      "Understand"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Obtaining evidence",
+     "cols": [
+      "Approach",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Type 2 report",
+       "Design and operation over a period",
+       "Check period, scope, exceptions"
+      ],
+      [
+       "Type 1 report",
+       "Design at a date",
+       "Understanding only"
+      ],
+      [
+       "Visit / test",
+       "At the service organisation",
+       "Needs access rights"
+      ],
+      [
+       "Test at user",
+       "Inputs and outputs at Brindley",
+       "Substantive procedures"
+      ]
+     ],
+     "say": "To obtain evidence, Hollins Webb can use a type 2 report from PayRight's auditor, which describes PayRight's controls and tests their operating effectiveness over a period. It must check that the report covers the right period, the relevant controls, any exceptions, and the service auditor's competence and independence. A type 1 report only covers design at a date, which helps understanding but isn't evidence that controls worked. Alternatively, Hollins Webb can visit PayRight and test controls itself, if the contract allows, or test Brindley's inputs and outputs substantively, such as agreeing hours to approved timesheets and recalculating a sample of pay. The auditor's report shouldn't refer to the service auditor's work."
+    }
+   ],
+   "act": [
+    "Activity time. Brindley's payroll is run by PayRight Ltd. Describe how Hollins Webb should obtain evidence over payroll. Pause the video.",
+    "First, understand the arrangement: what PayRight does, the contract terms including access rights, and Brindley's own controls over inputs, such as approval of hours, joiners, leavers and rate changes, and over outputs, such as the finance director's review of the payroll report and the payment total. Second, ask whether PayRight has a type 2 report from its auditor covering the year to thirty-one March. If so, check its period, scope and exceptions, and the service auditor's competence and independence, and test Brindley's complementary controls. If not, Hollins Webb could visit PayRight if allowed, or test substantively at Brindley: agree inputs to approved timesheets and HR records, recalculate a sample of pay, agree net pay to bank, and perform a payroll proof in total."
+   ]
+  },
+  {
+   "open": "Topic four: not-for-profit organisations. Syllabus D7a.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "Lyecroft Community Trust",
+     "paras": [
+      "Registered charity in Dudley: food bank and youth bike-repair workshop.",
+      "Income $1.4m: grants $0.8m (including a restricted grant for the workshop), donations $0.5m (much in cash), other $0.1m.",
+      "Two paid staff, forty volunteers, seven trustees."
+     ],
+     "say": "Hollins Webb also audits Lyecroft Community Trust, a Dudley charity that runs a food bank and a youth bike-repair workshop. Its income is one point four million dollars: eight hundred thousand of grants, including a restricted grant from a local foundation for the bike workshop; five hundred thousand of donations, much of it cash from collection tins and events; and a hundred thousand from other sources. It has two paid staff, about forty volunteers, and seven trustees."
+    },
+    {
+     "type": "compare",
+     "heading": "Different objectives, different risks",
+     "cols": [
+      "Risk",
+      "Procedure"
+     ],
+     "rows": [
+      [
+       "Cash donations",
+       "Incomplete; stolen before recorded",
+       "Controls: sealed tins, two counters"
+      ],
+      [
+       "Restricted funds",
+       "Spent on wrong purposes",
+       "Agree spend to grant terms"
+      ],
+      [
+       "Grant conditions",
+       "Repayable if unmet",
+       "Review grant letters; compliance"
+      ],
+      [
+       "Expenditure",
+       "Not in line with objectives",
+       "Vouch to charitable purposes"
+      ],
+      [
+       "Regulation",
+       "Charity law and reporting rules",
+       "Check compliance, disclosures"
+      ]
+     ],
+     "say": "The audit techniques are the same, but the risks differ, because a charity's objective is its mission, not profit. Cash donations are hard to control: money can be taken before it's ever recorded, so completeness of income is the key risk. Restricted funds must be spent only on the purposes the donor specified, and shown separately. Grants may have conditions, and be repayable if they're not met. Expenditure should be in line with the charity's objects. And charities must comply with charity law and specific reporting requirements, such as a statement of financial activities."
+    },
+    {
+     "type": "table",
+     "heading": "Procedures at Lyecroft",
+     "rows": [
+      [
+       "Donations",
+       "Observe collection and counting; sealed tins"
+      ],
+      [
+       "Donations",
+       "Agree counts to banking; compare with events"
+      ],
+      [
+       "Grants",
+       "Agree to grant letters; recalculate deferred income"
+      ],
+      [
+       "Restricted fund",
+       "Vouch workshop spending to grant purposes"
+      ],
+      [
+       "Expenditure",
+       "Vouch to invoices; trustee approval"
+      ],
+      [
+       "Governance",
+       "Trustee minutes; conflicts of interest"
+      ]
+     ],
+     "say": "At Lyecroft, Hollins Webb would observe how collection tins are sealed, opened and counted, ideally by two unrelated volunteers, and agree count records to bank deposits; compare donation income with events held and prior years; agree grants to grant letters and check whether any should be deferred; vouch spending from the restricted workshop grant to invoices and check it fits the grant's purpose; vouch other expenditure, checking trustee approval; and read trustee minutes, looking for conflicts of interest. Materiality would be based on total income or expenditure, perhaps one to two per cent, since profit isn't relevant.",
+     "cols": [
+      "Procedure"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Small entity features",
+     "items": [
+      "Few paid staff; volunteers change often",
+      "Limited segregation of duties",
+      "Trustees may lack financial expertise",
+      "Informal records",
+      "Mainly substantive approach",
+      "Value for money: is money used well?"
+     ],
+     "say": "Like many small entities, Lyecroft has few paid staff, changing volunteers, limited segregation of duties, informal records, and trustees who may lack financial expertise. Hollins Webb will mainly take a substantive approach. And because users care about whether donations are used well, auditors of not-for-profits often consider value for money: economy, efficiency and effectiveness, the three Es we met in Lecture 9."
+    }
+   ],
+   "act": [
+    "Activity time. Lyecroft receives cash donations in collection tins, and a restricted grant of two hundred thousand dollars for its bike workshop. Describe audit procedures for each. Pause the video.",
+    "For cash donations: observe how tins are sealed, collected and opened; check that two unrelated volunteers count them and sign the count sheet; agree count sheets to paying-in records and the bank statement, checking banking is prompt; compare donation income with events held and the prior year; and consider attending a count. For the restricted grant: obtain the grant letter and note its purpose and conditions; agree the receipt to the bank; vouch a sample of workshop expenditure to invoices and check it fits the grant's purpose; check the balance is shown as a restricted fund; and check whether any unspent amount is repayable or should be deferred."
+   ]
+  },
+  {
+   "open": "Topic five: subsequent events. Syllabus E1a to E1c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "IAS 10 Events after the Reporting Period",
+     "cols": [
+      "Adjusting",
+      "Non-adjusting"
+     ],
+     "rows": [
+      [
+       "Definition",
+       "Evidence of conditions at year end",
+       "Conditions arising after year end"
+      ],
+      [
+       "Treatment",
+       "Adjust the amounts",
+       "Disclose nature and effect if material"
+      ],
+      [
+       "Examples",
+       "Customer insolvency; claim settled",
+       "Fire, flood, share issue, acquisition"
+      ],
+      [
+       "Going concern",
+       "If no longer appropriate: change basis",
+       "Even if non-adjusting in nature"
+      ]
+     ],
+     "say": "Subsequent events are events between the period end and the date of the auditor's report, and facts that become known after the report date. IAS 10 splits them into adjusting events, which provide evidence of conditions that existed at the reporting date, like a customer's insolvency, the settlement of a court case, or post year-end sales prices showing NRV was below cost; these are adjusted. And non-adjusting events, which are indicative of conditions that arose after the reporting date, like a fire, a flood, a share issue or an acquisition; these are disclosed if material, with their nature and an estimate of the financial effect. If an event means the going concern basis is no longer appropriate, the accounts can't be prepared on that basis."
+    },
+    {
+     "type": "list",
+     "heading": "Procedures up to the date of the report (ISA 560)",
+     "items": [
+      "Understand management's procedures to identify events",
+      "Enquire of management and those charged with governance",
+      "Read minutes of meetings after the year end",
+      "Review latest interim accounts, budgets, forecasts",
+      "Review after-date transactions: sales, cash, credit notes",
+      "Review legal correspondence; lawyers' letter",
+      "Written representation"
+     ],
+     "say": "ISA 560 requires the auditor to perform procedures designed to identify all events up to the date of the auditor's report that may need adjustment or disclosure. Procedures include: understanding management's procedures for identifying subsequent events; enquiring of management and those charged with governance about new commitments, borrowings, asset sales, losses, litigation and unusual adjustments; reading minutes of meetings held after the year end; reviewing the latest interim financial statements, budgets and forecasts; reviewing transactions after the year end, like sales, cash receipts and credit notes; reviewing legal correspondence; and obtaining a written representation that all events requiring adjustment or disclosure have been dealt with."
+    },
+    {
+     "type": "compare",
+     "heading": "Responsibilities over time",
+     "cols": [
+      "Period",
+      "Auditor's responsibility"
+     ],
+     "rows": [
+      [
+       "Year end to report date",
+       "Active",
+       "Perform procedures to find events"
+      ],
+      [
+       "Report date to issue",
+       "Passive",
+       "If aware: discuss; amend? new report"
+      ],
+      [
+       "After issue",
+       "Passive",
+       "If aware: discuss; recall? new report"
+      ]
+     ],
+     "say": "The auditor's responsibility changes over time. From the year end to the date of the auditor's report, it's active: the auditor must perform procedures to find events. After the report date, there's no obligation to perform procedures. But if, before the accounts are issued, the auditor becomes aware of a fact that might have caused it to amend its report, it must discuss it with management, decide whether the accounts need amending, and if they're amended, extend procedures to the new report date and issue a new report. After the accounts are issued, the same applies: if management amends them, the auditor issues a new report, and if management refuses, the auditor takes action to stop reliance on its report, taking legal advice."
+    },
+    {
+     "type": "table",
+     "heading": "Brindley's subsequent events",
+     "rows": [
+      [
+       "Chain enters administration, 20 April",
+       "Adjusting: owed $1.1m at year end"
+      ],
+      [
+       "Expected dividend",
+       "10p in the dollar"
+      ],
+      [
+       "Write-down",
+       "$1.1m × 90% = $990,000"
+      ],
+      [
+       "Flood at Brierley Hill, 10 May",
+       "Non-adjusting: arose after year end"
+      ],
+      [
+       "Inventory damaged",
+       "$0.8m cost; 50% insured"
+      ],
+      [
+       "Disclosure",
+       "Nature; estimated net loss $0.4m"
+      ]
+     ],
+     "say": "At Brindley, two events. The national chain owing one point one million dollars went into administration on the twentieth of April. That's adjusting: it provides evidence that the debt was impaired at the year end. Administrators expect to pay ten cents in the dollar, so the receivable should be written down by ninety per cent, nine hundred and ninety thousand dollars, which is material. And a flood at Brierley Hill on the tenth of May damaged inventory costing eight hundred thousand dollars, half of it insured. That's non-adjusting, because the flood happened after the year end. It's material, so Brindley must disclose the nature of the event and an estimate of its financial effect, a net loss of about four hundred thousand dollars.",
+     "cols": [
+      "Treatment"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. Describe the procedures Hollins Webb should perform on each of Brindley's two subsequent events. Pause the video.",
+    "For the chain's administration: obtain the administrator's notice and report, and confirm the date of administration and the expected dividend; agree the year-end balance owed to the ledger; check for any cash received since the year end; recalculate the write-down of nine hundred and ninety thousand dollars and check it's been recorded; and consider the effect on profit, the covenant and going concern. For the flood: obtain details from management and read board minutes; agree the cost of damaged inventory to the inventory records; review the insurance policy and correspondence with the insurer to confirm cover of fifty per cent; check the inventory at thirty-one March isn't adjusted; and review the disclosure of the event and its estimated financial effect."
+   ]
+  },
+  {
+   "open": "Topic six: going concern. Syllabus E2a to E2g.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Responsibilities (ISA 570)",
+     "cols": [
+      "Management",
+      "Auditor"
+     ],
+     "rows": [
+      [
+       "Assessment",
+       "Assess ability to continue",
+       "Evaluate management's assessment"
+      ],
+      [
+       "Period",
+       "At least 12 months from year end",
+       "Same; ask management to extend if shorter"
+      ],
+      [
+       "Disclosure",
+       "Disclose material uncertainties",
+       "Conclude on adequacy of disclosure"
+      ],
+      [
+       "Basis",
+       "Use GC basis only if appropriate",
+       "Conclude on appropriateness"
+      ]
+     ],
+     "say": "Under the going concern basis, an entity is viewed as continuing in business for the foreseeable future, so assets and liabilities are recorded on the basis that it will realise its assets and discharge its liabilities in the normal course of business. Management is responsible for assessing the entity's ability to continue as a going concern, covering at least twelve months from the reporting date, and for disclosing any material uncertainties. The auditor is responsible for obtaining sufficient appropriate evidence about the appropriateness of management's use of the going concern basis, and concluding whether a material uncertainty exists. Going concern reviews matter because the consequences of getting it wrong are severe: if a company fails soon after a clean audit report, the auditor will be asked why it didn't warn users."
+    },
+    {
+     "type": "table",
+     "heading": "Indicators",
+     "rows": [
+      [
+       "Financial",
+       "Net liabilities; losses; negative operating cash flows"
+      ],
+      [
+       "Financial",
+       "Loan maturity or covenant breach; no waiver"
+      ],
+      [
+       "Financial",
+       "Suppliers refusing credit; can't pay on time"
+      ],
+      [
+       "Operating",
+       "Loss of key customer, supplier, market, staff"
+      ],
+      [
+       "Other",
+       "Legal claims; regulatory non-compliance"
+      ],
+      [
+       "Brindley",
+       "Forecast covenant breach (2.8×); chain loss; recall; claim"
+      ]
+     ],
+     "say": "ISA 570 gives examples of events and conditions that may cast significant doubt on going concern. Financial: net liabilities or net current liabilities; recurring losses or negative operating cash flows; borrowings nearing maturity without realistic prospects of renewal; breaches of loan covenants; suppliers withdrawing credit; inability to pay creditors on time. Operating: loss of a key customer, supplier, market or key management. Other: legal claims that could be crippling, or non-compliance with regulations. At Brindley, the forecast shows interest cover of two point eight times next year, below the three times covenant, and Midshire hasn't agreed a waiver; the chain's collapse costs nearly a million; and there's the recall, the regulator, the cyclist's claim and the flood.",
+     "cols": [
+      "Indicator"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Going concern procedures",
+     "rows": [
+      [
+       "Assessment",
+       "Obtain management's assessment, at least 12 months"
+      ],
+      [
+       "Forecasts",
+       "Review cash flow and profit forecasts; test assumptions"
+      ],
+      [
+       "Accuracy",
+       "Compare past forecasts with outcomes"
+      ],
+      [
+       "Covenants",
+       "Recalculate forecast ratios; sensitivity"
+      ],
+      [
+       "Bank",
+       "Discuss with Midshire; confirm facilities, waiver"
+      ],
+      [
+       "After-date",
+       "Latest management accounts; orders; cash"
+      ],
+      [
+       "Plans",
+       "Evaluate management's plans: feasible?"
+      ],
+      [
+       "Representations",
+       "Written representations on plans"
+      ]
+     ],
+     "say": "When events or conditions are identified, the auditor performs additional procedures. Obtain management's assessment, covering at least twelve months. Review cash flow and profit forecasts, testing the key assumptions, such as sales growth, Cargo orders, margins and the timing of cash, against evidence like order books and post year-end trading. Compare previous forecasts with what actually happened. Recalculate forecast covenant ratios, and perform sensitivity analysis: what if sales are five per cent lower? Discuss the position with Midshire Bank, with Brindley's permission, and obtain written confirmation of facilities and any waiver. Review the latest management accounts and minutes. Evaluate management's plans to deal with the problem, like cost cuts or new funding from Ironbridge, and whether they're feasible. And obtain written representations about those plans.",
+     "cols": [
+      "Procedure"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Disclosure and reporting",
+     "rows": [
+      [
+       "GC appropriate, no material uncertainty",
+       "Unmodified opinion"
+      ],
+      [
+       "Material uncertainty, adequately disclosed",
+       "Unmodified + GC section"
+      ],
+      [
+       "Material uncertainty, not adequately disclosed",
+       "Qualified or adverse ('except for')"
+      ],
+      [
+       "GC basis used but inappropriate",
+       "Adverse"
+      ],
+      [
+       "Management won't assess or extend",
+       "Qualified or disclaimer"
+      ]
+     ],
+     "say": "Then the auditor concludes. If the going concern basis is appropriate and there's no material uncertainty, the opinion is unmodified. If there's a material uncertainty and it's adequately disclosed in the notes, describing the events, conditions and management's plans, the opinion is unmodified, but the report includes a separate section headed 'Material uncertainty related to going concern', drawing attention to the note. If the material uncertainty isn't adequately disclosed, that's a material misstatement: a qualified or adverse opinion, depending on pervasiveness. If the going concern basis has been used but the entity isn't a going concern, the opinion is adverse. And if management refuses to make or extend its assessment, the auditor considers the effect on the report. For Brindley, unless Midshire grants a waiver before the report is signed, there's likely a material uncertainty, which must be clearly disclosed.",
+     "cols": [
+      "Report"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. Brindley's revised forecast shows interest cover of two point eight times next year, below the covenant of three, and Midshire Bank hasn't agreed a waiver. Describe going concern procedures, and explain the possible effect on the auditor's report. Pause the video.",
+    "Procedures: obtain management's going concern assessment and cash flow forecast for at least twelve months from the year end. Test the key assumptions, such as Cargo sales, margins and cost savings, against orders, post year-end trading and past forecasting accuracy. Recalculate the forecast covenant ratio and run sensitivities. With permission, discuss the position with Midshire Bank and obtain written confirmation of whether it will waive the covenant or continue the facilities. Evaluate management's plans, such as extra funding from Ironbridge, and obtain evidence like a signed commitment. Review board minutes, and obtain written representations. Reporting: if a material uncertainty remains and Brindley discloses it adequately, the opinion is unmodified with a material uncertainty related to going concern section. If Brindley doesn't disclose it, the opinion is qualified or adverse."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: completing Brindley's audit. It's the twentieth of May 2027. Hollins Webb has engaged a battery engineer to review the recall provision, and is considering using Omar Haddad's count work. Payroll is run by PayRight Ltd. Since the year end, the national chain owing one point one million dollars entered administration on the twentieth of April, with administrators expecting to pay ten cents in the dollar. A flood at Brierley Hill on the tenth of May damaged inventory costing eight hundred thousand dollars, fifty per cent insured. And Brindley's revised forecast shows interest cover of two point eight times in 2027-28, below the three times covenant, and Midshire Bank hasn't yet agreed a waiver. Four questions.",
+  "Question one: the engineer. Evaluate competence, capabilities and objectivity; agree scope in writing; evaluate the findings, assumptions, methods and source data; don't refer to the expert in an unmodified report. Internal audit: evaluate objectivity, competence and a systematic approach. Omar reports to the finance director and the function is new, so make limited use of his work, in low-risk areas, reperforming some of it, and not at Brierley Hill.",
+  "Question two: PayRight. Understand the service and Brindley's controls over inputs and outputs. Obtain a type 2 report covering the year, if available, and evaluate its period, scope and exceptions. Otherwise visit PayRight, if access is allowed, or test inputs and outputs substantively at Brindley.",
+  "Question three: the chain's administration is an adjusting event, so write down the receivable by nine hundred and ninety thousand dollars; procedures include the administrator's report, after-date receipts and recalculation. The flood is non-adjusting: disclose its nature and estimated effect, a net loss of about four hundred thousand; procedures include minutes, inventory records and the insurance policy and correspondence.",
+  "Question four: going concern indicators are the forecast covenant breach without a waiver, the loss from the chain, the recall, the regulator, the cyclist's claim and the flood. Procedures: management's assessment and forecasts, testing assumptions, sensitivity analysis, confirmation from Midshire, after-date trading, management's plans and representations. If a material uncertainty is adequately disclosed, the opinion is unmodified with a material uncertainty related to going concern section; if not disclosed, qualified or adverse."
+ ],
+ "case_a": [
+  "Expert: competence, capabilities, objectivity, scope, evaluate; IA: limited use",
+  "Type 2 report; or visit; or test inputs and outputs",
+  "Chain: adjusting, $990,000; flood: non-adjusting, disclose",
+  "Covenant, chain, recall; forecasts, bank; MUGC or modified"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: describe procedures the auditor should perform to identify subsequent events up to the date of the auditor's report. Pause and plan your answer.",
+   "One mark for each procedure. Enquire of management and those charged with governance about events since the year end, such as new borrowings, litigation or losses. Read minutes of board and shareholder meetings held after the year end. Review the latest management accounts, budgets and forecasts. Review transactions after the year end, such as cash receipts, sales and credit notes. Review correspondence with lawyers, and obtain a legal confirmation. And obtain a written representation that all subsequent events requiring adjustment or disclosure have been dealt with."
+  ],
+  [
+   "Question two, five marks: describe going concern procedures for Brindley. Pause the video.",
+   "One mark for each. Obtain management's going concern assessment, covering at least twelve months from the year end. Review the cash flow forecast and test key assumptions against supporting evidence. Recalculate forecast covenant ratios and perform sensitivity analysis. Discuss with Midshire Bank and obtain confirmation of facilities and any waiver. Review post year-end management accounts and order books. Read board minutes for discussion of funding difficulties. Evaluate management's plans and their feasibility. Obtain written representations. And review the adequacy of going concern disclosures."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 13. One: before using an expert, evaluate their competence, capabilities and objectivity, agree the scope, then evaluate their work, and keep sole responsibility. Two: internal audit's work can be used only if the function is objective, competent and systematic, and less so for high-risk areas. Three: for service organisations, understand the service and the user's controls, and get evidence from a type 2 report, a visit, or testing at the user. Four: not-for-profit audits use the same techniques, with focus on cash donations, restricted funds, grant conditions and the organisation's objectives. Five: adjust for subsequent events that give evidence of year-end conditions, disclose material non-adjusting ones, and remember that the auditor's active duty ends at the report date. And six: for going concern, identify the indicators, test management's assessment and forecasts, check disclosure, and know the effect on the report. Next, the final lecture: written representations, completion, and the auditor's report. Do the Lecture 13 exercises, and I'll see you in Lecture 14."
+}

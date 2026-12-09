@@ -1,0 +1,662 @@
+{
+ "intro": "Welcome to Lecture 8, on tests of controls and reporting deficiencies. In Lecture 7 we saw how auditors understand and evaluate internal control. Now we apply that to the main business cycles: sales, purchases, payroll, inventory, bank and cash, and non-current assets. For each, we'll look at the control objectives, the controls that should exist, and how an auditor tests them. Then we'll see how auditors report deficiencies to management and those charged with governance. This covers syllabus C3b and C4. It's a favourite of Section B: a twenty or thirty mark question that gives you a system description and asks for deficiencies, recommendations and tests of controls. We'll use what Sam Lowe found at Brindley's December interim.",
+ "outcomes": "By the end of this lecture you'll be able to describe tests of controls and apply them to the sales cycle; explain controls and tests in the purchases and payroll cycles; explain controls and tests for inventory, bank and cash, and non-current assets; and report significant deficiencies to those charged with governance in the right format.",
+ "warmup": [
+  "Here's the warm-up. You give your teenager a debit card with a hundred dollar monthly limit, and ask for receipts for everything they buy. How would you check that the rules were actually followed all month, not just on the day you set them up? Pause and think.",
+  "You'd look at the statements for the month, check whether receipts match the transactions, and see whether the limit ever blocked a payment. That's testing whether a control operated throughout the period, not just whether it exists. And that's exactly what a test of controls is."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: tests of controls, and the sales cycle. Syllabus C3b.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Tests of controls v substantive procedures",
+     "cols": [
+      "Tests of controls",
+      "Substantive procedures"
+     ],
+     "rows": [
+      [
+       "Purpose",
+       "Did controls operate all period?",
+       "Are amounts materially correct?"
+      ],
+      [
+       "Focus",
+       "The control",
+       "The balance or transaction"
+      ],
+      [
+       "Example",
+       "Inspect approval on orders",
+       "Confirm receivable balance"
+      ]
+     ],
+     "say": "ISA 330 defines a test of controls as an audit procedure designed to evaluate the operating effectiveness of controls in preventing, or detecting and correcting, material misstatements. Substantive procedures, by contrast, are designed to detect material misstatements in amounts. The difference matters in the exam: a test of control tests the control. 'Inspect a sample of credit applications for evidence of the sales director's approval' tests a control. 'Confirm year-end balances with customers' tests the balance."
+    },
+    {
+     "type": "table",
+     "heading": "Procedures for testing controls",
+     "rows": [
+      [
+       "Inspection",
+       "Signatures, system logs, review evidence"
+      ],
+      [
+       "Observation",
+       "Watching cash banking or a count"
+      ],
+      [
+       "Enquiry",
+       "With corroboration; never alone"
+      ],
+      [
+       "Reperformance",
+       "Redo the control independently"
+      ],
+      [
+       "Test data / CAATs",
+       "Put test transactions through the system"
+      ]
+     ],
+     "say": "There are four main ways to test controls. Inspection of documents for evidence the control was performed, like a signature, or a system log of approvals. Observation of the control being performed, like watching cash being banked; but observation only shows it worked on that day. Enquiry of staff, which on its own is never enough: it must be combined with other procedures. And reperformance: redoing the control independently, like reperforming a reconciliation. For automated controls, auditors also use test data or data analytics, as we'll see in Lecture 10. The tests must cover the whole period of reliance.",
+     "cols": [
+      "Example"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Sales cycle: objectives, controls, tests",
+     "rows": [
+      [
+       "Credit customers creditworthy",
+       "Credit checks; limits; override approved"
+      ],
+      [
+       "  Test",
+       "Test data: order over limit is blocked"
+      ],
+      [
+       "All despatches invoiced",
+       "Sequential despatch notes matched"
+      ],
+      [
+       "  Test",
+       "Sequence check; match sample to invoices"
+      ],
+      [
+       "Correct prices",
+       "Locked price list; changes approved"
+      ],
+      [
+       "  Test",
+       "Inspect change log for approval"
+      ],
+      [
+       "Receivables collected",
+       "Aged list reviewed; chasing"
+      ],
+      [
+       "  Test",
+       "Inspect evidence of review"
+      ]
+     ],
+     "say": "Let's apply this to sales. Objective: goods are sold only to creditworthy customers. Control: new customers are credit-checked, the ERP enforces credit limits, and any override needs the credit controller's approval. Test: use test data to confirm an order over the limit is blocked, and inspect the log of overrides for approval. Objective: all despatches are invoiced. Control: sequentially numbered despatch notes, matched to invoices by the system. Test: check the sequence for gaps and match a sample of despatch notes to invoices. Objective: invoices are at the right price. Control: the price list is locked, and changes need approval. Test: inspect the change log. Objective: receivables are collected. Control: the aged receivables listing is reviewed monthly and overdue debts chased. Test: inspect evidence of the review.",
+     "cols": [
+      "Control"
+     ]
+    },
+    {
+     "type": "key",
+     "big": "Brindley: credit limit override",
+     "sub": [
+      "Sales manager overrides limits without approval:",
+      "sales to risky customers; bad debts"
+     ],
+     "say": "At Brindley's interim, Sam found that the sales manager can override credit limits without anyone's approval. That's a deficiency: the sales manager is rewarded on sales, so he has an incentive to override limits, which leads to sales to customers who can't pay, and irrecoverable receivables. It helps explain why receivables days rose to fifty-nine. Recommendation: overrides should require approval by the credit controller, who's independent of sales, and the ERP should produce a report of all overrides for monthly review."
+    }
+   ],
+   "act": [
+    "Activity time. For Brindley's sales cycle, give two control objectives, a control for each, and a test of control for each. Pause the video.",
+    "Objective one: goods are only sold to creditworthy customers. Control: the ERP blocks orders that exceed a customer's credit limit, and overrides need the credit controller's approval. Test: use test data to try to place an order over a limit and confirm it's blocked; and inspect the override report for evidence of approval. Objective two: all goods despatched are invoiced. Control: despatch notes are sequentially numbered and the ERP matches each to an invoice, with an exception report for unmatched notes. Test: review the sequence of despatch notes for gaps, and inspect the exception report for evidence of follow-up."
+   ]
+  },
+  {
+   "open": "Topic two: the purchases cycle. Syllabus C3b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Purchases: objectives, controls, tests",
+     "rows": [
+      [
+       "Purchases authorised",
+       "Orders > $10k approved by manager"
+      ],
+      [
+       "  Test",
+       "Inspect orders for approval"
+      ],
+      [
+       "Goods received as ordered",
+       "GRNs raised, checked to order"
+      ],
+      [
+       "  Test",
+       "Observe goods receiving; inspect GRNs"
+      ],
+      [
+       "Invoices correct",
+       "ERP three-way match"
+      ],
+      [
+       "  Test",
+       "Test data with mismatched invoice"
+      ],
+      [
+       "All liabilities recorded",
+       "Supplier statement reconciliations"
+      ],
+      [
+       "  Test",
+       "Inspect and reperform reconciliation"
+      ]
+     ],
+     "say": "In the purchases cycle, objectives, controls and tests. Purchases are authorised: orders over ten thousand dollars are approved by a manager; inspect a sample of orders for approval. Goods are received as ordered: goods received notes are raised and checked against the order; observe the goods-in process and inspect GRNs. Invoices are correct: the ERP matches each invoice to the order and GRN before it can be paid; use test data with a mismatched invoice to see whether it's rejected. All liabilities are recorded: supplier statements are reconciled monthly; inspect reconciliations for evidence of review, and reperform one.",
+     "cols": [
+      "Control"
+     ]
+    },
+    {
+     "type": "table",
+     "heading": "Purchases: supplier master file and payments",
+     "rows": [
+      [
+       "Only genuine suppliers",
+       "New suppliers approved independently"
+      ],
+      [
+       "  Test",
+       "Inspect set-up forms; review master file changes"
+      ],
+      [
+       "Bank details secure",
+       "Changes verified by call-back"
+      ],
+      [
+       "  Test",
+       "Inspect evidence of call-back"
+      ],
+      [
+       "Payments authorised",
+       "Payment run approved by two people"
+      ],
+      [
+       "  Test",
+       "Inspect payment run approvals"
+      ]
+     ],
+     "say": "Two more areas matter a lot today. The supplier master file: only genuine suppliers should be set up, so new suppliers should be approved by someone independent of purchasing and payments. Test by inspecting a sample of new supplier forms, and reviewing a report of master file changes. Changes to suppliers' bank details are a common fraud route, so they should be verified by phoning the supplier on a known number. And payment runs should be approved by two senior people before release; inspect approvals.",
+     "cols": [
+      "Control"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Brindley's purchases deficiencies",
+     "cols": [
+      "Implication",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "Clerk sets up and pays suppliers",
+       "Fictitious supplier paid",
+       "Independent approval of new suppliers"
+      ],
+      [
+       "No call-back on bank changes",
+       "Payments diverted",
+       "Verify changes by phone"
+      ],
+      [
+       "Statements not reconciled",
+       "Unrecorded liabilities",
+       "Monthly reconciliation, reviewed"
+      ]
+     ],
+     "say": "At Brindley, the purchasing clerk can set up new suppliers and also process payments. So the clerk could create a fictitious supplier, post invoices to it and pay them, and no one would notice. Recommend that the financial controller approves all new suppliers and master file changes, and that the ERP blocks the clerk from doing both. Changes to bank details aren't verified, risking payments being diverted to fraudsters: introduce call-backs. And supplier statements aren't reconciled since the ERP went live, so liabilities may be unrecorded: reinstate monthly reconciliations, reviewed by the financial controller."
+    }
+   ],
+   "act": [
+    "Activity time. Brindley's purchasing clerk sets up new suppliers and processes payments. Explain the deficiency and its implication, recommend a control, and describe a test of that control. Pause the video.",
+    "Deficiency: there's no segregation of duties between maintaining the supplier master file and making payments. Implication: the clerk could set up a fictitious supplier, perhaps with their own bank details, post fake invoices and pay them, and the fraud could go undetected, overstating expenses and losing cash. Recommendation: new suppliers, and any changes to supplier details, should be approved by someone independent, like the financial controller, and the ERP should restrict access so the clerk can't do both. Test of control: obtain a report of all supplier master file changes during the year from the ERP, and inspect a sample for evidence of independent approval."
+   ]
+  },
+  {
+   "open": "Topic three: the payroll cycle. Syllabus C3b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Payroll: objectives, controls, tests",
+     "rows": [
+      [
+       "Only genuine employees",
+       "HR sets up joiners; separate from payroll"
+      ],
+      [
+       "  Test",
+       "Agree joiners to HR forms, contracts"
+      ],
+      [
+       "Leavers removed promptly",
+       "HR notifies; removed before next run"
+      ],
+      [
+       "  Test",
+       "Agree leavers' last pay to leaving date"
+      ],
+      [
+       "Correct hours",
+       "Clock-in system; supervisor approval"
+      ],
+      [
+       "  Test",
+       "Inspect timesheets for approval"
+      ],
+      [
+       "Correct rates",
+       "Rate changes authorised by HR"
+      ],
+      [
+       "  Test",
+       "Agree changes to authorised forms"
+      ],
+      [
+       "Payroll reviewed",
+       "FD reviews and approves payroll"
+      ],
+      [
+       "  Test",
+       "Inspect evidence of review"
+      ]
+     ],
+     "say": "Payroll objectives, controls and tests. Only genuine employees are paid: HR sets up joiners with signed contracts, separately from the payroll team; test by agreeing a sample of joiners to HR records. Leavers are removed promptly: HR notifies payroll, and leavers are removed before the next pay run; agree leavers' final pay to their leaving dates. Employees are paid for hours worked: hours come from the clock-in system, and supervisors approve overtime; inspect timesheets for approval. Rates are correct: changes are authorised by HR; agree a sample to authorised forms. And the payroll is reviewed before payment: the finance director compares the payroll with the previous week and headcount, and approves it; inspect evidence of that review.",
+     "cols": [
+      "Control"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Deductions and payments",
+     "items": [
+      "Tax and social security calculated by the system",
+      "Payroll software updated for new rates",
+      "Net pay transferred only after approval",
+      "Liabilities paid to tax authority on time",
+      "Reconcile payroll control accounts monthly"
+     ],
+     "say": "Deductions must be correct and paid over. The payroll system calculates tax and social security, and must be updated promptly for new rates and thresholds. Net pay is transferred only after the payroll is approved, ideally with two authorisers on the bank system. Amounts deducted must be paid to the tax authority by the due date, and the payroll liability accounts should be reconciled monthly. Late payment risks penalties, which is also a laws and regulations issue."
+    },
+    {
+     "type": "key",
+     "big": "Brindley: unapproved overtime",
+     "sub": [
+      "15% of sampled timesheets lacked approval:",
+      "control not operating; overpayment risk"
+     ],
+     "say": "At Brindley, supervisors should approve overtime, but fifteen per cent of the timesheets Sam sampled had no approval. That's a control that exists on paper but isn't operating. The implication is that staff could be paid for overtime they didn't work, overstating payroll costs. Recommend that the ERP blocks payment of overtime until a supervisor approves it electronically, with an exception report reviewed by the payroll manager. Hollins Webb can't rely on this control for the period, so it'll do more substantive testing of overtime at the final audit."
+    }
+   ],
+   "act": [
+    "Activity time. Describe controls over joiners, leavers and pay rates in Brindley's payroll, and how Hollins Webb would test them. Pause the video.",
+    "Joiners: HR sets up new employees only with a signed contract and approved starter form, and the payroll team can't add employees themselves. Test: agree a sample of joiners from the payroll to HR records and contracts. Leavers: HR sends leaver forms to payroll promptly, and leavers are removed before the next run. Test: for a sample of leavers, agree the date of their final payment to their leaving date in HR records. Rates: pay rate changes must be authorised by the HR manager. Test: agree a sample of rate changes in the payroll to authorised change forms, and check the new rate was applied from the right date."
+   ]
+  },
+  {
+   "open": "Topic four: inventory, bank and cash. Syllabus C3b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Inventory: objectives, controls, tests",
+     "rows": [
+      [
+       "Assets safeguarded",
+       "Locked stores, CCTV, restricted access"
+      ],
+      [
+       "  Test",
+       "Observe security arrangements"
+      ],
+      [
+       "Movements recorded",
+       "All receipts and despatches in ERP"
+      ],
+      [
+       "  Test",
+       "Trace movements to records"
+      ],
+      [
+       "Records accurate",
+       "Independent rolling counts"
+      ],
+      [
+       "  Test",
+       "Inspect count sheets; reperform"
+      ],
+      [
+       "Obsolete items identified",
+       "Monthly slow-moving review"
+      ],
+      [
+       "  Test",
+       "Inspect review; follow up items"
+      ]
+     ],
+     "say": "Inventory controls. Assets are safeguarded: locked stores, CCTV, and access restricted to authorised staff; test by observing the arrangements. All movements are recorded: receipts and despatches are entered in the ERP when they happen; trace a sample of physical movements to the records. Records are accurate: rolling counts by staff independent of the stores, with differences investigated and adjustments approved; inspect count records and reperform a count. Obsolete or damaged inventory is identified: a monthly slow-moving report reviewed by management; inspect evidence of review.",
+     "cols": [
+      "Control"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Brierley Hill warehouse",
+     "cols": [
+      "Implication",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "One person: receive, store, despatch, record",
+       "Theft concealed",
+       "Separate recording from custody"
+      ],
+      [
+       "No independent counts",
+       "Differences undetected",
+       "Rolling counts by finance"
+      ],
+      [
+       "Adjustments not approved",
+       "Losses written off quietly",
+       "Controller approves adjustments"
+      ]
+     ],
+     "say": "Brierley Hill is Brindley's biggest control problem. The manager receives, stores and despatches batteries, and records the movements himself. He could steal batteries and adjust the records, which is exactly what the anonymous email alleges. There are no independent counts, so differences aren't found, and inventory adjustments aren't approved by anyone. Recommendations: separate recording from custody, so goods-in and despatch are recorded by different staff; introduce independent rolling counts by finance staff; and require the financial controller to approve all inventory adjustments."
+    },
+    {
+     "type": "table",
+     "heading": "Bank and cash: objectives, controls, tests",
+     "rows": [
+      [
+       "Payments authorised",
+       "Two authorisers on bank system"
+      ],
+      [
+       "  Test",
+       "Inspect bank mandate and system settings"
+      ],
+      [
+       "Receipts complete",
+       "Online receipts reconciled to provider"
+      ],
+      [
+       "  Test",
+       "Reperform provider reconciliation"
+      ],
+      [
+       "Errors detected",
+       "Monthly bank reconciliation, reviewed"
+      ],
+      [
+       "  Test",
+       "Inspect review sign-off; reperform"
+      ],
+      [
+       "Cash safeguarded",
+       "Petty cash limited, counted"
+      ],
+      [
+       "  Test",
+       "Observe count; inspect records"
+      ]
+     ],
+     "say": "Bank and cash. Payments are authorised: the bank system requires two authorisers for each payment run; inspect the bank mandate and the system's approval settings. Receipts are complete: online card receipts are reconciled from the payment provider's reports to the bank statements; reperform a reconciliation. Errors and fraud are detected: the bank reconciliation is done monthly and reviewed by someone independent; inspect it for review sign-off and reperform it. And petty cash is kept to a minimum and counted regularly. At Brindley, reconciliations are done but not reviewed: recommend review and sign-off by the financial controller.",
+     "cols": [
+      "Control"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. Recommend controls over Brindley's inventory at Brierley Hill, and describe a test of control for each. Pause the video.",
+    "First, separate custody from recording: warehouse staff handle goods, but receipts and despatches are recorded by a separate clerk or scanned automatically into the ERP. Test: observe the process and inspect user access rights in the ERP. Second, independent rolling counts by finance staff, with differences investigated. Test: inspect count records for a sample of months, and reperform a count. Third, all inventory adjustments approved by the financial controller. Test: obtain a report of adjustments from the ERP and inspect a sample for approval. Fourth, CCTV and restricted access to the battery store. Test: observe the security arrangements."
+   ]
+  },
+  {
+   "open": "Topic five: non-current assets. Syllabus C3b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "NCA: objectives, controls, tests",
+     "rows": [
+      [
+       "Capex authorised",
+       "Board approves capex over $50k"
+      ],
+      [
+       "  Test",
+       "Inspect board minutes; capex forms"
+      ],
+      [
+       "Assets recorded",
+       "Register updated; reconciled to ledger"
+      ],
+      [
+       "  Test",
+       "Reperform reconciliation"
+      ],
+      [
+       "Assets exist",
+       "Annual physical verification"
+      ],
+      [
+       "  Test",
+       "Inspect verification records"
+      ],
+      [
+       "Disposals authorised",
+       "Disposal forms; proceeds checked"
+      ],
+      [
+       "  Test",
+       "Inspect forms and approval"
+      ],
+      [
+       "Depreciation correct",
+       "Rates reviewed annually"
+      ],
+      [
+       "  Test",
+       "Inspect evidence of review"
+      ]
+     ],
+     "say": "Non-current assets. Capital expenditure is authorised: purchases above a threshold, say fifty thousand dollars, need board approval; inspect minutes and capital expenditure forms. Assets are recorded: the fixed asset register is updated for additions and disposals, and reconciled to the general ledger regularly; reperform a reconciliation. Assets exist and are safeguarded: assets are tagged and physically verified each year; inspect the verification records. Disposals are authorised: disposal forms are approved, and proceeds are checked; inspect forms. And depreciation is appropriate: useful lives and rates are reviewed annually; inspect evidence of review.",
+     "cols": [
+      "Control"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Brindley: Brierley Hill fit-out",
+     "cols": [
+      "Implication",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "Approved by MD only",
+       "Unauthorised spend",
+       "Board approval above threshold"
+      ],
+      [
+       "Register not updated",
+       "Assets omitted or misstated",
+       "Update register on completion"
+      ],
+      [
+       "No tagging",
+       "Existence hard to verify",
+       "Tag and verify annually"
+      ]
+     ],
+     "say": "At Brindley, the Brierley Hill fit-out cost three point four million dollars, mostly racking, forklifts and a battery charging system. It was approved by Marcus Reid alone, not the board. That's a deficiency: significant spending wasn't authorised at the right level, so it might not be in the company's interests. Recommend that all capital expenditure above a threshold needs board approval, documented in the minutes. Sam also found the asset register hadn't been updated for the fit-out, and assets weren't tagged. Recommend the register is updated as assets are brought into use, and assets are tagged and verified annually."
+    },
+    {
+     "type": "list",
+     "heading": "Why tests of controls on NCA are less common",
+     "items": [
+      "Few, large transactions",
+      "Substantive testing often more efficient",
+      "But controls matter for completeness of register",
+      "Interim: test capex authorisation for the year to date"
+     ],
+     "say": "In practice, auditors often take a substantive approach to non-current assets, because there are few, large transactions and it's efficient to test them directly. But understanding the controls still matters, and testing capital expenditure authorisation at the interim can reduce work at the final audit."
+    }
+   ],
+   "act": [
+    "Activity time. Describe controls over Brindley's capital expenditure, and how Hollins Webb would test them. Pause the video.",
+    "Control one: capital expenditure above fifty thousand dollars requires board approval, recorded in the minutes. Test: for a sample of additions above the threshold, inspect board minutes for approval. Control two: a capital expenditure form, with a business case, is approved before orders are placed. Test: inspect forms for a sample of additions, checking approval was before the order date. Control three: the fixed asset register is updated for additions and reconciled to the ledger monthly. Test: inspect reconciliations for review and reperform one. Control four: assets are tagged and physically verified annually. Test: inspect the verification records and follow up any missing assets."
+   ]
+  },
+  {
+   "open": "Topic six: reporting deficiencies to management and those charged with governance. Syllabus C4a to C4c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "ISA 265: communicating deficiencies",
+     "cols": [
+      "Significant deficiencies",
+      "Other deficiencies"
+     ],
+     "rows": [
+      [
+       "To whom",
+       "Those charged with governance",
+       "Management, at appropriate level"
+      ],
+      [
+       "Form",
+       "In writing",
+       "Writing or orally"
+      ],
+      [
+       "Timing",
+       "Timely, e.g. after interim",
+       "Timely"
+      ]
+     ],
+     "say": "ISA 265 requires the auditor to communicate in writing significant deficiencies in internal control identified during the audit to those charged with governance, on a timely basis. It must also communicate to management, at an appropriate level, significant deficiencies, unless inappropriate, for example if management is involved in a fraud, and other deficiencies that are important enough to merit management's attention, which may be in writing or orally. Timely usually means soon after the interim audit, so the client can fix problems before the year end."
+    },
+    {
+     "type": "table",
+     "heading": "Format of the report",
+     "rows": [
+      [
+       "Heading and addressee",
+       "To the board of Brindley Bikes Ltd"
+      ],
+      [
+       "Purpose",
+       "Deficiencies found during the audit"
+      ],
+      [
+       "Each point: deficiency",
+       "What's wrong"
+      ],
+      [
+       "Each point: implication",
+       "What could go wrong as a result"
+      ],
+      [
+       "Each point: recommendation",
+       "What Brindley should do"
+      ],
+      [
+       "Management response",
+       "Optional: agreed action, timing"
+      ],
+      [
+       "Disclaimers",
+       "Not a full review; for company use only"
+      ]
+     ],
+     "say": "The report, sometimes called a management letter or report to those charged with governance, has a standard shape. An addressee: the board of Brindley Bikes. An explanation of its purpose. Then each point is set out in three parts: the deficiency; its implication, meaning what could go wrong; and a recommendation. Management's responses may be included. And the report explains that the audit was designed to express an opinion on the financial statements, not to identify all deficiencies, so the report only includes those found; and that it's for the company's use, with no responsibility accepted to third parties.",
+     "cols": [
+      "Content"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Example point",
+     "cols": [
+      "Text"
+     ],
+     "rows": [
+      [
+       "Deficiency",
+       "All finance staff have ERP super-user access"
+      ],
+      [
+       "Implication",
+       "Unauthorised changes, fraud, data loss"
+      ],
+      [
+       "Recommendation",
+       "Role-based access; log and review super-users"
+      ]
+     ],
+     "say": "Here's an example point. Deficiency: all finance staff have super-user access to the ERP system. Implication: any of them could change data, controls or master files without authorisation, so errors and fraud could occur and go undetected, and data could be lost. Recommendation: access rights should be based on job roles; super-user rights should be limited to one or two IT staff; and a log of super-user activity should be reviewed monthly by the financial controller. In the exam, laying out your answer in this three-column style is the clearest way to score."
+    },
+    {
+     "type": "list",
+     "heading": "ISA 260: communicating with those charged with governance",
+     "items": [
+      "Auditor's responsibilities",
+      "Planned scope and timing",
+      "Significant findings: practices, difficulties, misstatements",
+      "Written representations requested",
+      "Independence (listed entities: confirm in writing)",
+      "Purpose: two-way communication"
+     ],
+     "say": "More broadly, ISA 260 requires the auditor to communicate with those charged with governance about: the auditor's responsibilities; an overview of the planned scope and timing; significant findings from the audit, such as views on accounting practices, significant difficulties, uncorrected misstatements and written representations requested; and, for listed entities, independence. The aim is effective two-way communication: the auditor also learns from those charged with governance, for example about fraud risks. Without an audit committee, Brindley's those charged with governance is the board."
+    }
+   ],
+   "act": [
+    "Activity time. Draft one point for Hollins Webb's report to Brindley's board about the Brierley Hill warehouse, in the deficiency, implication, recommendation format. Pause the video.",
+    "Deficiency: the Brierley Hill warehouse manager receives, stores and despatches batteries, and also records inventory movements in the ERP. There are no independent counts, and inventory adjustments aren't approved. Implication: inventory could be stolen and the records adjusted to conceal the loss, and errors in the records would not be detected, so inventory and cost of sales could be materially misstated. We note that an allegation of theft has been made. Recommendation: separate the recording of inventory movements from the custody of inventory; introduce monthly rolling counts by finance staff with differences investigated; require the financial controller to approve all inventory adjustments; and install CCTV in the battery store."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Brindley's interim audit. At the December 2026 interim, Sam Lowe documented six issues. One: the ERP checks credit limits, but the sales manager can override them without approval. Two: the purchasing clerk sets up new suppliers and processes payments. Three: supervisors are meant to approve overtime, but fifteen per cent of sampled timesheets had no approval. Four: the Brierley Hill manager receives, stores and despatches batteries and records the movements. Five: bank reconciliations are done monthly but not reviewed. Six: the Brierley Hill fit-out of three point four million dollars was approved by Marcus Reid only, not the board. Four questions.",
+  "Question one: deficiencies, implications and recommendations. One: credit limit overrides without approval risk sales to customers who can't pay, and irrecoverable receivables; require credit controller approval and review an override report. Two: the clerk could set up and pay a fictitious supplier; new suppliers should be approved independently. Three: unapproved overtime risks overpayment; the ERP should block unapproved hours. Four: the warehouse manager could steal and conceal; separate recording from custody and introduce independent counts. Five: unreviewed reconciliations let errors and fraud go undetected; the financial controller should review and sign them. Six: capex approved by one person risks unauthorised spending; require board approval above a threshold.",
+  "Question two: tests of controls. Inspect the override report for approval; inspect supplier master file changes for approval; inspect timesheets for approval, or test that the ERP blocks unapproved overtime with test data; observe and inspect independent count records and reperform a count; inspect bank reconciliations for review sign-off and reperform; and inspect board minutes for capex approval.",
+  "Question three: under ISA 265, significant deficiencies must be communicated in writing to those charged with governance on a timely basis, and other deficiencies to management. The report sets out each deficiency, its implication and a recommendation, may include management's responses, and explains that it isn't a full review of controls and is for the company's use only."
+ ],
+ "case_a": [
+  "Override, supplier set-up, overtime, warehouse, bank recs, capex: approval, independent set-up, ERP block, segregation, review, board approval",
+  "Inspect, reperform, test data, observe",
+  "In writing to TCWG; deficiency, implication, recommendation"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, eight marks: identify and explain four deficiencies in Brindley's systems, and recommend a control for each. Pause and plan your answer.",
+   "One mark for each deficiency, explained with its implication, and one mark for each recommendation. For example: the sales manager can override credit limits, risking bad debts; overrides should need the credit controller's approval. The purchasing clerk sets up suppliers and pays them, risking fictitious suppliers; new suppliers need independent approval. Fifteen per cent of overtime is unapproved, risking overpayment; the ERP should block unapproved overtime. And the warehouse manager both holds and records inventory, risking concealed theft; separate the duties and introduce independent counts."
+  ],
+  [
+   "Question two, four marks: describe tests of controls for Brindley's purchases cycle. Pause the video.",
+   "One mark for each test. Inspect a sample of purchase orders over ten thousand dollars for evidence of approval. Use test data to put a mismatched invoice through the ERP and confirm the three-way match rejects it. Inspect a sample of new supplier set-up forms for independent approval. Inspect supplier statement reconciliations for evidence of review and reperform one. Inspect payment runs for approval by two authorisers."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 8. One: tests of controls check that controls operated throughout the period, using inspection, observation, enquiry with corroboration, and reperformance, and in sales the key controls cover credit, invoicing, pricing and collection. Two: purchases controls make sure purchases are authorised, matched and completely recorded, and that only genuine suppliers are paid. Three: payroll controls make sure only real employees are paid for real hours at the right rates. Four: protect and independently count inventory, and authorise and reconcile bank and cash. Five: authorise capital expenditure, keep the asset register up to date, and verify assets exist. And six: communicate significant deficiencies in writing to those charged with governance, with the deficiency, implication and recommendation for each. Next time: internal audit. Do the Lecture 8 exercises, and I'll see you in Lecture 9."
+}

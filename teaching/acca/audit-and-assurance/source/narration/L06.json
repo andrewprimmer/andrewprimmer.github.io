@@ -1,0 +1,557 @@
+{
+ "intro": "Welcome to Lecture 6, the last lecture on planning and risk assessment. We'll cover two areas. First, syllabus B5: fraud, and laws and regulations. Who is responsible for preventing fraud, how auditors respond to the risk of it, and what they must do about laws and regulations, including money laundering. Second, syllabus B6: audit planning and documentation. The overall audit strategy and the audit plan, the difference between interim and final audits, and why documentation matters so much. At Brindley, an anonymous email has just arrived claiming that the warehouse manager is selling batteries for cash, and Hollins Webb has an interim visit planned for December.",
+ "outcomes": "By the end of this lecture you'll be able to distinguish fraud from error and explain the fraud triangle, explain the responsibilities of directors and auditors for fraud and how auditors respond to fraud risk, explain the auditor's duties on laws and regulations and money laundering, explain the benefits of planning and the contents of the audit strategy and plan, compare interim and final audits, and explain the purpose, contents and retention of audit documentation.",
+ "warmup": [
+  "Here's the warm-up. A shop owner notices the till is fifty dollars short every Friday. Who's responsible for finding out why: the owner, or the accountant who prepares the shop's annual accounts? Pause and think.",
+  "The owner. They run the shop, and they should have controls, like cashing up with two people present, or checking the till roll. The accountant might notice if the shortfall was big enough to matter to the accounts, but finding every missing fifty dollars isn't their job. That's exactly the split between directors and auditors on fraud, and it's where we'll start."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: fraud and error, and who is responsible. Syllabus B5a and B5b.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Fraud and error (ISA 240)",
+     "cols": [
+      "Definition",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Error",
+       "Unintentional misstatement",
+       "Invoice posted to wrong month"
+      ],
+      [
+       "Fraud",
+       "Intentional act, deception",
+       "Fictitious year-end sales"
+      ],
+      [
+       "Fraudulent reporting",
+       "Misstating the accounts",
+       "Understated warranty provision"
+      ],
+      [
+       "Misappropriation",
+       "Theft of assets",
+       "Batteries sold for cash"
+      ]
+     ],
+     "say": "ISA 240 distinguishes fraud from error by intent. An error is an unintentional misstatement, like posting an invoice to the wrong month, or a mistake in an estimate. Fraud is an intentional act by management, employees or third parties involving deception to obtain an unjust or illegal advantage. Two types of fraud matter to the auditor. Fraudulent financial reporting: intentional misstatements or omissions to deceive users, like inflating revenue or understating provisions. And misappropriation of assets: theft, which is often small but can be material, like stock theft, payroll fraud, or paying fictitious suppliers."
+    },
+    {
+     "type": "table",
+     "heading": "The fraud triangle at Brindley",
+     "rows": [
+      [
+       "Pressure or incentive",
+       "Joanna's 1% bonus; covenant; listing"
+      ],
+      [
+       "Opportunity",
+       "New ERP; one-person warehouse control"
+      ],
+      [
+       "Rationalisation",
+       "'Everyone does it'; 'it'll reverse next year'"
+      ]
+     ],
+     "say": "The fraud triangle says fraud is likely when three conditions are present. Pressure or incentive: at Brindley, Joanna's bonus is one per cent of profit, interest cover is close to the covenant, and Ironbridge wants strong results before the listing. Opportunity: the new ERP system has teething problems, and the Brierley Hill warehouse manager controls receiving, storing and despatching stock on his own. Rationalisation: the fraudster's self-justification, like 'it's only timing, it'll reverse next year', or 'they underpay me anyway'. ISA 240 calls these fraud risk factors, and the auditor considers them when assessing risk.",
+     "cols": [
+      "At Brindley"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Responsibilities for fraud",
+     "cols": [
+      "Directors / TCWG",
+      "External auditor"
+     ],
+     "rows": [
+      [
+       "Primary role",
+       "Prevent and detect fraud",
+       "Reasonable assurance on accounts"
+      ],
+      [
+       "How",
+       "Controls, culture, oversight",
+       "Scepticism, risk assessment"
+      ],
+      [
+       "Limits",
+       "Must act on concerns",
+       "Collusion may go undetected"
+      ],
+      [
+       "Internal audit",
+       "Reviews controls, investigates",
+       "May be used by auditor"
+      ]
+     ],
+     "say": "Who is responsible? The primary responsibility for preventing and detecting fraud rests with those charged with governance and management. They should create a culture of honesty, put in place strong controls, and oversee the risk of management override. The external auditor is responsible for obtaining reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error. Because fraud is concealed, sometimes by collusion or forgery, there's an unavoidable risk that some material fraud goes undetected even in a well-run audit. Internal auditors support management by reviewing controls and investigating suspected frauds, as we'll see in Lecture 9."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each of these as error, fraudulent financial reporting, or misappropriation of assets. One: a clerk enters a March invoice in April by mistake. Two: the warehouse manager sells batteries for cash. Three: Joanna delays recognising warranty claims to keep profit up. Then apply the fraud triangle to the third. Pause the video.",
+    "One is an error: it's unintentional. Two is misappropriation of assets: theft of inventory. Three is fraudulent financial reporting: intentionally understating a provision to mislead users. The fraud triangle for Joanna: pressure, because her bonus is one per cent of profit and interest cover is near the covenant; opportunity, because the warranty provision is an estimate she prepares herself with little review, and there's no audit committee; and rationalisation, perhaps 'claims will tail off anyway', or 'I'm protecting the company's loan'."
+   ]
+  },
+  {
+   "open": "Topic two: how auditors respond to the risk of fraud. Syllabus B5a and B5b.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "ISA 240: risk assessment",
+     "rows": [
+      [
+       "Team discussion",
+       "How and where could fraud occur?"
+      ],
+      [
+       "Enquiries",
+       "Management, TCWG, internal audit, staff"
+      ],
+      [
+       "Fraud risk factors",
+       "Pressure, opportunity, rationalisation"
+      ],
+      [
+       "Presumed risk",
+       "Revenue recognition (rebuttable)"
+      ],
+      [
+       "Always a risk",
+       "Management override of controls"
+      ],
+      [
+       "Analytics",
+       "Unusual relationships"
+      ]
+     ],
+     "say": "ISA 240 builds fraud into risk assessment. The engagement team must discuss how and where the accounts are susceptible to fraud. The auditor enquires of management, those charged with governance, internal audit and other staff about their knowledge of fraud, and how they manage fraud risk. The auditor considers fraud risk factors. There's a presumed risk of fraud in revenue recognition, which can be rebutted only with good reason. And the risk of management override of controls is present in every entity, so must always be addressed.",
+     "cols": [
+      "Requirement"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Responding to the assessed risks",
+     "items": [
+      "Overall: experienced staff, more supervision, scepticism",
+      "Unpredictability: unexpected locations, timing, items",
+      "Revenue: cut-off testing, confirmations, credit notes after year end",
+      "Management override: test journals; review estimates for bias; unusual transactions",
+      "Misappropriation: surprise counts, reconcile inventory"
+     ],
+     "say": "Responses come at two levels. Overall responses: assign more experienced staff, increase supervision, and emphasise scepticism. Build in unpredictability: test items below the usual threshold, visit locations unannounced, or change the timing of tests. Then specific responses. For revenue: cut-off testing around the thirty-first of March, confirmations, and reviewing credit notes issued after the year end, which can reveal fictitious sales. For management override, three procedures are required in every audit: test the appropriateness of journal entries, particularly at the year end and those posted by senior staff or at odd times; review accounting estimates for bias, comparing last year's estimates with what actually happened; and understand the business reason for significant unusual transactions."
+    },
+    {
+     "type": "compare",
+     "heading": "Brindley's anonymous email",
+     "cols": [
+      "Action",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Unannounced count",
+       "Brierley Hill warehouse",
+       "Existence of batteries"
+      ],
+      [
+       "Reconcile",
+       "Purchases v sales v stock",
+       "Identify losses"
+      ],
+      [
+       "Review",
+       "Despatch notes, scrap records",
+       "Find unrecorded sales"
+      ],
+      [
+       "Report",
+       "To Ellen and the board",
+       "TCWG; directors investigate"
+      ]
+     ],
+     "say": "What should Hollins Webb do about the anonymous email? It's a fraud risk factor that increases the risk of misappropriation, and possibly of inventory being overstated. The team could carry out an unannounced count at Brierley Hill, reconcile battery purchases, usage and closing inventory to identify unexplained losses, and review despatch and scrap records. But investigating the allegation is the directors' job, so Hollins Webb should make sure Ellen and the board are aware, and find out what they're doing about it."
+    },
+    {
+     "type": "list",
+     "heading": "Communicating and reporting fraud",
+     "items": [
+      "Report to appropriate level of management promptly",
+      "Fraud involving management: to those charged with governance",
+      "Consider effect on audit and opinion",
+      "External reporting if required by law or regulation",
+      "Consider withdrawal if integrity is in doubt"
+     ],
+     "say": "If the auditor identifies fraud, or obtains information suggesting fraud may exist, it communicates promptly with the appropriate level of management. If management is involved, or the fraud causes material misstatement, it communicates with those charged with governance. It considers the effect on the audit and the opinion. It determines whether there's a legal duty to report to an authority outside the entity, where confidentiality is overridden. And if the fraud casts doubt on management's integrity, it may consider whether it can continue with the engagement."
+    }
+   ],
+   "act": [
+    "Activity time. Describe four procedures Hollins Webb should perform in response to fraud risk at Brindley. Pause the video.",
+    "First, hold a team discussion, including David, Grace, Sam and Ben, about where Brindley's accounts are susceptible to fraud, focusing on the warranty provision, inventory and revenue. Second, test journal entries, especially those posted around the thirty-first of March, those posted by Joanna Pike or other senior staff, and those with round amounts or unusual descriptions. Third, review the warranty provision and other estimates for management bias, including comparing last year's estimate with the claims that actually arose. Fourth, perform cut-off testing on sales around the year end, and review credit notes issued after the year end for reversed sales. An unannounced count at Brierley Hill would respond to the anonymous email."
+   ]
+  },
+  {
+   "open": "Topic three: laws and regulations, and money laundering. Syllabus B5c.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "ISA 250: two categories of law",
+     "cols": [
+      "Examples at Brindley",
+      "Auditor's duty"
+     ],
+     "rows": [
+      [
+       "Direct effect",
+       "Tax, company law, pensions, minimum wage",
+       "Obtain sufficient appropriate evidence"
+      ],
+      [
+       "Fundamental to operations",
+       "Battery safety, data protection, environmental",
+       "Enquire; inspect correspondence"
+      ]
+     ],
+     "say": "ISA 250 starts from the principle that management is responsible for compliance with laws and regulations. The auditor's duties depend on the type of law. For laws and regulations generally recognised to have a direct effect on material amounts and disclosures, such as tax, company law and pensions law, the auditor obtains sufficient appropriate evidence of compliance. For other laws that may be fundamental to the business, like battery safety regulations, data protection, and environmental rules, the auditor performs specified procedures to identify non-compliance: enquiring of management and those charged with governance, and inspecting correspondence with regulators. If non-compliance could lead to fines, or even the loss of a licence to operate, it can matter a great deal to the accounts and to going concern."
+    },
+    {
+     "type": "flow",
+     "heading": "If non-compliance is identified or suspected",
+     "items": [
+      "Understand nature and circumstances",
+      "Discuss with management and TCWG",
+      "Evaluate effect on the accounts",
+      "Consider effect on the opinion",
+      "Report externally if required"
+     ],
+     "say": "If the auditor becomes aware of possible non-compliance, it obtains an understanding of the nature of the act and the circumstances, and further information to evaluate the possible effect on the financial statements. It discusses the matter with management and those charged with governance, unless prohibited by law. It considers the effect on the accounts: provisions for fines or penalties under IAS 37, disclosure of contingent liabilities, and going concern. It considers the effect on the auditor's report. And it considers whether it has a legal duty, or a right, to report to an appropriate authority outside the entity."
+    },
+    {
+     "type": "key",
+     "big": "Brindley and the product safety regulator",
+     "sub": [
+      "Not all affected batteries reported;",
+      "risk of fines, provision, disclosure, reputation"
+     ],
+     "say": "At Brindley, it seems not all affected 2025 Ridge batteries have been reported to the product safety regulator. That's non-compliance with a law fundamental to operations. Hollins Webb should discuss it with the board, inspect correspondence with the regulator, consider whether a provision or contingent liability disclosure is needed for fines, and consider the effect on the warranty provision and going concern. If the directors don't act, the auditor considers whether to report externally, taking legal advice."
+    },
+    {
+     "type": "list",
+     "heading": "Money laundering",
+     "items": [
+      "Placement, layering, integration of criminal proceeds",
+      "Firm: customer due diligence, training, record-keeping",
+      "Appoint a money laundering reporting officer (MLRO)",
+      "Staff report suspicions to MLRO",
+      "MLRO reports to authorities; no tipping off"
+     ],
+     "say": "Money laundering is the process by which criminals make the proceeds of crime appear legitimate, through placement, layering and integration. Audit firms must have procedures: customer due diligence, staff training, record-keeping, and a money laundering reporting officer. Any staff member who suspects money laundering must report it to the MLRO, who decides whether to report to the authorities, in the UK the National Crime Agency. Confidentiality is overridden. And it's an offence to tip off the client, so the auditor mustn't tell Brindley a report has been made."
+    }
+   ],
+   "act": [
+    "Activity time. Classify each law as having a direct effect on Brindley's accounts, or as an other law fundamental to operations, and state Hollins Webb's duty for each: corporate tax; battery safety regulations; minimum wage law; data protection. Pause the video.",
+    "Corporate tax has a direct effect: it determines the tax charge, the liability and deferred tax, so Hollins Webb obtains sufficient appropriate evidence of compliance. Minimum wage law also has a direct effect, on payroll costs and potential liabilities for underpayment, so again the auditor obtains evidence. Battery safety regulations and data protection are other laws that are fundamental to operations: Brindley sells batteries and runs an online shop with customer data. For those, Hollins Webb enquires of management, inspects correspondence with regulators, and considers the effect of any breaches, such as fines, provisions and going concern."
+   ]
+  },
+  {
+   "open": "Topic four: the overall audit strategy and the audit plan. Syllabus B6a to B6c.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Benefits of planning (ISA 300)",
+     "items": [
+      "Appropriate attention to important areas",
+      "Potential problems identified and resolved on time",
+      "Audit organised and managed effectively and efficiently",
+      "Team members with the right skills selected",
+      "Direction, supervision and review of the team",
+      "Coordination with experts and other auditors"
+     ],
+     "say": "ISA 300 says adequate planning benefits the audit by helping the auditor devote appropriate attention to important areas; identify and resolve potential problems on a timely basis; properly organise and manage the audit so it's performed effectively and efficiently; select team members with appropriate capabilities and competence; direct and supervise the team and review their work; and coordinate work done by experts and others. Planning isn't a discrete phase: it continues throughout the audit."
+    },
+    {
+     "type": "table",
+     "heading": "The overall audit strategy",
+     "rows": [
+      [
+       "Characteristics",
+       "IFRS; two sites; ERP; first-year audit"
+      ],
+      [
+       "Reporting objectives",
+       "Signed by 30 June; Ironbridge reports"
+      ],
+      [
+       "Significant factors",
+       "Materiality $160k; key risks"
+      ],
+      [
+       "Preliminary activities",
+       "Acceptance, independence, terms"
+      ],
+      [
+       "Resources",
+       "Team, IT specialist, valuer"
+      ],
+      [
+       "Timing",
+       "Interim December; count 31 March; final May"
+      ]
+     ],
+     "say": "The overall audit strategy sets the scope, timing and direction of the audit, and guides the plan. ISA 300 says it covers: the characteristics of the engagement, like the reporting framework, locations and use of IT; the reporting objectives, key dates and deadlines; the factors significant in directing the team's efforts, such as materiality and the areas of higher risk; the results of preliminary activities; and the nature, timing and extent of resources: who will do the work, when, and whether experts are needed. For Brindley, that includes an IT audit specialist for the ERP and possibly an expert for the warranty provision.",
+     "cols": [
+      "Brindley"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Strategy and plan: relationship",
+     "cols": [
+      "Overall audit strategy",
+      "Audit plan"
+     ],
+     "rows": [
+      [
+       "Purpose",
+       "Scope, timing, direction",
+       "Detailed procedures"
+      ],
+      [
+       "Contents",
+       "Materiality, risks, resources",
+       "Nature, timing, extent of tests"
+      ],
+      [
+       "Sequence",
+       "Set first",
+       "Developed from the strategy"
+      ],
+      [
+       "Updating",
+       "Revised as audit proceeds",
+       "Revised as audit proceeds"
+      ]
+     ],
+     "say": "The audit plan is more detailed. It describes the nature, timing and extent of planned risk assessment procedures, and of further audit procedures for each material class of transactions, balance and disclosure. The two are closely linked. The strategy usually comes first, and the plan develops from it. But they're not independent: a change in one may require a change in the other. For example, if the interim finds that ERP controls don't work, the strategy may change to a fully substantive approach, and the plan will change to add more substantive tests. Both are documented, along with any significant changes and the reasons."
+    }
+   ],
+   "act": [
+    "Activity time. Explain the difference between Brindley's overall audit strategy and its audit plan, with two examples of what goes in each. Pause the video.",
+    "The overall audit strategy sets the scope, timing and direction of the audit. For Brindley, it would include, for example, the reporting deadline of thirty June set by Ironbridge, and the decision to use an IT audit specialist to evaluate the new ERP system. Other strategy items: overall materiality of a hundred and sixty thousand, the key risk areas, and the timing of the interim and final visits. The audit plan sets out the detailed procedures. For example, the steps to test the net realisable value of batteries, and the sample of sales invoices to test for cut-off around the thirty-first of March. The plan develops from the strategy, and both are updated as the audit proceeds."
+   ]
+  },
+  {
+   "open": "Topic five: interim and final audits. Syllabus B6d to B6f.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Interim and final audits",
+     "cols": [
+      "Interim audit",
+      "Final audit"
+     ],
+     "rows": [
+      [
+       "When",
+       "During the year (December)",
+       "After year end (May)"
+      ],
+      [
+       "Focus",
+       "Systems and controls",
+       "Year-end balances, accounts"
+      ],
+      [
+       "Typical work",
+       "Walkthroughs, tests of controls",
+       "Substantive tests, completion"
+      ],
+      [
+       "Output",
+       "Deficiencies letter",
+       "Auditor's report"
+      ]
+     ],
+     "say": "Larger audits are often split into two visits. The interim audit takes place during the financial year: for Brindley, in December 2026. The final audit takes place after the year end: for Brindley, in May 2027. The interim focuses on systems and controls; the final focuses on year-end balances, the financial statements and completion. Not every audit has an interim; small audits are often done in one visit after the year end."
+    },
+    {
+     "type": "list",
+     "heading": "Interim audit procedures",
+     "items": [
+      "Update understanding of the entity and its systems",
+      "Document systems: ERP, sales, purchases, payroll",
+      "Walkthrough tests",
+      "Tests of controls on transactions to date",
+      "Substantive testing of transactions to date",
+      "Identify problems and report deficiencies early"
+     ],
+     "say": "At the interim, the team updates its understanding of the business, documents the systems, such as the new ERP's sales, purchases and payroll cycles, and performs walkthroughs to confirm the documentation is right. It tests controls over transactions up to the interim date, and may perform some substantive testing of transactions to date, such as additions to non-current assets. It identifies problems early, which gives the client time to fix them, and it reports control deficiencies to management, as we'll see in Lecture 8. For Brindley, the interim also lets the team plan the year-end inventory counts at both sites."
+    },
+    {
+     "type": "table",
+     "heading": "Impact on the final audit",
+     "rows": [
+      [
+       "Controls effective",
+       "Reduce substantive testing"
+      ],
+      [
+       "Controls ineffective",
+       "Increase substantive testing"
+      ],
+      [
+       "Roll-forward",
+       "Cover interim to year end"
+      ],
+      [
+       "Changes since interim",
+       "Re-assess risks, controls"
+      ],
+      [
+       "Issues found at interim",
+       "Follow up, e.g. recall"
+      ],
+      [
+       "Planning",
+       "Update strategy and plan"
+      ]
+     ],
+     "say": "The interim results shape the final audit. If controls were effective, the auditor can rely on them and reduce substantive testing at the final. If they weren't, substantive testing must increase. Either way, the auditor must obtain evidence for the remaining period from the interim to the year end, the roll-forward: by enquiring about changes, testing controls over that period, or extending substantive tests. Any issues found at the interim are followed up, and the strategy and plan are updated. For example, if Brindley's ERP purchase controls failed in December, Hollins Webb would plan a bigger search for unrecorded liabilities in May.",
+     "cols": [
+      "Effect"
+     ]
+    }
+   ],
+   "act": [
+    "Activity time. Describe the work Hollins Webb should do at the December interim visit, and explain how the results affect the May final audit. Pause the video.",
+    "At the interim, the team should document and walk through the new ERP system's sales, purchases, inventory and payroll processes; test the key controls over transactions since go-live in October; test the data migration; perform some substantive testing, such as additions to property, plant and equipment, including the Brierley Hill warehouse fit-out; plan the year-end counts; and report any control deficiencies to management. At the final audit, if controls were effective, the team can reduce substantive testing, but must roll forward from December to the thirty-first of March. If controls were weak, it will increase substantive testing of year-end balances, such as larger samples for receivables, inventory and payables."
+   ]
+  },
+  {
+   "open": "Topic six: audit documentation. Syllabus B6g to B6i.",
+   "deep": [
+    {
+     "type": "list",
+     "heading": "Why document? (ISA 230)",
+     "items": [
+      "Evidence the opinion is supported",
+      "Evidence the audit was planned and performed under ISAs",
+      "Helps the team plan and perform the audit",
+      "Supports direction, supervision and review",
+      "Accountability for work performed",
+      "Record for future audits, quality reviews and inspections"
+     ],
+     "say": "ISA 230 requires the auditor to prepare documentation that provides a sufficient and appropriate record of the basis for the auditor's report, and evidence that the audit was planned and performed in line with ISAs and legal requirements. Documentation also helps the team plan and perform the audit; enables supervisors to direct, supervise and review the work; makes the team accountable for its work; keeps a record of matters of continuing significance for future audits; and enables quality reviews and external inspections. If something isn't documented, a regulator will assume it wasn't done."
+    },
+    {
+     "type": "table",
+     "heading": "Contents of a working paper",
+     "rows": [
+      [
+       "Heading",
+       "Client, year end, area, reference"
+      ],
+      [
+       "Sign-off",
+       "Preparer and date; reviewer and date"
+      ],
+      [
+       "Objective",
+       "What the test is for, e.g. existence"
+      ],
+      [
+       "Approach",
+       "Population, sample, how selected"
+      ],
+      [
+       "Results",
+       "Work done, exceptions found"
+      ],
+      [
+       "Conclusion",
+       "Was the objective met?"
+      ],
+      [
+       "Cross-references",
+       "To lead schedules and other papers"
+      ]
+     ],
+     "say": "A working paper typically shows: the name of the client, the year end, the area and a reference number; who prepared it and the date, and who reviewed it and the date; the objective of the work; the population and how the sample was selected, including identifying characteristics of the items tested, like invoice numbers; the work done and its results, including any exceptions; a conclusion on whether the objective was met; and cross-references to the lead schedule and other papers. ISA 230 says documentation should be enough to enable an experienced auditor, with no previous connection to the audit, to understand the nature, timing and extent of the procedures, the results and evidence obtained, and the significant matters, conclusions and judgements.",
+     "cols": [
+      "What it shows"
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Permanent and current files",
+     "cols": [
+      "Contents",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Permanent file",
+       "Matters of lasting relevance",
+       "Articles, loan agreement, systems notes"
+      ],
+      [
+       "Current file",
+       "This year's audit",
+       "Strategy, plan, tests, conclusions"
+      ]
+     ],
+     "say": "Documentation is often split into a permanent file, holding information of continuing importance, like the articles, the Midshire loan agreement, organisation charts and systems notes; and a current file, with this year's strategy, plan, materiality, working papers, and completion documents. Today most firms use electronic audit software, but the principles are the same."
+    },
+    {
+     "type": "list",
+     "heading": "Custody and retention",
+     "items": [
+      "Assemble final file within 60 days of report",
+      "After assembly: no deletion; additions documented",
+      "Retain at least 5 years from report date",
+      "Secure: passwords, encryption, backups, access limits",
+      "Confidential: client's information; firm owns the file"
+     ],
+     "say": "On custody and retention. The final audit file should be assembled on a timely basis, usually no later than sixty days after the date of the auditor's report. After that, nothing may be deleted or discarded, and any later changes must be documented, with who made them, when and why. ISQM 1 requires files to be retained for at least five years from the date of the auditor's report, or longer if law requires. Files must be kept secure and confidential: electronic files with passwords, encryption, backups and restricted access; paper files locked away. The working papers belong to the audit firm, not the client, though the firm may share extracts at its discretion."
+    }
+   ],
+   "act": [
+    "Activity time. Ben Carter's working paper on Brindley's bank reconciliation has no date, no reviewer sign-off, and no conclusion, and he keeps a copy on a USB stick in his car. What's wrong, and what should happen? Pause the video.",
+    "Without a date and preparer sign-off, nobody can tell when the work was done or by whom, so it's impossible to rely on it or hold Ben accountable. Without a reviewer sign-off, there's no evidence it was reviewed, which breaches the firm's quality procedures. And without a conclusion, it doesn't show whether the bank balance is fairly stated, so it doesn't support the opinion. Sam should ask Ben to complete it, and then review and sign it. Keeping client data on a USB stick in his car breaches confidentiality and the firm's security procedures: the data could be lost or stolen. He should delete it, and only use the firm's secure, encrypted audit software."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: fraud, laws and planning at Brindley. During planning in November 2026, Grace Okafor learns four things. An anonymous email to Ellen Brindley says the Brierley Hill warehouse manager is selling batteries for cash. Joanna Pike's bonus is one per cent of profit, and interest cover is close to its covenant. Brindley hasn't yet told the product safety regulator about all affected 2025 Ridge batteries. And Ironbridge wants signed accounts by thirty June 2027. Hollins Webb plans an interim visit in December and a final audit in May. Five questions.",
+  "Question one: Brindley's directors have primary responsibility for preventing and detecting fraud, through controls, an ethical culture and oversight, and should investigate the email. Hollins Webb is responsible for obtaining reasonable assurance that the accounts are free from material misstatement, whether from fraud or error, maintaining scepticism, and responding to fraud risks.",
+  "Question two: procedures in response to fraud risk: a team discussion of fraud risks; enquiries of the directors, the Ironbridge representative and staff; testing journal entries, especially at the year end and by senior staff; reviewing the warranty provision and other estimates for bias; testing revenue cut-off; an unannounced count at Brierley Hill; and reporting findings to those charged with governance.",
+  "Question three: battery safety rules are an other law fundamental to Brindley's operations. Hollins Webb should enquire of the directors, inspect correspondence with the regulator, consider the need for a provision or contingent liability for fines, and the effect on going concern, discuss the matter with the board, and consider whether to report externally, taking legal advice if the directors don't act.",
+  "Question four: the interim audit documents and tests Brindley's systems and controls, including the new ERP, identifies problems early and allows deficiencies to be reported. At the final audit, effective controls mean less substantive testing, and ineffective controls mean more. The team must roll forward from the interim to the year end.",
+  "Question five: documentation is important because it provides evidence for the opinion and that the audit followed ISAs, supports direction, supervision and review, makes the team accountable, and supports future audits, quality reviews and inspections."
+ ],
+ "case_a": [
+  "Directors prevent and detect; auditor reasonable assurance",
+  "Discussion, enquiry, journals, estimates, cut-off, surprise count",
+  "Other law: enquire, inspect, provisions, going concern, report",
+  "Interim tests controls; final adjusts substantive work; roll-forward",
+  "Evidence, ISAs, review, accountability, inspection"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the responsibilities of directors and auditors for the prevention and detection of fraud and error. Pause and plan your answer.",
+   "Directors, two marks: they have primary responsibility for preventing and detecting fraud and error, one mark; they do this by establishing a strong system of internal control, an ethical culture, and oversight by those charged with governance, one mark. Auditors, two marks: they're responsible for obtaining reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error, one mark; they must maintain professional scepticism, identify and assess fraud risks, design responses, and report any fraud identified to management and those charged with governance, one mark."
+  ],
+  [
+   "Question two, four marks: describe the contents of an overall audit strategy. Pause the video.",
+   "One mark for each area, explained. The characteristics of the engagement that define its scope, such as the financial reporting framework, locations and the use of IT. The reporting objectives, to plan the timing of the audit and communications, such as deadlines and key dates. The factors significant in directing the team's efforts, such as materiality, areas of higher risk, and the results of preliminary activities. And the nature, timing and extent of resources: the team, the use of experts, and the budget."
+  ]
+ ],
+ "close": "Here are the takeaways from Lecture 6. One: fraud is intentional, error isn't; fraud is either fraudulent financial reporting or misappropriation of assets, and it's more likely when pressure, opportunity and rationalisation are present. Two: directors must prevent and detect fraud; auditors seek reasonable assurance, presume a revenue recognition risk, and always address management override by testing journals, estimates and unusual transactions. Three: for laws with a direct effect, auditors obtain evidence of compliance; for other laws, they enquire and inspect; and money laundering suspicions go to the MLRO, with no tipping off. Four: planning focuses the audit; the strategy sets scope, timing and direction, and the plan sets the detailed procedures. Five: the interim audit tests controls during the year, and its results shape the final audit. And six: document the work so an experienced outsider could follow it, assemble the file within sixty days, and keep it securely for at least five years. Next time we start Part 3: internal control. Do the Lecture 6 exercises, and I'll see you in Lecture 7."
+}

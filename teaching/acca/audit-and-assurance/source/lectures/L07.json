@@ -1,0 +1,738 @@
+{
+ "meta": {
+  "n": 7,
+  "short": "Internal control systems",
+  "title": "Internal control systems",
+  "week": 7,
+  "ch": "C1a–C3a",
+  "part": "Internal control",
+  "summary": "Why auditors need to understand internal control, the five components of internal control, types of control activity, recording systems with narrative notes, flowcharts and questionnaires, evaluating deficiencies and the limitations of internal control, and general IT controls and information processing controls."
+ },
+ "videos": [
+  {
+   "id": "7.1",
+   "title": "Why auditors study internal control",
+   "lecture": "Lecture 7 · Internal control systems",
+   "take": "Understanding controls tells the auditor where misstatements are likely and whether controls can be relied on",
+   "read": "Syllabus C1a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley has just installed a new ERP system. Why does Hollins Webb care how it's controlled?"
+    },
+    {
+     "type": "define",
+     "big": "Internal control",
+     "sub": [
+      "The process designed by management to give reasonable",
+      "assurance on reporting, operations and compliance"
+     ],
+     "say": "Internal control is the system designed, implemented and maintained by those charged with governance and management to provide reasonable assurance about reliable financial reporting, effective and efficient operations, and compliance with laws."
+    },
+    {
+     "type": "list",
+     "heading": "Why the auditor needs to understand it",
+     "items": [
+      "ISA 315 requires it",
+      "Identify where misstatements could arise",
+      "Assess control risk",
+      "Decide whether to rely on controls",
+      "Design further procedures"
+     ],
+     "say": "ISA 315 requires the auditor to understand the components of internal control relevant to the accounts. That helps it identify where misstatements could arise, assess control risk, decide whether to rely on controls, and design further audit procedures."
+    },
+    {
+     "type": "compare",
+     "heading": "Two approaches",
+     "cols": [
+      "When",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Controls-based",
+       "Controls are reliable",
+       "Test controls, less substantive"
+      ],
+      [
+       "Substantive",
+       "Controls weak or untested",
+       "More substantive testing"
+      ]
+     ],
+     "say": "If controls look reliable, the auditor may test them and reduce substantive testing. If not, it takes a substantive approach. Either way, it must understand the controls."
+    },
+    {
+     "type": "key",
+     "big": "Always some substantive work",
+     "sub": [
+      "Every material balance needs",
+      "some substantive procedures"
+     ],
+     "say": "Even with excellent controls, ISA 330 requires some substantive procedures for each material balance."
+    },
+    {
+     "type": "quiz",
+     "q": "Why must the auditor understand internal control even if it plans a substantive approach?",
+     "opts": [
+      "It's optional",
+      "To identify risks and design procedures",
+      "To design controls for the client",
+      "To reduce the fee"
+     ],
+     "answer": 1,
+     "say": "Quick check. Why must the auditor understand internal control even if it plans a fully substantive approach? Pause and pick.",
+     "reveal": "It's B. Understanding controls helps identify risks of misstatement and design the right procedures."
+    }
+   ]
+  },
+  {
+   "id": "7.2",
+   "title": "The five components",
+   "lecture": "Lecture 7 · Internal control systems",
+   "take": "Control environment, risk assessment process, monitoring, information system and communication, control activities",
+   "read": "Syllabus C1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "ISA 315 breaks internal control into five components. Let's meet them at Brindley."
+    },
+    {
+     "type": "compare",
+     "heading": "Five components",
+     "cols": [
+      "Meaning",
+      "Brindley"
+     ],
+     "rows": [
+      [
+       "Control environment",
+       "Tone at the top",
+       "Executive chair dominates"
+      ],
+      [
+       "Risk assessment",
+       "How risks are found",
+       "Informal, ad hoc"
+      ],
+      [
+       "Monitoring",
+       "Are controls working?",
+       "No internal audit yet"
+      ],
+      [
+       "Information system",
+       "Recording and reporting",
+       "New ERP"
+      ],
+      [
+       "Control activities",
+       "Specific controls",
+       "Approvals, reconciliations"
+      ]
+     ],
+     "say": "The control environment is the tone at the top: attitudes and actions of management. The entity's risk assessment process identifies business risks. Monitoring checks whether controls work. The information system records and reports transactions. And control activities are the specific controls, like approvals and reconciliations."
+    },
+    {
+     "type": "key",
+     "big": "Control environment comes first",
+     "sub": [
+      "A weak tone at the top undermines",
+      "every other control"
+     ],
+     "say": "The control environment is the foundation. If management overrides controls or doesn't value them, the rest won't work."
+    },
+    {
+     "type": "list",
+     "heading": "Control environment includes",
+     "items": [
+      "Integrity and ethical values",
+      "Oversight by those charged with governance",
+      "Structure, authority and responsibility",
+      "Competence of staff",
+      "Accountability"
+     ],
+     "say": "It covers integrity and ethics, governance oversight, the organisation's structure and lines of authority, staff competence, and holding people accountable."
+    },
+    {
+     "type": "quiz",
+     "q": "Brindley's board reviews monthly reports comparing controls with policy. Which component?",
+     "opts": [
+      "Control environment",
+      "Monitoring of controls",
+      "Control activities",
+      "Information system"
+     ],
+     "answer": 1,
+     "say": "Quick check. Brindley's board reviews monthly reports on whether controls are being followed. Which component is that? Pause and pick.",
+     "reveal": "It's B, monitoring: assessing whether controls are operating as intended."
+    }
+   ]
+  },
+  {
+   "id": "7.3",
+   "title": "Control activities",
+   "lecture": "Lecture 7 · Internal control systems",
+   "take": "Authorisation, reconciliation, segregation of duties, physical controls, and IT controls",
+   "read": "Syllabus C1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Control activities are the controls auditors test. Remember them with a few key types."
+    },
+    {
+     "type": "compare",
+     "heading": "Types of control activity",
+     "cols": [
+      "What",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Authorisation",
+       "Approve transactions",
+       "FD approves payments over $20k"
+      ],
+      [
+       "Reconciliation",
+       "Compare two records",
+       "Monthly bank reconciliation"
+      ],
+      [
+       "Verification",
+       "Check details match",
+       "Invoice v order v GRN"
+      ],
+      [
+       "Physical",
+       "Protect assets",
+       "Locked battery store"
+      ],
+      [
+       "Segregation",
+       "Split incompatible duties",
+       "Ordering v paying"
+      ]
+     ],
+     "say": "Authorisation: approving transactions, like payments over twenty thousand. Reconciliations: comparing two records, like the bank reconciliation. Verification: matching invoice, order and goods received note. Physical controls: a locked battery store. And segregation of duties: separating incompatible tasks."
+    },
+    {
+     "type": "define",
+     "big": "Segregation of duties",
+     "sub": [
+      "Separate authorising, recording,",
+      "and custody of assets"
+     ],
+     "say": "Segregation of duties separates authorising transactions, recording them, and having custody of the assets. One person doing all three can commit and conceal fraud."
+    },
+    {
+     "type": "key",
+     "big": "Brierley Hill problem",
+     "sub": [
+      "Warehouse manager receives, stores",
+      "and despatches stock alone"
+     ],
+     "say": "At Brierley Hill, the manager receives, stores and despatches stock alone. That's a segregation-of-duties weakness, and it gives the opportunity for the theft alleged in the anonymous email."
+    },
+    {
+     "type": "key",
+     "big": "Preventive and detective",
+     "sub": [
+      "Preventive: stops errors happening",
+      "Detective: finds them afterwards"
+     ],
+     "say": "Controls can be preventive, like requiring approval before payment, or detective, like a reconciliation that finds errors after the event."
+    },
+    {
+     "type": "quiz",
+     "q": "A monthly comparison of the payables ledger with supplier statements is…",
+     "opts": [
+      "Authorisation",
+      "Physical control",
+      "Reconciliation",
+      "Segregation of duties"
+     ],
+     "answer": 2,
+     "say": "Quick check. A monthly comparison of the payables ledger with supplier statements is which type of control? Pause and pick.",
+     "reveal": "It's C, a reconciliation: a detective control."
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "title": "Recording the system",
+   "lecture": "Lecture 7 · Internal control systems",
+   "take": "Narrative notes, flowcharts and questionnaires each have strengths; walkthroughs confirm the record",
+   "read": "Syllabus C2a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Hollins Webb must document Brindley's systems. Which method?"
+    },
+    {
+     "type": "compare",
+     "heading": "Methods",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Narrative notes",
+       "Simple, flexible",
+       "Long; hard to spot gaps"
+      ],
+      [
+       "Flowcharts",
+       "Visual, shows flow",
+       "Time to draw; hard to update"
+      ],
+      [
+       "ICQ",
+       "Thorough, quick to answer",
+       "Yes/no; may be overridden"
+      ],
+      [
+       "ICEQ",
+       "Focuses on key controls",
+       "Hard to draft"
+      ]
+     ],
+     "say": "Narrative notes are simple and flexible but long. Flowcharts show the flow visually but take time. Internal control questionnaires ask 'is there a control that…?', and are thorough but can be answered mechanically. Internal control evaluation questionnaires ask whether key objectives could fail, focusing on key controls."
+    },
+    {
+     "type": "define",
+     "big": "ICQ question",
+     "sub": [
+      "'Are all purchase invoices matched to",
+      "an order and goods received note?'"
+     ],
+     "say": "An ICQ question looks like: are all purchase invoices matched to a purchase order and a goods received note before posting?"
+    },
+    {
+     "type": "key",
+     "big": "Walkthrough test",
+     "sub": [
+      "Follow one transaction from start to end",
+      "to confirm the record is right"
+     ],
+     "say": "After documenting a system, the auditor performs a walkthrough: following a transaction from start to finish through the system, to confirm the documentation is accurate and controls are implemented."
+    },
+    {
+     "type": "key",
+     "big": "At Brindley",
+     "sub": [
+      "New ERP: flowcharts plus",
+      "walkthroughs of each cycle"
+     ],
+     "say": "For Brindley's new ERP, flowcharts of each cycle plus walkthroughs would work well."
+    },
+    {
+     "type": "quiz",
+     "q": "What does a walkthrough test confirm?",
+     "opts": [
+      "That controls operated all year",
+      "That the system documentation is accurate and controls exist",
+      "That balances are correct",
+      "That fraud has not occurred"
+     ],
+     "answer": 1,
+     "say": "Quick check. What does a walkthrough test confirm? Pause and pick.",
+     "reveal": "It's B. It confirms the auditor's understanding and that controls are implemented, not that they worked all year."
+    }
+   ]
+  },
+  {
+   "id": "7.5",
+   "title": "Deficiencies and limitations",
+   "lecture": "Lecture 7 · Internal control systems",
+   "take": "A deficiency is a missing or failing control; a significant deficiency needs TCWG's attention; all controls have limits",
+   "read": "Syllabus C2b, C2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Hollins Webb finds weaknesses in Brindley's controls. How serious are they?"
+    },
+    {
+     "type": "compare",
+     "heading": "Deficiencies",
+     "cols": [
+      "Meaning",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Deficiency",
+       "Control missing or fails",
+       "No check on price changes"
+      ],
+      [
+       "Significant",
+       "Merits TCWG's attention",
+       "No segregation at warehouse"
+      ]
+     ],
+     "say": "A deficiency exists when a control is missing, or is designed, implemented or operated so it can't prevent or detect misstatements on time. A significant deficiency is one that, in the auditor's judgement, is important enough to merit the attention of those charged with governance."
+    },
+    {
+     "type": "list",
+     "heading": "Judging significance",
+     "items": [
+      "Likelihood of material misstatement",
+      "Size of potential misstatement",
+      "Susceptibility to fraud",
+      "Subjectivity and complexity",
+      "Other controls that compensate"
+     ],
+     "say": "To judge significance, the auditor considers how likely it is to lead to a material misstatement, the potential size, susceptibility to fraud, the subjectivity of the area, and whether other controls compensate."
+    },
+    {
+     "type": "list",
+     "heading": "Limitations of internal control",
+     "items": [
+      "Human error",
+      "Collusion",
+      "Management override",
+      "Cost v benefit",
+      "Designed for routine transactions"
+     ],
+     "say": "Controls have limits: human error, collusion between staff, management override, cost versus benefit, and the fact that controls are designed for routine transactions, not unusual ones."
+    },
+    {
+     "type": "quiz",
+     "q": "Two staff collude to steal batteries despite segregation of duties. This illustrates…",
+     "opts": [
+      "A significant deficiency",
+      "A limitation of internal control",
+      "A detective control",
+      "A walkthrough"
+     ],
+     "answer": 1,
+     "say": "Quick check. Two staff collude to get round segregation of duties. What does this illustrate? Pause and pick.",
+     "reveal": "It's B. Collusion is an inherent limitation of any control system."
+    }
+   ]
+  },
+  {
+   "id": "7.6",
+   "title": "IT controls",
+   "lecture": "Lecture 7 · Internal control systems",
+   "take": "General IT controls protect the whole system; information processing controls check individual transactions",
+   "read": "Syllabus C3a",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Most of Brindley's controls now live inside its new ERP system. How do auditors think about them?"
+    },
+    {
+     "type": "compare",
+     "heading": "Two levels of IT control",
+     "cols": [
+      "What",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "General IT controls",
+       "Whole IT environment",
+       "Access, change, backup"
+      ],
+      [
+       "Information processing",
+       "Individual transactions",
+       "Edit checks, matching"
+      ]
+     ],
+     "say": "General IT controls cover the whole IT environment: access, program changes, operations and backups. Information processing controls, also called application controls, check individual transactions, like edit checks and automated matching."
+    },
+    {
+     "type": "list",
+     "heading": "General IT controls",
+     "items": [
+      "Access: passwords, user rights",
+      "Program change: test and approve changes",
+      "Development: test new systems",
+      "Operations: backups, recovery plans",
+      "Data migration controls"
+     ],
+     "say": "General controls include access controls like passwords and user rights; program change controls; testing of new systems; backups and disaster recovery; and controls over data migration."
+    },
+    {
+     "type": "list",
+     "heading": "Information processing controls",
+     "items": [
+      "Input: range and validity checks",
+      "Sequence checks on documents",
+      "Three-way matching in the system",
+      "Exception reports reviewed",
+      "Control totals"
+     ],
+     "say": "Information processing controls include input checks like range and validity tests, sequence checks, automated three-way matching, exception reports, and control totals."
+    },
+    {
+     "type": "key",
+     "big": "Brindley's ERP",
+     "sub": [
+      "Go-live October 2026:",
+      "test migration and user access"
+     ],
+     "say": "With go-live in October, Hollins Webb should test the data migration and review user access rights."
+    },
+    {
+     "type": "quiz",
+     "q": "A rule that rejects any sales invoice for a customer not on the master file is…",
+     "opts": [
+      "A general IT control",
+      "An information processing control",
+      "A physical control",
+      "A monitoring control"
+     ],
+     "answer": 1,
+     "say": "Quick check. A rule that rejects any sales invoice for a customer not on the master file is which type of control? Pause and pick.",
+     "reveal": "It's B. It checks individual transactions as they're processed."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You share a flat and a joint account for bills. What rules would stop one flatmate spending the money on themselves, or mistakes going unnoticed?",
+   "Two signatures for big payments; everyone sees the statements; someone different checks the account each month; a list of agreed regular bills. That's authorisation, reconciliation, segregation and monitoring: internal control."
+  ],
+  "acts": [
+   [
+    "Explain why Hollins Webb must understand Brindley's internal control, even for a substantive approach.",
+    "ISA 315 requires it; identifies where misstatements could arise; assesses control risk; helps design procedures; identifies deficiencies to report; needed to decide whether to rely on controls."
+   ],
+   [
+    "Classify these at Brindley into the five components: ethics code; board review of monthly KPIs; new ERP sales module; approval of payments over $20k; Ironbridge risk register.",
+    "Control environment; monitoring; information system; control activities; risk assessment process."
+   ],
+   [
+    "Identify the type of control: manager approves credit limits; monthly bank reconciliation; battery store locked; one person orders, another pays.",
+    "Authorisation; reconciliation; physical; segregation of duties."
+   ],
+   [
+    "Compare narrative notes, flowcharts and ICQs for documenting Brindley's ERP purchases cycle.",
+    "Notes: easy but long; flowcharts: show flow and segregation, suit ERP; ICQs: quick, comprehensive, but mechanical. Use flowcharts plus ICQ, confirmed by walkthrough."
+   ],
+   [
+    "Evaluate whether the Brierley Hill warehouse arrangements are a significant deficiency.",
+    "Manager controls receipt, storage and despatch: no segregation; inventory material ($9.8m), susceptible to theft (anonymous email); no compensating controls. Likely significant: report to TCWG."
+   ],
+   [
+    "List two general IT controls and two information processing controls that should exist in Brindley's ERP.",
+    "General: user access rights by role; change management; backups; migration reconciliation. Processing: three-way match; credit limit check; sequence check; exception reports."
+   ]
+  ],
+  "case": [
+   "Brindley's new ERP",
+   "Brindley's ERP went live on 1 October 2026, replacing an old accounting package. Balances were migrated over a weekend by Joanna Pike and an external consultant; no reconciliation of migrated balances was documented. All finance staff have 'super-user' access so they can fix problems quickly. At Brierley Hill, the warehouse manager receives, stores and despatches batteries and updates the inventory records. The board has no internal audit function and reviews only monthly profit.",
+   [
+    "Explain why the auditor must understand Brindley's internal control.",
+    "Using the five components of internal control, comment on Brindley's controls.",
+    "Identify and explain the deficiencies in the scenario, and whether they are significant.",
+    "Recommend general IT controls Brindley should implement."
+   ],
+   "Understanding: ISA 315, risk, reliance, design. Components: control environment (no committees, dominant chair); risk assessment informal; monitoring weak (no internal audit, only profit reviewed); information system new, migration unreconciled; control activities: segregation failure. Deficiencies: unreconciled migration (completeness/accuracy of balances, significant); super-user access (unauthorised changes, fraud, significant); warehouse segregation (theft, significant). IT controls: role-based access, change control, reconcile migration, backups, logging and review of super-user activity."
+  ],
+  "exam": [
+   [
+    "Describe the five components of an entity's system of internal control.",
+    5,
+    "1 mark each: control environment; entity's risk assessment process; process to monitor the system of internal control; information system and communication; control activities."
+   ],
+   [
+    "Explain the advantages and disadvantages of using internal control questionnaires to document systems.",
+    4,
+    "Advantages: comprehensive, quick to prepare from standard forms, easy to identify missing controls (1 each, max 2). Disadvantages: can be answered mechanically, may miss unusual controls, controls may be overridden, client may overstate controls (1 each, max 2)."
+   ]
+  ],
+  "outcomes": [
+   "Explain why the auditor must understand internal control",
+   "Describe the five components of internal control",
+   "Identify types of control activity",
+   "Compare methods of recording systems",
+   "Evaluate deficiencies and explain the limitations of internal control",
+   "Distinguish general IT controls from information processing controls"
+  ],
+  "take": [
+   "Understand controls to find risks",
+   "Five components; control environment first",
+   "Authorise, reconcile, verify, protect, segregate",
+   "Notes, flowcharts, ICQs; confirm with walkthroughs",
+   "Deficiency v significant deficiency; controls have limits",
+   "General IT controls protect the system; processing controls check transactions"
+  ]
+ },
+ "ex": [
+  {
+   "type": "match",
+   "q": "Match each Brindley feature to its component of internal control.",
+   "pairs": [
+    [
+     "Code of ethics and tone at the top",
+     "Control environment"
+    ],
+    [
+     "Ironbridge's risk register",
+     "Risk assessment process"
+    ],
+    [
+     "Board review of control reports",
+     "Monitoring"
+    ],
+    [
+     "ERP sales module",
+     "Information system"
+    ],
+    [
+     "Approval of payments over $20k",
+     "Control activities"
+    ]
+   ],
+   "why": "The five components in ISA 315.",
+   "video": "7.2"
+  },
+  {
+   "type": "sort",
+   "q": "Preventive or detective control?",
+   "cats": [
+    "Preventive",
+    "Detective"
+   ],
+   "items": [
+    [
+     "Credit limit check before order accepted",
+     0
+    ],
+    [
+     "Monthly bank reconciliation",
+     1
+    ],
+    [
+     "Locked battery store",
+     0
+    ],
+    [
+     "Review of exception reports",
+     1
+    ],
+    [
+     "Password access to the ERP",
+     0
+    ]
+   ],
+   "why": "Preventive stops errors; detective finds them later.",
+   "video": "7.3"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is the clearest segregation of duties weakness?",
+   "opts": [
+    "Two people count cash together",
+    "The same clerk approves suppliers and makes payments",
+    "The FD approves large payments",
+    "Inventory is counted twice a year"
+   ],
+   "a": 1,
+   "why": "Authorising and paying together lets one person commit and conceal fraud.",
+   "video": "7.3"
+  },
+  {
+   "type": "match",
+   "q": "Match each recording method to a disadvantage.",
+   "pairs": [
+    [
+     "Narrative notes",
+     "Long and hard to spot gaps"
+    ],
+    [
+     "Flowcharts",
+     "Time-consuming to draw and update"
+    ],
+    [
+     "ICQ",
+     "Can be answered mechanically"
+    ],
+    [
+     "ICEQ",
+     "Hard to draft"
+    ]
+   ],
+   "why": "Each method has trade-offs.",
+   "video": "7.4"
+  },
+  {
+   "type": "mcq",
+   "q": "A walkthrough test is mainly used to…",
+   "opts": [
+    "Test controls over the whole year",
+    "Confirm the auditor's understanding of the system",
+    "Verify year-end balances",
+    "Detect fraud"
+   ],
+   "a": 1,
+   "why": "It follows a transaction through to confirm documentation and implementation.",
+   "video": "7.4"
+  },
+  {
+   "type": "mcq",
+   "q": "A significant deficiency is one that…",
+   "opts": [
+    "Is any missing control",
+    "Merits the attention of those charged with governance",
+    "Always causes material misstatement",
+    "Relates only to IT"
+   ],
+   "a": 1,
+   "why": "Judgement: important enough for TCWG.",
+   "video": "7.5"
+  },
+  {
+   "type": "sort",
+   "q": "General IT control or information processing control?",
+   "cats": [
+    "General IT",
+    "Information processing"
+   ],
+   "items": [
+    [
+     "User access rights by role",
+     0
+    ],
+    [
+     "Three-way matching in the ERP",
+     1
+    ],
+    [
+     "Backups and disaster recovery",
+     0
+    ],
+    [
+     "Range check on hours worked",
+     1
+    ],
+    [
+     "Testing program changes before release",
+     0
+    ]
+   ],
+   "why": "General controls cover the IT environment; processing controls cover transactions.",
+   "video": "7.6"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is an inherent limitation of internal control?",
+   "opts": [
+    "Segregation of duties",
+    "Management override",
+    "Authorisation limits",
+    "Reconciliations"
+   ],
+   "a": 1,
+   "why": "Management can override controls; the others are controls.",
+   "video": "7.5"
+  }
+ ]
+}

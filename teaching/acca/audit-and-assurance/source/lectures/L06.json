@@ -1,0 +1,699 @@
+{
+ "meta": {
+  "n": 6,
+  "short": "Fraud, laws, planning and documentation",
+  "title": "Fraud, laws and regulations, planning and documentation",
+  "week": 6,
+  "ch": "B5a–B6i",
+  "part": "Planning and risk assessment",
+  "summary": "Fraud and error and who is responsible for them, how auditors respond to fraud risk, the auditor's duties on laws and regulations and money laundering, the overall audit strategy and audit plan, interim and final audits, and audit documentation and its retention."
+ },
+ "videos": [
+  {
+   "id": "6.1",
+   "title": "Fraud and error",
+   "lecture": "Lecture 6 · Fraud, laws, planning and documentation",
+   "take": "Fraud is intentional, error isn't; directors must prevent and detect fraud, auditors seek reasonable assurance",
+   "read": "Syllabus B5a, B5b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A warehouse worker sells batteries for cash. Is it the auditor's job to catch them?"
+    },
+    {
+     "type": "compare",
+     "heading": "Fraud v error",
+     "cols": [
+      "Error",
+      "Fraud"
+     ],
+     "rows": [
+      [
+       "Intent",
+       "Unintentional",
+       "Intentional"
+      ],
+      [
+       "Example",
+       "Wrong cut-off date",
+       "Fake sales invoices"
+      ],
+      [
+       "Concealed?",
+       "Usually not",
+       "Often hidden"
+      ]
+     ],
+     "say": "The difference between fraud and error is intent. An error is unintentional, like a cut-off mistake. Fraud is intentional, and usually concealed."
+    },
+    {
+     "type": "compare",
+     "heading": "Two types of fraud",
+     "cols": [
+      "What",
+      "Brindley example"
+     ],
+     "rows": [
+      [
+       "Fraudulent reporting",
+       "Manipulating the accounts",
+       "Understating warranty provision"
+      ],
+      [
+       "Misappropriation",
+       "Stealing assets",
+       "Selling batteries for cash"
+      ]
+     ],
+     "say": "There are two types of fraud relevant to the auditor. Fraudulent financial reporting: deliberately misstating the accounts, like understating the warranty provision to hit a bonus. And misappropriation of assets: theft, like a worker selling batteries for cash."
+    },
+    {
+     "type": "flow",
+     "heading": "The fraud triangle",
+     "items": [
+      "Pressure or incentive",
+      "Opportunity",
+      "Rationalisation"
+     ],
+     "say": "Fraud is more likely when three things are present: pressure or incentive, like a profit-based bonus; opportunity, like weak controls; and rationalisation, the fraudster's justification."
+    },
+    {
+     "type": "compare",
+     "heading": "Responsibilities",
+     "cols": [
+      "Directors",
+      "Auditors"
+     ],
+     "rows": [
+      [
+       "Prevent and detect",
+       "Primary responsibility",
+       "Not their job"
+      ],
+      [
+       "Accounts",
+       "Free from fraud",
+       "Reasonable assurance"
+      ],
+      [
+       "Response",
+       "Controls, culture",
+       "Scepticism, procedures"
+      ]
+     ],
+     "say": "Directors have primary responsibility for preventing and detecting fraud. External auditors obtain reasonable assurance that the accounts are free from material misstatement, whether caused by fraud or error. Internal auditors help by reviewing controls."
+    },
+    {
+     "type": "quiz",
+     "q": "Joanna understates the warranty provision to boost her bonus. This is…",
+     "opts": [
+      "An error",
+      "Misappropriation of assets",
+      "Fraudulent financial reporting",
+      "Non-compliance with tax law"
+     ],
+     "answer": 2,
+     "say": "Quick check. Joanna deliberately understates the warranty provision to boost her bonus. What is it? Pause and pick.",
+     "reveal": "It's C: intentional manipulation of the accounts is fraudulent financial reporting."
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "Responding to fraud risk",
+   "lecture": "Lecture 6 · Fraud, laws, planning and documentation",
+   "take": "Discuss fraud risk as a team, presume revenue and management override risks, and test journals and estimates",
+   "read": "Syllabus B5a, B5b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "How does Hollins Webb build fraud into its audit of Brindley?"
+    },
+    {
+     "type": "list",
+     "heading": "ISA 240 requirements",
+     "items": [
+      "Team discussion: where could fraud occur?",
+      "Enquire of management and those charged with governance",
+      "Presume a risk in revenue recognition",
+      "Always respond to management override"
+     ],
+     "say": "ISA 240 requires a team discussion of how fraud could occur, enquiries of management and those charged with governance, a presumed fraud risk in revenue recognition, and a response to the risk of management override in every audit."
+    },
+    {
+     "type": "list",
+     "heading": "Responding to management override",
+     "items": [
+      "Test journal entries, especially year end",
+      "Review estimates for bias",
+      "Understand unusual transactions"
+     ],
+     "say": "For management override, the auditor always tests journal entries, especially around the year end, reviews estimates for bias, and investigates significant unusual transactions."
+    },
+    {
+     "type": "key",
+     "big": "Unpredictability",
+     "sub": [
+      "Visit an unannounced site,",
+      "test items below the usual threshold"
+     ],
+     "say": "Auditors also build in unpredictability: for example, an unannounced visit to the Brierley Hill warehouse or testing items normally too small to test."
+    },
+    {
+     "type": "key",
+     "big": "If fraud is found",
+     "sub": [
+      "Report to the right level of management",
+      "and those charged with governance"
+     ],
+     "say": "If the auditor finds fraud, it reports to an appropriate level of management, and to those charged with governance; and, where required, to authorities."
+    },
+    {
+     "type": "quiz",
+     "q": "Which fraud risk does ISA 240 say must ALWAYS be addressed?",
+     "opts": [
+      "Inventory theft",
+      "Payroll fraud",
+      "Management override of controls",
+      "Cash theft"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which fraud risk must always be addressed in every audit? Pause and pick.",
+     "reveal": "It's C, management override of controls. Revenue recognition is presumed too, but that presumption can be rebutted."
+    }
+   ]
+  },
+  {
+   "id": "6.3",
+   "title": "Laws and regulations",
+   "lecture": "Lecture 6 · Fraud, laws, planning and documentation",
+   "take": "Directors must comply; auditors obtain evidence on laws with a direct effect and do limited procedures on others",
+   "read": "Syllabus B5c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Brindley must follow tax law, battery safety rules and data protection law. What must Hollins Webb do about each?"
+    },
+    {
+     "type": "compare",
+     "heading": "ISA 250: two categories",
+     "cols": [
+      "Examples",
+      "Auditor's duty"
+     ],
+     "rows": [
+      [
+       "Direct effect",
+       "Tax, pensions, company law",
+       "Obtain sufficient evidence"
+      ],
+      [
+       "Other laws",
+       "Product safety, data protection",
+       "Enquire, inspect correspondence"
+      ]
+     ],
+     "say": "ISA 250 has two categories. Laws with a direct effect on the accounts, like tax and company law: the auditor obtains sufficient appropriate evidence of compliance. Other laws that are fundamental to operations, like battery safety rules: limited procedures, such as enquiry and inspecting correspondence with regulators."
+    },
+    {
+     "type": "flow",
+     "heading": "If non-compliance is suspected",
+     "items": [
+      "Understand what happened",
+      "Discuss with management",
+      "Consider effect on accounts",
+      "Report as required"
+     ],
+     "say": "If non-compliance is suspected, the auditor understands the nature of it, discusses it with management and those charged with governance, considers the effect on the accounts, such as fines or provisions, and decides whether to report it."
+    },
+    {
+     "type": "key",
+     "big": "Money laundering",
+     "sub": [
+      "Report suspicions to the firm's MLRO;",
+      "never 'tip off' the client"
+     ],
+     "say": "Money laundering is special. Auditors must report suspicions to their firm's money laundering reporting officer, who reports to the authorities. And they must not tip off the client."
+    },
+    {
+     "type": "quiz",
+     "q": "Which law has a DIRECT effect on Brindley's financial statements?",
+     "opts": [
+      "Battery safety regulations",
+      "Data protection law",
+      "Corporate tax law",
+      "Health and safety law"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which law has a direct effect on Brindley's financial statements? Pause and pick.",
+     "reveal": "It's C. Tax law determines amounts in the accounts. The others are operational, though breaches could lead to fines."
+    }
+   ]
+  },
+  {
+   "id": "6.4",
+   "title": "Audit strategy and audit plan",
+   "lecture": "Lecture 6 · Fraud, laws, planning and documentation",
+   "take": "The strategy sets the scope, timing and direction; the plan sets the detailed procedures",
+   "read": "Syllabus B6a, B6b, B6c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Why plan an audit at all? And what goes in the plan?"
+    },
+    {
+     "type": "list",
+     "heading": "Benefits of planning",
+     "items": [
+      "Attention on important areas",
+      "Problems identified early",
+      "Efficient: right staff, right time",
+      "Proper direction and supervision",
+      "Coordination with experts and others"
+     ],
+     "say": "Planning makes sure attention goes on important areas, problems are spotted early, the audit is efficient, the team is properly directed and supervised, and work with experts is coordinated."
+    },
+    {
+     "type": "compare",
+     "heading": "Strategy v plan",
+     "cols": [
+      "Audit strategy",
+      "Audit plan"
+     ],
+     "rows": [
+      [
+       "Level",
+       "High-level approach",
+       "Detailed procedures"
+      ],
+      [
+       "Contents",
+       "Scope, timing, direction",
+       "Nature, timing, extent of tests"
+      ],
+      [
+       "Order",
+       "Comes first",
+       "Develops from strategy"
+      ]
+     ],
+     "say": "The overall audit strategy sets the scope, timing and direction of the audit. The audit plan sets out the detailed procedures: the nature, timing and extent of risk assessment and further audit procedures. The strategy comes first, and the plan develops from it, but both are updated as the audit goes on."
+    },
+    {
+     "type": "list",
+     "heading": "Brindley's strategy covers",
+     "items": [
+      "Scope: IFRS, two sites, ERP",
+      "Reporting deadlines: Ironbridge, 30 June",
+      "Materiality and key risks",
+      "Team, experts, timing of interim and final"
+     ],
+     "say": "Brindley's strategy covers the scope: IFRS, two sites and the ERP; reporting deadlines, with Ironbridge wanting signed accounts by thirty June; materiality and key risks; and the team, any experts, and the timing of visits."
+    },
+    {
+     "type": "quiz",
+     "q": "Which belongs in the audit PLAN rather than the strategy?",
+     "opts": [
+      "Reporting deadline",
+      "Overall materiality",
+      "Detailed receivables confirmation procedures",
+      "Use of an IT specialist"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which belongs in the audit plan rather than the strategy? Pause and pick.",
+     "reveal": "It's C. Detailed procedures are in the plan; the others shape the overall strategy."
+    }
+   ]
+  },
+  {
+   "id": "6.5",
+   "title": "Interim and final audits",
+   "lecture": "Lecture 6 · Fraud, laws, planning and documentation",
+   "take": "The interim audit tests controls and does early work; the final audit focuses on year-end balances",
+   "read": "Syllabus B6d, B6e, B6f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Hollins Webb visits Brindley in December and again in May. What happens on each visit?"
+    },
+    {
+     "type": "compare",
+     "heading": "Interim v final",
+     "cols": [
+      "Interim (Dec)",
+      "Final (May)"
+     ],
+     "rows": [
+      [
+       "Timing",
+       "During the year",
+       "After the year end"
+      ],
+      [
+       "Focus",
+       "Systems and controls",
+       "Year-end balances"
+      ],
+      [
+       "Work",
+       "Tests of controls, early testing",
+       "Substantive procedures, review"
+      ]
+     ],
+     "say": "The interim audit happens during the year: at Brindley, in December. It focuses on systems and tests of controls. The final audit, in May, after the thirty-first of March year end, focuses on substantive testing of year-end balances and the review of the accounts."
+    },
+    {
+     "type": "list",
+     "heading": "Interim audit work",
+     "items": [
+      "Document and evaluate systems",
+      "Walkthrough tests",
+      "Tests of controls",
+      "Substantive tests on transactions to date",
+      "Identify issues early"
+     ],
+     "say": "At the interim, the team documents systems, performs walkthroughs, tests controls, does substantive testing of transactions to date, and identifies issues early."
+    },
+    {
+     "type": "list",
+     "heading": "Impact on the final audit",
+     "items": [
+      "If controls effective: less substantive work",
+      "If deficiencies: more substantive work",
+      "Roll-forward: cover the remaining period",
+      "Update for changes since interim"
+     ],
+     "say": "The interim affects the final audit. If controls work, the team can reduce substantive testing; if not, it increases it. Either way, it must cover the period from the interim to the year end, and update for any changes."
+    },
+    {
+     "type": "quiz",
+     "q": "At the interim, Brindley's payroll controls were found to be effective. Effect on the final audit?",
+     "opts": [
+      "No payroll work needed",
+      "Reduced substantive testing, with roll-forward to year end",
+      "More substantive testing",
+      "Repeat all controls tests"
+     ],
+     "answer": 1,
+     "say": "Quick check. Payroll controls were effective at the interim. What's the effect on the final audit? Pause and pick.",
+     "reveal": "It's B. Less substantive work is needed, but the team must still cover the period from the interim to the year end."
+    }
+   ]
+  },
+  {
+   "id": "6.6",
+   "title": "Audit documentation",
+   "lecture": "Lecture 6 · Fraud, laws, planning and documentation",
+   "take": "Working papers show what was done, who did it and what was concluded, and are kept securely for years",
+   "read": "Syllabus B6g, B6h, B6i",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "If it isn't documented, it wasn't done. Why do working papers matter so much?"
+    },
+    {
+     "type": "list",
+     "heading": "Why document?",
+     "items": [
+      "Evidence for the opinion",
+      "Shows the audit followed ISAs",
+      "Supports direction, supervision, review",
+      "Accountability of the team",
+      "Record for future audits and inspections"
+     ],
+     "say": "Documentation provides evidence that supports the opinion and shows the audit followed ISAs. It helps direction, supervision and review, makes the team accountable, and gives a record for future audits and inspections."
+    },
+    {
+     "type": "list",
+     "heading": "A working paper shows",
+     "items": [
+      "Client, year end, area",
+      "Preparer and date; reviewer and date",
+      "Objective of the work",
+      "Sample and how chosen",
+      "Results and conclusion",
+      "Cross-references"
+     ],
+     "say": "Each working paper shows the client, year end and area; who prepared it and when; who reviewed it and when; the objective; how the sample was chosen; the results; and a conclusion, with cross-references."
+    },
+    {
+     "type": "key",
+     "big": "The test",
+     "sub": [
+      "An experienced auditor with no connection to the audit",
+      "could understand the work done"
+     ],
+     "say": "ISA 230's test: an experienced auditor with no previous connection to the audit should understand what was done, the results and the conclusions."
+    },
+    {
+     "type": "key",
+     "big": "Custody and retention",
+     "sub": [
+      "Assemble file within 60 days of report;",
+      "keep at least 5 years; secure and confidential"
+     ],
+     "say": "The final file should be assembled within sixty days of the auditor's report, and kept securely and confidentially, for at least five years."
+    },
+    {
+     "type": "quiz",
+     "q": "For how long must audit files normally be retained?",
+     "opts": [
+      "One year",
+      "At least five years from the report date",
+      "Until the next audit",
+      "Indefinitely"
+     ],
+     "answer": 1,
+     "say": "Quick check. How long must audit files normally be retained? Pause and pick.",
+     "reveal": "It's B: ISQM 1 says generally no shorter than five years from the date of the auditor's report."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "A shop owner notices the till is $50 short every Friday. Who's responsible for finding out why: the owner, or the accountant who prepares the annual accounts?",
+   "The owner. They run the shop and should have controls, like cashing up with two people. The accountant might notice if the shortfall was large enough to matter to the accounts, but finding every missing $50 isn't their job. That's the split between directors and auditors on fraud."
+  ],
+  "acts": [
+   [
+    "Classify: (a) a clerk enters a March invoice in April by mistake; (b) the warehouse manager sells batteries for cash; (c) Joanna delays recognising warranty claims; and apply the fraud triangle to (c).",
+    "(a) error; (b) misappropriation; (c) fraudulent financial reporting. Pressure: 1% bonus and covenant. Opportunity: estimate, few controls over FD. Rationalisation: 'claims will tail off anyway'."
+   ],
+   [
+    "Describe four procedures to respond to fraud risk at Brindley.",
+    "Team discussion of fraud risks; enquire of directors, Ironbridge rep and staff; test year-end journals and those posted by senior staff; review warranty and other estimates for bias; unannounced count at Brierley Hill; test revenue cut-off around 31 March."
+   ],
+   [
+    "Classify Brindley's laws as direct or other, and state the auditor's duty for each: corporate tax, battery safety regulations, employment and minimum wage law, data protection.",
+    "Direct: tax, minimum wage (payroll costs): obtain evidence of compliance. Other: battery safety, data protection: enquire, inspect regulator correspondence; consider fines, provisions and going concern if breaches."
+   ],
+   [
+    "Explain the benefits of planning and the difference between Brindley's audit strategy and audit plan.",
+    "Benefits: focus on risks, early problems, efficiency, supervision, coordination. Strategy: scope, timing, direction, materiality, team. Plan: detailed procedures by area."
+   ],
+   [
+    "Describe the work at the December interim and its effect on the May final audit.",
+    "Interim: document ERP systems, walkthroughs, test controls (sales, purchases, payroll), substantive tests to date. Final: reduce or increase substantive work depending on results; roll-forward; year-end balances; review."
+   ],
+   [
+    "List the contents of a working paper and explain how Hollins Webb should store Brindley's files.",
+    "Client, year end, area, preparer/date, reviewer/date, objective, sample, results, conclusion, cross-references. Store securely (access controls, encryption), confidential, assemble within 60 days, retain at least 5 years."
+   ]
+  ],
+  "case": [
+   "Fraud, laws and planning at Brindley",
+   "During planning in November 2026, Grace Okafor learns: an anonymous email to Ellen Brindley says the Brierley Hill warehouse manager is selling batteries for cash; Joanna Pike's bonus is 1% of profit and interest cover is close to its covenant; Brindley has not yet told the product safety regulator about all affected 2025 Ridge batteries; Ironbridge wants signed accounts by 30 June 2027. Hollins Webb plans an interim visit in December and a final audit in May.",
+   [
+    "Explain the respective responsibilities of Brindley's directors and Hollins Webb for fraud.",
+    "Describe the procedures Hollins Webb should perform in response to fraud risk.",
+    "Explain Hollins Webb's responsibilities regarding the possible breach of product safety rules.",
+    "Explain the purpose of the interim audit and its impact on the final audit.",
+    "Explain why audit documentation is important."
+   ],
+   "Directors: prevent and detect fraud; controls, culture. Auditor: reasonable assurance; scepticism; ISA 240 procedures; report findings. Procedures: discussion, enquiry, journals, estimates, unannounced count, cut-off, report to TCWG. Laws: 'other' category; enquire, inspect correspondence; effect on provisions, disclosures, going concern; discuss with TCWG; consider reporting. Interim: controls, early issues; final: reduced/increased substantive testing; roll-forward. Documentation: evidence, ISAs, review, accountability, inspection."
+  ],
+  "exam": [
+   [
+    "Explain the responsibilities of directors and auditors for the prevention and detection of fraud and error.",
+    4,
+    "Directors: primary responsibility for prevention and detection (1); establish controls and an ethical culture (1). Auditors: obtain reasonable assurance accounts free from material misstatement, fraud or error (1); maintain scepticism, identify and assess fraud risks, respond and report (1)."
+   ],
+   [
+    "Describe the contents of an overall audit strategy.",
+    4,
+    "1 mark each: characteristics of the engagement (framework, reporting requirements, locations); reporting objectives and timing (deadlines, key dates); factors determining direction (materiality, risk areas, internal control); nature, timing and extent of resources (team, experts, budget)."
+   ]
+  ],
+  "outcomes": [
+   "Distinguish fraud from error and explain the fraud triangle",
+   "Explain responsibilities and responses to fraud risk",
+   "Explain the auditor's duties on laws, regulations and money laundering",
+   "Explain the benefits of planning and the strategy and plan",
+   "Compare interim and final audits",
+   "Explain the purpose, contents and retention of audit documentation"
+  ],
+  "take": [
+   "Fraud is intentional; directors must prevent it",
+   "Always address management override",
+   "Direct-effect laws need evidence; others, enquiry",
+   "Strategy first, then the detailed plan",
+   "Interim tests controls; final tests balances",
+   "Document so an outsider could follow it"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Error, fraudulent financial reporting, or misappropriation?",
+   "cats": [
+    "Error",
+    "Fraudulent reporting",
+    "Misappropriation"
+   ],
+   "items": [
+    [
+     "Invoice posted to wrong month by mistake",
+     0
+    ],
+    [
+     "Provision deliberately understated",
+     1
+    ],
+    [
+     "Employee steals batteries",
+     2
+    ],
+    [
+     "Fictitious sales recorded at year end",
+     1
+    ],
+    [
+     "Payroll clerk pays a ghost employee",
+     2
+    ]
+   ],
+   "why": "Intent separates fraud from error; theft is misappropriation.",
+   "video": "6.1"
+  },
+  {
+   "type": "order",
+   "q": "Put the elements of the fraud triangle in the order the course lists them.",
+   "items": [
+    "Pressure or incentive",
+    "Opportunity",
+    "Rationalisation"
+   ],
+   "why": "All three make fraud more likely.",
+   "video": "6.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which procedure responds to the risk of management override?",
+   "opts": [
+    "Circularising receivables",
+    "Testing year-end journal entries",
+    "Attending the inventory count",
+    "Confirming the bank balance"
+   ],
+   "a": 1,
+   "why": "ISA 240 requires journal testing, review of estimates for bias and unusual transactions.",
+   "video": "6.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each law to its ISA 250 category.",
+   "pairs": [
+    [
+     "Corporate tax",
+     "Direct effect: obtain evidence"
+    ],
+    [
+     "Pensions law",
+     "Direct effect: obtain evidence"
+    ],
+    [
+     "Battery safety rules",
+     "Other: enquire and inspect"
+    ],
+    [
+     "Data protection",
+     "Other: enquire and inspect"
+    ]
+   ],
+   "why": "Direct-effect laws determine amounts; others affect operations.",
+   "video": "6.3"
+  },
+  {
+   "type": "mcq",
+   "q": "Sam suspects a Brindley customer is laundering money. He should…",
+   "opts": [
+    "Tell the customer",
+    "Tell Brindley's directors",
+    "Report to the firm's MLRO without tipping off",
+    "Ignore it"
+   ],
+   "a": 2,
+   "why": "Report internally to the MLRO; tipping off is an offence.",
+   "video": "6.3"
+  },
+  {
+   "type": "sort",
+   "q": "Audit strategy or audit plan?",
+   "cats": [
+    "Strategy",
+    "Plan"
+   ],
+   "items": [
+    [
+     "Reporting deadline of 30 June",
+     0
+    ],
+    [
+     "Sample of 40 sales invoices for cut-off",
+     1
+    ],
+    [
+     "Use of an IT audit specialist",
+     0
+    ],
+    [
+     "Steps to test NRV of batteries",
+     1
+    ],
+    [
+     "Overall materiality",
+     0
+    ]
+   ],
+   "why": "Strategy is high-level; the plan lists detailed procedures.",
+   "video": "6.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is typical interim audit work?",
+   "opts": [
+    "Subsequent events review",
+    "Tests of controls over purchases",
+    "Obtaining written representations",
+    "Signing the auditor's report"
+   ],
+   "a": 1,
+   "why": "Interim audits focus on systems and controls.",
+   "video": "6.5"
+  },
+  {
+   "type": "mcq",
+   "q": "The final audit file should be assembled within…",
+   "opts": [
+    "7 days",
+    "60 days of the auditor's report",
+    "1 year",
+    "5 years"
+   ],
+   "a": 1,
+   "why": "ISQM 1 and ISA 230: usually within 60 days; retain at least 5 years.",
+   "video": "6.6"
+  }
+ ]
+}
