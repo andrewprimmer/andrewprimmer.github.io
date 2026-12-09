@@ -1,0 +1,706 @@
+{
+ "meta": {
+  "n": 7,
+  "short": "Agency and partnerships",
+  "title": "Agency and partnerships",
+  "week": 7,
+  "ch": "D1a–D2e",
+  "part": "Business organisations",
+  "summary": "The role of an agent, how agency is created, actual and apparent authority, the liability of principal and agent, partnerships under the Partnership Act 1890, partners' authority and liability for the firm's debts, limited partnerships and LLPs, and dissolution."
+ },
+ "videos": [
+  {
+   "id": "7.1",
+   "title": "What an agent is, and how agency starts",
+   "lecture": "Lecture 7 · Agency and partnerships",
+   "take": "An agent makes contracts for a principal; agency arises by agreement, ratification, necessity or estoppel",
+   "read": "Syllabus D1a–D1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel hires Nadia, a sales agent in London, to sign up cafés. When Nadia signs a supply deal, whose contract is it?"
+    },
+    {
+     "type": "define",
+     "big": "Agency",
+     "sub": [
+      "An agent acts for a principal,",
+      "creating contracts between the principal and third parties"
+     ],
+     "say": "An agent acts on behalf of a principal. When the agent makes a contract within its authority, the contract is between the principal and the third party. The agent usually drops out."
+    },
+    {
+     "type": "list",
+     "heading": "Agents in business",
+     "items": [
+      "Partners, for the firm",
+      "Directors, for the company",
+      "Sales agents, brokers, auctioneers",
+      "Employees with buying authority"
+     ],
+     "say": "Agents are everywhere in business: partners act for their firm, directors for their company, and sales agents, brokers and buyers act for their principals."
+    },
+    {
+     "type": "compare",
+     "heading": "How agency arises",
+     "cols": [
+      "How",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Agreement",
+       "Express or implied",
+       "Nadia's contract"
+      ],
+      [
+       "Ratification",
+       "Principal adopts later",
+       "Kelner v Baxter"
+      ],
+      [
+       "Necessity",
+       "Emergency",
+       "Perishable goods"
+      ],
+      [
+       "Estoppel",
+       "Principal's conduct",
+       "Apparent authority"
+      ]
+     ],
+     "say": "Agency arises by agreement, express or implied; by ratification, when the principal adopts an act afterwards; by necessity, in an emergency; or by estoppel, where the principal's conduct makes it look as if the agent has authority."
+    },
+    {
+     "type": "list",
+     "heading": "Ratification needs",
+     "items": [
+      "The agent claimed to act for the principal",
+      "The principal existed and had capacity then",
+      "Ratification of the whole contract, in reasonable time"
+     ],
+     "say": "To ratify, the agent must have said it was acting for that principal, the principal must have existed and had capacity at the time, and must ratify the whole contract within a reasonable time."
+    },
+    {
+     "type": "quiz",
+     "q": "Promoters contract for a company that hasn't been formed yet. Once formed, can the company ratify?",
+     "opts": [
+      "Yes, always",
+      "No: it didn't exist at the time",
+      "Yes, by ordinary resolution",
+      "Only if the price is fair"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B, as in Kelner v Baxter."
+    }
+   ]
+  },
+  {
+   "id": "7.2",
+   "title": "The agent's authority",
+   "lecture": "Lecture 7 · Agency and partnerships",
+   "take": "Actual authority is given by the principal; apparent authority comes from what the principal represents",
+   "read": "Syllabus D1c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel told Nadia not to agree prices below six pounds a kilo. She agrees five pounds fifty with a café. Is Kestrel bound?"
+    },
+    {
+     "type": "compare",
+     "heading": "Types of authority",
+     "cols": [
+      "Given by",
+      "Binds?"
+     ],
+     "rows": [
+      [
+       "Express actual",
+       "Words of principal",
+       "Yes"
+      ],
+      [
+       "Implied actual",
+       "Incidental or usual",
+       "Yes"
+      ],
+      [
+       "Apparent",
+       "Principal's representation",
+       "Yes, to third party"
+      ]
+     ],
+     "say": "Actual authority is what the principal really gave, expressly or by implication, including what's usual for that kind of agent. Apparent authority is what the principal leads others to believe the agent has."
+    },
+    {
+     "type": "key",
+     "big": "Freeman & Lockyer v Buckhurst Park (1964)",
+     "sub": [
+      "A director acted as MD, with the board's knowledge",
+      "Company bound by apparent authority"
+     ],
+     "say": "In Freeman and Lockyer, a director acted as managing director with the board's knowledge, though never appointed. The company was bound by contracts he made, on the basis of apparent authority.",
+     "tag": "CASE"
+    },
+    {
+     "type": "list",
+     "heading": "Apparent authority needs",
+     "items": [
+      "A representation by the principal",
+      "Reliance by the third party",
+      "The third party acted on it"
+     ],
+     "say": "Apparent authority needs a representation by the principal, not just the agent, that the agent has authority; the third party relied on it; and changed its position."
+    },
+    {
+     "type": "key",
+     "big": "Secret limits don't bind outsiders",
+     "sub": [
+      "A third party who doesn't know of a limit",
+      "can rely on the usual authority"
+     ],
+     "say": "So a secret limit on usual authority doesn't bind a third party who doesn't know about it."
+    },
+    {
+     "type": "quiz",
+     "q": "The café didn't know of Kestrel's £6 minimum. Is Kestrel bound at £5.50?",
+     "opts": [
+      "No: Nadia had no actual authority",
+      "Yes: apparent or usual authority",
+      "Only if Kestrel ratifies",
+      "No: the contract is void"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. The limit was secret, so the café can rely on Nadia's usual authority."
+    }
+   ]
+  },
+  {
+   "id": "7.3",
+   "title": "Duties, rights and liability",
+   "lecture": "Lecture 7 · Agency and partnerships",
+   "take": "Agents owe duties of care, loyalty and accounting; principals pay and indemnify; agents are rarely liable themselves",
+   "read": "Syllabus D1d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Nadia takes a secret commission from a café to give it a lower price. What can Kestrel do?"
+    },
+    {
+     "type": "compare",
+     "heading": "Duties and rights",
+     "cols": [
+      "Agent's duties",
+      "Agent's rights"
+     ],
+     "rows": [
+      [
+       "1",
+       "Perform as instructed",
+       "Remuneration"
+      ],
+      [
+       "2",
+       "Reasonable care and skill",
+       "Indemnity for expenses"
+      ],
+      [
+       "3",
+       "Act personally",
+       "Lien over goods"
+      ],
+      [
+       "4",
+       "No conflict, no secret profit",
+       ""
+      ],
+      [
+       "5",
+       "Account to the principal",
+       ""
+      ]
+     ],
+     "say": "An agent must perform as instructed, with reasonable care and skill, personally, avoid conflicts and secret profits, and account for money. In return, it has rights to pay, to an indemnity for expenses, and a lien over the principal's goods until paid."
+    },
+    {
+     "type": "key",
+     "big": "Secret profits",
+     "sub": [
+      "Must be handed over; agent may be dismissed",
+      "and lose commission"
+     ],
+     "say": "An agent who takes a secret profit must hand it over, can be dismissed, and may lose its commission. The contract with the third party may be voidable."
+    },
+    {
+     "type": "list",
+     "heading": "Who is liable to the third party?",
+     "items": [
+      "Disclosed principal: the principal",
+      "Undisclosed principal: agent, or principal once discovered",
+      "Agent exceeds authority: breach of warranty of authority"
+     ],
+     "say": "If the principal is disclosed, the principal is liable, not the agent. If undisclosed, the third party can sue the agent, or the principal once it's revealed. And an agent who acts without authority is liable for breach of warranty of authority."
+    },
+    {
+     "type": "key",
+     "big": "Yonge v Toynbee (1910)",
+     "sub": [
+      "Solicitors acted after their client became insane",
+      "Liable: breach of warranty of authority"
+     ],
+     "say": "In Yonge v Toynbee, solicitors carried on acting after their client became insane, which ended their authority. They were personally liable, even though they didn't know.",
+     "tag": "CASE"
+    },
+    {
+     "type": "quiz",
+     "q": "Nadia acts within authority for Kestrel, a disclosed principal. Who is liable on the contract?",
+     "opts": [
+      "Nadia",
+      "Kestrel",
+      "Both jointly",
+      "Neither"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. The agent drops out."
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "title": "Partnerships",
+   "lecture": "Lecture 7 · Agency and partnerships",
+   "take": "A partnership is persons carrying on a business in common with a view of profit; no formalities are needed",
+   "read": "Syllabus D2a–D2b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Maya, Sam and Joe start trading as Kestrel Coffee. They never sign anything. Are they partners?"
+    },
+    {
+     "type": "define",
+     "big": "Partnership Act 1890, s1",
+     "sub": [
+      "The relation between persons carrying on a business",
+      "in common with a view of profit"
+     ],
+     "say": "Section one of the Partnership Act 1890 defines partnership as the relation that subsists between persons carrying on a business in common with a view of profit."
+    },
+    {
+     "type": "list",
+     "heading": "Formation",
+     "items": [
+      "No formalities: can be oral or by conduct",
+      "Sharing profits is evidence of partnership",
+      "Partnership agreement usually sets the rules",
+      "Not a separate legal person in England"
+     ],
+     "say": "No formalities are needed. Sharing profits is evidence of partnership, but not conclusive. A written agreement usually sets the terms. And an English partnership is not a separate legal person: the partners are the firm."
+    },
+    {
+     "type": "compare",
+     "heading": "Three types",
+     "cols": [
+      "Liability",
+      "Key law"
+     ],
+     "rows": [
+      [
+       "General",
+       "Unlimited, all partners",
+       "1890 Act"
+      ],
+      [
+       "Limited",
+       "At least one unlimited",
+       "1907 Act"
+      ],
+      [
+       "LLP",
+       "Limited; separate person",
+       "2000 Act"
+      ]
+     ],
+     "say": "There are three types. A general partnership: every partner has unlimited liability. A limited partnership: limited partners risk only their capital, but at least one general partner is fully liable, and limited partners can't manage. And a limited liability partnership: a separate legal person, with members' liability limited."
+    },
+    {
+     "type": "key",
+     "big": "LLPs",
+     "sub": [
+      "Registered at Companies House,",
+      "two designated members, public accounts"
+     ],
+     "say": "LLPs must register at Companies House, have at least two designated members, and file accounts, like companies. Many accountancy firms are LLPs."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is a separate legal person?",
+     "opts": [
+      "A general partnership in England",
+      "A limited partnership",
+      "A limited liability partnership",
+      "A sole trader"
+     ],
+     "answer": 2,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's C, an LLP."
+    }
+   ]
+  },
+  {
+   "id": "7.5",
+   "title": "Partners' authority and liability",
+   "lecture": "Lecture 7 · Agency and partnerships",
+   "take": "Every partner is an agent of the firm; partners are jointly liable for its debts, without limit",
+   "read": "Syllabus D2c–D2d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The partners agreed that no one spends over five thousand pounds alone. Sam orders fifteen thousand pounds of beans. Is the firm bound?"
+    },
+    {
+     "type": "key",
+     "big": "Section 5",
+     "sub": [
+      "Every partner is an agent of the firm",
+      "for business of the usual kind"
+     ],
+     "say": "Under section five, every partner is an agent of the firm and binds it when acting in the usual way in business of the kind the firm carries on, unless the third party knows the partner has no authority."
+    },
+    {
+     "type": "compare",
+     "heading": "Mercantile Credit v Garrod (1962)",
+     "cols": [
+      "Act",
+      "Bound?"
+     ],
+     "rows": [
+      [
+       "Garage selling a car",
+       "Usual kind of business",
+       "Yes"
+      ]
+     ],
+     "say": "In Mercantile Credit v Garrod, a partner in a garage business sold a car he didn't own. The partnership agreement banned car sales, but selling cars was the usual business of a garage, so the firm was bound."
+    },
+    {
+     "type": "list",
+     "heading": "Liability",
+     "items": [
+      "Debts and contracts: joint liability (s9)",
+      "Torts and wrongs: joint and several (ss10, 12)",
+      "New partner: not liable for earlier debts (s17)",
+      "Retiring partner: liable until notice given (s36)"
+     ],
+     "say": "Partners are jointly liable for the firm's debts, and jointly and severally liable for wrongs. A new partner isn't liable for debts before joining. A retiring partner stays liable for earlier debts, and for later ones too, unless notice is given."
+    },
+    {
+     "type": "key",
+     "big": "Holding out (s14)",
+     "sub": [
+      "Anyone who lets themselves be represented as a partner",
+      "is liable to those who rely on it"
+     ],
+     "say": "And under section fourteen, anyone who lets themselves be represented as a partner is liable to people who give credit relying on it."
+    },
+    {
+     "type": "quiz",
+     "q": "Joe retires from Kestrel Coffee but tells no one. An old supplier sells to the firm next month and isn't paid. Is Joe liable?",
+     "opts": [
+      "No: he has retired",
+      "Yes: no notice was given to the supplier",
+      "Only if he signed",
+      "Only for torts"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. Existing customers need actual notice."
+    }
+   ]
+  },
+  {
+   "id": "7.6",
+   "title": "Partners' rights and dissolution",
+   "lecture": "Lecture 7 · Agency and partnerships",
+   "take": "Partners share equally unless agreed; on dissolution, outside creditors are paid before partners",
+   "read": "Syllabus D2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Joe wants out. Sam wants to bring in his cousin. What does the Partnership Act say, if their agreement is silent?"
+    },
+    {
+     "type": "list",
+     "heading": "Default rules (s24)",
+     "items": [
+      "Share capital and profits equally",
+      "No salary for partners",
+      "5% interest on extra advances",
+      "Every partner may manage",
+      "Unanimity to add partners or change the business"
+     ],
+     "say": "If the agreement is silent, section twenty-four applies: equal shares of capital and profits, no salaries, five per cent interest on loans beyond capital, every partner can take part in management, and everyone must agree to admit a new partner or change the nature of the business."
+    },
+    {
+     "type": "list",
+     "heading": "Dissolution",
+     "items": [
+      "Expiry or notice (s32)",
+      "Death or bankruptcy of a partner (s33)",
+      "Illegality (s34)",
+      "Court order, e.g. just and equitable (s35)"
+     ],
+     "say": "A partnership is dissolved by expiry or notice, by the death or bankruptcy of a partner, by illegality, or by court order, for example for misconduct or where it's just and equitable."
+    },
+    {
+     "type": "flow",
+     "heading": "Distribution of assets (s44)",
+     "items": [
+      "Outside creditors",
+      "Partners' loans to the firm",
+      "Partners' capital",
+      "Surplus: in profit-sharing ratio"
+     ],
+     "say": "On dissolution, under section forty-four, assets pay outside creditors first, then partners' loans, then partners' capital, and any surplus is shared in the profit-sharing ratio."
+    },
+    {
+     "type": "key",
+     "big": "Duties of good faith",
+     "sub": [
+      "Account for secret profits (s29)",
+      "Don't compete without consent (s30)"
+     ],
+     "say": "Partners owe each other utmost good faith: they must account for any private profits from the firm's business, and not compete with it without consent."
+    },
+    {
+     "type": "quiz",
+     "q": "The agreement is silent. Maya put in £30,000 capital, Sam £10,000. Profits are shared…",
+     "opts": [
+      "3:1",
+      "Equally",
+      "By hours worked",
+      "By capital plus interest"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. Under section 24, equally, regardless of capital."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You ask a friend to buy you a concert ticket, up to £80. They buy one for £95 and a programme for £10. Do you have to pay for either? What if the seller only sold to your friend because they said they were buying for you?",
+   "The £95 ticket exceeded actual authority. Whether you're bound depends on apparent authority: did you represent to the seller that your friend could buy for you? The programme is outside what you asked for. That's agency in miniature: actual authority, apparent authority, and the agent's own liability if they exceeded it."
+  ],
+  "acts": [
+   [
+    "How did agency arise? (a) Kestrel signs a written contract appointing Nadia; (b) a haulier carrying Kestrel's fresh beans sells them when its lorry breaks down and it can't contact Kestrel; (c) Sam buys a grinder 'for Kestrel' without authority, and Maya later agrees to keep it; (d) Kestrel has always paid for supplies Nadia ordered.",
+    "(a) Express agreement. (b) Necessity: genuine emergency, impossible to communicate, acted in good faith in the principal's interest (Springer v GWR). (c) Ratification: Sam named Kestrel; Kestrel existed and ratified. (d) Implied agreement or estoppel: apparent authority from past conduct."
+   ],
+   [
+    "Kestrel appointed Nadia with authority to sign supply deals 'at £6/kg or more'. (a) She signs at £5.50 with a café that knows nothing of the limit; (b) she signs at £5.50 with a café that saw Kestrel's internal price memo; (c) Kestrel ends Nadia's appointment but doesn't tell its regular cafés, and she signs another deal.",
+    "(a) Bound: apparent/usual authority, secret limit (Watteau v Fenwick; Freeman & Lockyer). (b) Not bound: the café knew of the limit. (c) Bound: apparent authority continues until third parties are told."
+   ],
+   [
+    "Nadia (a) delegates all her calls to her brother; (b) takes £1,000 from a café to secure a discount; (c) pays £200 for samples in Kestrel's interest. Kestrel later refuses to pay her commission. Advise both sides.",
+    "(a) Breach of duty of personal performance (unless authorised). (b) Secret profit: must account for £1,000; Kestrel may dismiss and may refuse commission on that deal; café contract voidable. (c) Nadia is entitled to indemnity for proper expenses. Commission on other properly done deals is still due."
+   ],
+   [
+    "Are these partnerships? (a) Maya and Sam trade together as Kestrel Coffee, sharing profits; (b) Joe lends £20,000 and takes 10% of profits as interest, with no say in management; (c) two cafés jointly buy a bulk order of milk to share the discount; (d) Maya, Sam and Joe register Kestrel LLP.",
+    "(a) Yes: business in common with a view of profit (s1). (b) Sharing profits is evidence, but a loan with interest varying with profits doesn't of itself make him a partner (s2(3)(d)); depends on the facts. (c) Probably not: a one-off cost-sharing arrangement, not carrying on business in common (but could be a joint venture). (d) An LLP, a separate legal entity under the LLP Act 2000, not an 1890 Act partnership."
+   ],
+   [
+    "The partners agreed spending over £5,000 needs two signatures. (a) Sam buys £15,000 of green beans from a regular supplier who doesn't know of the rule; (b) Sam buys a £40,000 sports car 'for the firm'; (c) Joe retired in March; in May a supplier who'd dealt with the firm before, and wasn't told, supplies £8,000 of goods, unpaid; (d) a new partner, Ruth, joined in April: is she liable for a 2025 bank loan?",
+    "(a) Bound: usual kind of business (s5; Mercantile Credit v Garrod); internal limit not known (s8). (b) Probably not bound: not the usual kind of business for a coffee roaster. (c) Joe liable: existing customers need actual notice (s36). (d) No: an incoming partner isn't liable for earlier debts (s17), unless she agrees (novation)."
+   ],
+   [
+    "Kestrel partnership dissolves. Assets realise £90,000. Owed: trade creditors £50,000; Maya's loan to the firm £10,000. Capital: Maya £30,000, Sam £10,000. Profit-sharing equal. Show the distribution.",
+    "Creditors £50,000; Maya's loan £10,000; leaves £30,000 for capital of £40,000: capital loss £10,000 shared equally (£5,000 each). Maya receives £30,000 − 5,000 = £25,000; Sam £10,000 − 5,000 = £5,000. Total 25 + 5 = £30,000."
+   ]
+  ],
+  "case": [
+   "The partners fall out",
+   "Maya, Sam and Joe trade as Kestrel Coffee under an oral agreement: profits split equally; spending over £5,000 needs two partners' consent. Sam orders a £15,000 roaster part from Hartwell, which knows nothing of the rule. Kestrel's sales agent, Nadia, takes a secret £1,000 payment from a café chain for a discount. Joe, unhappy, retires in March; Kestrel's regular bean importer isn't told, and in May supplies £8,000 of beans, unpaid. In June the partners decide to dissolve.",
+   [
+    "Is the firm bound by Sam's order?",
+    "What are Kestrel's rights against Nadia?",
+    "Is Joe liable for the May supply?",
+    "Could the partnership have been dissolved without agreement, and how?",
+    "How will assets be distributed on dissolution?"
+   ],
+   "Sam: s5 authority for the usual kind of business; Hartwell unaware of the limit (s8): firm bound; Sam may be liable to co-partners for breach of the agreement. Nadia: breach of fiduciary duty (secret profit): account for £1,000, dismissal, possibly lose commission on that deal; the café contract may be voidable. Joe: liable for the May debt unless actual notice was given to the importer, an existing customer (s36(1)); should also advertise in the Gazette for new customers (s36(2)). Dissolution: partnership at will can be ended by notice by any partner (ss26, 32); court order under s35 for just and equitable grounds. Distribution (s44): outside creditors, partners' advances, capital, surplus equally."
+  ],
+  "exam": [
+   [
+    "Explain the difference between actual and apparent authority of an agent.",
+    4,
+    "Actual express authority: given expressly by the principal (1). Actual implied authority: what is incidental to or usual for the agent's role (1). Apparent (ostensible) authority: arises where the principal represents to a third party that the agent has authority, and the third party relies on it (Freeman & Lockyer v Buckhurst Park) (1). The principal is bound by acts within apparent authority even if actual authority has been restricted or withdrawn, unless the third party knows (1)."
+   ],
+   [
+    "(a) Define a partnership under the Partnership Act 1890. (b) Explain the liability of a partner for the firm's debts, including incoming and retiring partners. (c) State two differences between a general partnership and an LLP.",
+    6,
+    "(a) 'The relation which subsists between persons carrying on a business in common with a view of profit' (s1) (2). (b) Partners jointly liable for debts without limit (s9); incoming partner not liable for prior debts (s17(1)); retiring partner remains liable for debts incurred while a partner, and for later debts to those who dealt with the firm unless notice is given (s36) (2). (c) Any two: LLP is a separate legal person; members' liability limited; LLP must register and file accounts at Companies House; needs designated members (2)."
+   ]
+  ],
+  "outcomes": [
+   "Explain the role of an agent",
+   "Explain how agency is created",
+   "Explain actual and apparent authority",
+   "Explain the liability of principal and agent",
+   "Explain partnerships and partners' authority and liability",
+   "Explain dissolution and distribution of a partnership's assets"
+  ],
+  "take": [
+   "Agency: the agent binds the principal and drops out",
+   "Created by agreement, ratification, necessity or estoppel",
+   "Apparent authority: the principal's representation, relied on",
+   "Secret profits belong to the principal",
+   "Every partner binds the firm in its usual business (s5)",
+   "Partners' liability is unlimited; LLPs limit it"
+  ]
+ },
+ "ex": [
+  {
+   "type": "match",
+   "q": "Match each way agency arises to its example.",
+   "pairs": [
+    [
+     "Express agreement",
+     "A written contract appointing a sales agent"
+    ],
+    [
+     "Ratification",
+     "The principal later adopts a deal made in its name"
+    ],
+    [
+     "Necessity",
+     "A carrier sells perishable goods in an emergency"
+    ],
+    [
+     "Estoppel",
+     "The principal's conduct suggests the agent has authority"
+    ]
+   ],
+   "why": "Four ways to create agency.",
+   "video": "7.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT a requirement for ratification?",
+   "opts": [
+    "The principal existed when the contract was made",
+    "The agent named or identified the principal",
+    "The third party agrees to ratification",
+    "The principal ratifies within a reasonable time"
+   ],
+   "a": 2,
+   "why": "The principal ratifies; the third party's consent isn't needed.",
+   "video": "7.1"
+  },
+  {
+   "type": "mcq",
+   "q": "Freeman & Lockyer v Buckhurst Park Properties concerned…",
+   "opts": [
+    "A partner's authority",
+    "Apparent authority of a director acting as managing director",
+    "An agent of necessity",
+    "Breach of warranty of authority"
+   ],
+   "a": 1,
+   "why": "The board allowed him to act as MD, so the company was bound.",
+   "video": "7.2"
+  },
+  {
+   "type": "sort",
+   "q": "Agent's duty or agent's right?",
+   "cats": [
+    "Duty",
+    "Right"
+   ],
+   "items": [
+    [
+     "Act with reasonable care and skill",
+     0
+    ],
+    [
+     "Be paid agreed commission",
+     1
+    ],
+    [
+     "Not to make a secret profit",
+     0
+    ],
+    [
+     "Be indemnified for proper expenses",
+     1
+    ],
+    [
+     "Account for money received",
+     0
+    ],
+    [
+     "Lien over the principal's goods",
+     1
+    ]
+   ],
+   "why": "Duties of performance and loyalty; rights to payment and indemnity.",
+   "video": "7.3"
+  },
+  {
+   "type": "match",
+   "q": "Match each partnership type to its law.",
+   "pairs": [
+    [
+     "General partnership",
+     "Partnership Act 1890"
+    ],
+    [
+     "Limited partnership",
+     "Limited Partnerships Act 1907"
+    ],
+    [
+     "Limited liability partnership",
+     "Limited Liability Partnerships Act 2000"
+    ]
+   ],
+   "why": "Three forms of partnership.",
+   "video": "7.4"
+  },
+  {
+   "type": "mcq",
+   "q": "Under s17 Partnership Act 1890, a new partner is…",
+   "opts": [
+    "Liable for all the firm's debts",
+    "Not liable for debts incurred before joining",
+    "Liable only for torts",
+    "Liable only if a deed is signed"
+   ],
+   "a": 1,
+   "why": "Incoming partners aren't liable for earlier debts unless they agree.",
+   "video": "7.5"
+  },
+  {
+   "type": "order",
+   "q": "Put the order of distribution on dissolution (s44) in order.",
+   "items": [
+    "Outside creditors",
+    "Partners' loans to the firm",
+    "Partners' capital",
+    "Surplus in profit-sharing ratio"
+   ],
+   "why": "Outsiders first, then partners' advances, capital, and surplus.",
+   "video": "7.6"
+  },
+  {
+   "type": "num",
+   "q": "Assets £90,000; creditors £50,000; Maya's loan £10,000; capital Maya £30,000, Sam £10,000; profits shared equally. How much does Sam receive?",
+   "a": 5000,
+   "unit": "£",
+   "why": "£30,000 left for £40,000 capital: £10,000 capital loss shared equally; Sam gets 10,000 − 5,000 = £5,000.",
+   "video": "7.6"
+  }
+ ]
+}

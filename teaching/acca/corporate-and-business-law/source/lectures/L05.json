@@ -1,0 +1,666 @@
+{
+ "meta": {
+  "n": 5,
+  "short": "Negligence and professional liability",
+  "title": "Negligence and professional liability",
+  "week": 5,
+  "ch": "B4a–B4f",
+  "part": "Contract and tort",
+  "summary": "What a tort is, the tort of passing off, negligence: duty of care, breach and the standard of care, causation and remoteness, defences, vicarious liability, and the duty of care owed by accountants and auditors for negligent misstatements."
+ },
+ "videos": [
+  {
+   "id": "5.1",
+   "title": "Torts and passing off",
+   "lecture": "Lecture 5 · Negligence and professional liability",
+   "take": "A tort is a civil wrong owed to people generally; passing off protects a business's goodwill",
+   "read": "Syllabus B4a–B4b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A new café opens near Kestrel, calling itself Kestral Koffee, with a bird logo just like Kestrel's. Kestrel has no contract with it. Can it sue?"
+    },
+    {
+     "type": "define",
+     "big": "Tort",
+     "sub": [
+      "A civil wrong, other than breach of contract,",
+      "giving the victim a right to damages"
+     ],
+     "say": "A tort is a civil wrong, other than breach of contract, that gives the victim a right to compensation. Duties in tort are imposed by law, not agreed."
+    },
+    {
+     "type": "compare",
+     "heading": "Contract v tort",
+     "cols": [
+      "Contract",
+      "Tort"
+     ],
+     "rows": [
+      [
+       "Duty from",
+       "Agreement",
+       "The law"
+      ],
+      [
+       "Owed to",
+       "The other party",
+       "People generally"
+      ],
+      [
+       "Damages aim",
+       "As if performed",
+       "As if no tort"
+      ]
+     ],
+     "say": "In contract, duties come from agreement and are owed to the other party. In tort, they're imposed by law and owed more widely. Tort damages put the claimant back where they'd have been if the tort hadn't happened."
+    },
+    {
+     "type": "list",
+     "heading": "Passing off: Kestrel must show",
+     "items": [
+      "Goodwill in its name or get-up",
+      "A misrepresentation likely to confuse",
+      "Damage, or likely damage, to goodwill"
+     ],
+     "say": "Passing off protects goodwill. The claimant must show goodwill attached to its name or packaging, a misrepresentation that leads the public to think the goods are its, and damage."
+    },
+    {
+     "type": "key",
+     "big": "Reckitt & Colman v Borden (1990)",
+     "sub": [
+      "Lemon-shaped juice containers",
+      "Jif's get-up protected"
+     ],
+     "say": "In Reckitt and Colman v Borden, the Jif Lemon case, a rival's lemon-shaped squeezy bottle was stopped because shoppers would think it was Jif.",
+     "tag": "CASE"
+    },
+    {
+     "type": "quiz",
+     "q": "Which is NOT an element of passing off?",
+     "opts": [
+      "Goodwill",
+      "Misrepresentation",
+      "A contract between the parties",
+      "Damage"
+     ],
+     "answer": 2,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's C. Tort needs no contract."
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "title": "Duty of care",
+   "lecture": "Lecture 5 · Negligence and professional liability",
+   "take": "A duty exists where harm is foreseeable, the parties are proximate, and it is fair, just and reasonable",
+   "read": "Syllabus B4c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A customer at Kestrel's café finds a slug in her iced coffee and falls ill. She bought it for a friend. Who owes her a duty?"
+    },
+    {
+     "type": "list",
+     "heading": "Negligence needs",
+     "items": [
+      "A duty of care",
+      "A breach of that duty",
+      "Damage caused by the breach",
+      "Damage not too remote"
+     ],
+     "say": "To succeed in negligence, the claimant must prove a duty of care, a breach of it, and damage caused by the breach that isn't too remote."
+    },
+    {
+     "type": "key",
+     "big": "Donoghue v Stevenson (1932)",
+     "sub": [
+      "A snail in a bottle of ginger beer",
+      "The neighbour principle"
+     ],
+     "say": "Donoghue v Stevenson: a woman drank ginger beer bought by a friend, with a snail in it. The manufacturer owed her a duty, though there was no contract. You must take care not to injure your neighbour: anyone closely and directly affected by your acts.",
+     "tag": "CASE"
+    },
+    {
+     "type": "list",
+     "heading": "Caparo v Dickman (1990): three stages",
+     "items": [
+      "Was the harm reasonably foreseeable?",
+      "Was there proximity?",
+      "Is it fair, just and reasonable to impose a duty?"
+     ],
+     "say": "For new situations, Caparo asks: was harm reasonably foreseeable? Were the parties in a relationship of proximity? And is it fair, just and reasonable to impose a duty?"
+    },
+    {
+     "type": "key",
+     "big": "Established duties",
+     "sub": [
+      "Road users, employers, manufacturers,",
+      "doctors: duty already settled"
+     ],
+     "say": "Where a duty is already established, like road users, employers to employees, or a café to its customers, courts simply apply it. Caparo is for new cases."
+    },
+    {
+     "type": "quiz",
+     "q": "Kestrel's iced coffee makes the friend's guest ill. Does Kestrel owe her a duty?",
+     "opts": [
+      "No: she didn't buy it",
+      "Yes: Donoghue v Stevenson",
+      "Only if she sues in contract",
+      "Only under the Caparo test"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. She's a neighbour in law, though not a buyer."
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "title": "Breach of duty",
+   "lecture": "Lecture 5 · Negligence and professional liability",
+   "take": "Breach means falling below the standard of the reasonable person, or the reasonable professional",
+   "read": "Syllabus B4c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A customer slips on a wet floor at Kestrel's café. There was no warning sign. Has Kestrel breached its duty?"
+    },
+    {
+     "type": "define",
+     "big": "The standard of care",
+     "sub": [
+      "What a reasonable person",
+      "would have done in the circumstances"
+     ],
+     "say": "Breach is judged objectively: did the defendant fall below the standard of the reasonable person in its position?"
+    },
+    {
+     "type": "compare",
+     "heading": "What courts weigh",
+     "cols": [
+      "Factor",
+      "Case"
+     ],
+     "rows": [
+      [
+       "Likelihood of harm",
+       "Low: less care",
+       "Bolton v Stone"
+      ],
+      [
+       "Seriousness",
+       "Higher: more care",
+       "Paris v Stepney"
+      ],
+      [
+       "Cost of precautions",
+       "Practical steps",
+       "Latimer v AEC"
+      ],
+      [
+       "Social value",
+       "Emergencies",
+       "Watt v Herts CC"
+      ]
+     ],
+     "say": "Courts weigh how likely harm was, how serious it would be, the cost and practicality of precautions, and the social value of the activity."
+    },
+    {
+     "type": "key",
+     "big": "Professionals",
+     "sub": [
+      "Judged by a responsible body",
+      "of their profession: Bolam"
+     ],
+     "say": "Professionals are judged against the standard of a reasonably competent member of their profession, and a beginner is held to that same standard."
+    },
+    {
+     "type": "list",
+     "heading": "Res ipsa loquitur",
+     "items": [
+      "The thing speaks for itself",
+      "Under the defendant's control",
+      "Wouldn't normally happen without negligence"
+     ],
+     "say": "Sometimes the facts speak for themselves: res ipsa loquitur. If the thing was under the defendant's control and the accident wouldn't normally happen without negligence, the burden shifts to the defendant to explain."
+    },
+    {
+     "type": "quiz",
+     "q": "Kestrel's floor was mopped during a rush with no sign. Which factor most suggests breach?",
+     "opts": [
+      "High social value",
+      "A cheap, easy precaution was not taken",
+      "The risk was tiny",
+      "The customer was an adult"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. A sign costs almost nothing."
+    }
+   ]
+  },
+  {
+   "id": "5.4",
+   "title": "Causation and remoteness",
+   "lecture": "Lecture 5 · Negligence and professional liability",
+   "take": "The breach must cause the damage, and the type of damage must be reasonably foreseeable",
+   "read": "Syllabus B4d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "A delivery driver injured in Kestrel's yard is taken to hospital, where a doctor's error makes the injury worse. Is Kestrel liable for all of it?"
+    },
+    {
+     "type": "key",
+     "big": "The but-for test",
+     "sub": [
+      "Would the damage have happened",
+      "but for the breach?"
+     ],
+     "say": "Causation in fact uses the but-for test. Would the harm have happened but for the defendant's breach? If it would have happened anyway, there's no liability."
+    },
+    {
+     "type": "key",
+     "big": "Barnett v Chelsea & Kensington (1969)",
+     "sub": [
+      "A doctor refused to see a patient",
+      "He'd have died anyway: no liability"
+     ],
+     "say": "In Barnett v Chelsea and Kensington Hospital, a doctor negligently refused to examine a man who had drunk arsenic. But he'd have died anyway, so the negligence didn't cause his death.",
+     "tag": "CASE"
+    },
+    {
+     "type": "list",
+     "heading": "Breaking the chain",
+     "items": [
+      "A new intervening act: novus actus interveniens",
+      "Act of a third party",
+      "Claimant's own unreasonable act"
+     ],
+     "say": "The chain of causation can be broken by a new intervening act: of a third party, a natural event, or the claimant's own unreasonable conduct. Ordinary medical negligence usually won't break it, but grossly negligent treatment might."
+    },
+    {
+     "type": "key",
+     "big": "The Wagon Mound (No 1) (1961)",
+     "sub": [
+      "Oil spilled; a wharf caught fire",
+      "Fire damage not foreseeable: too remote"
+     ],
+     "say": "Remoteness: the type of damage must be reasonably foreseeable. In The Wagon Mound, oil spilled in a harbour, and later ignited. Fouling the wharf was foreseeable, but fire wasn't, so the fire damage was too remote.",
+     "tag": "CASE"
+    },
+    {
+     "type": "quiz",
+     "q": "Under the eggshell skull rule, if injury of a foreseeable type is worse because of the victim's weakness, the defendant…",
+     "opts": [
+      "Pays only for normal injury",
+      "Pays for all of it",
+      "Pays nothing",
+      "Pays half"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. Take your victim as you find them: Smith v Leech Brain."
+    }
+   ]
+  },
+  {
+   "id": "5.5",
+   "title": "Defences and vicarious liability",
+   "lecture": "Lecture 5 · Negligence and professional liability",
+   "take": "Contributory negligence reduces damages; employers are liable for employees' torts in the course of employment",
+   "read": "Syllabus B4c, B4e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's delivery van driver, rushing, hits a cyclist who wasn't wearing lights. Who pays, and how much?"
+    },
+    {
+     "type": "compare",
+     "heading": "Defences",
+     "cols": [
+      "Effect",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Contributory negligence",
+       "Damages reduced",
+       "No seatbelt"
+      ],
+      [
+       "Volenti non fit injuria",
+       "Complete defence",
+       "Accepted the risk"
+      ]
+     ],
+     "say": "Contributory negligence, under the 1945 Act, reduces damages by the claimant's share of the blame. Volenti, consent to the risk, is a complete defence, but rarely succeeds."
+    },
+    {
+     "type": "key",
+     "big": "Contributory negligence",
+     "sub": [
+      "Damages reduced by what is just,",
+      "e.g. 25% for no seatbelt (Froom v Butcher)"
+     ],
+     "say": "In Froom v Butcher, damages were reduced by twenty-five per cent where wearing a seatbelt would have prevented the injury."
+    },
+    {
+     "type": "define",
+     "big": "Vicarious liability",
+     "sub": [
+      "An employer is liable for its employee's torts",
+      "committed in the course of employment"
+     ],
+     "say": "Vicarious liability makes an employer liable for torts its employees commit in the course of their employment. The employee is also liable."
+    },
+    {
+     "type": "list",
+     "heading": "Course of employment",
+     "items": [
+      "Close connection between job and wrong",
+      "An unauthorised way of doing the job counts",
+      "A 'frolic of his own' doesn't"
+     ],
+     "say": "The test is whether the wrong is closely connected with what the employee was employed to do. Doing the job in an unauthorised way still counts. But an employee on a frolic of their own is outside it."
+    },
+    {
+     "type": "quiz",
+     "q": "Kestrel's driver crashes while speeding on a delivery, against instructions. Is Kestrel vicariously liable?",
+     "opts": [
+      "No: speeding was forbidden",
+      "Yes: an unauthorised way of doing his job",
+      "Only if Kestrel was also negligent",
+      "No: he was on a frolic"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B."
+    }
+   ]
+  },
+  {
+   "id": "5.6",
+   "title": "Accountants and auditors",
+   "lecture": "Lecture 5 · Negligence and professional liability",
+   "take": "Advisers owe a duty to those they know will rely on their advice for a known purpose",
+   "read": "Syllabus B4f",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Lane and Co audit Kestrel's accounts. An investor relies on them to buy shares, and the accounts are wrong. Can the investor sue the auditors?"
+    },
+    {
+     "type": "key",
+     "big": "Hedley Byrne v Heller (1964)",
+     "sub": [
+      "A negligent bank reference",
+      "Duty exists, but a disclaimer protected the bank"
+     ],
+     "say": "Hedley Byrne established that there can be liability for negligent misstatements causing pure financial loss, where there's a special relationship and reasonable reliance. The bank escaped only because of its disclaimer.",
+     "tag": "CASE"
+    },
+    {
+     "type": "key",
+     "big": "Caparo v Dickman (1990)",
+     "sub": [
+      "Investors relied on audited accounts",
+      "Auditors owed no duty to them"
+     ],
+     "say": "In Caparo, investors bought shares relying on audited accounts. The auditors owed no duty to them, or to shareholders as individual investors. The audit is for the shareholders as a body, to oversee management.",
+     "tag": "CASE"
+    },
+    {
+     "type": "list",
+     "heading": "A duty arises when the adviser knows",
+     "items": [
+      "Who will rely on the advice",
+      "For what purpose or transaction",
+      "That they will rely without independent advice"
+     ],
+     "say": "A duty arises where the adviser knows the advice will be given to an identified person or class, for a particular purpose or transaction, and that they're likely to rely on it without taking independent advice."
+    },
+    {
+     "type": "compare",
+     "heading": "Later cases",
+     "cols": [
+      "Facts",
+      "Duty?"
+     ],
+     "rows": [
+      [
+       "ADT v BDO Binder Hamlyn",
+       "Partner assured a bidder",
+       "Yes"
+      ],
+      [
+       "RBS v Bannerman",
+       "Bank's access, no disclaimer",
+       "Yes"
+      ]
+     ],
+     "say": "In ADT v BDO Binder Hamlyn, an audit partner directly assured a bidder at a meeting, and owed it a duty. In Bannerman, auditors knew a bank relied on the accounts and gave no disclaimer, so a duty arose."
+    },
+    {
+     "type": "quiz",
+     "q": "The general rule in Caparo is that auditors owe a duty of care to…",
+     "opts": [
+      "Any investor",
+      "The company's shareholders as a body",
+      "Every creditor",
+      "The public"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B: the shareholders as a body, through the company."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "An accountant posts a free online guide to valuing a small business. A reader follows it, overpays for a café, and loses £50,000. Should the accountant be liable? What about an accountant paid by the reader to value that same café?",
+   "Probably not the blog author: no relationship, no knowledge of the reader or the deal, and liability to the whole world would be indeterminate. The paid valuer, yes: a special relationship, known purpose and reliance. That line between them is the law of negligent misstatement (Hedley Byrne, Caparo)."
+  ],
+  "acts": [
+   [
+    "Kestrel Coffee's packaging is a teal bag with a gold kestrel. A supermarket's own brand starts selling 'Kestral Roast' in a teal bag with a gold bird. What must Kestrel prove, and what remedies could it seek?",
+    "Passing off: goodwill in its get-up (Kestrel must show it's recognised by customers); misrepresentation likely to make customers think the supermarket coffee is Kestrel's; damage (lost sales, damage to reputation). Remedies: injunction, damages or account of profits. Also consider trade mark infringement if registered (outside the syllabus)."
+   ],
+   [
+    "Does a duty of care exist? (a) Kestrel to a customer injured by a falling shelf; (b) Kestrel's accountant to a bank that Kestrel shows its accounts to, which the accountant knows nothing about; (c) a manufacturer of coffee machines to the café's customer injured by a faulty steam wand.",
+    "(a) Yes: established duty to visitors (and Occupiers' Liability Act 1957). (b) Unlikely: no knowledge of the bank or its purpose: no proximity (Caparo). (c) Yes: Donoghue v Stevenson, manufacturer to ultimate consumer."
+   ],
+   [
+    "Has Kestrel breached its duty? (a) A cricket ball from a nearby ground breaks the café window once in 30 years; (b) a one-eyed roaster is not given goggles and loses his other eye; (c) after a flood, Kestrel spreads sawdust but some patches remain slippery and a customer falls.",
+    "(a) Probably no breach: very small risk (Bolton v Stone). (b) Breach: serious consequences demand more care for that employee (Paris v Stepney). (c) Probably no breach: reasonable steps taken; closing the café would be disproportionate (Latimer v AEC)."
+   ],
+   [
+    "A Kestrel barista negligently leaves a hot kettle on the counter edge. It falls on a customer's foot. Burns were foreseeable. The customer has a rare skin condition which makes the injury far worse. She then refuses all medical treatment and develops an infection. What is Kestrel liable for?",
+    "But-for: the kettle caused the burns. Type of harm (burns) foreseeable, so the extent doesn't matter: eggshell skull (Smith v Leech Brain): liable for the worse injury. Refusing all treatment may be an unreasonable act breaking the chain for the infection, or contributory negligence; at least a reduction."
+   ],
+   [
+    "Kestrel's driver, Kofi, hits a cyclist without lights while speeding. The cyclist was 30% to blame. Damages are £40,000. Kofi was also running a personal errand 10 miles off his route at the time. Discuss Kestrel's liability.",
+    "If Kofi is an employee (Lecture 6 tests) and was in the course of employment, Kestrel is vicariously liable. Speeding on a delivery: unauthorised mode (still liable). A personal errand 10 miles off route may be a 'frolic of his own' — outside the course of employment. Contributory negligence reduces damages to £28,000."
+   ],
+   [
+    "Lane & Co audit Kestrel Coffee Ltd. (a) Joe Bright, an existing shareholder, buys more shares relying on the audited accounts; (b) Midshire Bank, which Lane & Co knew would rely on the accounts to decide a loan, and to which no disclaimer was given; (c) a stranger who saw the accounts at Companies House. Who is owed a duty?",
+    "(a) No: shareholders as individual investors are not owed a duty (Caparo). (b) Likely yes: known lender, known purpose, reliance, no disclaimer (Bannerman; also Hedley Byrne). (c) No: indeterminate liability, no proximity."
+   ]
+  ],
+  "case": [
+   "The overvalued café",
+   "Kestrel wants to buy Bean There Ltd, which runs a café. Kestrel asks Bean There's auditors, Pike Partners, for comfort. At a meeting, a Pike partner tells Maya, 'the accounts give a true and fair view; you can rely on them'. Kestrel buys the shares for £300,000. The accounts overstated stock by £90,000 through obvious errors. Meanwhile at Kestrel's café, Sam left a mop bucket in a walkway; a customer, looking at her phone, tripped over it and broke her wrist. And Kofi, Kestrel's driver, reversed into a parked car while delivering.",
+   [
+    "Did Pike Partners owe Kestrel a duty of care? Explain using case law.",
+    "Assuming a duty, what must Kestrel show to succeed?",
+    "What defence might Pike raise, and would a disclaimer help?",
+    "Is Kestrel liable to the injured customer, and could damages be reduced?",
+    "Is Kestrel liable for Kofi's accident?"
+   ],
+   "Pike: general rule no duty to investors (Caparo); but the partner gave a direct assurance to an identified party for a known transaction: duty likely (ADT v BDO Binder Hamlyn; Hedley Byrne). Kestrel must show breach (below a reasonably competent auditor: Bolam standard), causation (relied on it and would not have paid £300,000), and recoverable loss (difference between price paid and true value). Disclaimer (Hedley Byrne; Bannerman) may negate a duty, but is subject to UCTA reasonableness s2(2) (Smith v Bush). Customer: duty to visitors; breach (obvious hazard, easy precaution); causation; contributory negligence for looking at phone — reduce damages. Kofi: if an employee acting in course of employment, Kestrel vicariously liable; if an independent contractor, generally not."
+  ],
+  "exam": [
+   [
+    "Explain the three-stage test for a duty of care set out in Caparo Industries plc v Dickman.",
+    4,
+    "Reasonable foreseeability of harm to the claimant (1); a relationship of proximity between the parties (1); that it is fair, just and reasonable to impose a duty (1); used for novel situations, developing incrementally by analogy with established categories (Robinson v CC West Yorkshire, 2018) (1)."
+   ],
+   [
+    "(a) Explain the 'but for' test of causation. (b) Explain the rule on remoteness of damage in negligence. (c) Explain the defence of contributory negligence.",
+    6,
+    "(a) The defendant is liable only if the harm would not have occurred but for the breach (Barnett v Chelsea & Kensington Hospital) (2). (b) The type of damage must be reasonably foreseeable (Wagon Mound No 1); once the type is foreseeable, the extent need not be (eggshell skull; Smith v Leech Brain) (2). (c) Where the claimant's own fault contributed to the damage, damages are reduced by such amount as the court thinks just (Law Reform (Contributory Negligence) Act 1945), e.g. 25% for not wearing a seatbelt (Froom v Butcher) (2)."
+   ]
+  ],
+  "outcomes": [
+   "Explain what a tort is and how it differs from contract",
+   "Explain the tort of passing off",
+   "Explain when a duty of care exists",
+   "Explain breach, causation and remoteness",
+   "Explain the defences and vicarious liability",
+   "Explain the duty of care of accountants and auditors"
+  ],
+  "take": [
+   "Tort: a civil wrong; duties imposed by law",
+   "Passing off: goodwill, misrepresentation, damage",
+   "Duty: Donoghue v Stevenson; Caparo's three stages",
+   "Breach: the reasonable person; causation: but for; type foreseeable",
+   "Contributory negligence reduces; employers vicariously liable",
+   "Auditors owe shareholders as a body, not investors (Caparo)"
+  ]
+ },
+ "ex": [
+  {
+   "type": "match",
+   "q": "Match each element of passing off to its meaning.",
+   "pairs": [
+    [
+     "Goodwill",
+     "The attractive force that brings in custom"
+    ],
+    [
+     "Misrepresentation",
+     "Leading the public to think goods are the claimant's"
+    ],
+    [
+     "Damage",
+     "Loss of sales or reputation, or likely loss"
+    ]
+   ],
+   "why": "The classic trinity from Reckitt & Colman v Borden.",
+   "video": "5.1"
+  },
+  {
+   "type": "order",
+   "q": "Put the Caparo stages in order.",
+   "items": [
+    "Reasonable foreseeability of harm",
+    "Proximity between the parties",
+    "Fair, just and reasonable to impose a duty"
+   ],
+   "why": "Foreseeability, proximity, then fairness.",
+   "video": "5.2"
+  },
+  {
+   "type": "match",
+   "q": "Match each case to its point on breach.",
+   "pairs": [
+    [
+     "Bolton v Stone",
+     "A very small risk may be reasonable to run"
+    ],
+    [
+     "Paris v Stepney BC",
+     "More care where the harm would be very serious"
+    ],
+    [
+     "Latimer v AEC",
+     "Precautions must be proportionate to the risk"
+    ],
+    [
+     "Bolam v Friern HMC",
+     "Professionals are judged by their profession's standards"
+    ]
+   ],
+   "why": "Factors in the standard of care.",
+   "video": "5.3"
+  },
+  {
+   "type": "mcq",
+   "q": "In The Wagon Mound (No 1), the fire damage was not recoverable because…",
+   "opts": [
+    "There was no duty of care",
+    "Fire was not a reasonably foreseeable type of damage",
+    "The claimant consented",
+    "There was no breach"
+   ],
+   "a": 1,
+   "why": "Remoteness in tort: the type of damage must be reasonably foreseeable.",
+   "video": "5.4"
+  },
+  {
+   "type": "num",
+   "q": "Damages are assessed at £40,000 and the claimant is held 30% to blame. How much will they receive?",
+   "a": 28000,
+   "unit": "£",
+   "why": "40,000 × 70% = £28,000.",
+   "video": "5.5"
+  },
+  {
+   "type": "sort",
+   "q": "Is the employer likely to be vicariously liable?",
+   "cats": [
+    "Liable",
+    "Not liable"
+   ],
+   "items": [
+    [
+     "An employee driver speeds on a delivery against orders",
+     0
+    ],
+    [
+     "An employee goes on a personal trip miles off route",
+     1
+    ],
+    [
+     "A warehouse worker smokes and starts a fire while working",
+     0
+    ],
+    [
+     "An independent contractor is careless on a job",
+     1
+    ]
+   ],
+   "why": "Close connection with the job is the test; independent contractors are generally not covered.",
+   "video": "5.5"
+  },
+  {
+   "type": "mcq",
+   "q": "In Caparo v Dickman, why did the auditors owe no duty to the investor?",
+   "opts": [
+    "They weren't negligent",
+    "The audit was for shareholders as a body, not to guide individual investment decisions",
+    "There was a disclaimer",
+    "The investor was a company"
+   ],
+   "a": 1,
+   "why": "No proximity for the purpose of investment decisions.",
+   "video": "5.6"
+  },
+  {
+   "type": "mcq",
+   "q": "In ADT v BDO Binder Hamlyn, the auditors were liable because…",
+   "opts": [
+    "They audited a public company",
+    "A partner gave a direct assurance to a known bidder for a known transaction",
+    "They were negligent in the audit only",
+    "All investors are owed a duty"
+   ],
+   "a": 1,
+   "why": "Direct assurance created the special relationship.",
+   "video": "5.6"
+  }
+ ]
+}

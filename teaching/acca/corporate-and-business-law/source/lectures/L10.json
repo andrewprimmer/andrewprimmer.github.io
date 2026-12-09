@@ -1,0 +1,719 @@
+{
+ "meta": {
+  "n": 10,
+  "short": "Share capital and loan capital",
+  "title": "Share capital and loan capital",
+  "week": 10,
+  "ch": "E1a–E2e",
+  "part": "Company finance",
+  "summary": "Types of share capital, classes of shares and treasury shares, varying class rights, allotment, pre-emption, rights and bonus issues, issuing shares at a premium and the ban on issuing at a discount, borrowing and debentures, shares compared with loans, fixed and floating charges, and registering charges."
+ },
+ "videos": [
+  {
+   "id": "10.1",
+   "title": "Capital and classes of shares",
+   "lecture": "Lecture 10 · Share capital and loan capital",
+   "take": "Ordinary shares carry the risk and the votes; preference shares come first for a fixed dividend",
+   "read": "Syllabus E1a–E1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel Coffee Limited needs a hundred and fifty thousand pounds to build a new roastery. Joe will invest, but only if he's paid first. What can Kestrel offer him?"
+    },
+    {
+     "type": "list",
+     "heading": "Types of capital",
+     "items": [
+      "Issued (allotted): shares actually issued",
+      "Paid up: amount paid on them so far",
+      "Called and uncalled capital",
+      "Nominal value: the face value of each share"
+     ],
+     "say": "Some terms. Issued, or allotted, capital is the shares actually issued. Paid-up capital is what's been paid on them. Called capital has been asked for; uncalled hasn't. And each share has a nominal, or par, value, its face value."
+    },
+    {
+     "type": "compare",
+     "heading": "Classes of share",
+     "cols": [
+      "Ordinary",
+      "Preference"
+     ],
+     "rows": [
+      [
+       "Dividend",
+       "Varies; after preference",
+       "Fixed; paid first"
+      ],
+      [
+       "Votes",
+       "Usually yes",
+       "Usually no"
+      ],
+      [
+       "On winding up",
+       "Surplus, last",
+       "Capital back first"
+      ],
+      [
+       "Missed dividend",
+       "Lost",
+       "Cumulative by default"
+      ]
+     ],
+     "say": "Ordinary shares carry the risk: variable dividends paid last, but usually votes and the surplus on winding up. Preference shares get a fixed dividend before ordinary shareholders, usually cumulative, and often priority for capital, but usually no votes."
+    },
+    {
+     "type": "key",
+     "big": "Redeemable shares",
+     "sub": [
+      "Issued to be bought back later,",
+      "on terms fixed at the start"
+     ],
+     "say": "Redeemable shares are issued on the basis that the company will buy them back later. A company must always have some non-redeemable shares."
+    },
+    {
+     "type": "key",
+     "big": "Treasury shares",
+     "sub": [
+      "Bought back from distributable profits",
+      "and held: no votes, no dividends"
+     ],
+     "say": "Treasury shares are a company's own shares, bought back out of distributable profits and held rather than cancelled. They carry no votes or dividends, and can be sold again later."
+    },
+    {
+     "type": "quiz",
+     "q": "Joe wants a fixed return paid before other shareholders. He should take…",
+     "opts": [
+      "Ordinary shares",
+      "Preference shares",
+      "Treasury shares",
+      "Deferred shares"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B, preference shares."
+    }
+   ]
+  },
+  {
+   "id": "10.2",
+   "title": "Varying class rights",
+   "lecture": "Lecture 10 · Share capital and loan capital",
+   "take": "Class rights change only with the consent of 75% of the class; 15% can object to the court",
+   "read": "Syllabus E1b",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel wants to cut Joe's preference dividend from eight to six per cent. Can the ordinary shareholders just vote it through?"
+    },
+    {
+     "type": "define",
+     "big": "Class rights",
+     "sub": [
+      "Rights attached to a class of shares,",
+      "e.g. a preference dividend or votes"
+     ],
+     "say": "Class rights are rights attached to a particular class of shares, like a preference dividend, a priority on winding up, or voting rights."
+    },
+    {
+     "type": "key",
+     "big": "Section 630",
+     "sub": [
+      "Vary as the articles say, or",
+      "with 75% of the class's consent"
+     ],
+     "say": "Under section six thirty, class rights can be varied only as the articles allow, or with the consent of the holders of seventy-five per cent of that class, in writing or by a special resolution at a class meeting."
+    },
+    {
+     "type": "key",
+     "big": "Section 633",
+     "sub": [
+      "Holders of 15% who didn't consent",
+      "can apply to court within 21 days"
+     ],
+     "say": "And holders of at least fifteen per cent of the class who didn't consent can apply to the court within twenty-one days to cancel the variation, if it unfairly prejudices them."
+    },
+    {
+     "type": "compare",
+     "heading": "Variation or not?",
+     "cols": [
+      "What happened",
+      "Variation?"
+     ],
+     "rows": [
+      [
+       "Cut the dividend rate",
+       "Right itself changed",
+       "Yes"
+      ],
+      [
+       "Issue more ordinary shares",
+       "Only enjoyment affected",
+       "No (White v Bristol)"
+      ]
+     ],
+     "say": "Courts distinguish the right itself from its enjoyment. Cutting the dividend changes the right. Issuing more shares of another class, diluting votes, only affects how valuable it is, and isn't a variation: White v Bristol Aeroplane."
+    },
+    {
+     "type": "quiz",
+     "q": "Kestrel cuts the preference dividend rate. Whose consent is needed?",
+     "opts": [
+      "Ordinary shareholders, 75%",
+      "Preference shareholders, 75%",
+      "Only the directors",
+      "The court"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B: the class affected."
+    }
+   ]
+  },
+  {
+   "id": "10.3",
+   "title": "Allotment, rights and bonus issues",
+   "lecture": "Lecture 10 · Share capital and loan capital",
+   "take": "Directors need authority to allot; new ordinary shares for cash must first be offered to existing holders",
+   "read": "Syllabus E1c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "The directors want to issue new shares to Dev Mistry, the incoming finance director. Do Maya, Sam and Joe get a say?"
+    },
+    {
+     "type": "list",
+     "heading": "Authority to allot",
+     "items": [
+      "Private company with one class: directors can allot (s550)",
+      "Otherwise: authority in articles or ordinary resolution (s551)",
+      "Authority lasts up to 5 years"
+     ],
+     "say": "Directors need authority to allot shares. In a private company with only one class of shares, directors can allot unless the articles say no. Otherwise they need authority in the articles or by ordinary resolution, for up to five years."
+    },
+    {
+     "type": "key",
+     "big": "Pre-emption (s561)",
+     "sub": [
+      "New ordinary shares for cash must first",
+      "be offered to existing holders, pro rata"
+     ],
+     "say": "Pre-emption rights: new ordinary shares issued for cash must first be offered to existing ordinary shareholders in proportion to their holdings, for at least fourteen days."
+    },
+    {
+     "type": "list",
+     "heading": "Disapplying pre-emption",
+     "items": [
+      "Special resolution, or the articles",
+      "Private companies can exclude it in the articles",
+      "Doesn't apply to non-cash issues"
+     ],
+     "say": "Pre-emption can be disapplied by special resolution or the articles, and private companies can exclude it altogether. It doesn't apply when shares are issued for non-cash consideration."
+    },
+    {
+     "type": "compare",
+     "heading": "Rights issue v bonus issue",
+     "cols": [
+      "Rights issue",
+      "Bonus issue"
+     ],
+     "rows": [
+      [
+       "Pay?",
+       "Yes, usually below market",
+       "No: free shares"
+      ],
+      [
+       "Raises cash?",
+       "Yes",
+       "No"
+      ],
+      [
+       "Funded by",
+       "Shareholders",
+       "Capitalising reserves"
+      ]
+     ],
+     "say": "A rights issue offers new shares to existing holders for cash, usually below market price. A bonus issue gives free shares, paid for by capitalising the company's reserves, like the share premium account. It raises no cash."
+    },
+    {
+     "type": "quiz",
+     "q": "Kestrel issues new ordinary shares to Dev for cash without offering them to the others, and no disapplication was passed. This breaches…",
+     "opts": [
+      "s561 pre-emption rights",
+      "s580",
+      "s33",
+      "Nothing"
+     ],
+     "answer": 0,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's A."
+    }
+   ]
+  },
+  {
+   "id": "10.4",
+   "title": "Premium, discount and paying for shares",
+   "lecture": "Lecture 10 · Share capital and loan capital",
+   "take": "Shares can't be issued below nominal value; any premium goes to the share premium account",
+   "read": "Syllabus E1d",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Kestrel's one-pound shares are worth four pounds each. Dev pays four. Where does the extra three pounds go?"
+    },
+    {
+     "type": "key",
+     "big": "No discount (s580)",
+     "sub": [
+      "Shares can't be issued for less",
+      "than their nominal value"
+     ],
+     "say": "Shares can't be allotted at a discount to their nominal value. If they are, the allottee must pay the shortfall, plus interest: Ooregum Gold Mining v Roper."
+    },
+    {
+     "type": "key",
+     "big": "Share premium (s610)",
+     "sub": [
+      "The excess over nominal value",
+      "goes to the share premium account"
+     ],
+     "say": "If shares are issued for more than nominal value, the excess goes into the share premium account. Dev pays four pounds: one pound share capital, three pounds share premium."
+    },
+    {
+     "type": "list",
+     "heading": "Share premium can be used to",
+     "items": [
+      "Pay up fully paid bonus shares",
+      "Write off the expenses of the issue"
+     ],
+     "say": "The share premium account is treated like share capital. It can only be used to pay up bonus shares or write off the costs of the issue, such as commission."
+    },
+    {
+     "type": "compare",
+     "heading": "Non-cash consideration",
+     "cols": [
+      "Private",
+      "Public"
+     ],
+     "rows": [
+      [
+       "Valuation",
+       "Directors' judgment",
+       "Independent valuation"
+      ],
+      [
+       "Future services",
+       "Allowed",
+       "Not allowed"
+      ],
+      [
+       "Asset delivery",
+       "Any time",
+       "Within 5 years"
+      ]
+     ],
+     "say": "Shares can be paid for with assets. In private companies, the directors judge the value, unless it's obviously fraudulent. Public companies need an independent valuation, can't accept promises to do work, and assets must be transferred within five years."
+    },
+    {
+     "type": "quiz",
+     "q": "Dev pays £4,000 for 1,000 £1 shares. How much goes to share premium?",
+     "opts": [
+      "£1,000",
+      "£3,000",
+      "£4,000",
+      "Nothing"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B: three pounds a share."
+    }
+   ]
+  },
+  {
+   "id": "10.5",
+   "title": "Loan capital and debentures",
+   "lecture": "Lecture 10 · Share capital and loan capital",
+   "take": "Debenture holders are creditors who get interest; shareholders are members who get dividends",
+   "read": "Syllabus E2a–E2c",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Instead of shares, Midshire Bank offers Kestrel a hundred thousand pound loan. What's the legal difference for Kestrel?"
+    },
+    {
+     "type": "key",
+     "big": "Borrowing powers",
+     "sub": [
+      "A trading company can borrow;",
+      "directors usually exercise the power"
+     ],
+     "say": "A trading company has an implied power to borrow, and under the model articles the directors exercise it."
+    },
+    {
+     "type": "define",
+     "big": "Debenture",
+     "sub": [
+      "A document acknowledging a loan,",
+      "usually secured by a charge"
+     ],
+     "say": "A debenture is a document that records or acknowledges a company's debt. It's usually secured by a charge over the company's assets. Loans can be single, or issued in a series to many lenders."
+    },
+    {
+     "type": "compare",
+     "heading": "Shares v debentures",
+     "cols": [
+      "Shares",
+      "Debentures"
+     ],
+     "rows": [
+      [
+       "Holder is",
+       "A member (owner)",
+       "A creditor"
+      ],
+      [
+       "Return",
+       "Dividend from profits",
+       "Interest, profit or not"
+      ],
+      [
+       "Votes",
+       "Usually",
+       "No"
+      ],
+      [
+       "Winding up",
+       "Paid last",
+       "Paid before members"
+      ]
+     ],
+     "say": "Shareholders are members; debenture holders are creditors. Dividends are paid only from distributable profits and only if declared; interest is due whether or not there's a profit. Debenture holders don't vote, and are paid before members on winding up."
+    },
+    {
+     "type": "list",
+     "heading": "Debenture holders' remedies",
+     "items": [
+      "Sue for interest and capital",
+      "Petition to wind up the company",
+      "Enforce security: receiver or administrator"
+     ],
+     "say": "If the company defaults, debenture holders can sue, petition to wind up, or enforce their security by appointing a receiver or an administrator."
+    },
+    {
+     "type": "quiz",
+     "q": "Which is TRUE of debenture interest?",
+     "opts": [
+      "Paid only from distributable profits",
+      "A debt, payable whether or not there are profits",
+      "Paid at the directors' discretion",
+      "Paid after dividends"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B."
+    }
+   ]
+  },
+  {
+   "id": "10.6",
+   "title": "Fixed and floating charges",
+   "lecture": "Lecture 10 · Share capital and loan capital",
+   "take": "A fixed charge attaches to specific assets; a floating charge hovers until it crystallises; register within 21 days",
+   "read": "Syllabus E2d–E2e",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Midshire Bank takes a fixed charge on Kestrel's roastery and a floating charge on everything else. What's the difference?"
+    },
+    {
+     "type": "compare",
+     "heading": "Fixed v floating",
+     "cols": [
+      "Fixed charge",
+      "Floating charge"
+     ],
+     "rows": [
+      [
+       "Over",
+       "Specific assets: land, plant",
+       "A changing class: stock, debts"
+      ],
+      [
+       "Dealing",
+       "Needs lender's consent",
+       "Free until it crystallises"
+      ],
+      [
+       "Priority",
+       "First",
+       "After preferential creditors"
+      ]
+     ],
+     "say": "A fixed charge attaches to specific assets, like land, and the company can't sell them without the lender's consent. A floating charge covers a changing class of assets, like stock, and the company can deal with them freely until the charge crystallises."
+    },
+    {
+     "type": "list",
+     "heading": "A floating charge crystallises on",
+     "items": [
+      "Winding up",
+      "Appointment of a receiver or administrator",
+      "The company ceasing business",
+      "An event stated in the charge"
+     ],
+     "say": "A floating charge crystallises, becoming fixed, on liquidation, the appointment of a receiver or administrator, the company ceasing business, or an event the charge specifies."
+    },
+    {
+     "type": "key",
+     "big": "Registration (s859A)",
+     "sub": [
+      "Deliver to Companies House",
+      "within 21 days of creation"
+     ],
+     "say": "Charges must be registered at Companies House within twenty-one days of being created."
+    },
+    {
+     "type": "key",
+     "big": "Not registered?",
+     "sub": [
+      "Void against a liquidator, administrator",
+      "and creditors; the debt is repayable at once"
+     ],
+     "say": "If not, the charge is void against a liquidator, administrator and other creditors, though the debt itself is still owed, and becomes immediately repayable."
+    },
+    {
+     "type": "quiz",
+     "q": "Two fixed charges over the same roastery, both registered. Which ranks first?",
+     "opts": [
+      "The later one",
+      "The one created first",
+      "The larger one",
+      "They rank equally"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. And a fixed charge ranks ahead of a floating charge."
+    }
+   ]
+  }
+ ],
+ "content": {
+  "warmup": [
+   "You want to fund a café expansion. Option one: sell a share of the business to an investor. Option two: borrow from a bank. What does each investor get, and which is riskier for them? Which is riskier for you?",
+   "The shareholder gets ownership: votes, dividends if profits allow, and whatever is left on a winding up; riskier for them. The lender gets interest whatever happens, repayment, and usually security over your assets; riskier for you, as you must pay even in a bad year. Company law treats these very differently: shares in topics one to four, loans and charges in five and six."
+  ],
+  "acts": [
+   [
+    "Kestrel Coffee Ltd has 10,000 £1 ordinary shares, all issued; 8,000 are fully paid, 2,000 are 50p paid. Joe will subscribe for 20,000 £1 8% preference shares. State the issued and paid-up capital before Joe, and describe Joe's rights if the articles say nothing more.",
+    "Issued 10,000; paid up 8,000 + 1,000 = £9,000; uncalled £1,000. Joe: 8% fixed dividend before ordinary dividends, cumulative by presumption; no priority for capital unless stated (presumed equal ranking for capital otherwise, though usually articles give priority); no votes unless stated; not participating."
+   ],
+   [
+    "Kestrel's articles are silent on varying class rights. (a) It wants to cut Joe's 8% preference dividend to 6%; (b) it issues more preference shares ranking equally with Joe's; (c) it issues new ordinary shares that reduce Joe's voting influence. Which are variations, and what's needed?",
+    "(a) Variation of class rights: consent of 75% of the preference holders in writing or by special resolution at a class meeting (s630); holders of 15% can apply to court within 21 days (s633). (b) If the articles say nothing, issuing more shares of the same class affects only enjoyment: not a variation (White v Bristol Aeroplane), unless articles say it is. (c) Not a variation (Greenhalgh v Arderne Cinemas)."
+   ],
+   [
+    "Kestrel (private, one class of shares) wants to issue 2,000 new £1 ordinary shares to Dev for cash at £4. (a) Do the directors need authority? (b) Must the shares be offered to Maya, Sam and Joe first? (c) How could Kestrel issue them to Dev alone? (d) Later Kestrel makes a 1-for-5 bonus issue: what is it and how is it funded?",
+    "(a) No: s550 (private, one class) unless the articles prohibit. (b) Yes: s561 pre-emption, pro rata, 14 days, as an issue of ordinary shares for cash. (c) Disapply by special resolution (s569/s570) or articles (s567 exclusion). (d) Free shares to existing holders (1 new for every 5 held) paid up by capitalising reserves, e.g. share premium; no cash raised."
+   ],
+   [
+    "(a) Dev pays £4 for each of 2,000 £1 shares: show the split. (b) Kestrel tries to issue shares at 80p each: what's the effect? (c) Issue costs are £1,500: can they be set against share premium? (d) Hartwell takes 5,000 shares in exchange for a roaster valued by Kestrel's directors; would it differ if Kestrel were a plc?",
+    "(a) Share capital £2,000; share premium £6,000. (b) Prohibited (s580); allottee liable to pay the 20p discount plus interest (s580(2); Ooregum). (c) Yes (s610(2)). (d) Private: directors' valuation suffices unless clearly fraudulent (Re Wragg). Plc: independent valuation report needed (s593); no future services (s585)."
+   ],
+   [
+    "Midshire Bank lends £100,000 by debenture. Compare Midshire's position with that of Joe, who holds 20,000 preference shares: return, voting, priority on winding up, remedies if unpaid.",
+    "Midshire: creditor; interest is a debt payable regardless of profits; no votes; paid before members on winding up (and as a secured creditor, from its charged assets); can sue, petition to wind up, appoint a receiver/administrator. Joe: member; dividend only if declared from distributable profits; usually no votes; paid after all creditors; can't sue for an undeclared dividend."
+   ],
+   [
+    "Kestrel grants Midshire a fixed charge over its roastery (1 March) and a floating charge over all other assets (1 March). On 10 March it grants Hartwell Finance a fixed charge over the same roastery, registered 15 March. Midshire's charges are registered 30 March. In September Kestrel goes into liquidation. Rank the charges.",
+    "Midshire registered within 21 days (by 22 March)? 1 March + 21 days = 22 March; 30 March is late, so Midshire's charges are void against the liquidator and creditors (s859H) unless the court extends time (s859F, before liquidation): Midshire becomes an unsecured creditor for that security, though the debt is repayable at once. Hartwell's fixed charge, registered in time, ranks first over the roastery."
+   ]
+  ],
+  "case": [
+   "Financing the new roastery",
+   "Kestrel Coffee Ltd (10,000 £1 ordinary shares: Maya 6,000, Sam 3,000, Joe 1,000, all fully paid) needs £150,000. Plan: (1) issue 2,000 new ordinary shares to Dev Mistry at £4 each, for cash; (2) issue 20,000 £1 8% cumulative preference shares to Joe at par; (3) borrow £100,000 from Midshire Bank, secured by a fixed charge over the new roastery and a floating charge over the rest of the undertaking. Kestrel's articles are the model articles. Midshire's solicitor is slow, and the charge is sent to Companies House 30 days after it was created.",
+   [
+    "Can the directors issue the shares to Dev alone, and what must they do?",
+    "How will Dev's payment be recorded, and what can the share premium be used for?",
+    "What rights will Joe's preference shares give him?",
+    "What is the difference between Midshire's fixed and floating charges?",
+    "What is the effect of the late registration, and what can Midshire do?"
+   ],
+   "Dev: once preference shares exist there will be two classes, so s550 may not apply; authority by ordinary resolution (s551) is safest. Pre-emption (s561) applies to a cash issue of ordinary shares: offer pro rata to Maya, Sam, Joe for 14 days, or disapply by special resolution. Dev: £2,000 share capital, £6,000 share premium; premium usable for bonus issues and issue costs only (s610). Joe: fixed 8% dividend before ordinary dividends, cumulative; votes only if stated (model articles: no restriction, so check terms); priority for capital only if stated. Charges: fixed attaches to the roastery (no sale without consent; top priority); floating hovers over changing assets until crystallisation; ranks after preferential creditors and the prescribed part. Late: void against liquidator, administrator and creditors (s859H); debt still due and immediately repayable; Midshire should apply to the court to extend time (s859F) or take a new charge and register it in time (risk: s245 IA if within 12 months of insolvency, unless new value)."
+  ],
+  "exam": [
+   [
+    "Distinguish between a fixed charge and a floating charge.",
+    4,
+    "Fixed: attaches to specific identifiable assets (e.g. land) at creation (1); company can't deal with the asset without the chargeholder's consent (1). Floating: over a class of present and future assets that changes in the ordinary course of business, e.g. stock and book debts (Re Yorkshire Woolcombers) (1); the company may deal with them until crystallisation; floating charges rank after fixed charges and preferential creditors and are subject to the prescribed part (1)."
+   ],
+   [
+    "(a) Explain pre-emption rights under s561 CA 2006 and how they may be disapplied. (b) Explain the rule against issuing shares at a discount. (c) What may the share premium account be used for?",
+    6,
+    "(a) An allotment of equity securities for cash must first be offered to existing ordinary shareholders pro rata, open for at least 14 days (1); may be excluded in a private company's articles, or disapplied by special resolution or the articles where directors have authority (ss567, 569–571) (1). (b) Shares can't be allotted for less than nominal value (s580) (1); allottee must pay the discount plus interest (Ooregum Gold Mining v Roper) (1). (c) Paying up fully paid bonus shares (1); writing off expenses and commission on the issue of those shares (s610) (1)."
+   ]
+  ],
+  "outcomes": [
+   "Explain types of capital and classes of shares",
+   "Explain how class rights are varied",
+   "Explain allotment, pre-emption, rights and bonus issues",
+   "Explain premiums, discounts and paying for shares",
+   "Distinguish loan capital from share capital",
+   "Distinguish fixed and floating charges and explain registration"
+  ],
+  "take": [
+   "Ordinary shares take the risk; preference shares come first",
+   "Vary class rights with 75% of the class (s630)",
+   "Cash issues of ordinary shares: pre-emption first (s561)",
+   "No discount; premium to share premium account",
+   "Debenture holders are creditors, paid before members",
+   "Register charges within 21 days or they're void"
+  ]
+ },
+ "ex": [
+  {
+   "type": "sort",
+   "q": "Ordinary or preference shares (typically)?",
+   "cats": [
+    "Ordinary",
+    "Preference"
+   ],
+   "items": [
+    [
+     "Fixed dividend paid first",
+     1
+    ],
+    [
+     "Usually carry votes",
+     0
+    ],
+    [
+     "Cumulative dividend by default",
+     1
+    ],
+    [
+     "Entitled to the surplus on winding up",
+     0
+    ],
+    [
+     "Bear the most risk",
+     0
+    ]
+   ],
+   "why": "Preference shares trade votes and upside for priority.",
+   "video": "10.1"
+  },
+  {
+   "type": "num",
+   "q": "Holders of what percentage of a class who didn't consent can apply to court to cancel a variation under s633?",
+   "a": 15,
+   "unit": "%",
+   "why": "At least 15% of the class, within 21 days.",
+   "video": "10.2"
+  },
+  {
+   "type": "mcq",
+   "q": "White v Bristol Aeroplane held that issuing new shares that reduced an existing class's voting influence was…",
+   "opts": [
+    "A variation of class rights",
+    "Not a variation: only the enjoyment of the rights was affected",
+    "Void",
+    "A reduction of capital"
+   ],
+   "a": 1,
+   "why": "Rights versus their enjoyment.",
+   "video": "10.2"
+  },
+  {
+   "type": "mcq",
+   "q": "Under s561, pre-emption rights apply when a company allots…",
+   "opts": [
+    "Any shares",
+    "Ordinary shares for cash",
+    "Preference shares for an asset",
+    "Bonus shares"
+   ],
+   "a": 1,
+   "why": "Equity securities for cash; bonus and non-cash issues are outside it.",
+   "video": "10.3"
+  },
+  {
+   "type": "num",
+   "q": "Dev pays £4 each for 2,000 £1 ordinary shares. How much is credited to the share premium account?",
+   "a": 6000,
+   "unit": "£",
+   "why": "2,000 × (£4 − £1) = £6,000.",
+   "video": "10.4"
+  },
+  {
+   "type": "sort",
+   "q": "Share or debenture?",
+   "cats": [
+    "Share",
+    "Debenture"
+   ],
+   "items": [
+    [
+     "Holder is a member of the company",
+     0
+    ],
+    [
+     "Return is interest, payable even with no profits",
+     1
+    ],
+    [
+     "Usually secured on the company's assets",
+     1
+    ],
+    [
+     "Return paid only from distributable profits",
+     0
+    ],
+    [
+     "Repaid before members on winding up",
+     1
+    ]
+   ],
+   "why": "Members versus creditors.",
+   "video": "10.5"
+  },
+  {
+   "type": "sort",
+   "q": "Fixed or floating charge?",
+   "cats": [
+    "Fixed",
+    "Floating"
+   ],
+   "items": [
+    [
+     "Over the company's freehold roastery",
+     0
+    ],
+    [
+     "Over stock that's constantly bought and sold",
+     1
+    ],
+    [
+     "Company can't sell the asset without consent",
+     0
+    ],
+    [
+     "Crystallises on liquidation",
+     1
+    ],
+    [
+     "Ranks after preferential creditors",
+     1
+    ]
+   ],
+   "why": "Fixed charges attach; floating charges float until crystallisation.",
+   "video": "10.6"
+  },
+  {
+   "type": "num",
+   "q": "A charge is created on 1 March. By how many days after creation must it be delivered for registration?",
+   "a": 21,
+   "unit": "days",
+   "why": "21 days beginning with the day after creation (s859A).",
+   "video": "10.6"
+  }
+ ]
+}

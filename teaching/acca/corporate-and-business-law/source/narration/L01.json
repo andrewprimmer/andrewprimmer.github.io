@@ -1,0 +1,424 @@
+{
+ "intro": "Welcome to Lecture 1 of Corporate and Business Law, on the English legal system, syllabus area A. Before we study contracts, companies and directors, we need to know where law comes from and who enforces it. You'll meet two kinds of law, criminal and civil, and the courts that hear them. Then the two great sources of English law: judges, through the doctrine of precedent, and Parliament, through Acts and the delegated legislation made under them. We'll see how judges interpret Acts, and how the Human Rights Act 1998 fits in. All the way through, we'll follow Kestrel Coffee, a specialty coffee roaster in Digbeth, Birmingham, started by Maya Okafor and Sam Reid. In its first year Kestrel already has a debt to chase, an injured cyclist, a council regulation and a surprise inspection.",
+ "outcomes": "By the end of this lecture you'll be able to distinguish criminal from civil law, explain the structure of the courts, explain case law and precedent, explain and evaluate delegated legislation, apply the rules of statutory interpretation, and explain the impact of human rights law.",
+ "warmup": [
+  "Here's the warm-up. Kestrel's van driver parks on a double yellow line to deliver beans, and a cyclist swerves and is hurt. List every legal consequence you can think of. Who could take action, and where? Pause and think.",
+  "The council can issue a penalty charge, under rules made with power from an Act: public law. The police could prosecute the driver for careless driving: criminal law, in the magistrates' court. And the cyclist can sue for compensation in negligence: civil law, in the county court, probably against Kestrel as the employer. One event, several kinds of law. That's why we start by sorting law into types."
+ ],
+ "topics": [
+  {
+   "open": "Topic one: law and its types. Syllabus A1a.",
+   "deep": [
+    {
+     "type": "compare",
+     "heading": "Criminal and civil procedure",
+     "cols": [
+      "Criminal",
+      "Civil"
+     ],
+     "rows": [
+      [
+       "Parties",
+       "R v Defendant",
+       "Claimant v Defendant"
+      ],
+      [
+       "Started by",
+       "Prosecution, e.g. CPS",
+       "Claim form"
+      ],
+      [
+       "Decision",
+       "Guilty or not guilty",
+       "Liable or not liable"
+      ],
+      [
+       "Result",
+       "Fine, prison, community order",
+       "Damages, injunction"
+      ]
+     ],
+     "say": "Let's compare procedure. A criminal case is brought in the name of the Crown, R for Rex, against the defendant, usually by the Crown Prosecution Service. The court decides guilty or not guilty, and the result is punishment: a fine, a community order or prison. A civil case is between a claimant and a defendant. It starts with a claim form, the court decides whether the defendant is liable, and the result is a remedy for the claimant, usually damages, sometimes an injunction."
+    },
+    {
+     "type": "text",
+     "heading": "Common law and equity",
+     "paras": [
+      "Common law: rules developed by the royal courts from the Middle Ages; the main remedy is damages, available as of right.",
+      "Equity: developed by the Court of Chancery to fix the rigidity of the common law. Its remedies (specific performance, injunctions, rescission) are discretionary.",
+      "Where they conflict, equity prevails (Judicature Acts 1873–75)."
+     ],
+     "say": "Common law has a second meaning: the law developed by the old royal courts, as opposed to equity. The common law was rigid: its only remedy was damages, and it was available as of right. Equity grew up in the Court of Chancery to soften that, based on fairness. It gave new remedies: specific performance, injunctions and rescission. They're discretionary: the court doesn't have to grant them, and won't help someone who has acted unfairly. Since the Judicature Acts of the 1870s, the same courts apply both, and where they conflict, equity wins."
+    },
+    {
+     "type": "compare",
+     "heading": "Public and private law",
+     "cols": [
+      "Public law",
+      "Private law"
+     ],
+     "rows": [
+      [
+       "Between",
+       "State and citizens",
+       "Individuals and firms"
+      ],
+      [
+       "Examples",
+       "Constitutional, criminal",
+       "Contract, tort, company"
+      ],
+      [
+       "Kestrel",
+       "Food registration",
+       "The café's debt"
+      ]
+     ],
+     "say": "Law also divides into public and private. Public law governs the relationship between the state and citizens: constitutional and administrative law, and criminal law. Private law governs relationships between individuals and businesses: contract, tort, property and company law. Most of this course is private law. For Kestrel, registering its food business with the council is public law; chasing the café's debt is private law."
+    },
+    {
+     "type": "quiz",
+     "q": "Which remedy is available as of right, not at the court's discretion?",
+     "opts": [
+      "Specific performance",
+      "Injunction",
+      "Common law damages",
+      "Rescission"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which remedy is available as of right? Pause and pick.",
+     "reveal": "It's C, common law damages. The equitable remedies are discretionary."
+    }
+   ],
+   "act": [
+    "Here's your activity. Classify each as criminal or civil. One: Kestrel sues a café for an unpaid invoice. Two: the Crown Prosecution Service prosecutes Kestrel's driver for dangerous driving. Three: a customer sues Kestrel after scalding herself. Four: the Health and Safety Executive prosecutes Kestrel for an unguarded roaster. Pause and decide.",
+    "One is civil, a contract claim. Two is criminal. Three is civil, a claim in tort. Four is criminal, a health and safety offence. Notice the standards of proof: beyond reasonable doubt for two and four, the balance of probabilities for one and three."
+   ]
+  },
+  {
+   "open": "Topic two: the courts. Syllabus A1b.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The civil courts",
+     "paras": [
+      "County court: most civil claims; one national court sitting in many hearing centres.",
+      "High Court: King's Bench Division (contract and tort), Chancery Division (companies, insolvency, trusts), Family Division. Business and Property Courts handle commercial work.",
+      "Court of Appeal (Civil Division): appeals from the High Court and county court.",
+      "Supreme Court: final appeal court, mainly on points of law of general public importance."
+     ],
+     "say": "Let's look closer at the civil courts. The county court hears most civil claims. The High Court has three divisions: the King's Bench Division for contract and tort, the Chancery Division for companies, insolvency and trusts, and the Family Division. Its commercial specialists sit together as the Business and Property Courts, which you'll meet again when we study insolvency. Appeals go to the Court of Appeal, Civil Division, and then, with permission, to the Supreme Court, the final court of appeal, mostly on points of law of general public importance."
+    },
+    {
+     "type": "text",
+     "heading": "The criminal courts",
+     "paras": [
+      "Magistrates' court: all criminal cases start here; summary offences (e.g. most driving offences) are tried here.",
+      "Crown Court: indictable offences tried by judge and jury; also appeals from magistrates.",
+      "Either-way offences, such as theft, can be tried in either court.",
+      "Appeals: Court of Appeal (Criminal Division), then the Supreme Court."
+     ],
+     "say": "Every criminal case begins in the magistrates' court. Summary offences, the less serious ones such as most driving offences, are tried there. Indictable offences, the serious ones, go to the Crown Court for trial by judge and jury. Either-way offences, like theft, can be tried in either. The Crown Court also hears appeals from the magistrates. Above that sit the Court of Appeal, Criminal Division, and the Supreme Court."
+    },
+    {
+     "type": "list",
+     "heading": "Tribunals and alternatives",
+     "items": [
+      "Employment tribunals: unfair dismissal, discrimination",
+      "Arbitration: a binding private decision",
+      "Mediation: a neutral helps the parties agree"
+     ],
+     "say": "Tribunals are specialist bodies outside the court system. Employment tribunals, for instance, hear unfair dismissal and discrimination claims; we'll meet them in Lecture 6. Businesses also use alternative dispute resolution. In arbitration, the parties agree to let an arbitrator make a binding decision, privately. In mediation, a neutral third party helps them reach their own agreement. Both are usually cheaper, faster and more private than court."
+    },
+    {
+     "type": "ask",
+     "q": "Kestrel claims £300,000 from the maker of a roasting machine that caught fire. Which court?",
+     "a": "County court (multi-track) or the High Court, e.g. the King's Bench Division or the Business and Property Courts.",
+     "say": "Try this. Kestrel claims three hundred thousand pounds from the maker of a roasting machine that caught fire. Which court? Pause and think.",
+     "reveal": "A claim this size goes on the multi-track. It could be heard in the county court, but a substantial commercial claim like this would often go to the High Court, in the King's Bench Division or the Business and Property Courts."
+    }
+   ],
+   "act": [
+    "Here's your activity. Which court or tribunal would hear: one, Kestrel's eight thousand pound debt claim; two, a three hundred thousand pound claim against a manufacturer; three, an appeal on a point of law of general public importance; four, an unfair dismissal claim? Pause and decide.",
+    "One: the county court, on the small claims track. Two: the county court on the multi-track, or the High Court. Three: the Supreme Court. Four: an employment tribunal."
+   ]
+  },
+  {
+   "open": "Topic three: case law and precedent. Syllabus A2a.",
+   "deep": [
+    {
+     "type": "table",
+     "heading": "Who binds whom?",
+     "rows": [
+      [
+       "Supreme Court",
+       "Binds all lower courts; can depart from its own decisions"
+      ],
+      [
+       "Court of Appeal",
+       "Binds lower courts and usually itself"
+      ],
+      [
+       "High Court",
+       "Binds the county court and magistrates"
+      ],
+      [
+       "County court, magistrates",
+       "Bind no one"
+      ]
+     ],
+     "say": "The hierarchy tells us which precedents bind. The Supreme Court binds every court below it, and under the 1966 Practice Statement it can depart from its own earlier decisions when it appears right to do so. The Court of Appeal binds the courts below it and is normally bound by its own decisions, with limited exceptions set out in Young v Bristol Aeroplane. A High Court judge binds the county court and magistrates. And the lowest courts create no binding precedents at all.",
+     "cols": [
+      "Effect"
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "Persuasive precedents",
+     "items": [
+      "Obiter dicta",
+      "Decisions of lower courts",
+      "Privy Council decisions",
+      "Courts in other common law countries",
+      "Dissenting judgments"
+     ],
+     "say": "Some precedents are persuasive: a court may follow them but doesn't have to. These include obiter dicta, decisions of lower courts, decisions of the Judicial Committee of the Privy Council, which hears appeals from some Commonwealth countries, decisions from other common law countries such as Australia, and dissenting judgments."
+    },
+    {
+     "type": "compare",
+     "heading": "Precedent: weighing it up",
+     "cols": [
+      "Advantages",
+      "Disadvantages"
+     ],
+     "rows": [
+      [
+       "Certainty",
+       "Like cases decided alike",
+       "Bad decisions can persist"
+      ],
+      [
+       "Flexibility",
+       "Can distinguish",
+       "Hair-splitting distinctions"
+      ],
+      [
+       "Practical",
+       "Based on real cases",
+       "Huge volume of law"
+      ]
+     ],
+     "say": "Is precedent a good system? It gives certainty: like cases are decided alike, so lawyers can advise clients. It's flexible, because courts can distinguish. And it grows from real disputes. But it can be rigid, keeping bad decisions until a higher court gets the chance to change them; distinguishing can lead to very fine distinctions; and the sheer volume of case law makes it hard to find the law."
+    },
+    {
+     "type": "quiz",
+     "q": "The Court of Appeal decided a point in 2019. In 2026 a High Court judge faces the same point on similar facts. The judge…",
+     "opts": [
+      "May ignore it",
+      "Must follow it unless it can be distinguished",
+      "Can overrule it",
+      "Must refer it to the Supreme Court"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. The High Court is bound by the Court of Appeal, unless the material facts can be distinguished."
+    }
+   ],
+   "act": [
+    "Here's your activity. The High Court decides a contract case. Later the Court of Appeal faces the same point. Must it follow the High Court? And if a High Court judge later meets a Court of Appeal ruling on the point, must they follow that? Pause and think.",
+    "No, the Court of Appeal is higher, so it isn't bound by the High Court and can overrule it. But the High Court judge is bound by the Court of Appeal's ratio, unless the case can be distinguished on its material facts."
+   ]
+  },
+  {
+   "open": "Topic four: legislation and delegated legislation. Syllabus A2b.",
+   "deep": [
+    {
+     "type": "flow",
+     "heading": "Stages of a Bill",
+     "items": [
+      "First reading",
+      "Second reading: debate",
+      "Committee and report stages",
+      "Third reading",
+      "Other House, then Royal Assent"
+     ],
+     "say": "Here are the stages in more detail. At first reading, the Bill is introduced. At second reading, its principles are debated. In committee and report stages, it's examined line by line and amended. At third reading it's approved, and then it goes through the same stages in the other House. Finally it gets Royal Assent, a formality, and becomes an Act. The Act may come into force at once or on a later date set by commencement regulations."
+    },
+    {
+     "type": "key",
+     "big": "Parliamentary sovereignty",
+     "sub": [
+      "Parliament can make or repeal any law",
+      "No court can override an Act",
+      "No Parliament binds its successors"
+     ],
+     "say": "Parliament is sovereign. It can make or repeal any law, and no court can declare an Act invalid. Even under the Human Rights Act, courts can only declare incompatibility. And no Parliament can bind its successors: a later Act can always repeal an earlier one."
+    },
+    {
+     "type": "list",
+     "heading": "Controls on delegated legislation",
+     "items": [
+      "Affirmative resolution: must be approved",
+      "Negative resolution: annulled if objected to",
+      "Joint Committee on Statutory Instruments",
+      "Judicial review: ultra vires or unreasonable"
+     ],
+     "say": "Parliament controls delegated legislation in several ways. The parent Act may require the affirmative resolution procedure, where Parliament must approve it, or more often the negative resolution procedure, where it's annulled if either House objects within forty days. The Joint Committee on Statutory Instruments scrutinises it. And the courts can quash it on judicial review if it's ultra vires: substantively, beyond the powers granted, or procedurally, made without following required steps like consultation, or so unreasonable that no reasonable authority could have made it."
+    },
+    {
+     "type": "ask",
+     "q": "Why does Parliament delegate law-making at all?",
+     "a": "Time, technical detail, speed, local knowledge and flexibility.",
+     "say": "Pause and think: why does Parliament delegate law-making at all?",
+     "reveal": "Parliament doesn't have time to write every detail. Technical rules need experts. Rules sometimes need changing quickly, in an emergency for instance. Local matters, like café seating, need local knowledge. So Parliament sets the framework in the parent Act and lets ministers and councils fill in the detail."
+    }
+   ],
+   "act": [
+    "Here's your activity. Give two advantages and two disadvantages of delegated legislation, and name one parliamentary and one judicial control. Pause and write them down.",
+    "Advantages: it's quick and flexible, uses technical expertise and saves Parliament's time. Disadvantages: it's less democratic, there's a huge volume of it, and scrutiny is limited. Controls: the affirmative or negative resolution procedure, or the scrutiny committee, in Parliament; judicial review for ultra vires, in the courts."
+   ]
+  },
+  {
+   "open": "Topic five: statutory interpretation. Syllabus A2c.",
+   "deep": [
+    {
+     "type": "key",
+     "big": "Whiteley v Chappell (1868)",
+     "sub": [
+      "Impersonating 'a person entitled to vote'",
+      "A dead person can't vote: not guilty"
+     ],
+     "say": "Here are the classic cases. Whiteley v Chappell shows the literal rule at work. It was an offence to impersonate any person entitled to vote. The defendant pretended to be a dead man. A dead man isn't entitled to vote, so on the literal meaning he wasn't guilty, a result few would think Parliament wanted. That's the weakness of the literal rule.",
+     "tag": "CASE"
+    },
+    {
+     "type": "key",
+     "big": "Re Sigsworth (1935)",
+     "sub": [
+      "A son murdered his mother",
+      "Golden rule: he could not inherit"
+     ],
+     "say": "The golden rule lets courts avoid an absurd or repugnant result. In Re Sigsworth, a son murdered his mother, and on a literal reading he would inherit her estate as her next of kin. The court applied the golden rule: he could not benefit from his crime. Adler v George is another example: being 'in the vicinity of' a prohibited place was read to include being inside it.",
+     "tag": "CASE"
+    },
+    {
+     "type": "key",
+     "big": "Pepper v Hart (1993)",
+     "sub": [
+      "Hansard may be used",
+      "where the Act is ambiguous"
+     ],
+     "say": "The mischief rule comes from Heydon's Case in 1584: ask what mischief the Act was meant to cure. Today courts take a broader purposive approach, looking for Parliament's purpose. And since Pepper v Hart, courts may look at Hansard, the record of debates, where an Act is ambiguous and a minister's statement makes the meaning clear.",
+     "tag": "CASE"
+    },
+    {
+     "type": "list",
+     "heading": "Rules of language",
+     "items": [
+      "Ejusdem generis: general words follow specific ones",
+      "Noscitur a sociis: read words in context",
+      "Expressio unius: listing some excludes others"
+     ],
+     "say": "Courts also use rules of language. Ejusdem generis: general words after a list of specific ones are limited to the same kind, so 'dogs, cats and other animals' means domestic animals. Noscitur a sociis: a word is known by the company it keeps. And expressio unius est exclusio alterius: listing some things implies others are excluded."
+    },
+    {
+     "type": "quiz",
+     "q": "An Act refers to 'cars, vans, lorries and other vehicles'. A court holds that a bicycle is not covered. Which rule?",
+     "opts": [
+      "Literal rule",
+      "Ejusdem generis",
+      "Expressio unius",
+      "Golden rule"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B, ejusdem generis. 'Other vehicles' is limited to motor vehicles like those listed."
+    }
+   ],
+   "act": [
+    "Here's your activity. A regulation says food vans must not trade within fifty metres of a school. Kestrel's van parks forty-nine metres from a school at nine in the evening, when the school is closed. Apply the literal and purposive approaches. Pause and think.",
+    "On the literal rule, forty-nine metres is within fifty, so the van is in breach. On the purposive approach, the aim is to protect children, which matters during school hours, so trading at nine at night may fall outside the regulation's purpose. Courts today usually favour the purposive approach, but they can't ignore clear words."
+   ]
+  },
+  {
+   "open": "Topic six: human rights. Syllabus A2d.",
+   "deep": [
+    {
+     "type": "text",
+     "heading": "The Convention and the Act",
+     "paras": [
+      "European Convention on Human Rights (1950): a Council of Europe treaty, not EU law; still binding after Brexit.",
+      "European Court of Human Rights in Strasbourg hears cases after domestic remedies are exhausted.",
+      "Human Rights Act 1998: Convention rights enforceable in UK courts from 2000; s2 courts must take Strasbourg case law into account."
+     ],
+     "say": "The European Convention on Human Rights is a Council of Europe treaty from 1950. It's nothing to do with the European Union, so Brexit didn't affect it. Cases can go to the European Court of Human Rights in Strasbourg once domestic remedies are exhausted. The Human Rights Act 1998 made Convention rights enforceable in UK courts from October 2000, and section two requires UK courts to take Strasbourg case law into account."
+    },
+    {
+     "type": "list",
+     "heading": "Convention rights for business",
+     "items": [
+      "Art 6: fair hearing by an independent tribunal",
+      "Art 8: private life, home and correspondence",
+      "Art 10: expression, including advertising",
+      "Art 14: no discrimination in Convention rights",
+      "Protocol 1, Art 1: peaceful enjoyment of possessions"
+     ],
+     "say": "Which rights matter in business? Article six, a fair hearing, applies to regulatory proceedings. Article eight protects private life, home and correspondence, and has been applied to business premises. Article ten protects expression, including commercial speech like advertising. Article fourteen prohibits discrimination in the enjoyment of Convention rights. And Protocol one, Article one protects possessions, which includes a company's property."
+    },
+    {
+     "type": "key",
+     "big": "Qualified rights can be limited",
+     "sub": [
+      "If prescribed by law,",
+      "necessary in a democratic society",
+      "and proportionate"
+     ],
+     "say": "Most of these rights are qualified. The state can interfere if the interference is prescribed by law, pursues a legitimate aim, and is necessary in a democratic society, which means proportionate. So a lawful inspection to protect public health, carried out sensibly, is likely to be justified."
+    },
+    {
+     "type": "quiz",
+     "q": "Which statement about the Human Rights Act 1998 is correct?",
+     "opts": [
+      "Courts can strike down Acts of Parliament",
+      "Public authorities must act compatibly with Convention rights",
+      "It is EU law and ended with Brexit",
+      "It protects individuals only, never companies"
+     ],
+     "answer": 1,
+     "say": "Quick check. Pause and pick.",
+     "reveal": "It's B. Section six. Courts can't strike down Acts, the Convention isn't EU law, and companies can rely on some rights."
+    }
+   ],
+   "act": [
+    "Here's your activity. Which Convention rights could Kestrel rely on if, one, council officers search its roastery without a warrant; two, it's fined without a hearing; three, its advertising is banned? Pause and think.",
+    "One: Article eight, respect for home and premises, a qualified right. Two: Article six, the right to a fair hearing. Three: Article ten, freedom of expression, which covers commercial speech but is qualified. Each claim would be against the public authority, under section six."
+   ]
+  }
+ ],
+ "case": [
+  "Now the case study: Kestrel's first year in court. Kestrel Coffee has four legal issues. A café, the Copper Kettle, owes eight thousand pounds for beans and won't pay. A cyclist was injured when Kestrel's driver opened the van door. A regulation made by a minister under the Food Safety Act 1990 requires premises used for selling food to be registered, and the council says the coffee van is premises. And council officers inspected the roastery without notice. Five questions.",
+  "Question one: the debt and the cyclist's claim are civil, private law: contract and tort. Registration is public law, and failing to register could lead to a prosecution, which is criminal. The inspection is also public law.",
+  "Question two: the eight thousand pound claim goes to the county court, on the small claims track, because it's under ten thousand pounds.",
+  "Question three: the regulation is delegated legislation, a statutory instrument made under the 1990 Act. Kestrel could challenge it by judicial review if it is ultra vires, beyond the powers in that Act.",
+  "Question four: on a literal reading, premises suggests a building. A purposive approach, asking what Parliament was trying to achieve, which is protecting public health, would include a food van. The court would first check whether the Act defines premises, an intrinsic aid. A van selling food probably counts.",
+  "Question five: yes, potentially. Article eight protects business premises, but it's a qualified right. An inspection authorised by law, for public health, and carried out proportionately is likely to be justified. A claim would be under section six against the council."
+ ],
+ "case_a": [
+  "Debt, cyclist: civil, private. Registration, inspection: public (prosecution would be criminal)",
+  "County court, small claims track",
+  "Statutory instrument; judicial review if ultra vires",
+  "Check definitions; purposive approach likely includes the van",
+  "Article 8 (qualified); likely justified if lawful and proportionate"
+ ],
+ "exam": [
+  [
+   "Exam practice. Question one, four marks: explain the difference between the ratio decidendi and obiter dicta of a case, and how a lower court may avoid following a binding precedent. Pause and plan your answer.",
+   "One mark: the ratio decidendi is the legal principle necessary for the decision, and it binds lower courts. One mark: obiter dicta are other statements, such as comments on hypothetical facts, and are only persuasive. One mark: a lower court can distinguish the precedent if the material facts are different. One mark: a higher court can overrule a precedent in a later case, or reverse a decision on appeal in the same case."
+  ],
+  [
+   "Question two, six marks, in three parts. Part a: state the standard of proof in criminal and civil cases. Part b: name two forms of delegated legislation. Part c: explain the effect of a declaration of incompatibility. Pause and plan.",
+   "Part a, two marks: beyond reasonable doubt in criminal cases; on the balance of probabilities in civil cases. Part b, two marks: any two of statutory instruments, bylaws and Orders in Council. Part c, two marks: a higher court makes it under section four when legislation can't be read compatibly with a Convention right; the legislation stays valid and must be applied, and it's for Parliament to decide whether to amend it, possibly by a fast-track remedial order."
+  ]
+ ],
+ "close": "Here are the takeaways. One: criminal cases are brought by the state and proved beyond reasonable doubt; civil cases are brought by the claimant and proved on the balance of probabilities. Two: civil claims start in the county court or High Court and go on a track by value, with small claims up to ten thousand pounds. Three: only the ratio decidendi binds, and courts can distinguish, overrule or reverse. Four: delegated legislation is quick and expert, and controlled by Parliament and by judicial review. Five: courts interpret statutes using the literal, golden, mischief and purposive approaches, with aids and presumptions. Six: the Human Rights Act lets courts read laws compatibly, declare incompatibility, and hold public authorities to account. Next time, Lecture 2: how a contract is formed, as Kestrel buys its first big roasting machine."
+}
