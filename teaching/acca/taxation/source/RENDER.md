@@ -6,7 +6,7 @@ The course website is live without videos: each video slot says "coming soon" un
 - Python 3.10+, ffmpeg, Node 18+.
 - pip install kokoro-onnx soundfile numpy pillow qrcode
 - Download kokoro-v1.0.onnx and voices-v1.0.bin from the thewh1teagle/kokoro-onnx GitHub releases into a folder, e.g. ~/tts.
-- Install the Fira Sans fonts (Google Fonts) and note the folder holding FiraSans-Bold.ttf etc.
+- Install the full Fira Sans family from Google Fonts (Regular, Medium, SemiBold, Bold and Black are used) and note the folder holding FiraSans-Bold.ttf etc.
 
 ## 2. Unpack and point the scripts at your folders
     tar xzf acca-tx-build-kit.tgz -C ~/acca-tx

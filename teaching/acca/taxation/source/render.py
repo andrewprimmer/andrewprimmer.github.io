@@ -196,6 +196,15 @@ def draw_scene(vid, sc, reveal, state, d, im):
                     yy = y + hgt / 2 - len(lines) * f2.size * 0.6
                     for ln in lines: d.text((x0, yy), ln, font=f2, fill=WHITE); yy += f2.size * 1.15
             y += hgt + gap
+    elif t == "formula":  # heading pill, formula in gold, worked example underneath
+        y = 430; pill(d, W / 2, y, sc.get("heading", "FORMULA").upper(), TEAL, size=32, center=True)
+        y += 110
+        big = sc["big"]; size = 84 if len(big) < 22 else (68 if len(big) < 34 else 56)
+        y = ctext(d, y, big, F(size, "Black"), GOLD, 950, 1.15)
+        y += 40
+        subs = sc.get("sub", [])
+        for s in ([subs] if isinstance(subs, str) else subs):
+            y = ctext(d, y, s, F(44, "Medium"), SOFT, 920) + 8
     elif t in ("key", "define", "recap"):
         tag = {"key": "KEY IDEA", "define": "DEFINITION", "recap": "RECAP"}[t]
         tag = sc.get("tag", tag)
