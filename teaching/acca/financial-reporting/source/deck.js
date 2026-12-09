@@ -280,7 +280,7 @@ async function build(n) {
     T(s, x.big, { x: 0.95, y: 2.3, w: 6.7, h: 3.8, fontFace: "Cambria", fontSize: 34, bold: true, color: C.background1, valign: "middle" });
     if (x.sub && x.sub.length) {
       card(s, 8.4, 1.5, 4.3, 4.9, HEX.mint, "sub-card");
-      T(s, x.sub.join(" "), { x: 8.7, y: 1.8, w: 3.7, h: 4.3, fontSize: 18, valign: "middle" });
+      T(s, [].concat(x.sub).join(" "), { x: 8.7, y: 1.8, w: 3.7, h: 4.3, fontSize: 18, valign: "middle" });
     }
     s.addNotes(say);
   }

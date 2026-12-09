@@ -14,6 +14,9 @@ import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render as R
+def subs(sc):
+    v = sc.get("sub") or []
+    return [v] if isinstance(v, str) else v
 from render import F, tts, say_text, split_sentences, chunks, money, wrap, rr
 
 W, H, SR = 1920, 1080, R.SR
@@ -66,7 +69,7 @@ def draw(sc, reveal, state, d):
     if t == "cover":
         d.text((W / 2, 230), sc["kicker"], font=F(44, "SemiBold"), fill=GOLD, anchor="ma")
         y = ctext(d, W / 2, 320, sc["big"], F(96, "Black"), WHITE, 1600, 1.08)
-        for s in sc.get("sub", []): y = ctext(d, W / 2, y + 30, s, F(40, "Medium"), SOFT, 1500)
+        for s in subs(sc): y = ctext(d, W / 2, y + 30, s, F(40, "Medium"), SOFT, 1500)
     elif t == "section":
         d.text((W / 2, 250), sc["num"], font=F(200, "Black"), fill=GOLD, anchor="ma")
         y = ctext(d, W / 2, 520, sc["big"], F(80, "Bold"), WHITE, 1600, 1.1)
@@ -77,7 +80,7 @@ def draw(sc, reveal, state, d):
         pill(d, W / 2 - (tw + 36) / 2, 170, tag, TEAL, size=28)
         big = sc["big"]; size = sc.get("size", 120 if len(big) < 20 else (96 if len(big) < 36 else 72))
         y = ctext(d, W / 2, 270, big, F(size, "Black"), WHITE, 1650, 1.08) + 30
-        for s in sc.get("sub", []): y = ctext(d, W / 2, y, s, F(42, "Medium"), SOFT, 1500) + 6
+        for s in subs(sc): y = ctext(d, W / 2, y, s, F(42, "Medium"), SOFT, 1500) + 6
     elif t in ("list", "flow", "bullets"):
         y = heading(d, sc["heading"])
         items = sc["items"]; n = len(items)
@@ -151,7 +154,7 @@ def draw(sc, reveal, state, d):
         rr(d, (240, y + 20, W - 240, y + 250), CARD, outline=GOLD, width=4)
         ctext(d, W / 2, y + 80, sc["big"], F(76, "Bold"), WHITE, 1300)
         yy = y + 300
-        for s in sc.get("sub", []): yy = ctext(d, W / 2, yy, s, F(40, "Medium"), SOFT, 1500) + 6
+        for s in subs(sc): yy = ctext(d, W / 2, yy, s, F(40, "Medium"), SOFT, 1500) + 6
     elif t in ("quiz", "ask"):
         tag = sc.get("tag", "QUICK CHECK" if t == "quiz" else "YOUR TURN")
         pill(d, 90, 120, tag, TEAL, size=28)
