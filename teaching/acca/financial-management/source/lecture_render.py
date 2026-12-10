@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
 """
-import os as _os
-ROOT = _os.environ.get("FM_ROOT", _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
-TTS = _os.environ.get("TTS_DIR", ROOT + "/tts")
-FONTS = _os.environ.get("FONT_DIR", ROOT + "/fonts")
 Render the full narrated lecture video (YouTube, 1920x1080) for one ACCA FM lecture.
 
 Usage: lecture_render.py lectures/L01.json OUTDIR
@@ -15,6 +11,10 @@ title, outcomes, warm-up, then for each of the six topics the microteach scenes
 then the case study, exam practice and takeaways. Same voice as the microteaches.
 """
 import json, os, re, subprocess, sys, tempfile
+import os as _os
+ROOT = _os.environ.get("FM_ROOT", _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+TTS = _os.environ.get("TTS_DIR", ROOT + "/tts")
+FONTS = _os.environ.get("FONT_DIR", ROOT + "/fonts")
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
