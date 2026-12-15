@@ -25,7 +25,7 @@ RRB.COA = [
 ];
 
 RRB.MISSIONS = [
- { n: 1, title: "Open for business", when: "June", lectures: "Lectures 2–3",
+ { n: 1, title: "Open for business", when: "June", lectures: "Weeks 2–3",
    brief: "Dana Larson has just opened Redwood River Supply in Marshall, Minnesota, repairing and servicing farm equipment. The books are empty. Work through June's paperwork and record each document as a journal entry.",
    goal: "Ten documents. When they're all posted, check the trial balance balances.",
    docs: [
@@ -50,7 +50,7 @@ RRB.MISSIONS = [
     { id: "1j", date: "Jun 28", kind: "Check stub #105", from: "Redwood River Supply", rows: [["Pay to", "Dana Larson"], ["Memo", "Owner draw"], ["Amount", "$1,000.00"]],
       lines: [["Larson, Withdrawals", 1000, 0], ["Cash", 0, 1000]], why: "Cash taken out for personal use is a withdrawal, not an expense. It reduces equity directly." }
    ] },
- { n: 2, title: "Adjust and close", when: "June 30", lectures: "Lectures 4–5",
+ { n: 2, title: "Adjust and close", when: "June 30", lectures: "Weeks 4–5",
    brief: "It's June 30. Before Dana can see a true profit for June, the books need adjusting entries. Then you'll close the temporary accounts so July starts from zero.",
    goal: "Seven adjustments, then four closing entries. Watch net income change as you adjust, and the revenue and expense accounts empty as you close.",
    docs: [
@@ -77,7 +77,7 @@ RRB.MISSIONS = [
     { id: "2k", date: "Jun 30", kind: "Closing entry 4 of 4", from: "Look at the trial balance", rows: [["Task", "Close the withdrawals account"]],
       lines: [["Larson, Capital", 1000, 0], ["Larson, Withdrawals", 0, 1000]], why: "Withdrawals close straight to capital. Now only permanent accounts have balances." }
    ] },
- { n: 3, title: "Selling supplies", when: "July", lectures: "Lecture 6",
+ { n: 3, title: "Selling supplies", when: "July", lectures: "Week 6",
    brief: "Dana starts buying fencing, feed and hardware to resell. Redwood River is now a merchandiser using a perpetual inventory system. Record July's buying and selling.",
    goal: "Eight documents. Every sale needs two entries: one for the revenue and one for the cost of the goods.",
    docs: [
@@ -98,7 +98,7 @@ RRB.MISSIONS = [
     { id: "3h", date: "Jul 28", kind: "Cash register tape", from: "Counter sales, July", rows: [["Cash sales", "$2,000.00"], ["Cost of goods sold", "$1,200.00"]],
       lines: [["Cash", 2000, 0], ["Sales", 0, 2000], ["Cost of goods sold", 1200, 0], ["Merchandise inventory", 0, 1200]], why: "Cash sales still need both entries under a perpetual system." }
    ] },
- { n: 4, title: "FIFO in the feed barn", when: "August", lectures: "Lecture 7",
+ { n: 4, title: "FIFO in the feed barn", when: "August", lectures: "Week 7",
    brief: "Redwood River keeps a separate inventory card for bags of cattle feed. Prices are rising. Dana uses FIFO. Record August's feed purchases and sales from the inventory card, then check the year-end value.",
    goal: "Four documents. Use the inventory card to find the cost of the bags sold.",
    card: { title: "Inventory card: cattle feed, 50 lb bags (FIFO)", rows: [["Aug 1", "On hand", "100 @ $10", "$1,000"], ["Aug 10", "Purchase", "200 @ $11", "$2,200"], ["Aug 20", "Purchase", "100 @ $13", "$1,300"], ["Aug 28", "Sold", "250 bags", "?"]] },
@@ -112,7 +112,7 @@ RRB.MISSIONS = [
     { id: "4d", date: "Aug 31", kind: "Damage report", from: "Feed barn", rows: [["Bags left (FIFO cost)", "50 @ $11 + 100 @ $13 = $1,850"], ["Some bags got damp", "Can now be sold for $1,600 net"]], note: "Apply lower of cost and net realizable value.",
       lines: [["Cost of goods sold", 250, 0], ["Merchandise inventory", 0, 250]], why: "NRV 1,600 is below cost 1,850, so write inventory down by 250." }
    ] },
- { n: 5, title: "Cash under control", when: "September", lectures: "Lecture 8",
+ { n: 5, title: "Cash under control", when: "September", lectures: "Week 9",
    brief: "Dana sets up a petty cash box, and the September bank statement has arrived. It doesn't agree with the books. Reconcile it and record only the entries the books are missing.",
    goal: "Six documents. Remember: only book-side reconciling items need journal entries.",
    bridge: { label: "August–September activity not shown (summary)", lines: [["Cash", 1270, 0], ["Notes receivable", 280, 0], ["Accounts receivable", 0, 1550]] },
@@ -130,7 +130,7 @@ RRB.MISSIONS = [
     { id: "5f", date: "Sep 30", kind: "Sales invoice #1050", from: "Redwood River Supply", rows: [["Customer", "Prairie View Dairy"], ["Equipment servicing", "$1,200.00"], ["Terms", "Net 30"]],
       lines: [["Accounts receivable", 1200, 0], ["Service revenue", 0, 1200]], why: "An ordinary sale on account, to finish the month." }
    ] },
- { n: 6, title: "Chasing receivables", when: "October–December", lectures: "Lecture 9",
+ { n: 6, title: "Chasing receivables", when: "October–December", lectures: "Week 10",
    brief: "Harvest is in and receivables have grown. Redwood River uses the allowance method. Write off a bad account, take a note from a slow payer, and set the year-end allowance from the aging report.",
    goal: "Five documents. Watch net realizable value on the balance sheet.",
    bridge: { label: "July–October credit sales and collections not shown (summary)", lines: [["Accounts receivable", 53430, 0], ["Sales", 0, 53430], ["Cost of goods sold", 32000, 0], ["Merchandise inventory", 0, 32000], ["Merchandise inventory", 32000, 0], ["Accounts payable", 0, 32000], ["Bad debt expense", 400, 0], ["Allowance for doubtful accounts", 0, 400]] },
@@ -146,7 +146,7 @@ RRB.MISSIONS = [
     { id: "6e", date: "Dec 31", kind: "Memo", from: "Dana Larson", rows: [["Prairie View Dairy contract", "July–December servicing now complete"], ["Unearned revenue left", "Check the trial balance"]],
       lines: [["Unearned revenue", 2500, 0], ["Service revenue", 0, 2500]], why: "All six months are now earned, so the rest of the liability becomes revenue." }
    ] },
- { n: 7, title: "Buy a truck", when: "November–December", lectures: "Lectures 10–11",
+ { n: 7, title: "Buy a truck", when: "November–December", lectures: "Weeks 11–12",
    brief: "Dana trades up: she sells the shop equipment bought in June and buys a delivery truck. Record the purchase at full cost, handle the disposal, and depreciate the truck at year-end.",
    goal: "Six documents. Watch the gain or loss on the income statement.",
    docs: [
@@ -163,7 +163,7 @@ RRB.MISSIONS = [
     { id: "7f", date: "Dec 31", kind: "Depreciation schedule", from: "Dana Larson", rows: [["Truck cost", "$43,000"], ["Salvage value", "$3,000"], ["Useful life", "5 years, straight-line"], ["Months owned this year", "2 (Nov–Dec)"]], note: "Round to the nearest dollar.",
       lines: [["Depreciation expense", 1333, 0], ["Accumulated depreciation", 0, 1333]], why: "(43,000 − 3,000) ÷ 5 = 8,000 a year × 2/12 = 1,333." }
    ] },
- { n: 8, title: "Run payroll", when: "December", lectures: "Lectures 12–13",
+ { n: 8, title: "Run payroll", when: "December", lectures: "Weeks 13–14",
    brief: "Redwood River now has a full-time warehouse worker. Run a weekly payroll, record the employer's taxes, deposit them, collect and pay sales tax, and book the year-end liabilities.",
    goal: "Eight documents. Watch the current liabilities section grow, then shrink.",
    docs: [
