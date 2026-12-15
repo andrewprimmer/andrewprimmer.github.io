@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 211 Work-Through 10B: How much won’t we get? &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 211 Work-Through 10B: How much won’t we get?. A slide-by-slide worked example for ACCT 211 Principles of Accounting I, Week 10.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* Added for 1B and 1C */
+.stamp.wide { width: 270px; font-size: 28px; padding: 4px 12px; }
+.slips.three { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.slips.three .receipt { padding: 26px 30px 30px; gap: 8px; }
+.slips.three .who { font-weight: 900; font-size: 44px; line-height: 1.05; margin: 0; color: var(--brown); }
+.slips.three .what { font-size: 30px; }
+.strips.roomy { gap: 44px; flex: 1; justify-content: center; }
+.strips.roomy .receipt { padding: 24px 28px; }
+.side.plain { background: rgba(58,24,7,0.10); border: 5px solid var(--brown); }
+.side.plain .lbl { color: var(--brown); }
+.side.plain .big { color: var(--brown); }
+.side .sm { font-size: 30px; line-height: 1.35; margin: 0; }
+.move .n.acr { font-size: 130px; }
+.move .n.let { font-size: 200px; }
+.foot-note { font-size: 28px; line-height: 1.35; margin: 0; color: var(--soft); border-left: 6px solid var(--gold); padding-left: 22px; }
+section.gold .foot-note { color: var(--ink); border-left-color: var(--brown); }
+.trio { display: flex; gap: 36px; align-items: stretch; }
+.trio .box { flex: 1; background: var(--brown); padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; }
+.trio .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.trio .v { font-weight: 900; font-size: 120px; line-height: 0.95; color: var(--cream); margin: 0; }
+.trio .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.eq { display: flex; align-items: baseline; gap: 32px; }
+.eq .big { font-weight: 900; font-size: 140px; line-height: 0.9; color: var(--brown); margin: 0; }
+.eq .t { font-size: 34px; line-height: 1.3; color: var(--ink); margin: 0; width: 900px; }
+.ledger.wide td { font-size: 26px; vertical-align: top; padding: 10px 18px; }
+.ledger.wide td:first-child { font-weight: 900; color: var(--brown); }
+.strip .receipt .meta.wide-meta { width: 200px; }
+.ledger.wide td { font-size: 30px; padding: 18px 20px; }
+.ledger.wide th { font-size: 26px; padding: 14px 20px; }
+.side .sm { font-size: 36px; line-height: 1.35; }
+
+/* Added for Week 2 */
+.chain { display: flex; align-items: center; gap: 22px; flex: 1; }
+.chain .lk { flex: 1; background: var(--brown); padding: 30px 30px 34px; display: flex; flex-direction: column; gap: 10px; }
+.chain .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin: 0; }
+.chain .v { font-weight: 900; font-size: 76px; line-height: 0.95; color: var(--cream); margin: 0; }
+.chain .s { font-size: 26px; line-height: 1.3; color: var(--soft); margin: 0; }
+.arw { width: 40px; height: 12px; background: var(--brown); flex: none; position: relative; margin-right: 14px; }
+.arw::after { content: ""; position: absolute; right: -18px; top: -14px; border-left: 22px solid var(--brown); border-top: 20px solid transparent; border-bottom: 20px solid transparent; }
+.rl.head { border-bottom: none; padding-top: 12px; }
+.rl.head p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); }
+.report.tight .paper { padding: 24px 36px; }
+.report.tight .rl { padding: 3px 0; }
+.report.tight .rl p { font-size: 26px; }
+.report.tight .rl.tot { margin-top: 2px; padding-top: 6px; }
+.report.tight .rl.tot p { font-size: 28px; }
+.report .side-note { flex: 0.8; display: flex; flex-direction: column; gap: 22px; justify-content: center; }
+.side-note .body b { color: var(--gold); }
+.op { font-weight: 900; font-size: 110px; line-height: 1; color: var(--brown); margin: 0; align-self: center; }
+.ledger td.note { color: #6F5E52; font-style: italic; font-size: 24px; }
+.stamp.wide.xl { width: 330px; }
+.recap { width: 1664px; }
+.report.big { flex: 1; align-items: center; }
+.report.big .paper { padding: 40px 52px; gap: 6px; }
+.report.big h3 { font-size: 34px; margin-bottom: 16px; }
+.report.big .rl { padding: 12px 0; }
+.report.big .rl p { font-size: 36px; }
+.report.big .rl.tot p { font-size: 42px; }
+.report.big .side-note .body { font-size: 36px; }
+.chain .lk { padding: 40px 32px 46px; gap: 14px; }
+
+/* Added for Week 3 */
+.ledger .c { text-align: center; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger td.cr { padding-left: 70px; }
+.ledger tr.gap td { border-bottom: 4px solid #CDBE95; }
+.ledger.tall td { font-size: 30px; padding: 12px 18px; }
+.ledger.compact td { font-size: 26px; padding: 5px 18px; }
+.taccts { display: flex; gap: 48px; flex: 1; align-items: center; }
+.tacct { flex: 1; background: var(--paper); padding: 28px 36px 32px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.tacct h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); text-align: center; margin: 0 0 10px; }
+.tacct .cols { display: flex; border-top: 5px solid var(--brown); }
+.tacct .col { flex: 1; padding: 10px 20px 0; display: flex; flex-direction: column; gap: 6px; }
+.tacct .col + .col { border-left: 5px solid var(--brown); }
+.tacct .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; color: var(--rust); margin: 0; }
+.tacct .row { display: flex; justify-content: space-between; font-size: 32px; margin: 0; color: var(--ink); }
+.tacct .row.bal { border-top: 3px solid var(--brown); padding-top: 6px; font-weight: 900; color: var(--brown); }
+.tacct .row .n { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.tacct .row .w { color: #6F5E52; font-size: 26px; align-self: center; }
+.dea { display: flex; gap: 60px; flex: 1; align-items: center; }
+.dea .half { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.dea .big { font-weight: 900; font-size: 220px; line-height: 0.85; letter-spacing: 0.04em; color: var(--brown); margin: 0; }
+.dea .lab { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); margin: 0; }
+.dea .lst { font-size: 34px; line-height: 1.4; color: var(--ink); margin: 0; }
+.ledger.compact td { font-size: 26px; padding: 3px 18px; }
+.ledger.compact th { padding: 6px 18px; }
+.ledger.compact .tot td { font-size: 28px; padding-top: 6px; }
+
+/* Added for Week 4 */
+.grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; align-content: center; }
+.grid4 .cell { background: var(--brown); padding: 30px 40px 34px; display: flex; flex-direction: column; gap: 8px; }
+.grid4 .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.grid4 .t { font-weight: 900; font-size: 56px; line-height: 1; color: var(--cream); margin: 0; }
+.grid4 .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.tbpair { display: flex; gap: 40px; align-items: flex-start; flex: 1; }
+.tbpair .paper { flex: 1; }
+.ledger.mid td { font-size: 28px; padding: 8px 18px; }
+.ledger.mid th { font-size: 24px; padding: 8px 18px; }
+.grid4 { grid-auto-rows: 1fr; align-content: stretch; margin-top: 12px; }
+.grid4 .cell { padding: 40px 48px; justify-content: center; gap: 14px; }
+.grid4 .k { font-size: 26px; }
+.grid4 .t { font-size: 72px; }
+.grid4 .s { font-size: 34px; }
+.ledger.xl td { font-size: 34px; padding: 30px 24px; }
+.ledger.xl th { font-size: 26px; padding: 16px 24px; }
+.report.big.snug .paper { padding: 28px 48px; }
+.report.big.snug h3 { margin-bottom: 6px; }
+.report.big.snug .rl { padding: 6px 0; }
+.report.big.snug .rl p { font-size: 32px; }
+.report.big.snug .rl.tot p { font-size: 38px; }
+
+/* Added for Week 5 */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: 1fr; gap: 20px; flex: 1; margin-top: 8px; }
+.steps .st { background: var(--brown); padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
+.steps .st .n { font-weight: 900; font-size: 64px; line-height: 0.9; color: var(--gold); margin: 0; }
+.steps .st .t { font-weight: 900; font-size: 30px; line-height: 1.1; color: var(--cream); margin: 0; }
+.steps .st .s { font-size: 24px; line-height: 1.3; color: var(--soft); margin: 0; }
+.steps .st.wk { background: var(--deep); outline: 3px solid var(--gold); }
+.ledger.ws td { font-size: 24px; padding: 8px 10px; }
+.ledger.ws th { font-size: 24px; padding: 8px 10px; text-align: right; }
+.ledger.ws th.grp { text-align: center; border-left: 3px solid #CDBE95; }
+.ledger.ws td.gl { border-left: 3px solid #CDBE95; }
+.ledger.ws td.hi { background: #F3E7C2; font-weight: 700; }
+.steps .st .t { font-size: 34px; }
+.steps .st .s { font-size: 26px; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="./#week-10">&larr; Work-throughs</a>
+  <span class="wt-title">10B &middot; How much won’t we get?</span>
+  <span class="wt-count" aria-live="polite">1 / 10</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-transition="fade">
+<p class="chip rise">ACCT 211 · Week 10 · Work-Through 10B</p>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="width:1020px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h1 class="rise d1">How much <span class="hl">won’t we get?</span></h1>
+<p class="body rise d2" style="font-size:40px;font-family:'Roboto Slab', Georgia, serif;font-weight:700;color:#D9C48A">Two ways to estimate, and the aging schedule.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:flex-end">
+<div class="receipt tl drop d2" style="width:440px"><p class="meta">CREDIT SALES</p><p class="amt">$40,000</p></div>
+<div class="receipt tr drop d3" style="width:440px;margin-right:60px"><p class="meta">OWED AT YEAR END</p><p class="amt">$8,000</p></div>
+</div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[0:00] Welcome to work-through 10B.
+
+In 10A the owner guessed bad debts at one percent of sales. Today we look properly at where that estimate comes from. It’s now Year 2: forty thousand dollars of credit sales, and customers owe eight thousand at year end. Two approaches, and they give different answers.
+
+This video goes with microteaches 9.4 and 9.5.</aside>
+</section>
+<section id="plan">
+<p class="chip">The game plan</p>
+<h2>Two approaches. <span class="hl">One entry.</span></h2>
+<div class="moves">
+<div class="move rise"><p class="n">1</p><p class="verb">Sales</p><p class="txt">Percentage of credit sales.</p><p class="ref">Microteach 9.4</p></div>
+<div class="move rise d1"><p class="n">2</p><p class="verb">Receivables</p><p class="txt">The aging schedule.</p><p class="ref">Microteach 9.5</p></div>
+<div class="move rise d2"><p class="n">3</p><p class="verb">Adjust</p><p class="txt">Allow for what’s already there.</p><p class="ref">Microteach 9.4</p></div>
+</div>
+<p class="pause rise d3">SEE “PAUSE + TRY”? STOP THE VIDEO AND HAVE A GO</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[0:30] Three moves.
+
+First, sales: the income statement approach, a percentage of credit sales.
+
+Second, receivables: the balance sheet approach, and the aging schedule.
+
+Third, adjust: how the allowance’s existing balance changes the entry, and why the two approaches differ.</aside>
+</section>
+<section id="start">
+<p class="chip">Before we start</p>
+<h2>The allowance <span class="hl">before adjusting</span></h2>
+<div class="paper rise">
+<table class="ledger xl">
+<tr><th>Allowance for doubtful accounts, Year 2</th><th class="r">Amount</th></tr>
+<tr><td>Opening balance (the Year 1 estimate)</td><td class="r">$300 credit</td></tr>
+<tr><td>Less: write-offs during Year 2 (including the $85)</td><td class="r">($180)</td></tr>
+<tr class="tot"><td>Balance before the year-end adjustment</td><td class="r">$120 credit</td></tr>
+</table>
+</div>
+<p class="body rise d2" style="font-size:34px;margin-top:28px">The estimate was a little high, so <b style="color:#D9C48A">$120</b> is left over. Hold on to that number.</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[1:00] First, where the allowance stands before the year-end entry.
+
+It started Year 2 with the three hundred estimated at the end of Year 1. During Year 2, customers who really did fail were written off: the eighty-five from 10A and a couple of others, one hundred and eighty in total. Each write-off debited the allowance.
+
+So before adjusting, the allowance has one hundred and twenty dollars left, a credit balance. Last year’s estimate was a little high. That’s normal: it was an estimate. Keep that one-twenty in mind; it matters for one approach and not the other.</aside>
+</section>
+<section id="twoways" class="gold">
+<p class="chip">Two approaches</p>
+<h2>What are you <span class="hl">estimating?</span></h2>
+<div class="vs">
+<div class="side plain rise ">
+<p class="lbl">INCOME STATEMENT APPROACH</p>
+<p class="big">Expense</p>
+<p class="sm">A % of credit sales. Ignores the allowance’s balance.</p>
+</div>
+<div class="side right rise d2">
+<p class="lbl">BALANCE SHEET APPROACH</p>
+<p class="big">Allowance</p>
+<p class="sm">A % of receivables, or an aging schedule. Adjust to reach it.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[1:40] Step one: two approaches, microteach 9.4.
+
+The income statement approach estimates the expense directly, as a percentage of credit sales. It focuses on matching: this year’s sales, this year’s bad debt expense.
+
+The balance sheet approach estimates what the allowance should be at year end, as a percentage of receivables, or more carefully with an aging schedule. It focuses on the balance sheet: showing receivables at what will really be collected. Then you adjust the allowance up to that target.
+
+The key difference to remember: the sales approach gives you the expense; the receivables approach gives you the ending balance.</aside>
+</section>
+<section id="pctsales">
+<p class="chip">Step 1 · Sales</p>
+<h2>Percentage of sales: <span class="hl">1% of $40,000</span></h2>
+<div class="paper rise">
+<table class="ledger mid">
+<tr><th>Item</th><th>Account</th><th class="r">Debit</th><th class="r">Credit</th></tr>
+<tr><td>Dec 31, Year 2</td><td>Bad debt expense</td><td class="r">400</td><td class="r"></td></tr>
+<tr class="gap"><td></td><td class="cr">Allowance for doubtful accounts</td><td class="r"></td><td class="r">400</td></tr>
+</table>
+<table class="ledger mid">
+<tr><th>Allowance after adjusting</th><th class="r">Amount</th></tr>
+<tr><td>Balance before adjusting</td><td class="r">$120 credit</td></tr>
+<tr><td>Add: this year’s expense</td><td class="r">+ $400</td></tr>
+<tr class="tot"><td>Ending allowance</td><td class="r">$520 credit</td></tr>
+</table>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[2:30] Step one: the sales approach.
+
+Harbour Bikes’ history says about one percent of credit sales go bad. One percent of forty thousand: four hundred dollars. That is the expense, full stop.
+
+Debit bad debt expense four hundred, credit allowance four hundred.
+
+The existing one-twenty doesn’t enter the calculation. It just sits there, and the allowance ends at one-twenty plus four hundred: five hundred and twenty.
+
+Quick and easy, and it matches the expense to the year’s sales. But nobody checked whether five-twenty is a sensible allowance for eight thousand of receivables. That’s what the next approach does.</aside>
+</section>
+<section id="aging">
+<p class="chip">Step 2 · Receivables</p>
+<h2>The aging schedule: <span class="hl">older means riskier</span></h2>
+<div class="paper rise">
+<table class="ledger mid">
+<tr><th>Days past the invoice</th><th class="r">Owed</th><th class="r">Expected loss</th><th class="r">Allowance needed</th></tr>
+<tr><td>0–30</td><td class="r">$5,000</td><td class="r">2%</td><td class="r">$100</td></tr>
+<tr><td>31–60</td><td class="r">$1,800</td><td class="r">5%</td><td class="r">$90</td></tr>
+<tr><td>61–90</td><td class="r">$800</td><td class="r">15%</td><td class="r">$120</td></tr>
+<tr><td>Over 90</td><td class="r">$400</td><td class="r">40%</td><td class="r">$160</td></tr>
+<tr class="tot"><td>Total</td><td class="r">$8,000</td><td class="r"></td><td class="r">$470</td></tr>
+</table>
+</div>
+<p class="body rise d2" style="font-size:34px;margin-top:28px">The allowance should end the year at <b style="color:#D9C48A">$470</b>.</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[3:20] Step two: receivables, microteach 9.5.
+
+The more careful version of the balance sheet approach is the aging schedule. List what each customer owes by how long it’s been outstanding. The older a bill, the less likely it gets paid.
+
+Five thousand is less than thirty days old: two percent loss rate, one hundred dollars.
+Eighteen hundred is thirty-one to sixty days: five percent, ninety.
+Eight hundred is sixty-one to ninety days: fifteen percent, one-twenty.
+Four hundred is over ninety days: forty percent, one-sixty.
+
+Total: the allowance should be four hundred and seventy dollars. That’s a target for the ending balance, not the expense.</aside>
+</section>
+<section id="adjust" class="gold">
+<p class="chip">Step 3 · Adjust</p>
+<h2>Aging: <span class="hl">top up to the target</span></h2>
+<div class="trio" style="flex:1;align-items:center">
+<div class="box rise d0"><p class="k">TARGET</p><p class="v">$470</p><p class="s">From the aging schedule</p></div>
+<p class="op rise d1">−</p>
+<div class="box rise d1"><p class="k">ALREADY THERE</p><p class="v">$120</p><p class="s">Credit balance before adjusting</p></div>
+<p class="op rise d2">=</p>
+<div class="box rise d2"><p class="k">EXPENSE</p><p class="v">$350</p><p class="s">Dr Bad debt expense 350, Cr Allowance 350</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[4:15] Step three: adjust.
+
+The allowance needs to end at four-seventy. It already has a credit of one-twenty. So the entry only needs to add the difference: three hundred and fifty.
+
+Debit bad debt expense three-fifty, credit allowance three-fifty.
+
+And watch for the other case. If write-offs had been bigger than last year’s estimate, the allowance would have a debit balance before adjusting. Say a debit of fifty. Then you’d need four-seventy plus fifty: five hundred and twenty to reach the target.
+
+Credit balance, subtract it. Debit balance, add it. But only for the balance sheet approach.</aside>
+</section>
+<section id="compare">
+<p class="chip">Step 3 · Adjust</p>
+<h2>Same shop, <span class="hl">two answers</span></h2>
+<div class="paper rise">
+<table class="ledger tall">
+<tr><th>Year 2</th><th class="r">% of sales</th><th class="r">Aging</th></tr>
+<tr><td>Bad debt expense</td><td class="r">$400</td><td class="r">$350</td></tr>
+<tr><td>Ending allowance</td><td class="r">$520</td><td class="r">$470</td></tr>
+<tr><td>Accounts receivable</td><td class="r">$8,000</td><td class="r">$8,000</td></tr>
+<tr class="tot"><td>Net realizable value</td><td class="r">$7,480</td><td class="r">$7,530</td></tr>
+</table>
+</div>
+<p class="body rise d2" style="font-size:34px;margin-top:28px">Sales approach: the expense is right. Aging: the <b style="color:#D9C48A">balance sheet</b> is right.</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[5:05] Side by side.
+
+Percentage of sales: expense four hundred, allowance ends at five-twenty, net realizable value seventy-four eighty.
+
+Aging: expense three-fifty, allowance ends at four-seventy, net realizable value seventy-five thirty.
+
+Neither is wrong. The sales approach gets the expense right for the year and lets the balance drift. The aging approach gets the balance sheet right and lets the expense absorb last year’s overestimate. Many businesses use the sales approach month by month and check it against an aging schedule at year end.</aside>
+</section>
+<section id="check" class="gold">
+<p class="chip">Your turn</p>
+<h2>Three quick ones. <span class="hl">Pause + try.</span></h2>
+<div class="qs">
+<div class="quiz"><p class="qn">1</p><p class="ask">Percentage of sales: does the allowance’s existing balance affect the entry?</p><p class="ans fragment">No. Expense = % × credit sales.</p></div>
+<div class="quiz"><p class="qn">2</p><p class="ask">Aging target $600; allowance has a $90 credit before adjusting. Expense?</p><p class="ans fragment">$510.</p></div>
+<div class="quiz"><p class="qn">3</p><p class="ask">Same target, but a $90 debit balance. Expense?</p><p class="ans fragment">$690.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">SMSU</p></div>
+<aside>[5:50] Your turn. Pause and try all three.
+
+[Pause, then click to reveal each answer.]
+
+Question one: no. Under the sales approach the expense is simply the percentage times credit sales.
+
+Question two: six hundred minus ninety: five hundred and ten.
+
+Question three: a debit balance has to be cleared first, so six hundred plus ninety: six hundred and ninety.
+
+If you missed one, rewatch microteaches 9.4 and 9.5.</aside>
+</section>
+<section id="recap" data-transition="fade">
+<p class="chip">That’s a wrap</p>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div class="recap">
+<p class="w rise">Sales: find the expense.</p>
+<p class="w g rise d1">Aging: find the balance.</p>
+<p class="w rise d2">Then plug the gap.</p>
+</div>
+<p class="next rise d3">Next · 10C: Put it in writing</p>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 10B</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[6:30] That’s 10B.
+
+The sales approach estimates the expense. The receivables approach, and the aging schedule, estimates the ending allowance, and the entry fills the gap from what’s already there.
+
+In 10C the gym asks for more time to pay, and signs a note promising interest. See you there.
+
+[Recording note: hold this slide for 20 seconds of silence at the end. YouTube end-screen elements go in the empty right-hand side.]</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; or click to step &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',next);
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

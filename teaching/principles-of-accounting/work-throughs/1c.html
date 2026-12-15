@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 211 Work-Through 1C: Business forms and cash flows &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 211 Work-Through 1C: Business forms and cash flows. A slide-by-slide worked example for ACCT 211 Principles of Accounting I, Week 1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* Added for 1B and 1C */
+.stamp.wide { width: 270px; font-size: 28px; padding: 4px 12px; }
+.slips.three { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.slips.three .receipt { padding: 26px 30px 30px; gap: 8px; }
+.slips.three .who { font-weight: 900; font-size: 44px; line-height: 1.05; margin: 0; color: var(--brown); }
+.slips.three .what { font-size: 30px; }
+.strips.roomy { gap: 44px; flex: 1; justify-content: center; }
+.strips.roomy .receipt { padding: 24px 28px; }
+.side.plain { background: rgba(58,24,7,0.10); border: 5px solid var(--brown); }
+.side.plain .lbl { color: var(--brown); }
+.side.plain .big { color: var(--brown); }
+.side .sm { font-size: 30px; line-height: 1.35; margin: 0; }
+.move .n.acr { font-size: 130px; }
+.move .n.let { font-size: 200px; }
+.foot-note { font-size: 28px; line-height: 1.35; margin: 0; color: var(--soft); border-left: 6px solid var(--gold); padding-left: 22px; }
+section.gold .foot-note { color: var(--ink); border-left-color: var(--brown); }
+.trio { display: flex; gap: 36px; align-items: stretch; }
+.trio .box { flex: 1; background: var(--brown); padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; }
+.trio .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.trio .v { font-weight: 900; font-size: 120px; line-height: 0.95; color: var(--cream); margin: 0; }
+.trio .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.eq { display: flex; align-items: baseline; gap: 32px; }
+.eq .big { font-weight: 900; font-size: 140px; line-height: 0.9; color: var(--brown); margin: 0; }
+.eq .t { font-size: 34px; line-height: 1.3; color: var(--ink); margin: 0; width: 900px; }
+.ledger.wide td { font-size: 26px; vertical-align: top; padding: 10px 18px; }
+.ledger.wide td:first-child { font-weight: 900; color: var(--brown); }
+.strip .receipt .meta.wide-meta { width: 200px; }
+.ledger.wide td { font-size: 30px; padding: 18px 20px; }
+.ledger.wide th { font-size: 26px; padding: 14px 20px; }
+.side .sm { font-size: 36px; line-height: 1.35; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="./#week-1">&larr; Work-throughs</a>
+  <span class="wt-title">1C &middot; Business forms and cash flows</span>
+  <span class="wt-count" aria-live="polite">1 / 11</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-transition="fade">
+<p class="chip rise">ACCT 211 · Week 1 · Work-Through 1C</p>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="width:1020px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h1 class="rise d1">Who owns it? <span class="hl">Where’d the cash go?</span></h1>
+<p class="body rise d2" style="font-size:40px;font-family:'Roboto Slab', Georgia, serif;font-weight:700;color:#D9C48A">Business forms. Cash flows.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:flex-end">
+<div class="receipt tr drop d2" style="width:440px"><p class="meta">OPERATING</p><p class="amt">+$320</p></div>
+<div class="receipt tl drop d3" style="width:440px;margin-right:60px"><p class="meta">INVESTING</p><p class="amt">−$1,200</p></div>
+<div class="receipt tr drop d4" style="width:440px"><p class="meta">FINANCING</p><p class="amt">−$85</p></div>
+</div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[0:00] Welcome to work-through 1C, the last one for week one.
+
+So far, Harbour Bikes has had one owner and one week of business. Today we ask two bigger questions. First, who owns the business, and what changes if the owner takes on a partner or turns it into a corporation? Second, where did the cash actually go? We’ll sort every dollar from week one into three buckets: operating, investing and financing.
+
+This builds on microteaches 1.7 and 1.8, and it uses the numbers from 1A, so keep your summary handy.</aside>
+</section>
+<section id="plan">
+<p class="chip">The game plan</p>
+<h2>Owners and dollars. <span class="hl">Three moves.</span></h2>
+<div class="moves">
+<div class="move rise"><p class="n">1</p><p class="verb">Form</p><p class="txt">Sole proprietorship, partnership or corporation?</p><p class="ref">Microteach 1.7</p></div>
+<div class="move rise d1"><p class="n">2</p><p class="verb">Sort</p><p class="txt">Put every dollar into operating, investing or financing.</p><p class="ref">Microteach 1.8</p></div>
+<div class="move rise d2"><p class="n">3</p><p class="verb">Connect</p><p class="txt">Tie it back to the $965 cash drop from 1A.</p><p class="ref">Work-Through 1A</p></div>
+</div>
+<p class="pause rise d3">SEE “PAUSE + TRY”? STOP THE VIDEO AND HAVE A GO</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[0:40] Three moves.
+
+First, form. There are three main ways to own a business, and the choice changes who’s on the hook for its debts, how it’s taxed, and how it raises money.
+
+Second, sort. Every cash flow belongs in one of three activities: operating, investing or financing.
+
+Third, connect. In 1A, cash fell by nine hundred and sixty-five dollars even though the shop made a profit. By the end of this video you’ll be able to explain exactly why, using those three activities.</aside>
+</section>
+<section id="forms">
+<p class="chip">Step 1 · Form</p>
+<h2>Three ways <span class="hl">to own a business</span></h2>
+<div class="paper rise">
+<table class="ledger wide">
+<tr><th></th><th>Sole proprietorship</th><th>Partnership</th><th>Corporation</th></tr>
+<tr><td>Owners</td><td>One person</td><td>Two or more partners</td><td>Shareholders, any number</td></tr>
+<tr><td>On the hook for debts?</td><td>Yes, personally, without limit</td><td>Yes, general partners without limit</td><td>No. Losses limited to what they invested</td></tr>
+<tr><td>Who pays tax on profit?</td><td>The owner, on their own return</td><td>Each partner, on their own return</td><td>The corporation, then shareholders again on dividends</td></tr>
+<tr><td>Raising money</td><td>Owner’s savings, loans</td><td>Partners’ money, loans</td><td>Selling shares, loans</td></tr>
+</table>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[1:25] Here are the three main forms of business, from microteach 1.7.
+
+A sole proprietorship has one owner. It’s simple and cheap to set up, but the owner is personally responsible for all of the business’s debts, without limit. Profit is taxed on the owner’s own tax return.
+
+A partnership has two or more owners. It’s much the same, but the money and the responsibility are shared. General partners are each personally responsible for the debts, and each partner pays tax on their share of the profit.
+
+A corporation is owned by shareholders, and there can be any number of them. The big difference is limited liability: shareholders can lose what they invested, but not their house. The trade-off is tax. The corporation pays tax on its profit, and shareholders pay tax again on any dividends they receive.
+
+One point that links back to 1A: whatever the legal form, in the accounting records the business is always kept separate from its owners. That’s the economic entity assumption again.</aside>
+</section>
+<section id="forms-try">
+<p class="chip">Step 1 · Form</p>
+<h2>Harbour Bikes grows. <span class="hl">Which form fits?</span></h2>
+<div class="slips three">
+<div class="receipt tl drop d1"><p class="meta">TODAY</p><p class="who">Just the owner</p><p class="what">Runs the shop alone, with one part-time helper.</p></div>
+<div class="receipt tr drop d2"><p class="meta">NEXT YEAR</p><p class="who">A friend joins</p><p class="what">Puts in $10,000 and shares the profits 50/50.</p></div>
+<div class="receipt tn drop d3"><p class="meta">IN FIVE YEARS</p><p class="who">Five stores</p><p class="what">Money from dozens of investors. Nobody wants to risk their house.</p></div>
+</div>
+<p class="pause">PAUSE + TRY · NAME THE FORM FOR EACH STAGE</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[2:50] Let’s follow Harbour Bikes as it grows. Three stages.
+
+Today: the owner runs the shop alone, with one part-time helper.
+
+Next year: a friend puts in ten thousand dollars, and the two of them agree to split the profits fifty-fifty.
+
+In five years: five stores across southwest Minnesota, money from dozens of investors, and none of them wants to put their own house at risk.
+
+Pause the video. Which form of business fits each stage, and why?</aside>
+</section>
+<section id="forms-reveal">
+<p class="chip">Step 1 · Form</p>
+<h2>Stamp it: <span class="hl">which form?</span></h2>
+<div class="strips roomy">
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">TODAY</p><p class="what">Just the owner, running it alone</p></div><div class="call fragment"><p class="stamp wide in">SOLE PROP.</p><p class="why">One owner, simple to run. But the owner’s own savings are at risk.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">NEXT YEAR</p><p class="what">A friend puts in $10,000, profits 50/50</p></div><div class="call fragment"><p class="stamp wide in">PARTNERSHIP</p><p class="why">Two owners sharing money, profit and responsibility.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">FIVE YEARS</p><p class="what">Dozens of investors, five stores</p></div><div class="call fragment"><p class="stamp wide in">CORPORATION</p><p class="why">Limited liability, and it can raise money by selling shares.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[3:35] Let’s check.
+
+Today, Harbour Bikes is a sole proprietorship. One owner, simple to run, and the profit goes straight onto the owner’s tax return. The catch: if the business can’t pay its debts, the owner’s personal savings are on the line.
+
+Next year, with a friend putting in money and sharing the profits, it becomes a partnership. Two owners sharing the money, the profit and the responsibility.
+
+In five years, with dozens of investors who don’t want unlimited risk, a corporation makes sense. Limited liability protects the investors, and selling shares is how a business raises that kind of money. It pays for that with the extra layer of tax we saw a moment ago.
+
+In practice, many small businesses become LLCs to get limited liability without the corporate tax layer. You’ll meet those later in the program.</aside>
+</section>
+<section id="buckets">
+<p class="chip">Step 2 · Sort</p>
+<h2>Every dollar lands in <span class="hl">one of three buckets</span></h2>
+<div class="moves" style="align-items:flex-start;padding-top:60px">
+<div class="move rise"><p class="n let">O</p><p class="verb">Operating</p><p class="txt">Day-to-day running: customers paying, suppliers, wages, rent.</p></div>
+<div class="move rise d1"><p class="n let">I</p><p class="verb">Investing</p><p class="txt">Buying or selling long-term assets: equipment, vans, buildings.</p></div>
+<div class="move rise d2"><p class="n let">F</p><p class="verb">Financing</p><p class="txt">Money from or back to owners and lenders: investments, loans, withdrawals.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[4:40] Step two: sort. From microteach 1.8, every business activity falls into one of three buckets.
+
+Operating activities are the day-to-day running of the business. Customers paying for repairs, buying supplies, paying wages and rent.
+
+Investing activities are buying or selling long-term assets, the things the business will use for years. Equipment, vans, buildings.
+
+Financing activities are about where the business gets its money from, and paying it back. Money coming in from owners or lenders, and money going back to them, such as loan repayments or an owner taking money out.
+
+A quick way to remember it: operating is running the shop, investing is equipping the shop, and financing is funding the shop.</aside>
+</section>
+<section id="flows-try">
+<p class="chip">Step 2 · Sort</p>
+<h2>Week 1’s cash. <span class="hl">Which bucket?</span></h2>
+<div class="slips three">
+<div class="receipt tl drop d1"><p class="meta">CASH IN</p><p class="who">+$390</p><p class="what">Repairs, paid by customers</p></div>
+<div class="receipt tr drop d2"><p class="meta">CASH IN</p><p class="who">+$250</p><p class="what">Refurbished bike sold</p></div>
+<div class="receipt tn drop d3"><p class="meta">CASH OUT</p><p class="who">−$120</p><p class="what">Helper’s wages</p></div>
+<div class="receipt tr drop d4"><p class="meta">CASH OUT</p><p class="who">−$200</p><p class="what">Tires for repair jobs</p></div>
+<div class="receipt tl drop d5"><p class="meta">CASH OUT</p><p class="who">−$1,200</p><p class="what">Tool kit, used for years</p></div>
+<div class="receipt tn drop d1"><p class="meta">CASH OUT</p><p class="who">−$85</p><p class="what">Owner’s groceries on the business card</p></div>
+</div>
+<p class="pause">PAUSE + TRY · OPERATING, INVESTING OR FINANCING?</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[5:35] Here are the six cash flows from Harbour Bikes’ first week, straight from the log in 1A.
+
+Three hundred and ninety dollars in from repairs. Two-fifty in from the bike sale. A hundred and twenty out for wages. Two hundred out for tires. Twelve hundred out for the tool kit. And eighty-five out for the owner’s groceries.
+
+Pause the video and put each one in a bucket: operating, investing or financing.</aside>
+</section>
+<section id="flows-reveal">
+<p class="chip">Step 2 · Sort</p>
+<h2>Stamp it: <span class="hl">which bucket?</span></h2>
+<div class="strips">
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">+$390</p><p class="what">Repairs, paid by customers</p></div><div class="call fragment"><p class="stamp wide in">OPERATING</p><p class="why">Customers paying for the shop’s main work.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">+$250</p><p class="what">Refurbished bike sold</p></div><div class="call fragment"><p class="stamp wide in">OPERATING</p><p class="why">Selling what the shop sells, day to day.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">−$120</p><p class="what">Helper’s wages</p></div><div class="call fragment"><p class="stamp wide in">OPERATING</p><p class="why">A cost of running the shop.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">−$200</p><p class="what">Tires for repair jobs</p></div><div class="call fragment"><p class="stamp wide in">OPERATING</p><p class="why">Supplies used up within weeks.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">−$1,200</p><p class="what">Tool kit</p></div><div class="call fragment"><p class="stamp wide out">INVESTING</p><p class="why">A long-term asset, used for years.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta wide-meta">−$85</p><p class="what">Owner’s groceries</p></div><div class="call fragment"><p class="stamp wide out">FINANCING</p><p class="why">Money going back to the owner.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[6:15] Let’s check.
+
+The repairs and the bike sale are both operating. That’s customers paying for what the shop does every day.
+
+Wages are operating. They’re a cost of running the shop.
+
+The tires are operating too. Some students put them under investing, but tires get used up on repair jobs within weeks. Investing is for long-term assets.
+
+The tool kit is investing. Harbour Bikes will use it for years, so it’s equipping the shop rather than running it.
+
+And the owner’s groceries are financing. Remember from 1A, that eighty-five dollars is an owner withdrawal: money going back to the owner. Money in from owners, and money back out to them, is financing.</aside>
+</section>
+<section id="connect" class="gold">
+<p class="chip">Step 3 · Connect</p>
+<h2>The $965 drop, <span class="hl">explained</span></h2>
+<div class="trio">
+<div class="box rise"><p class="k">OPERATING</p><p class="v">+$320</p><p class="s">640 in, minus wages and tires</p></div>
+<div class="box rise d1"><p class="k">INVESTING</p><p class="v">−$1,200</p><p class="s">The tool kit</p></div>
+<div class="box rise d2"><p class="k">FINANCING</p><p class="v">−$85</p><p class="s">The owner’s withdrawal</p></div>
+</div>
+<div class="eq rise d3"><p class="big">= −$965</p><p class="t">Running the shop <b>made</b> cash. Equipping it and paying the owner <b>used</b> more.</p></div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[7:15] Step three: connect. Add up each bucket.
+
+Operating: six hundred and forty dollars in from customers, minus a hundred and twenty for wages and two hundred for tires. That’s plus three hundred and twenty.
+
+Investing: minus twelve hundred for the tool kit.
+
+Financing: minus eighty-five for the owner’s withdrawal.
+
+Put them together and you get minus nine hundred and sixty-five. That’s exactly the cash drop we found in 1A.
+
+So here’s the real story for the bank. Running the shop actually made cash, three hundred and twenty dollars of it. Cash fell because the business bought a long-term asset in its very first week, and the owner took a little out. That’s a much healthier picture than “cash went down by nine hundred and sixty-five”. Sorting cash into these three buckets is exactly what the statement of cash flows does, and you’ll build one later in the course.</aside>
+</section>
+<section id="check" class="gold">
+<p class="chip">Your turn</p>
+<h2>Three quick ones. <span class="hl">Pause + try.</span></h2>
+<div class="qs">
+<div class="quiz"><p class="qn">1</p><p class="ask">The bank lends Harbour Bikes $5,000. Operating, investing or financing?</p><p class="ans fragment">Financing. Money from a lender.</p></div>
+<div class="quiz"><p class="qn">2</p><p class="ask">The shop sells an old air compressor it had used for years, for $150.</p><p class="ans fragment">Investing. Selling a long-term asset.</p></div>
+<div class="quiz"><p class="qn">3</p><p class="ask">Two partners own a business. Can a supplier it can’t pay come after their personal savings?</p><p class="ans fragment">Yes. General partners have unlimited personal liability.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">SMSU</p></div>
+<aside>[8:35] Your turn. Pause the video and answer all three.
+
+[Pause, then click to reveal each answer.]
+
+Question one: the bank lends five thousand dollars. That’s financing. It’s money coming in from a lender, and it will have to be paid back.
+
+Question two: selling an old air compressor the shop had used for years. That’s investing. Buying or selling long-term assets is investing, whichever direction the cash goes.
+
+Question three: can an unpaid supplier come after the partners’ personal savings? Yes. In a general partnership, the partners have unlimited personal liability for the business’s debts. That’s one of the big reasons businesses incorporate or form LLCs as they grow.
+
+If you missed one, revisit microteaches 1.7 and 1.8.</aside>
+</section>
+<section id="recap" data-transition="fade">
+<p class="chip">That’s week one</p>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div class="recap">
+<p class="w rise">Who owns it.</p>
+<p class="w g rise d1">Where cash went.</p>
+<p class="w rise d2">Why it matters.</p>
+</div>
+<p class="next rise d3">Next week · The four financial statements</p>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1C</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[9:35] And that’s week one done.
+
+Who owns it: a sole proprietorship, a partnership or a corporation, each with different liability, tax and ways to raise money. Where the cash went: every dollar falls into operating, investing or financing. Why it matters: Harbour Bikes’ cash fell, but its day-to-day business actually generated cash. Only the three buckets show that.
+
+Next week we take everything from these three work-throughs and turn it into the four real financial statements: the income statement, the statement of owner’s equity, the balance sheet and the statement of cash flows.
+
+See you then.
+
+[Recording note: hold this slide for 20 seconds of silence at the end. YouTube end-screen elements go in the empty right-hand side.]</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; or click to step &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',next);
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

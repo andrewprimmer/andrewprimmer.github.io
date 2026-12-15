@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 211 Work-Through 1A: Identify, record, communicate &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 211 Work-Through 1A: Identify, record, communicate. A slide-by-slide worked example for ACCT 211 Principles of Accounting I, Week 1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="./#week-1">&larr; Work-throughs</a>
+  <span class="wt-title">1A &middot; Identify, record, communicate</span>
+  <span class="wt-count" aria-live="polite">1 / 13</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-transition="fade">
+<p class="chip rise">ACCT 211 · Week 1 · Work-Through 1A</p>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="width:1000px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h1 class="rise d1">Harbour Bikes’ <span class="hl">first week</span></h1>
+<p class="body rise d2" style="font-size:40px;font-family:'Roboto Slab', Georgia, serif;font-weight:700;color:#D9C48A">Identify. Record. Communicate.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:flex-end">
+<div class="receipt tr drop d2" style="width:420px"><p class="meta">MON · REPAIR</p><p class="amt">$60</p></div>
+<div class="receipt tl drop d3" style="width:420px;margin-right:60px"><p class="meta">TUE · TOOL KIT</p><p class="amt">$1,200</p></div>
+<div class="receipt tr drop d4" style="width:420px"><p class="meta">THU · GROCERIES??</p><p class="amt">$85</p></div>
+</div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[0:00] Hi everyone, and welcome to the first work-through for ACCT 211, Principles of Accounting I. I’m Andrew Primmer.
+
+In this week’s microteaches you met Harbour Bikes, a small bike shop, and three ideas: what accounting does, the economic entity and monetary unit assumptions, and historical cost. Those clips gave you each idea in two minutes. This video is where we use them together on a real problem, slowly, step by step.
+
+By the end you’ll have taken a week of messy receipts and turned them into a one-page summary a bank could read. Grab a pen and paper, or open a blank spreadsheet, because you’ll be pausing the video to try things yourself.</aside>
+</section>
+<section id="plan">
+<p class="chip">The game plan</p>
+<h2>Shoebox to bank-ready <span class="hl">in three moves</span></h2>
+<div class="moves">
+<div class="move rise"><p class="n">1</p><p class="verb">Identify</p><p class="txt">Which of this week’s events actually belong in the books?</p><p class="ref">Microteaches 1.1 + 1.5</p></div>
+<div class="move rise d1"><p class="n">2</p><p class="verb">Record</p><p class="txt">Log each one in dollars, at what it really cost.</p><p class="ref">Microteach 1.6</p></div>
+<div class="move rise d2"><p class="n">3</p><p class="verb">Communicate</p><p class="txt">Squeeze the whole week into one page the bank can read.</p><p class="ref">Microteach 1.1</p></div>
+</div>
+<p class="pause rise d3">SEE “PAUSE + TRY”? STOP THE VIDEO AND HAVE A GO</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[0:45] Here’s the plan. We’ll do the three jobs from microteach 1.1, in order.
+
+First, identify. Not everything that happens in a week belongs in a business’s books, so we’ll sort the events into in and out.
+
+Second, record. For every event that’s in, we write down what happened and how much, in dollars, at what it actually cost.
+
+Third, communicate. We take all of those records and boil them down into one short summary that someone outside the business can read.
+
+Whenever you see Pause and try on screen, that’s your cue. Stop the video and have a go before I show you the answer. You’ll learn far more from getting one wrong yourself than from watching me get all of them right.</aside>
+</section>
+<section id="tests">
+<p class="chip">Your three filters</p>
+<h2>Every event has to <span class="hl">get past these</span></h2>
+<div class="qbig">
+<div class="qrow rise"><p class="n">1</p><p class="q">Whose is it?</p><p class="a"><b>Economic entity.</b> The business is not the owner. Personal stuff stays out.</p></div>
+<div class="qrow rise d1"><p class="n">2</p><p class="q">Can you price it?</p><p class="a"><b>Monetary unit.</b> No reliable dollar amount, no entry.</p></div>
+<div class="qrow rise d2"><p class="n">3</p><p class="q">What did it cost?</p><p class="a"><b>Historical cost.</b> The price paid. Not the sticker, not today’s value.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[1:35] Before we open the shoebox, here are the three questions we’ll ask about every single event.
+
+Question one: is it the business’s event? That’s the economic entity assumption from microteach 1.5. Harbour Bikes is treated as separate from the person who owns it. If the owner does something in their personal life, it stays out of the business’s books.
+
+Question two: can it be measured in money? That’s the monetary unit assumption. Accounting only records things we can put a reliable dollar figure on. Lots of things matter to a business that we simply can’t measure that way.
+
+Question three: what did it actually cost? That’s historical cost, from microteach 1.6. When the business buys something, we record the price it actually paid. Not the sticker price, and not what it might sell for later.
+
+Keep these three questions in front of you. Every decision in this video comes back to one of them.</aside>
+</section>
+<section id="meet" class="gold">
+<p class="chip">The case company</p>
+<div style="display:flex;gap:80px;align-items:center;flex:1">
+<div style="width:820px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h2>Meet <span class="hl">Harbour Bikes</span></h2>
+<p class="body rise">Bike repairs and refurbished bikes, right here in Marshall, Minnesota. One owner, one part-time helper.</p>
+<p class="body rise d1">The owner wants a loan to grow. The bank’s answer: <b>show us a summary of every week.</b></p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px">
+<p class="mega-lbl rise d2">IN THE BANK, MONDAY 9 A.M.</p>
+<p class="mega rise d2">$3,000</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[2:35] You already know Harbour Bikes from the microteaches. Let’s fill in the picture.
+
+It’s a small shop here in Marshall that repairs bikes and sells refurbished ones. There’s the owner and one part-time helper.
+
+The owner wants a small loan to expand, and the bank has said: before we decide, show us a simple summary of each week’s business. So that’s our job today. We’re producing week one’s summary for the bank.
+
+One number to hold on to. On Monday morning there’s three thousand dollars in the business bank account. That’s where the week starts, and at the end we’ll work out where it finishes.</aside>
+</section>
+<section id="shoebox">
+<p class="chip">Step 1 · Identify</p>
+<h2>The shoebox: <span class="hl">12 slips, one week</span></h2>
+<div class="slips">
+<div class="receipt tl drop d1"><p class="meta">#1 · MON</p><p class="what">Repairs a bike; customer pays</p><p class="amt" style="font-size:44px">$60</p></div>
+<div class="receipt tr drop d2"><p class="meta">#2 · MON</p><p class="what">Owner’s lunch, own cash</p><p class="amt" style="font-size:44px">$12</p></div>
+<div class="receipt tn drop d3"><p class="meta">#3 · TUE</p><p class="what">Tool kit (list price $1,500)</p><p class="amt" style="font-size:44px">$1,200</p></div>
+<div class="receipt tr drop d4"><p class="meta">#4 · TUE</p><p class="what">Sells a refurbished bike</p><p class="amt" style="font-size:44px">$250</p></div>
+<div class="receipt tn drop d5"><p class="meta">#5 · WED</p><p class="what">Friend: “Shop’s worth $50k!”</p><p class="amt" style="font-size:44px">$50,000?</p></div>
+<div class="receipt tl drop d1"><p class="meta">#6 · WED</p><p class="what">Tires for repair jobs</p><p class="amt" style="font-size:44px">$200</p></div>
+<div class="receipt tr drop d2"><p class="meta">#7 · THU</p><p class="what">Three repairs, paid in total</p><p class="amt" style="font-size:44px">$150</p></div>
+<div class="receipt tl drop d3"><p class="meta">#8 · THU</p><p class="what">Groceries on the business card</p><p class="amt" style="font-size:44px">$85</p></div>
+<div class="receipt tl drop d4"><p class="meta">#9 · FRI</p><p class="what">Five-star online review</p><p class="amt" style="font-size:44px">★★★★★</p></div>
+<div class="receipt tn drop d5"><p class="meta">#10 · FRI</p><p class="what">School club tune-ups, paid</p><p class="amt" style="font-size:44px">$180</p></div>
+<div class="receipt tr drop d1"><p class="meta">#11 · SAT</p><p class="what">Helper’s wages</p><p class="amt" style="font-size:44px">$120</p></div>
+<div class="receipt tl drop d2"><p class="meta">#12 · SAT</p><p class="what">Same tool kit on eBay</p><p class="amt" style="font-size:44px">$1,000</p></div>
+</div>
+<p class="pause">PAUSE + TRY · STAMP EACH ONE IN OR OUT</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[3:20] Here’s the shoebox. Twelve things happened at or around Harbour Bikes this week, Monday to Saturday. Some belong in the books and some don’t.
+
+Let me read them through once. Monday: the owner repairs a bike and the customer pays sixty dollars. Also Monday, the owner buys lunch with their own cash, twelve dollars. Tuesday: the business buys a tool kit for twelve hundred dollars, even though the list price was fifteen hundred. And it sells a refurbished bike for two hundred and fifty. Wednesday: a friend says the shop must be worth fifty thousand dollars, and the business buys two hundred dollars of tires for repair jobs.
+
+Thursday: three more repairs, a hundred and fifty dollars in total, and the owner buys eighty-five dollars of groceries using the business debit card. Friday: a happy customer posts a five-star review, and a school club pays a hundred and eighty dollars for tune-ups. Saturday: the helper is paid a hundred and twenty dollars, and the owner notices the same tool kit listed on eBay for a thousand.
+
+Now it’s your turn. Pause the video. For each event, write In or Out, and next to it write which of our three questions decided it: entity, money, or cost. Come back when you’re done.</aside>
+</section>
+<section id="sort1">
+<p class="chip">Step 1 · Identify · Mon–Wed</p>
+<h2>Stamp it: <span class="hl">in or out?</span></h2>
+<div class="strips">
+<div class="strip"><div class="receipt tn"><p class="meta">#1</p><p class="what">Repair, customer pays $60</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Revenue, $60. Business event, in dollars.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#2</p><p class="what">Owner’s lunch, own cash, $12</p></div><div class="call fragment"><p class="stamp out">OUT</p><p class="why">Whose is it? The owner’s.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#3</p><p class="what">Tool kit, paid $1,200 (list $1,500)</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Asset at $1,200, the price actually paid.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#4</p><p class="what">Refurbished bike sold, $250</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Revenue, $250.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#5</p><p class="what">“The shop’s worth $50,000”</p></div><div class="call fragment"><p class="stamp out">OUT</p><p class="why">Can’t price it. An opinion, not a deal.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#6</p><p class="what">Tires for repair jobs, $200</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Supplies, an asset, until they’re used.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[4:45] Let’s check Monday to Wednesday. Click to reveal each answer as you talk.
+
+Event one, the sixty-dollar repair. In. The business did the work and was paid, so it’s revenue of sixty dollars.
+
+Event two, the owner’s lunch with their own cash. Out. This is the economic entity question. The owner’s personal spending isn’t the business’s spending.
+
+Event three, the tool kit. In, at twelve hundred dollars. The list price was fifteen hundred, but historical cost means we record what Harbour Bikes actually paid. And it isn’t an expense. The kit will be used for years, so it’s something the business owns: an asset.
+
+Event four, the refurbished bike sold for two-fifty. In, revenue of two hundred and fifty dollars.
+
+Event five, the friend who says the shop is worth fifty thousand. Out. Nothing was bought or sold, and an opinion isn’t a reliable dollar amount. That’s the monetary unit question.
+
+Event six, two hundred dollars of tires. In. They’re supplies the business will use on future repair jobs, so for now they’re an asset too.
+
+How did you do? If you put the tool kit as an expense, that’s a very common first instinct. We’ll come back to why it’s an asset when we reach long-term assets later in the course.</aside>
+</section>
+<section id="sort2">
+<p class="chip">Step 1 · Identify · Thu–Sat</p>
+<h2>Stamp it: <span class="hl">in or out?</span></h2>
+<div class="strips">
+<div class="strip"><div class="receipt tn"><p class="meta">#7</p><p class="what">Three repairs, $150</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Revenue, $150.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#8</p><p class="what">Groceries on the business card, $85</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Cash left the business, so record it, but as an owner withdrawal.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#9</p><p class="what">Five-star online review</p></div><div class="call fragment"><p class="stamp out">OUT</p><p class="why">Can’t price it, however much it helps.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#10</p><p class="what">School club tune-ups, $180</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Revenue, $180.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#11</p><p class="what">Helper’s wages, $120</p></div><div class="call fragment"><p class="stamp in">IN</p><p class="why">Expense, $120. A cost of running the shop.</p></div></div>
+<div class="strip"><div class="receipt tn"><p class="meta">#12</p><p class="what">Tool kit on eBay at $1,000</p></div><div class="call fragment"><p class="stamp out">OUT</p><p class="why">Nothing was sold. It stays at $1,200.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[6:10] Now Thursday to Saturday.
+
+Event seven, three repairs for a hundred and fifty. In, revenue.
+
+Event eight is the tricky one, the groceries on the business debit card. Is it in or out? It’s in, because eighty-five dollars really did leave the business bank account, and the books have to show that. But it’s not a business expense. Groceries have nothing to do with fixing bikes. So, using the economic entity idea, we record it as the owner taking money out of the business: an owner withdrawal.
+
+Event nine, the five-star review. Out. It’s genuinely valuable, but there’s no reliable dollar figure for it, so the monetary unit assumption keeps it out.
+
+Event ten, the school club tune-ups. In, revenue of a hundred and eighty.
+
+Event eleven, the helper’s wages. In, an expense of a hundred and twenty dollars. That’s a cost of running the business this week.
+
+And event twelve, the tool kit on eBay for a thousand. Out. Nothing happened to Harbour Bikes’ kit. It was bought for twelve hundred, and under historical cost it stays at twelve hundred in the books.
+
+So, eight events in and four out. Let’s record the eight.</aside>
+</section>
+<section id="log">
+<p class="chip">Step 2 · Record</p>
+<h2>Eight slips made it in. <span class="hl">Log them.</span></h2>
+<div class="paper rise">
+<table class="ledger">
+<tr><th>#</th><th>Day</th><th>What happened</th><th>Type</th><th class="r">Cash</th></tr>
+<tr><td>1</td><td>Mon</td><td>Bike repair</td><td class="kind">Revenue</td><td class="r pos">+60</td></tr>
+<tr><td>3</td><td>Tue</td><td>Tool kit</td><td class="kind">Asset</td><td class="r neg">−1,200</td></tr>
+<tr><td>4</td><td>Tue</td><td>Refurbished bike sold</td><td class="kind">Revenue</td><td class="r pos">+250</td></tr>
+<tr><td>6</td><td>Wed</td><td>Tires for repairs</td><td class="kind">Asset (supplies)</td><td class="r neg">−200</td></tr>
+<tr><td>7</td><td>Thu</td><td>Three repairs</td><td class="kind">Revenue</td><td class="r pos">+150</td></tr>
+<tr><td>8</td><td>Thu</td><td>Groceries on business card</td><td class="kind">Owner withdrawal</td><td class="r neg">−85</td></tr>
+<tr><td>10</td><td>Fri</td><td>School club tune-ups</td><td class="kind">Revenue</td><td class="r pos">+180</td></tr>
+<tr><td>11</td><td>Sat</td><td>Helper’s wages</td><td class="kind">Expense</td><td class="r neg">−120</td></tr>
+<tr class="tot"><td></td><td></td><td>Net change in cash this week</td><td></td><td class="r neg">−965</td></tr>
+</table>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[7:20] Step two: record. Eight events made it in, so we write each one down in a simple log. The date, what happened, what type of thing it is, and its effect on cash.
+
+Before I talk through it, pause and try building this log yourself. Five columns: number, day, what happened, type, and cash in or out.
+
+Here’s the finished log. Four of the eight are revenue: the repairs on Monday and Thursday, the bike sale, and the school club. One is an expense, the helper’s wages. Two are assets, things the business now owns and will use: the tool kit and the tires. And one is an owner withdrawal, the groceries.
+
+Look at the cash column. Revenue brought cash in. Everything else sent cash out. Add it all up and cash went down by nine hundred and sixty-five dollars this week.
+
+Hold on, you might say. The shop made sales all week and still lost cash? Keep that thought. We’ll come back to it on the summary. First, two traps that catch a lot of students.</aside>
+</section>
+<section id="trap-drawing" class="gold">
+<p class="chip">Trap #1 · Slip #8</p>
+<h2>The groceries are <span class="hl">not an expense</span></h2>
+<div class="vs">
+<div class="side wrong rise">
+<p class="lbl">WRONG: “IT’S AN EXPENSE”</p>
+<p class="ln"><span>Revenue</span><span>$640</span></p>
+<p class="ln"><span>Expenses (wages + groceries)</span><span>$205</span></p>
+<p class="big">$435</p>
+<p class="cap">Profit understated by $85, for spending that had nothing to do with fixing bikes.</p>
+</div>
+<div class="side right rise d2">
+<p class="lbl">RIGHT: OWNER WITHDRAWAL</p>
+<p class="ln"><span>Revenue</span><span>$640</span></p>
+<p class="ln"><span>Expenses (wages)</span><span>$120</span></p>
+<p class="big">$520</p>
+<p class="cap">The $85 is shown separately, as money the owner took out of the business.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[8:25] Trap number one: slip eight, the groceries.
+
+Here’s what happens if you treat the groceries as a business expense. Revenue is six hundred and forty. Expenses become the wages plus the groceries, two hundred and five. Profit comes out at four hundred and thirty-five.
+
+Now do it properly. The groceries are an owner withdrawal, so they aren’t an expense. Expenses are just the wages, a hundred and twenty. Profit is five hundred and twenty.
+
+That eighty-five dollar gap matters. The bank wants to know how well the shop itself is performing. The owner’s groceries tell the bank nothing about that, so mixing them in gives a false picture. That’s exactly why we have the economic entity assumption.
+
+The withdrawal doesn’t vanish, though. The cash really left, so the bank will still see it, just on its own line.</aside>
+</section>
+<section id="trap-cost">
+<p class="chip">Trap #2 · Slips #3 and #12</p>
+<h2>One tool kit, three prices. <span class="hl">Only one counts.</span></h2>
+<div class="tags">
+<div class="tag3 dim rise"><div class="receipt tl"><p class="meta">LIST PRICE</p><p class="amt">$1,500</p><p class="what">What the store asked</p></div><p class="stamp out">NOPE</p></div>
+<div class="tag3 rise d1"><div class="receipt tn" style="border-bottom-color:#BCAA71"><p class="meta">PRICE PAID · TUESDAY</p><p class="amt">$1,200</p><p class="what">What Harbour Bikes actually paid</p></div><p class="stamp in">RECORD</p></div>
+<div class="tag3 dim rise d2"><div class="receipt tr"><p class="meta">EBAY · SATURDAY</p><p class="amt">$1,000</p><p class="what">What it might sell for now</p></div><p class="stamp out">NOPE</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[9:15] Trap number two: the tool kit. It shows up with three different prices this week.
+
+Fifteen hundred dollars was the list price, what the store was asking. Twelve hundred is what Harbour Bikes actually paid on Tuesday. And on Saturday the same kit is listed on eBay for a thousand.
+
+Which one goes in the books? Only the twelve hundred. Historical cost: the price actually paid in a real exchange. The list price never changed hands. The eBay price is somebody else’s guess, and Harbour Bikes hasn’t sold anything.
+
+Why be so strict? Because the price paid can be checked. There’s a receipt and a bank payment. If every business could record its assets at whatever price it liked, nobody could trust the numbers. We will look at assets that lose value over time later in the course, but the starting point is always what it cost.</aside>
+</section>
+<section id="summary">
+<p class="chip">Step 3 · Communicate</p>
+<h2>The one page <span class="hl">the bank actually reads</span></h2>
+<div class="report">
+<div class="paper rise">
+<h3>How did the shop do?</h3>
+<div class="rl ind"><p>Repairs (60 + 150 + 180)</p><p class="v">$390</p></div>
+<div class="rl ind"><p>Bike sales</p><p class="v">$250</p></div>
+<div class="rl"><p><b>Total revenue</b></p><p class="v">$640</p></div>
+<div class="rl ind"><p>Wages</p><p class="v">($120)</p></div>
+<div class="rl tot"><p>Profit for the week</p><p>$520</p></div>
+<div class="rl note"><p>Owner withdrawal, shown separately</p><p class="v">$85</p></div>
+</div>
+<div class="paper rise d2">
+<h3>Where did the cash go?</h3>
+<div class="rl"><p>Cash, Monday morning</p><p class="v">$3,000</p></div>
+<div class="rl ind"><p>Cash in from customers</p><p class="v">$640</p></div>
+<div class="rl ind"><p>Tool kit and tires</p><p class="v">($1,400)</p></div>
+<div class="rl ind"><p>Wages</p><p class="v">($120)</p></div>
+<div class="rl ind"><p>Owner withdrawal</p><p class="v">($85)</p></div>
+<div class="rl tot"><p>Cash, Saturday night</p><p>$2,035</p></div>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[10:20] Step three: communicate. Twelve slips in a shoebox become one page for the bank, answering two questions.
+
+Left side: how did the shop do? Repairs brought in three hundred and ninety dollars, that’s sixty plus a hundred and fifty plus a hundred and eighty. Bike sales were two-fifty. Total revenue, six hundred and forty, the same number you saw in microteach 1.1. Take off the wages and the shop made a profit of five hundred and twenty dollars this week. The owner’s eighty-five dollar withdrawal sits underneath, on its own line.
+
+Right side: where did the cash go? Three thousand on Monday morning. Six-forty came in. Fourteen hundred went on the tool kit and tires, a hundred and twenty on wages and eighty-five to the owner. That leaves two thousand and thirty-five on Saturday night.
+
+Now back to that puzzle. The shop made a profit of five hundred and twenty, yet cash fell by nine hundred and sixty-five. How? Mostly because of the tool kit and tires. That money wasn’t lost. It turned into things the business owns and will use for weeks and years. So profit and cash are not the same thing, and that is one of the most important ideas in this whole course. In week two you’ll see these two halves become proper financial statements.</aside>
+</section>
+<section id="check" class="gold">
+<p class="chip">Your turn</p>
+<h2>Three quick ones. <span class="hl">Pause + try.</span></h2>
+<div class="qs">
+<div class="quiz"><p class="qn">1</p><p class="ask">The owner buys a $40 birthday gift for their sister on the business card. Expense, owner withdrawal, or leave it out?</p><p class="ans fragment">Owner withdrawal, $40. Business cash left, but not for the business.</p></div>
+<div class="quiz"><p class="qn">2</p><p class="ask">Harbour Bikes buys a work stand listed at $400, but pays $340 after a discount. What amount is recorded?</p><p class="ans fragment">$340. Historical cost: what was actually paid.</p></div>
+<div class="quiz"><p class="qn">3</p><p class="ask">The local paper names Harbour Bikes “Marshall’s friendliest shop.” Does it go in the books?</p><p class="ans fragment">No. You can’t put a reliable dollar amount on it.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">SMSU</p></div>
+<aside>[11:45] Your turn. Three quick ones to check you’ve got it. Pause the video and answer all three before I reveal them.
+
+[Pause, then click to reveal each answer.]
+
+Question one, the birthday gift on the business card. It’s an owner withdrawal of forty dollars. Real business cash left, so we record it, but it’s for the owner’s family, not the business. Economic entity.
+
+Question two, the work stand. Three hundred and forty dollars. The list price doesn’t matter. We record what was actually paid. Historical cost.
+
+Question three, “Marshall’s friendliest shop.” Lovely for business, but it stays out. There’s no reliable dollar amount. Monetary unit.
+
+Three out of three? You’re ready for this week’s homework. If you missed one, go back to the microteach for that idea: 1.5 for entity and monetary unit, 1.6 for historical cost.</aside>
+</section>
+<section id="recap" data-transition="fade">
+<p class="chip">That’s a wrap</p>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div class="recap">
+<p class="w rise">Identify.</p>
+<p class="w g rise d1">Record.</p>
+<p class="w rise d2">Communicate.</p>
+</div>
+<p class="next rise d3">Next up · Work-Through 1B: Who uses the numbers, and can they trust them?</p>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 1A</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[12:45] So that’s week one’s summary done. Identify: three questions decide what belongs in the books. Record: log each event in dollars at what it actually cost. Communicate: boil it down to one page someone outside the business can read.
+
+In the next work-through, 1B, we’ll look at who actually reads that page, what each of them wants from it, and why they need to be able to trust it.
+
+See you there.
+
+[Recording note: hold this slide for 20 seconds of silence at the end. YouTube end-screen elements, the next-video link and subscribe button, go in the empty right-hand side.]</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; or click to step &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',next);
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

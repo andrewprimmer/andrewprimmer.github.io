@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 211 Work-Through 14A: Earned $2,000, got $1,582 &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 211 Work-Through 14A: Earned $2,000, got $1,582. A slide-by-slide worked example for ACCT 211 Principles of Accounting I, Week 14.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* Added for 1B and 1C */
+.stamp.wide { width: 270px; font-size: 28px; padding: 4px 12px; }
+.slips.three { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.slips.three .receipt { padding: 26px 30px 30px; gap: 8px; }
+.slips.three .who { font-weight: 900; font-size: 44px; line-height: 1.05; margin: 0; color: var(--brown); }
+.slips.three .what { font-size: 30px; }
+.strips.roomy { gap: 44px; flex: 1; justify-content: center; }
+.strips.roomy .receipt { padding: 24px 28px; }
+.side.plain { background: rgba(58,24,7,0.10); border: 5px solid var(--brown); }
+.side.plain .lbl { color: var(--brown); }
+.side.plain .big { color: var(--brown); }
+.side .sm { font-size: 30px; line-height: 1.35; margin: 0; }
+.move .n.acr { font-size: 130px; }
+.move .n.let { font-size: 200px; }
+.foot-note { font-size: 28px; line-height: 1.35; margin: 0; color: var(--soft); border-left: 6px solid var(--gold); padding-left: 22px; }
+section.gold .foot-note { color: var(--ink); border-left-color: var(--brown); }
+.trio { display: flex; gap: 36px; align-items: stretch; }
+.trio .box { flex: 1; background: var(--brown); padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; }
+.trio .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.trio .v { font-weight: 900; font-size: 120px; line-height: 0.95; color: var(--cream); margin: 0; }
+.trio .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.eq { display: flex; align-items: baseline; gap: 32px; }
+.eq .big { font-weight: 900; font-size: 140px; line-height: 0.9; color: var(--brown); margin: 0; }
+.eq .t { font-size: 34px; line-height: 1.3; color: var(--ink); margin: 0; width: 900px; }
+.ledger.wide td { font-size: 26px; vertical-align: top; padding: 10px 18px; }
+.ledger.wide td:first-child { font-weight: 900; color: var(--brown); }
+.strip .receipt .meta.wide-meta { width: 200px; }
+.ledger.wide td { font-size: 30px; padding: 18px 20px; }
+.ledger.wide th { font-size: 26px; padding: 14px 20px; }
+.side .sm { font-size: 36px; line-height: 1.35; }
+
+/* Added for Week 2 */
+.chain { display: flex; align-items: center; gap: 22px; flex: 1; }
+.chain .lk { flex: 1; background: var(--brown); padding: 30px 30px 34px; display: flex; flex-direction: column; gap: 10px; }
+.chain .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin: 0; }
+.chain .v { font-weight: 900; font-size: 76px; line-height: 0.95; color: var(--cream); margin: 0; }
+.chain .s { font-size: 26px; line-height: 1.3; color: var(--soft); margin: 0; }
+.arw { width: 40px; height: 12px; background: var(--brown); flex: none; position: relative; margin-right: 14px; }
+.arw::after { content: ""; position: absolute; right: -18px; top: -14px; border-left: 22px solid var(--brown); border-top: 20px solid transparent; border-bottom: 20px solid transparent; }
+.rl.head { border-bottom: none; padding-top: 12px; }
+.rl.head p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); }
+.report.tight .paper { padding: 24px 36px; }
+.report.tight .rl { padding: 3px 0; }
+.report.tight .rl p { font-size: 26px; }
+.report.tight .rl.tot { margin-top: 2px; padding-top: 6px; }
+.report.tight .rl.tot p { font-size: 28px; }
+.report .side-note { flex: 0.8; display: flex; flex-direction: column; gap: 22px; justify-content: center; }
+.side-note .body b { color: var(--gold); }
+.op { font-weight: 900; font-size: 110px; line-height: 1; color: var(--brown); margin: 0; align-self: center; }
+.ledger td.note { color: #6F5E52; font-style: italic; font-size: 24px; }
+.stamp.wide.xl { width: 330px; }
+.recap { width: 1664px; }
+.report.big { flex: 1; align-items: center; }
+.report.big .paper { padding: 40px 52px; gap: 6px; }
+.report.big h3 { font-size: 34px; margin-bottom: 16px; }
+.report.big .rl { padding: 12px 0; }
+.report.big .rl p { font-size: 36px; }
+.report.big .rl.tot p { font-size: 42px; }
+.report.big .side-note .body { font-size: 36px; }
+.chain .lk { padding: 40px 32px 46px; gap: 14px; }
+
+/* Added for Week 3 */
+.ledger .c { text-align: center; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger td.cr { padding-left: 70px; }
+.ledger tr.gap td { border-bottom: 4px solid #CDBE95; }
+.ledger.tall td { font-size: 30px; padding: 12px 18px; }
+.ledger.compact td { font-size: 26px; padding: 5px 18px; }
+.taccts { display: flex; gap: 48px; flex: 1; align-items: center; }
+.tacct { flex: 1; background: var(--paper); padding: 28px 36px 32px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.tacct h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); text-align: center; margin: 0 0 10px; }
+.tacct .cols { display: flex; border-top: 5px solid var(--brown); }
+.tacct .col { flex: 1; padding: 10px 20px 0; display: flex; flex-direction: column; gap: 6px; }
+.tacct .col + .col { border-left: 5px solid var(--brown); }
+.tacct .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; color: var(--rust); margin: 0; }
+.tacct .row { display: flex; justify-content: space-between; font-size: 32px; margin: 0; color: var(--ink); }
+.tacct .row.bal { border-top: 3px solid var(--brown); padding-top: 6px; font-weight: 900; color: var(--brown); }
+.tacct .row .n { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.tacct .row .w { color: #6F5E52; font-size: 26px; align-self: center; }
+.dea { display: flex; gap: 60px; flex: 1; align-items: center; }
+.dea .half { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.dea .big { font-weight: 900; font-size: 220px; line-height: 0.85; letter-spacing: 0.04em; color: var(--brown); margin: 0; }
+.dea .lab { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); margin: 0; }
+.dea .lst { font-size: 34px; line-height: 1.4; color: var(--ink); margin: 0; }
+.ledger.compact td { font-size: 26px; padding: 3px 18px; }
+.ledger.compact th { padding: 6px 18px; }
+.ledger.compact .tot td { font-size: 28px; padding-top: 6px; }
+
+/* Added for Week 4 */
+.grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; align-content: center; }
+.grid4 .cell { background: var(--brown); padding: 30px 40px 34px; display: flex; flex-direction: column; gap: 8px; }
+.grid4 .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.grid4 .t { font-weight: 900; font-size: 56px; line-height: 1; color: var(--cream); margin: 0; }
+.grid4 .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.tbpair { display: flex; gap: 40px; align-items: flex-start; flex: 1; }
+.tbpair .paper { flex: 1; }
+.ledger.mid td { font-size: 28px; padding: 8px 18px; }
+.ledger.mid th { font-size: 24px; padding: 8px 18px; }
+.grid4 { grid-auto-rows: 1fr; align-content: stretch; margin-top: 12px; }
+.grid4 .cell { padding: 40px 48px; justify-content: center; gap: 14px; }
+.grid4 .k { font-size: 26px; }
+.grid4 .t { font-size: 72px; }
+.grid4 .s { font-size: 34px; }
+.ledger.xl td { font-size: 34px; padding: 30px 24px; }
+.ledger.xl th { font-size: 26px; padding: 16px 24px; }
+.report.big.snug .paper { padding: 28px 48px; }
+.report.big.snug h3 { margin-bottom: 6px; }
+.report.big.snug .rl { padding: 6px 0; }
+.report.big.snug .rl p { font-size: 32px; }
+.report.big.snug .rl.tot p { font-size: 38px; }
+
+/* Added for Week 5 */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: 1fr; gap: 20px; flex: 1; margin-top: 8px; }
+.steps .st { background: var(--brown); padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
+.steps .st .n { font-weight: 900; font-size: 64px; line-height: 0.9; color: var(--gold); margin: 0; }
+.steps .st .t { font-weight: 900; font-size: 30px; line-height: 1.1; color: var(--cream); margin: 0; }
+.steps .st .s { font-size: 24px; line-height: 1.3; color: var(--soft); margin: 0; }
+.steps .st.wk { background: var(--deep); outline: 3px solid var(--gold); }
+.ledger.ws td { font-size: 24px; padding: 8px 10px; }
+.ledger.ws th { font-size: 24px; padding: 8px 10px; text-align: right; }
+.ledger.ws th.grp { text-align: center; border-left: 3px solid #CDBE95; }
+.ledger.ws td.gl { border-left: 3px solid #CDBE95; }
+.ledger.ws td.hi { background: #F3E7C2; font-weight: 700; }
+.steps .st .t { font-size: 34px; }
+.steps .st .s { font-size: 26px; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="./#week-14">&larr; Work-throughs</a>
+  <span class="wt-title">14A &middot; Earned $2,000, got $1,582</span>
+  <span class="wt-count" aria-live="polite">1 / 7</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-transition="fade">
+<p class="chip rise">ACCT 211 · Week 14 · Work-Through 14A</p>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="width:1020px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h1 class="rise d1">Earned $2,000. <span class="hl">Got $1,582.</span></h1>
+<p class="body rise d2" style="font-size:40px;font-family:'Roboto Slab', Georgia, serif;font-weight:700;color:#D9C48A">Gross pay, net pay and employee withholdings.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:flex-end">
+<div class="receipt tl drop d2" style="width:440px"><p class="meta">GROSS PAY</p><p class="amt">$2,000</p></div>
+<div class="receipt tr drop d3" style="width:440px;margin-right:60px"><p class="meta">NET PAY</p><p class="amt">$1,582</p></div>
+</div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[0:00] Welcome to week fourteen, and work-through 14A.
+
+Harbour Bikes’ lead mechanic worked eighty hours in the last two weeks at twenty-five dollars an hour. That’s two thousand dollars. But the deposit in their bank account is fifteen hundred and eighty-two. Where did the rest go? Today we follow every dollar.
+
+This video goes with microteaches 13.1 and 13.2.</aside>
+</section>
+<section id="plan">
+<p class="chip">The game plan</p>
+<h2>Earned, withheld, <span class="hl">paid.</span></h2>
+<div class="moves">
+<div class="move rise"><p class="n">1</p><p class="verb">Gross</p><p class="txt">What the employee earns.</p><p class="ref">Microteach 13.1</p></div>
+<div class="move rise d1"><p class="n">2</p><p class="verb">Withhold</p><p class="txt">Income tax and FICA.</p><p class="ref">Microteach 13.2</p></div>
+<div class="move rise d2"><p class="n">3</p><p class="verb">Net</p><p class="txt">What lands in the bank.</p><p class="ref">Microteach 13.1</p></div>
+</div>
+<p class="pause rise d3">SEE “PAUSE + TRY”? STOP THE VIDEO AND HAVE A GO</p>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 14A</p><p class="brand">SMSU</p></div>
+<aside>[0:30] Three moves.
+
+First, gross pay: what the employee earns before anything is taken out.
+
+Second, withholdings: income taxes and FICA, taken out of that pay.
+
+Third, net pay: what’s actually deposited.</aside>
+</section>
+<section id="gross" class="gold">
+<p class="chip">Step 1 · Gross</p>
+<h2>Gross pay: <span class="hl">hours × rate</span></h2>
+<div class="trio" style="flex:1;align-items:center">
+<div class="box rise d0"><p class="k">HOURS</p><p class="v">80</p><p class="s">Two weeks, no overtime</p></div>
+<p class="op rise d1">×</p>
+<div class="box rise d1"><p class="k">HOURLY RATE</p><p class="v">$25</p><p class="s">Lead mechanic</p></div>
+<p class="op rise d2">=</p>
+<div class="box rise d2"><p class="k">GROSS PAY</p><p class="v">$2,000</p><p class="s">Before anything comes out</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 14A</p><p class="brand">SMSU</p></div>
+<aside>[1:00] Step one: gross, microteach 13.1.
+
+Gross pay is everything the employee earned in the pay period. For hourly staff, it’s hours worked times the hourly rate: eighty hours times twenty-five dollars, two thousand dollars. Salaried staff earn a fixed amount per period instead.
+
+If the mechanic had worked more than forty hours in a week, federal law, the Fair Labor Standards Act, generally requires overtime at one and a half times the regular rate: thirty-seven fifty an hour. Minnesota has its own overtime rule as well.
+
+Gross pay is what goes on the income statement as wages expense. But it’s not what the mechanic takes home.</aside>
+</section>
+<section id="fica" class="gold">
+<p class="chip">Step 2 · Withhold</p>
+<h2>Two kinds of <span class="hl">withholding</span></h2>
+<div class="vs">
+<div class="side plain rise ">
+<p class="lbl">INCOME TAX</p>
+<p class="big">Tables</p>
+<p class="sm">Federal and Minnesota. Depends on pay and the employee’s W-4.</p>
+</div>
+<div class="side right rise d2">
+<p class="lbl">FICA</p>
+<p class="big">Flat</p>
+<p class="sm">Social Security 6.2% and Medicare 1.45%. Same for everyone.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 14A</p><p class="brand">SMSU</p></div>
+<aside>[1:50] Step two: withhold, microteach 13.2.
+
+The employer must take two kinds of tax out of every paycheck and send them to the government.
+
+Income tax: federal, and for Harbour Bikes, Minnesota. The amount depends on how much the employee earns and what they put on their Form W-4, and comes from the IRS and Minnesota withholding tables or payroll software.
+
+FICA, the Federal Insurance Contributions Act, funds Social Security and Medicare. Its rates are flat: six point two percent for Social Security, up to a yearly wage limit, and one point four five percent for Medicare, with no limit. Together, seven point six five percent.
+
+Employees can also choose voluntary deductions, such as their share of health insurance or retirement savings. Our mechanic has none.</aside>
+</section>
+<section id="net">
+<p class="chip">Step 3 · Net</p>
+<h2>From gross to net: <span class="hl">$418 withheld</span></h2>
+<div class="paper rise">
+<table class="ledger mid">
+<tr><th>Lead mechanic, two weeks</th><th class="r">Amount</th></tr>
+<tr><td>Gross pay (80 hours × $25)</td><td class="r">$2,000</td></tr>
+<tr><td>Federal income tax (from tables)</td><td class="r">(180)</td></tr>
+<tr><td>Minnesota income tax (from tables)</td><td class="r">(85)</td></tr>
+<tr><td>Social Security (6.2%)</td><td class="r">(124)</td></tr>
+<tr><td>Medicare (1.45%)</td><td class="r">(29)</td></tr>
+<tr class="tot"><td>Net pay</td><td class="r">$1,582</td></tr>
+</table>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 14A</p><p class="brand">SMSU</p></div>
+<aside>[2:40] Step three: net, microteach 13.1.
+
+Start with gross pay: two thousand.
+
+Federal income tax from the tables: one hundred and eighty. Minnesota income tax: eighty-five. Those two are illustrative amounts; the real figures depend on the W-4 and the current tables.
+
+Social Security: six point two percent of two thousand, one hundred and twenty-four. Medicare: one point four five percent, twenty-nine.
+
+Total withheld: four hundred and eighteen. Net pay: fifteen hundred and eighty-two. That’s the direct deposit.
+
+The four hundred and eighteen isn’t Harbour Bikes’ money. Like sales tax in week thirteen, the shop is holding it for the government: a current liability until it’s paid over.</aside>
+</section>
+<section id="check" class="gold">
+<p class="chip">Your turn</p>
+<h2>Three quick ones. <span class="hl">Pause + try.</span></h2>
+<div class="qs">
+<div class="quiz"><p class="qn">1</p><p class="ask">40 hours at $20 an hour. Gross pay?</p><p class="ans fragment">$800.</p></div>
+<div class="quiz"><p class="qn">2</p><p class="ask">Social Security withheld on $800?</p><p class="ans fragment">$49.60.</p></div>
+<div class="quiz"><p class="qn">3</p><p class="ask">Gross $800; total withholdings $150. Net pay?</p><p class="ans fragment">$650.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 14A</p><p class="brand">SMSU</p></div>
+<aside>[3:40] Your turn. Pause and try all three.
+
+[Pause, then click to reveal each answer.]
+
+Question one: forty times twenty, eight hundred.
+
+Question two: six point two percent of eight hundred, forty-nine sixty.
+
+Question three: eight hundred minus one hundred and fifty, six hundred and fifty.
+
+If you missed one, rewatch microteaches 13.1 and 13.2.</aside>
+</section>
+<section id="recap" data-transition="fade">
+<p class="chip">That’s a wrap</p>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div class="recap">
+<p class="w rise">Gross: what’s earned.</p>
+<p class="w g rise d1">Less withholdings.</p>
+<p class="w rise d2">Net: what’s paid.</p>
+</div>
+<p class="next rise d3">Next · 14B: The shop’s share</p>
+</div>
+<div class="footer"><p>ACCT 211 · WORK-THROUGH 14A</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[4:20] That’s 14A.
+
+Gross pay is what the employee earns. Income taxes and FICA are withheld, and held as liabilities. Net pay is what’s deposited.
+
+In 14B: the payroll taxes Harbour Bikes pays on top, and the two journal entries for a whole payroll. See you there.
+
+[Recording note: hold this slide for 20 seconds of silence at the end. YouTube end-screen elements go in the empty right-hand side.]</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; or click to step &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',next);
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>
