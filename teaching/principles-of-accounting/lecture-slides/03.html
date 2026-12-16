@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 211 Lecture 3: Analyzing and recording transactions &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 211 Principles of Accounting I, Week 3 lecture slides: Analyzing and recording transactions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 90px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-03.html#lecture">&larr; Week 3</a>
+  <span class="wt-title">Lecture 3 &middot; Analyzing and recording transactions</span>
+  <a href="../slides/ACCT211-Lecture-03.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 32</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 211 · Week 3 · Lecture 3</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:120px">Analyzing and recording <span class="hl">transactions</span></h1>
+<p class="read rise d2"><b>READ</b>Principles of Accounting, Volume 1 (OpenStax), Chapter 3, pp. 115–210</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">BRING YOUR PHONE</p><p class="amt">6 × 2 min</p><p class="what">Six two-minute videos, one QR code each</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>Welcome. Timing: about 2 minutes. Introduce Lecture 3 and remind students to have their phones ready: each topic starts with a two-minute microteach they watch on their own phone. Reading: OpenStax Chapter 3, pp. 115–210.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Apply the accounting equation</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Analyze transactions</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Use debits and credits correctly</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Journalize transactions</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Post to the ledger and T-accounts</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Prepare and interpret a trial balance</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Read the outcomes aloud. Each one matches one microteach and one topic block.</aside>
+</section>
+<section id="s3" class="gold" data-kind="block-card">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Watch the video on your phone</p>
+<p class="c">Expanded teaching and worked examples</p>
+<p class="c">Activity in pairs</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger">
+<tr><th>Segment</th><th>Starts at (min)</th><th>Minutes</th></tr>
+<tr><td class="lab">Welcome, outcomes and warm-up</td><td class="r">0</td><td class="r">8</td></tr>
+<tr><td class="lab">3.1 The accounting equation</td><td class="r">8</td><td class="r">15</td></tr>
+<tr><td class="lab">3.2 Analyzing transactions</td><td class="r">23</td><td class="r">15</td></tr>
+<tr><td class="lab">3.3 Debits and credits</td><td class="r">38</td><td class="r">15</td></tr>
+<tr class="brk"><td class="lab">Break</td><td class="r">53</td><td class="r">10</td></tr>
+<tr><td class="lab">3.4 Journalizing</td><td class="r">63</td><td class="r">15</td></tr>
+<tr><td class="lab">3.5 Posting to the ledger</td><td class="r">78</td><td class="r">15</td></tr>
+<tr><td class="lab">3.6 The trial balance</td><td class="r">93</td><td class="r">15</td></tr>
+<tr><td class="lab">Case study</td><td class="r">108</td><td class="r">10</td></tr>
+<tr><td class="lab">Exam practice and summary</td><td class="r">118</td><td class="r">7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 1 minute. The session runs about 125 minutes. Each topic block is: watch the microteach (3 min), teach the expanded content (8 min), then a short activity (4 min).</aside>
+</section>
+<section id="s4" class="gold" data-kind="warmup-q">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">talk it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">You lend a friend $50. Write down two things that changed for you, and two that changed for your friend.</p></div>
+<div class="ins"><p class="rise d2">Talk with the person next to you for two minutes.</p>
+<p class="rise d3">Be ready to share one answer with the room.</p>
+<p class="rise d4">We&#x27;ll come back to your answers during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Give students two minutes to talk in pairs, then take three or four answers. You: cash down, a receivable up. Friend: cash up, a debt up. Every transaction has two sides, which is today&#x27;s whole lecture.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 3.1 · 1:18</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The accounting <span class="hl">equation</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-1</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:18</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 3.1 (1:18) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-1</aside>
+</section>
+<section id="s6" data-kind="work-card">
+<p class="chip">Work it through</p>
+<h2>Dana opens the <span class="hl">business</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="report" style="flex:1"><div class="paper rise d1">
+<div class="rl"><p>Assets: Cash</p><p class="v fragment">20,000</p></div>
+<div class="rl"><p>Liabilities</p><p class="v fragment">0</p></div>
+<div class="rl"><p>Equity: Larson, Capital</p><p class="v fragment">20,000</p></div>
+<div class="rl"><p>20,000 = 0 + 20,000</p><p class="v fragment">✓</p></div>
+</div></div>
+<div class="checks rise d2"><p class="h">Work it through</p>
+<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Dana Larson puts twenty thousand dollars into a business bank account. Assets go up twenty thousand. Equity goes up twenty thousand. Twenty thousand equals zero plus twenty thousand.</aside>
+</section>
+<section id="s7" data-kind="work-card">
+<p class="chip">Work it through</p>
+<h2>Then she borrows <span class="hl">$5,000</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="report" style="flex:1"><div class="paper rise d1">
+<div class="rl"><p>Assets: Cash</p><p class="v fragment">25,000</p></div>
+<div class="rl"><p>Liabilities: Notes payable</p><p class="v fragment">5,000</p></div>
+<div class="rl"><p>Equity: Larson, Capital</p><p class="v fragment">20,000</p></div>
+<div class="rl"><p>25,000 = 5,000 + 20,000</p><p class="v fragment">✓</p></div>
+</div></div>
+<div class="checks rise d2"><p class="h">Work it through</p>
+<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Next she borrows five thousand from the bank. Cash rises to twenty-five thousand, and a note payable of five thousand appears. Twenty-five thousand equals five thousand plus twenty thousand. Still balanced.</aside>
+</section>
+<section id="s8" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>The accounting <span class="hl">equation</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Show the accounting equation after each: (a) Dana invests $20,000. (b) Borrows $5,000. (c) Buys $3,000 of equipment for cash.</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: (a) 20,000 = 0 + 20,000. (b) 25,000 = 5,000 + 20,000. (c) Still 25,000 = 5,000 + 20,000: cash down 3,000, equipment up 3,000.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 3.2 · 1:20</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Analyzing <span class="hl">transactions</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-2</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:20</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 3.2 (1:20) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-2</aside>
+</section>
+<section id="s10" data-kind="compare">
+<p class="chip">At a glance</p>
+<h2>Buy supplies for cash, <span class="hl">$600</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger huge">
+<tr><th></th><th>Account</th><th>Effect</th></tr>
+<tr><td class="lab">Asset</td><td>Supplies</td><td class="r">+600</td></tr>
+<tr><td class="lab">Asset</td><td>Cash</td><td class="r">−600</td></tr>
+<tr><td class="lab">Total</td><td>Assets</td><td>No change</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Redwood River buys six hundred dollars of supplies for cash. Supplies go up six hundred, cash goes down six hundred. Both are assets, so total assets don&#x27;t change at all.</aside>
+</section>
+<section id="s11" data-kind="compare">
+<p class="chip">At a glance</p>
+<h2 class="sm">Repair a tractor on account, <span class="hl">$1,500</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger huge">
+<tr><th></th><th>Account</th><th>Effect</th></tr>
+<tr><td class="lab">Asset</td><td>Accounts receivable</td><td class="r">+1,500</td></tr>
+<tr><td class="lab">Equity</td><td>Service revenue</td><td class="r">+1,500</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Next it repairs a farmer&#x27;s tractor and bills fifteen hundred dollars, to be paid later. Accounts receivable, an asset, goes up fifteen hundred. Service revenue goes up fifteen hundred, which increases equity. Both sides rise together.</aside>
+</section>
+<section id="s12" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Analyzing <span class="hl">transactions</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Analyze: Redwood River bills a customer $900 for repairs, to be paid next month. Which accounts, up or down, and is the equation still balanced?</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: Accounts receivable up 900 (asset); service revenue up 900 (equity). Both sides up 900.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 3.3 · 1:12</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Debits and <span class="hl">credits</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-3</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:12</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 3.3 (1:12) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-3</aside>
+</section>
+<section id="s14" data-kind="key-card">
+<p class="chip">Key Idea</p>
+<h2>Debits and <span class="hl">credits</span></h2>
+<div class="def">
+<div class="paper rise d1"><p class="lbl">KEY IDEA</p><p class="term" style="font-size:72px">Debit = left · Credit = right</p></div>
+<p class="exp rise d2">Every entry has equal debits and credits</p>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: A debit is an entry on the left side of an account. A credit is an entry on the right. Every transaction is recorded with equal debits and credits, so the books always balance.</aside>
+</section>
+<section id="s15" data-kind="compare">
+<p class="chip">At a glance</p>
+<h2>The <span class="hl">rules</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger big">
+<tr><th></th><th>Increase</th><th>Decrease</th></tr>
+<tr><td class="lab">Assets</td><td>Debit</td><td>Credit</td></tr>
+<tr><td class="lab">Withdrawals</td><td>Debit</td><td>Credit</td></tr>
+<tr><td class="lab">Expenses</td><td>Debit</td><td>Credit</td></tr>
+<tr><td class="lab">Liabilities</td><td>Credit</td><td>Debit</td></tr>
+<tr><td class="lab">Owner&#x27;s capital</td><td>Credit</td><td>Debit</td></tr>
+<tr><td class="lab">Revenues</td><td>Credit</td><td>Debit</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Here are the rules. Assets, withdrawals and expenses increase with a debit and decrease with a credit. Liabilities, owner&#x27;s capital and revenues are the opposite: they increase with a credit and decrease with a debit.</aside>
+</section>
+<section id="s16" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Debits and <span class="hl">credits</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Debit or credit to increase: Supplies, Unearned revenue, Larson, Withdrawals, Rent expense, Notes payable.</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: Debit, credit, debit, debit, credit.</aside>
+</section>
+<section id="s17" data-kind="micro">
+<p class="chip">Microteach 3.4 · 1:21</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Journalizing</h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-4</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-17.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:21</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 3.4 (1:21) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-4</aside>
+</section>
+<section id="s18" data-kind="rule-card">
+<p class="chip">June 1</p>
+<h2>Dana <span class="hl">invests</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="flex:1">
+<div class="paper tb rise d1"><table class="ledger big">
+<tr><th>Account</th><th class=r>Debit</th><th class=r>Credit</th></tr>
+<tr><td>Cash</td><td class="r">20,000</td><td class="r"></td></tr>
+<tr><td class="ind">Larson, Capital</td><td class="r"></td><td class="r">20,000</td></tr>
+</table></div>
+<p class="cap rise d2">Owner invested cash in the business.</p>
+</div>
+<div class="checks rise d2"><p class="h">Check</p>
+<p class="c">Debits = credits</p>
+<p class="c">Debits first; credits indented</p>
+<p class="c">Each account on the right side</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: June first. Dana invests twenty thousand dollars. Debit cash twenty thousand, because an asset increased. Credit Larson, Capital twenty thousand, because equity increased.</aside>
+</section>
+<section id="s19" data-kind="rule-card">
+<p class="chip">June 5</p>
+<h2>Repair on <span class="hl">account</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="flex:1">
+<div class="paper tb rise d1"><table class="ledger big">
+<tr><th>Account</th><th class=r>Debit</th><th class=r>Credit</th></tr>
+<tr><td>Accounts receivable</td><td class="r">1,500</td><td class="r"></td></tr>
+<tr><td class="ind">Service revenue</td><td class="r"></td><td class="r">1,500</td></tr>
+</table></div>
+<p class="cap rise d2">Repaired tractor for Hansen Family Farms; billed on account.</p>
+</div>
+<div class="checks rise d2"><p class="h">Check</p>
+<p class="c">Debits = credits</p>
+<p class="c">Debits first; credits indented</p>
+<p class="c">Each account on the right side</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: June fifth. Redwood River repairs a tractor for Hansen Family Farms and bills fifteen hundred. Debit accounts receivable, credit service revenue.</aside>
+</section>
+<section id="s20" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Journalizing</h2>
+<div class="paper prompt rise d1" style="font-size:40px">Journalize: Redwood River pays $750 rent for June.</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: Dr Rent expense 750; Cr Cash 750.</aside>
+</section>
+<section id="s21" data-kind="micro">
+<p class="chip">Microteach 3.5 · 1:15</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Posting to the <span class="hl">ledger</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-5</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-21.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:15</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 3.5 (1:15) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-5</aside>
+</section>
+<section id="s22" data-kind="key-card">
+<p class="chip">Definition</p>
+<h2>Posting to the <span class="hl">ledger</span></h2>
+<div class="def">
+<div class="paper rise d1"><p class="lbl">DEFINITION</p><p class="term" style="font-size:96px">The general ledger</p></div>
+<p class="exp rise d2">Every account, with all its entries and its running balance</p>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: The general ledger holds every account the business uses, each with all of its debits, credits and its current balance. Copying journal amounts into the ledger is called posting.</aside>
+</section>
+<section id="s23" data-kind="tacct">
+<p class="chip">Post it</p>
+<h2>Posting June&#x27;s cash <span class="hl">entries</span></h2>
+<div class="row" style="justify-content:center">
+<div class="paper tacct rise d1"><p class="nm">Cash</p><div class="tt"><div><p>20,000</p><p>1,500</p></div><div><p>3,000</p><p>900</p></div></div><p class="bal fragment">Balance 17,600 Dr</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Let&#x27;s post Redwood River&#x27;s cash entries. Debit twenty thousand from Dana&#x27;s investment. Credit three thousand for the equipment. Credit nine hundred for wages. Debit fifteen hundred when Hansen Family Farms pays. Total debits twenty-one five, total credits three nine, leaving a debit balance of seventeen thousand six hundred.</aside>
+</section>
+<section id="s24" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Posting to the <span class="hl">ledger</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Post to T-accounts: Cash begins at $4,000. Debits: 1,200. Credits: 750, 900. What&#x27;s the balance?</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: 4,000 + 1,200 − 1,650 = 3,550 debit.</aside>
+</section>
+<section id="s25" data-kind="micro">
+<p class="chip">Microteach 3.6 · 1:10</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The trial <span class="hl">balance</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-6</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-25.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:10</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 3.6 (1:10) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#video-3-6</aside>
+</section>
+<section id="s26" data-kind="work-card">
+<p class="chip">Redwood River</p>
+<h2>June <span class="hl">30</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="report" style="flex:1"><div class="paper rise d1">
+<div class="rl"><p>Cash</p><p class="v fragment">17,600 Dr</p></div>
+<div class="rl"><p>Accounts receivable</p><p class="v fragment">2,400 Dr</p></div>
+<div class="rl"><p>Equipment</p><p class="v fragment">8,000 Dr</p></div>
+<div class="rl"><p>Notes payable</p><p class="v fragment">5,000 Cr</p></div>
+<div class="rl"><p>Larson, Capital</p><p class="v fragment">20,000 Cr</p></div>
+<div class="rl"><p>Service revenue</p><p class="v fragment">3,900 Cr</p></div>
+<div class="rl"><p>Wages expense</p><p class="v fragment">900 Dr</p></div>
+<div class="rl tot"><p>Totals</p><p class="v fragment">28,900 = 28,900</p></div>
+</div></div>
+<div class="checks rise d2"><p class="h">Work it through</p>
+<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Here&#x27;s Redwood River&#x27;s trial balance. Cash, receivables, equipment and wages expense on the debit side. Notes payable, capital and service revenue on the credit side. Both columns total twenty-eight thousand nine hundred.</aside>
+</section>
+<section id="s27" data-kind="step">
+<p class="chip">Step by step</p>
+<h2>Errors it won&#x27;t <span class="hl">catch</span></h2>
+<div class="moves">
+<div class="move rise d0"><p class="n" style="font-size:150px">1</p><p class="verb long">Entry never recorded at all</p></div>
+<div class="move rise d1"><p class="n" style="font-size:150px">2</p><p class="verb long">Right amount, wrong account</p></div>
+<div class="move rise d2"><p class="n" style="font-size:150px">3</p><p class="verb long">Same wrong amount on both sides</p></div>
+<div class="move rise d3"><p class="n" style="font-size:150px">4</p><p class="verb long">Entry recorded twice</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: But a trial balance that balances isn&#x27;t proof that everything is right. It won&#x27;t catch an entry you forgot completely, a debit posted to the wrong account, the same wrong amount on both sides, or an entry recorded twice.</aside>
+</section>
+<section id="s28" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>The trial <span class="hl">balance</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Your trial balance balances, but net income looks too high. Name two errors that could cause this without unbalancing it.</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: An expense debited to an asset account; revenue recorded twice; an expense entry omitted completely.</aside>
+</section>
+<section id="s29" data-kind="situation">
+<p class="chip">Case study</p>
+<h2>Redwood River&#x27;s first <span class="hl">week</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:36px">Record Redwood River&#x27;s first week. Jun 1: Dana invests $20,000. Jun 2: buys supplies $600 on account. Jun 3: buys equipment $8,000, paying $3,000 cash and signing a note for $5,000. Jun 5: repairs a tractor for $1,500 on account. Jun 6: pays the supplier for the supplies. Jun 7: Dana withdraws $500.</p></div>
+<div class="qs2"><p class="h">In your group</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Journalize each transaction.</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">Post to T-accounts.</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">Prepare a trial balance.</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">Check: does the accounting equation balance?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 10 minutes. Groups of three or four. Give six minutes for discussion, then take one answer per question. Trial balance: Cash 15,900 Dr (20,000 − 3,000 − 600 − 500); AR 1,500; Supplies 600; Equipment 8,000; Withdrawals 500 Dr. Notes payable 5,000; Capital 20,000; Service revenue 1,500. Totals 26,500 = 26,500.</aside>
+</section>
+<section id="s30" class="gold" data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:36px">Journalize: (a) the owner invests $15,000; (b) equipment bought for $6,000 on account; (c) services billed $2,200 on account; (d) wages paid $800.</p><p class="mk">8 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Explain why a trial balance that balances may still contain errors. Give two examples.</p><p class="mk">4 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Model answers:
+Question 1: (a) Dr Cash 15,000, Cr Capital 15,000. (b) Dr Equipment 6,000, Cr Accounts payable 6,000. (c) Dr AR 2,200, Cr Service revenue 2,200. (d) Dr Wages expense 800, Cr Cash 800.
+Question 2: It only proves total debits equal total credits. Omitted entries, wrong accounts, duplicated entries and equal errors on both sides all leave it in balance.</aside>
+</section>
+<section id="s31" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2>Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Assets = liabilities + equity, always</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Every transaction changes at least two accounts</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Debit left, credit right; know the normal balances</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">The journal records events in date order</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">The ledger sorts them by account</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">A balanced trial balance isn&#x27;t proof of accuracy</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 2 minutes. Recap the six ideas, one per microteach.</aside>
+</section>
+<section id="s32" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 3 <span class="hl">exercises</span></h2>
+<ol class="how rise d1">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+<li>Read OpenStax Chapter 3, pp. 115–210.</li>
+<li>Try mission 1 of the Redwood River Books simulator.</li>
+</ol>
+<p class="next rise d2">Next lecture: The adjustment process</p>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-32.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 1 minute. Students complete the lecture&#x27;s exercise set on the course website before next session. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-03.html#practice</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

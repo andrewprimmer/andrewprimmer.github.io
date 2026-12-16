@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 211 Lecture 11: Long-term assets: disposals, natural resources and intangibles &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 211 Principles of Accounting I, Week 12 lecture slides: Long-term assets: disposals, natural resources and intangibles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 90px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-11.html#lecture">&larr; Week 12</a>
+  <span class="wt-title">Lecture 11 &middot; Long-term assets: disposals, natural resources and intangibles</span>
+  <a href="../slides/ACCT211-Lecture-11.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 32</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 211 · Week 12 · Lecture 11</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:96px">Long-term assets: disposals, natural resources and <span class="hl">intangibles</span></h1>
+<p class="read rise d2"><b>READ</b>Principles of Accounting, Volume 1 (OpenStax), Chapter 11, pp. 699–744</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">BRING YOUR PHONE</p><p class="amt">6 × 2 min</p><p class="what">Six two-minute videos, one QR code each</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>Welcome. Timing: about 2 minutes. Introduce Lecture 11 and remind students to have their phones ready: each topic starts with a two-minute microteach they watch on their own phone. Reading: OpenStax Chapter 11, pp. 699–744.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Distinguish capital and revenue expenditures</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Record asset disposals</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Explain and record impairments</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Calculate depletion</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Account for intangible assets</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Report long-term assets and asset turnover</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Read the outcomes aloud. Each one matches one microteach and one topic block.</aside>
+</section>
+<section id="s3" class="gold" data-kind="block-card">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Watch the video on your phone</p>
+<p class="c">Expanded teaching and worked examples</p>
+<p class="c">Activity in pairs</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger">
+<tr><th>Segment</th><th>Starts at (min)</th><th>Minutes</th></tr>
+<tr><td class="lab">Welcome, outcomes and warm-up</td><td class="r">0</td><td class="r">8</td></tr>
+<tr><td class="lab">11.1 Capital versus revenue expenditures</td><td class="r">8</td><td class="r">15</td></tr>
+<tr><td class="lab">11.2 Selling or scrapping an asset</td><td class="r">23</td><td class="r">15</td></tr>
+<tr><td class="lab">11.3 Impairment</td><td class="r">38</td><td class="r">15</td></tr>
+<tr class="brk"><td class="lab">Break</td><td class="r">53</td><td class="r">10</td></tr>
+<tr><td class="lab">11.4 Natural resources and depletion</td><td class="r">63</td><td class="r">15</td></tr>
+<tr><td class="lab">11.5 Intangibles and amortization</td><td class="r">78</td><td class="r">15</td></tr>
+<tr><td class="lab">11.6 Reporting long-term assets</td><td class="r">93</td><td class="r">15</td></tr>
+<tr><td class="lab">Case study</td><td class="r">108</td><td class="r">10</td></tr>
+<tr><td class="lab">Exam practice and summary</td><td class="r">118</td><td class="r">7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 1 minute. The session runs about 125 minutes. Each topic block is: watch the microteach (3 min), teach the expanded content (8 min), then a short activity (4 min).</aside>
+</section>
+<section id="s4" class="gold" data-kind="warmup-q">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">talk it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">You sell your old phone for $150. You paid $900 two years ago. Did you make a gain or a loss? What would an accountant need to know?</p></div>
+<div class="ins"><p class="rise d2">Talk with the person next to you for two minutes.</p>
+<p class="rise d3">Be ready to share one answer with the room.</p>
+<p class="rise d4">We&#x27;ll come back to your answers during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Give students two minutes to talk in pairs, then take three or four answers. It depends on book value: cost less accumulated depreciation. Today: disposals and other long-term asset issues.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 11.1 · 1:21</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Capital versus revenue <span class="hl">expenditures</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-1</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:21</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 11.1 (1:21) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-1</aside>
+</section>
+<section id="s6" data-kind="key-card">
+<p class="chip">Definition</p>
+<h2 class="sm">Capital versus revenue <span class="hl">expenditures</span></h2>
+<div class="def">
+<div class="paper rise d1"><p class="lbl">DEFINITION</p><p class="term" style="font-size:96px">Revenue expenditure</p></div>
+<p class="exp rise d2">Ordinary repairs and maintenance that keep the asset running: expensed</p>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: A revenue expenditure is an ordinary cost that keeps an asset in normal working order: oil changes, tune-ups, new tires. It benefits only the current period, so it&#x27;s expensed right away.</aside>
+</section>
+<section id="s7" data-kind="compare">
+<p class="chip">At a glance</p>
+<h2>The truck&#x27;s two <span class="hl">bills</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger huge">
+<tr><th></th><th>Oil change</th><th>New engine</th></tr>
+<tr><td class="lab">Cost</td><td class="r">120</td><td class="r">6,000</td></tr>
+<tr><td class="lab">Effect</td><td>Keeps it running</td><td>Adds 3 years of life</td></tr>
+<tr><td class="lab">Treatment</td><td>Repairs expense</td><td>Add to asset</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: So the hundred and twenty dollar oil change is repairs expense. The six thousand dollar engine adds three years to the truck&#x27;s life, so it&#x27;s capitalized and depreciated over the new remaining life.</aside>
+</section>
+<section id="s8" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="sm">Capital versus revenue <span class="hl">expenditures</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Capitalize or expense: a new transmission (adds 3 years); an annual inspection; a lift gate added to the truck; washing the fleet.</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: Capitalize; expense; capitalize; expense.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 11.2 · 1:23</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Selling or scrapping an <span class="hl">asset</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-2</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:23</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 11.2 (1:23) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-2</aside>
+</section>
+<section id="s10" data-kind="work-card">
+<p class="chip">Work it through</p>
+<h2>Selling old <span class="hl">equipment</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="report" style="flex:1"><div class="paper rise d1">
+<div class="rl"><p>Cost</p><p class="v fragment">8,000</p></div>
+<div class="rl"><p>Accumulated depreciation (up to date)</p><p class="v fragment neg">(4,000)</p></div>
+<div class="rl"><p>Book value</p><p class="v fragment">4,000</p></div>
+<div class="rl"><p>Sold for</p><p class="v fragment">3,500</p></div>
+<div class="rl"><p>Loss on sale</p><p class="v fragment neg">(500)</p></div>
+</div></div>
+<div class="checks rise d2"><p class="h">Work it through</p>
+<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Redwood River sells equipment that cost eight thousand, with four thousand of accumulated depreciation, so a book value of four thousand. It sells for thirty-five hundred. That&#x27;s a five hundred dollar loss.</aside>
+</section>
+<section id="s11" data-kind="rule-card">
+<p class="chip">Journal entry</p>
+<h2>Record the <span class="hl">sale</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="flex:1">
+<div class="paper tb rise d1"><table class="ledger big">
+<tr><th>Account</th><th class=r>Debit</th><th class=r>Credit</th></tr>
+<tr><td>Cash</td><td class="r">3,500</td><td class="r"></td></tr>
+<tr><td>Accumulated depreciation</td><td class="r">4,000</td><td class="r"></td></tr>
+<tr><td>Loss on sale of equipment</td><td class="r">500</td><td class="r"></td></tr>
+<tr><td class="ind">Equipment</td><td class="r"></td><td class="r">8,000</td></tr>
+</table></div>
+</div>
+<div class="checks rise d2"><p class="h">Check</p>
+<p class="c">Debits = credits</p>
+<p class="c">Debits first; credits indented</p>
+<p class="c">Each account on the right side</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Debit cash thirty-five hundred. Debit accumulated depreciation four thousand to remove it. Debit loss on sale five hundred. Credit equipment eight thousand.</aside>
+</section>
+<section id="s12" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Selling or scrapping an <span class="hl">asset</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Cost $12,000; accumulated depreciation $9,000 after updating; sold for $2,000. Journalize.</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: Dr Cash 2,000, Dr Accumulated depreciation 9,000, Dr Loss 1,000; Cr Equipment 12,000.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 11.3 · 1:12</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Impairment</h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-3</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:12</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 11.3 (1:12) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-3</aside>
+</section>
+<section id="s14" data-kind="work-card">
+<p class="chip">Work it through</p>
+<h2>The grain <span class="hl">dryer</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="report" style="flex:1"><div class="paper rise d1">
+<div class="rl"><p>Carrying value</p><p class="v fragment">20,000</p></div>
+<div class="rl"><p>Fair value after flood damage</p><p class="v fragment">12,000</p></div>
+<div class="rl"><p>Impairment loss</p><p class="v fragment">8,000</p></div>
+</div></div>
+<div class="checks rise d2"><p class="h">Work it through</p>
+<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: A spring flood damages Redwood River&#x27;s grain dryer. Its carrying value is twenty thousand, but the future cash it can generate won&#x27;t cover that, and its fair value is now twelve thousand. The impairment loss is eight thousand.</aside>
+</section>
+<section id="s15" data-kind="rule-card">
+<p class="chip">Journal entry</p>
+<h2>Record the <span class="hl">impairment</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="flex:1">
+<div class="paper tb rise d1"><table class="ledger big">
+<tr><th>Account</th><th class=r>Debit</th><th class=r>Credit</th></tr>
+<tr><td>Impairment loss</td><td class="r">8,000</td><td class="r"></td></tr>
+<tr><td class="ind">Accumulated depreciation · equipment</td><td class="r"></td><td class="r">8,000</td></tr>
+</table></div>
+<p class="cap rise d2">Future depreciation is based on the new 12,000 value.</p>
+</div>
+<div class="checks rise d2"><p class="h">Check</p>
+<p class="c">Debits = credits</p>
+<p class="c">Debits first; credits indented</p>
+<p class="c">Each account on the right side</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Debit impairment loss eight thousand and credit accumulated depreciation. Future depreciation is then based on the new, lower value. Under US GAAP, the loss can&#x27;t be reversed if the value later recovers.</aside>
+</section>
+<section id="s16" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Impairment</h2>
+<div class="paper prompt rise d1" style="font-size:40px">A machine&#x27;s carrying value is $40,000; future cash flows are $32,000; fair value is $25,000. Is it impaired? By how much?</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: Yes: cash flows can&#x27;t recover the carrying value. Write down to fair value: 15,000 loss.</aside>
+</section>
+<section id="s17" data-kind="micro">
+<p class="chip">Microteach 11.4 · 1:14</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Natural resources and <span class="hl">depletion</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-4</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-17.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:14</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 11.4 (1:14) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-4</aside>
+</section>
+<section id="s18" data-kind="key-card">
+<p class="chip">Definition</p>
+<h2 class="sm">Natural resources and <span class="hl">depletion</span></h2>
+<div class="def">
+<div class="paper rise d1"><p class="lbl">DEFINITION</p><p class="term" style="font-size:96px">Natural resources</p></div>
+<p class="exp rise d2">Timber, minerals, oil and gas, gravel: assets used up as they are extracted</p>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Natural resources, like timber, minerals, oil and gas, are long-term assets that are physically used up as they&#x27;re extracted. Spreading their cost is called depletion.</aside>
+</section>
+<section id="s19" data-kind="rule-card">
+<p class="chip">Journal entry</p>
+<h2>Record <span class="hl">depletion</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="flex:1">
+<div class="paper tb rise d1"><table class="ledger big">
+<tr><th>Account</th><th class=r>Debit</th><th class=r>Credit</th></tr>
+<tr><td>Gravel inventory</td><td class="r">60,000</td><td class="r"></td></tr>
+<tr><td class="ind">Accumulated depletion</td><td class="r"></td><td class="r">60,000</td></tr>
+</table></div>
+<p class="cap rise d2">Becomes cost of goods sold when the gravel is sold.</p>
+</div>
+<div class="checks rise d2"><p class="h">Check</p>
+<p class="c">Debits = credits</p>
+<p class="c">Debits first; credits indented</p>
+<p class="c">Each account on the right side</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Depletion is first added to the cost of the gravel inventory. Debit inventory sixty thousand, credit accumulated depletion. When the gravel is sold, that cost becomes cost of goods sold.</aside>
+</section>
+<section id="s20" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="sm">Natural resources and <span class="hl">depletion</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">A timber tract cost $800,000, residual land value $100,000, 350,000 board feet. 60,000 board feet are cut. Depletion?</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: 700,000 ÷ 350,000 = 2 a foot; 120,000.</aside>
+</section>
+<section id="s21" data-kind="micro">
+<p class="chip">Microteach 11.5 · 1:27</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Intangibles and <span class="hl">amortization</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-5</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-21.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:27</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 11.5 (1:27) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-5</aside>
+</section>
+<section id="s22" data-kind="item">
+<p class="chip">Key ideas</p>
+<h2>Common <span class="hl">intangibles</span></h2>
+<div class="pts two">
+<div class="pt rise d0"><p class="n">1</p><p class="t"><b>Patents:</b> 20 years from filing</p></div>
+<div class="pt rise d1"><p class="n">2</p><p class="t"><b>Copyrights:</b> author&#x27;s life + 70 years</p></div>
+<div class="pt rise d2"><p class="n">3</p><p class="t"><b>Trademarks:</b> renewable indefinitely</p></div>
+<div class="pt rise d3"><p class="n">4</p><p class="t">Franchises and licenses</p></div>
+<div class="pt rise d4"><p class="n">5</p><p class="t">Goodwill</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Patents give exclusive rights to an invention, for twenty years from filing. Copyrights protect creative work, for the author&#x27;s life plus seventy years. Trademarks protect names and logos and can be renewed indefinitely. Then there are franchises and licenses, and goodwill.</aside>
+</section>
+<section id="s23" data-kind="rule-card">
+<p class="chip">Journal entry</p>
+<h2>Amortize a <span class="hl">patent</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="flex:1">
+<div class="paper tb rise d1"><table class="ledger big">
+<tr><th>Account</th><th class=r>Debit</th><th class=r>Credit</th></tr>
+<tr><td>Amortization expense</td><td class="r">3,000</td><td class="r"></td></tr>
+<tr><td class="ind">Patent</td><td class="r"></td><td class="r">3,000</td></tr>
+</table></div>
+<p class="cap rise d2">Bought for 30,000; useful for 10 years.</p>
+</div>
+<div class="checks rise d2"><p class="h">Check</p>
+<p class="c">Debits = credits</p>
+<p class="c">Debits first; credits indented</p>
+<p class="c">Each account on the right side</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Intangibles with a limited life are amortized, usually straight-line, over the shorter of their legal or useful life. Redwood River buys a patent on a feed mixer for thirty thousand, useful for ten years. Debit amortization expense three thousand a year. Credit the patent directly; no accumulated account is usually needed.</aside>
+</section>
+<section id="s24" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Intangibles and <span class="hl">amortization</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">A patent bought for $45,000 has 15 years of legal life but 9 years of useful life. Annual amortization? What about goodwill of $200,000?</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: 45,000 ÷ 9 = 5,000. Goodwill is not amortized by public companies; it&#x27;s tested for impairment.</aside>
+</section>
+<section id="s25" data-kind="micro">
+<p class="chip">Microteach 11.6 · 1:19</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Reporting long-term <span class="hl">assets</span></h2>
+<p class="next rise d1">Watch it on your phone</p>
+<ol class="how rise d2">
+<li>Scan the code with your phone camera.</li>
+<li>Watch the video. Use headphones or keep the sound low.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-6</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-25.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1:19</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 3 minutes. Students scan the code and watch microteach 11.6 (1:19) on their phones. Ask them to answer the video&#x27;s quick-check question before the reveal. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#video-11-6</aside>
+</section>
+<section id="s26" data-kind="work-card">
+<p class="chip">Work it through</p>
+<h2>Balance sheet <span class="hl">presentation</span></h2>
+<div class="row" style="align-items:flex-start">
+<div class="report" style="flex:1"><div class="paper rise d1">
+<div class="rl"><p>Property, plant and equipment</p><p class="v fragment">61,000</p></div>
+<div class="rl ind"><p>Less: Accumulated depreciation</p><p class="v fragment neg">(21,000)</p></div>
+<div class="rl"><p>Net PP&amp;E</p><p class="v fragment">40,000</p></div>
+<div class="rl"><p>Natural resources, net</p><p class="v fragment">440,000</p></div>
+<div class="rl"><p>Intangible assets, net</p><p class="v fragment">27,000</p></div>
+</div></div>
+<div class="checks rise d2"><p class="h">Work it through</p>
+<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: Property, plant and equipment is shown at cost, less accumulated depreciation, to give a net figure. Natural resources and intangibles are shown separately, net of depletion and amortization.</aside>
+</section>
+<section id="s27" data-kind="step">
+<p class="chip">Step by step</p>
+<h2>In the <span class="hl">notes</span></h2>
+<div class="moves">
+<div class="move rise d0"><p class="n" style="font-size:150px">1</p><p class="verb long">Depreciation methods used</p></div>
+<div class="move rise d1"><p class="n" style="font-size:150px">2</p><p class="verb">Useful lives</p></div>
+<div class="move rise d2"><p class="n" style="font-size:150px">3</p><p class="verb long">Major classes of assets</p></div>
+<div class="move rise d3"><p class="n" style="font-size:150px">4</p><p class="verb">Impairments</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Expanded teaching, following the video: The notes to the financial statements disclose the depreciation methods and useful lives used, the major classes of assets, and any impairments, so readers can compare companies that made different choices.</aside>
+</section>
+<section id="s28" class="gold" data-kind="minutes">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">IN PAIRS</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2>Reporting long-term <span class="hl">assets</span></h2>
+<div class="paper prompt rise d1" style="font-size:40px">Net sales $240,000; total assets $180,000 at the start of the year and $220,000 at the end. Asset turnover?</div>
+<p class="pause rise d2">BE READY TO SHARE</p>
+<p class="share rise d3">Write down your answer, compare it with your partner&#x27;s, and agree on one to share with the room.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Suggested answer: 240,000 ÷ 200,000 = 1.2.</aside>
+</section>
+<section id="s29" data-kind="situation">
+<p class="chip">Case study</p>
+<h2>Redwood River trades up</h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:36px">On November 1 Redwood River sells its June shop equipment (cost $8,000, $133 a month depreciation, recorded for June only) for $7,000 and buys a $43,000 delivery truck. In December it pays $120 for an oil change and $2,400 for a refrigerated unit fitted to the truck.</p></div>
+<div class="qs2"><p class="h">In your group</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Bring depreciation up to date and record the sale.</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">Record the truck purchase and the December costs.</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">Which December cost is capitalized, and why?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">Then try mission 7 of Redwood River Books.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 10 minutes. Groups of three or four. Give six minutes for discussion, then take one answer per question. Update 4 months: 532. Book value 7,335; loss 335. Oil change expensed; refrigerated unit capitalized because it adds capacity.</aside>
+</section>
+<section id="s30" class="gold" data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:42px">Distinguish capital and revenue expenditures and explain the effect of misclassifying one.</p><p class="mk">5 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Equipment cost $30,000, accumulated depreciation $18,000. Journalize its sale for (a) $14,000 and (b) $9,000.</p><p class="mk">6 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 4 minutes. Model answers:
+Question 1: Capital expenditures extend life or add capacity and are capitalized; revenue expenditures maintain the asset and are expensed. Capitalizing an expense overstates assets and income now and understates income later.
+Question 2: (a) Dr Cash 14,000, AD 18,000; Cr Equipment 30,000, Gain 2,000. (b) Dr Cash 9,000, AD 18,000, Loss 3,000; Cr Equipment 30,000.</aside>
+</section>
+<section id="s31" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2>Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Capitalize improvements; expense maintenance</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Update depreciation, remove the asset, record gain or loss</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Impairment writes assets down to fair value</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Depletion spreads natural-resource cost by quantity</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Amortize limited-life intangibles; test goodwill</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Asset turnover shows how hard assets work</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 2 minutes. Recap the six ideas, one per microteach.</aside>
+</section>
+<section id="s32" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 11 <span class="hl">exercises</span></h2>
+<ol class="how rise d1">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+<li>Read OpenStax Chapter 11, pp. 699–744.</li>
+<li>Try mission 7 of the Redwood River Books simulator.</li>
+</ol>
+<p class="next rise d2">Next lecture: Current liabilities</p>
+<a class="url" href="https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L11-32.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p></div>
+</div>
+<div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
+<aside>Timing: about 1 minute. Students complete the lecture&#x27;s exercise set on the course website before next session. Link: https://andrewprimmer.com/teaching/principles-of-accounting/lecture-11.html#practice</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>
