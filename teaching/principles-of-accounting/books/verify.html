@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Check a graded report · Redwood River Books &middot; Andrew Primmer</title>
+<title>Check a graded report · ACCT 211 &middot; Andrew Primmer</title>
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="stylesheet" href="books.css">
 <style>
@@ -27,7 +27,7 @@
     <header class="page-header">
       <div class="page-eyebrow"><a href="./">Redwood River Books</a> &middot; Instructor</div>
       <h1 class="page-title">Check a graded report</h1>
-      <p class="page-lede">Paste the record line and check code from a student's mission report to confirm the report hasn't been edited.</p>
+      <p class="page-lede">Paste the record line and check code from a student's report (a practice-set mission, a quiz or the bank reconciliation) to confirm it hasn't been edited.</p>
     </header>
     <section class="page-section">
       <form class="vf" id="vf">
@@ -38,7 +38,7 @@
         <button class="rrb-btn" type="submit">Check</button>
       </form>
       <div id="out" aria-live="polite"></div>
-      <p style="color:var(--muted);font-size:.95rem;margin-top:24px">A matching code means the record is the one the simulator produced. It is a deterrent, not proof: the simulator runs in the student's browser, so a determined student could make a matching report. Check that the name is the student's and the completion date is before the deadline.</p>
+      <p style="color:var(--muted);font-size:.95rem;margin-top:24px">A matching code means the record is the one the site produced. It is a deterrent, not proof: everything runs in the student's browser, so a determined student could make a matching report. Check that the name is the student's and the completion date is before the deadline.</p>
     </section>
   </div>
 </main>
@@ -50,18 +50,25 @@
   f.onsubmit = function (e) {
     e.preventDefault();
     var rec = document.getElementById("rec").value, code = document.getElementById("code").value.trim().toUpperCase().replace(/[^0-9A-F]/g, "");
-    var want = RRBGrade.code(rec).replace("-", ""), r = RRBGrade.parse(rec);
-    out.innerHTML = "";
-    var box = el("div", "vr " + (r && code === want ? "ok" : "bad"));
-    if (!r) box.appendChild(el("p", null, "That record isn't in the right form. Copy the whole Record line from the report."));
-    else {
-      box.appendChild(el("p", null, code === want ? "✓ The code matches this record." : "✗ The code does not match this record. The report may have been edited, or a character was copied wrongly."));
-      var dl = el("dl");
+    var want = RRBGrade.code(rec).replace("-", ""), r = RRBGrade.parse(rec), match = code === want;
+    var p = rec.trim().replace(/\s+/g, " ").split("|"), rows = null;
+    function pct(s) { var x = s.split("/"); return s.replace("/", " / ") + " (" + Math.round(x[0] / x[1] * 100) + "%)"; }
+    if (r) {
       var first = r.tries.filter(function (x) { return x === "0"; }).length, sk = r.tries.filter(function (x) { return x === "S"; }).length;
-      [["Student", r.name], ["Mission", String(r.mission)], ["Score", RRBGrade.fmtPts(r.points) + " / " + r.total + " (" + Math.round(r.points / r.total * 100) + "%)"],
-       ["Right first time", first + " of " + r.total + (sk ? " · skipped " + sk : "")], ["Attempt", String(r.attempt)], ["Completed (UTC)", r.at]].forEach(function (x) {
-        dl.appendChild(el("dt", null, x[0])); dl.appendChild(el("dd", null, x[1]));
-      });
+      rows = [["Assessment", "Practice set, mission " + r.mission], ["Student", r.name], ["Score", RRBGrade.fmtPts(r.points) + " / " + r.total + " (" + Math.round(r.points / r.total * 100) + "%)"],
+       ["Right first time", first + " of " + r.total + (sk ? " · skipped " + sk : "")], ["Attempt", String(r.attempt)], ["Completed (UTC)", r.at]];
+    } else if (p.length === 6 && /^Q\d$/.test(p[0]) && /^\d+\/\d+$/.test(p[4])) {
+      rows = [["Assessment", "Quiz " + p[0].slice(1)], ["Student", p[1]], ["Score", pct(p[4])], ["Started (UTC)", p[2]], ["Time used", p[3].replace("auto", "(time ran out)")], ["By question", p[5].split("").map(function (b, i) { return (i + 1) + (b === "1" ? "✓" : "✗"); }).join(" ")]];
+    } else if (p.length === 5 && p[0] === "BR" && /^\d+\/\d+$/.test(p[3])) {
+      rows = [["Assessment", "Bank reconciliation"], ["Student", p[1]], ["Score", pct(p[3])], ["Submitted (UTC)", p[2]], ["By item", p[4]]];
+    }
+    out.innerHTML = "";
+    var box = el("div", "vr " + (rows && match ? "ok" : "bad"));
+    if (!rows) box.appendChild(el("p", null, "That record isn't in the right form. Copy the whole Record line from the report."));
+    else {
+      box.appendChild(el("p", null, match ? "✓ The code matches this record." : "✗ The code does not match this record. The report may have been edited, or a character was copied wrongly."));
+      var dl = el("dl");
+      rows.forEach(function (x) { dl.appendChild(el("dt", null, x[0])); dl.appendChild(el("dd", null, x[1])); });
       box.appendChild(dl);
     }
     out.appendChild(box);
