@@ -121,3 +121,6 @@
 .ex-je-row.wrong select,.ex-je-row.wrong input{border-color:#E8A27C}
 .ex-je-row select:focus-visible,.ex-je-row input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (max-width:640px){.ex-je-row{grid-template-columns:minmax(0,1fr) 5.2rem 5.2rem;gap:6px}.ex-je-row select,.ex-je-row input{font-size:.88rem;padding:6px}}
+.lecture-box{margin:22px 0 6px}
+.lecture-box .section-heading{margin-top:0}
+.lecture-box video,.lecture-box iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;background:#000;display:block}
