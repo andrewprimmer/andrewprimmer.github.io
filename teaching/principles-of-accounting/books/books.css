@@ -135,3 +135,38 @@ button{font-family:var(--body);cursor:pointer}
   .rrb-line select,.rrb-line input{font-size:.86rem;padding:6px 5px}
   .rrb-mbtn{font-size:.84rem;padding:8px}
 }
+
+/* graded mode */
+.rrb-mode{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 18px;padding:12px 16px;border:1px solid var(--rule)}
+.rrb-mode.graded{border-color:#E8A27C}
+.rrb-modesw{display:flex}
+.rrb-modebtn{background:none;border:1px solid var(--rule);color:var(--soft);padding:6px 16px;font-family:var(--display);font-size:.95rem}
+.rrb-modebtn+.rrb-modebtn{border-left:0}
+.rrb-modebtn.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.rrb-mode.graded .rrb-modebtn.on{background:#E8A27C;border-color:#E8A27C}
+.rrb-modenote{margin:0;flex:1 1 360px;font-size:.92rem;color:var(--soft)}
+.rrb-name{display:flex;flex-wrap:wrap;align-items:center;gap:8px;flex-basis:100%}
+.rrb-name label{font-size:.92rem}
+.rrb-name input{flex:1 1 220px;max-width:340px;background:rgba(255,255,255,.04);border:1px solid var(--rule);color:var(--ink);padding:7px 10px;font:inherit}
+.rrb-namel{margin:0;flex-basis:100%;font-size:.92rem}
+.rrb-modebtn:focus-visible,.rrb-name input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rrb-report{margin:16px 0 14px;padding:18px 20px;background:#F5F0E4;color:#1E2A36}
+.rrb-report .rrb-kicker{color:#5A4A2A}
+.rrb-rtitle{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:4px 0 12px}
+.rrb-rfacts{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0 0 14px}
+.rrb-rfacts dt{font-weight:700}
+.rrb-rfacts dd{margin:0}
+.rrb-rtab{width:100%;border-collapse:collapse;font-size:.9rem;margin:0 0 12px}
+.rrb-rtab th,.rrb-rtab td{border-bottom:1px solid #C9BFA8;padding:5px 8px;text-align:left}
+.rrb-rtab td.num{text-align:right}
+.rrb-rrec{margin:0 0 4px;font-size:.85rem;overflow-wrap:anywhere}
+.rrb-rrec code{font-family:"Courier New",Courier,monospace}
+.rrb-rcode{font-weight:700;font-size:1.05rem;letter-spacing:.06em}
+.rrb-rhelp{margin:10px 0;font-size:.9rem}
+.rrb-report .rrb-btn{border-color:#1E2A36;color:#1E2A36}
+@media print{
+  body *{visibility:hidden}
+  .rrb-report,.rrb-report *{visibility:visible}
+  .rrb-report{position:absolute;left:0;top:0;width:100%;margin:0;background:#fff;color:#000}
+  .rrb-report .rrb-btn{display:none}
+}

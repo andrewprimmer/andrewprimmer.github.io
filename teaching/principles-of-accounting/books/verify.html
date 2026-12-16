@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Check a graded report · Redwood River Books &middot; Andrew Primmer</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="books.css">
+<style>
+.vf label{display:block;font-weight:700;margin:14px 0 4px}
+.vf textarea,.vf input{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--rule);color:var(--ink);padding:8px 10px;font:1rem "Courier New",Courier,monospace}
+.vf textarea{min-height:4.5em}
+.vf .rrb-btn{margin-top:14px}
+.vr{margin-top:18px;padding:14px 18px;border-left:4px solid var(--rule)}
+.vr.ok{border-color:var(--accent)}
+.vr.bad{border-color:#E8A27C}
+.vr p{margin:0 0 6px}
+.vr dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:8px 0 0}
+.vr dt{font-weight:700}
+.vr dd{margin:0}
+</style>
+</head>
+<body id="top">
+<main class="site-main">
+  <div class="site-narrow">
+    <header class="page-header">
+      <div class="page-eyebrow"><a href="./">Redwood River Books</a> &middot; Instructor</div>
+      <h1 class="page-title">Check a graded report</h1>
+      <p class="page-lede">Paste the record line and check code from a student's mission report to confirm the report hasn't been edited.</p>
+    </header>
+    <section class="page-section">
+      <form class="vf" id="vf">
+        <label for="rec">Record</label>
+        <textarea id="rec" required placeholder="M3|Jane Doe|2027-02-14T18:05Z|A1|8.5/10|0,0,1,0,…"></textarea>
+        <label for="code">Check code</label>
+        <input id="code" required placeholder="XXXXX-XXXXX" autocomplete="off">
+        <button class="rrb-btn" type="submit">Check</button>
+      </form>
+      <div id="out" aria-live="polite"></div>
+      <p style="color:var(--muted);font-size:.95rem;margin-top:24px">A matching code means the record is the one the simulator produced. It is a deterrent, not proof: the simulator runs in the student's browser, so a determined student could make a matching report. Check that the name is the student's and the completion date is before the deadline.</p>
+    </section>
+  </div>
+</main>
+<script src="grade.js"></script>
+<script>
+(function () {
+  var f = document.getElementById("vf"), out = document.getElementById("out");
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  f.onsubmit = function (e) {
+    e.preventDefault();
+    var rec = document.getElementById("rec").value, code = document.getElementById("code").value.trim().toUpperCase().replace(/[^0-9A-F]/g, "");
+    var want = RRBGrade.code(rec).replace("-", ""), r = RRBGrade.parse(rec);
+    out.innerHTML = "";
+    var box = el("div", "vr " + (r && code === want ? "ok" : "bad"));
+    if (!r) box.appendChild(el("p", null, "That record isn't in the right form. Copy the whole Record line from the report."));
+    else {
+      box.appendChild(el("p", null, code === want ? "✓ The code matches this record." : "✗ The code does not match this record. The report may have been edited, or a character was copied wrongly."));
+      var dl = el("dl");
+      var first = r.tries.filter(function (x) { return x === "0"; }).length, sk = r.tries.filter(function (x) { return x === "S"; }).length;
+      [["Student", r.name], ["Mission", String(r.mission)], ["Score", RRBGrade.fmtPts(r.points) + " / " + r.total + " (" + Math.round(r.points / r.total * 100) + "%)"],
+       ["Right first time", first + " of " + r.total + (sk ? " · skipped " + sk : "")], ["Attempt", String(r.attempt)], ["Completed (UTC)", r.at]].forEach(function (x) {
+        dl.appendChild(el("dt", null, x[0])); dl.appendChild(el("dd", null, x[1]));
+      });
+      box.appendChild(dl);
+    }
+    out.appendChild(box);
+  };
+})();
+</script>
+</body>
+</html>

@@ -10,10 +10,23 @@
   var DEBIT_NORMAL = { A: 1, W: 1, XR: 1, X: 1, OX: 1 };
   var KEY = "rrb-acct211-v1";
 
-  /* ---------- state ---------- */
-  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { return null; } }
-  var S = load() || { m: 1, posted: {}, cur: {} };
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  /* ---------- state: practice and graded progress are kept apart ---------- */
+  var KEYG = "rrb-acct211-graded-v1", KEYMODE = "rrb-acct211-mode", G = window.RRBGrade;
+  function load(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
+  var SP = load(KEY) || { m: 1, posted: {}, cur: {} };
+  var SG = load(KEYG) || { m: 1, posted: {}, cur: {}, name: "" };
+  ["tries", "skipped", "att", "fin"].forEach(function (k) { if (!SG[k]) SG[k] = {}; });
+  var GRADED = !!G && (function () { try { return localStorage.getItem(KEYMODE) === "graded"; } catch (e) { return false; } })();
+  var S = GRADED ? SG : SP;
+  function save() { try { localStorage.setItem(GRADED ? KEYG : KEY, JSON.stringify(S)); } catch (e) {} }
+  function setMode(g) {
+    GRADED = g; S = g ? SG : SP;
+    try { localStorage.setItem(KEYMODE, g ? "graded" : "practice"); } catch (e) {}
+    lastPosted = null; render();
+  }
+  /* graded scoring: 1 point right first time, half on the second try, 0 after that or if skipped */
+  function docPoints(d) { if (SG.skipped[d.id]) return 0; var t = SG.tries[d.id] || 0; return t === 0 ? 1 : t === 1 ? 0.5 : 0; }
+  function ptsText(p) { return p === 0.5 ? "½" : String(p); }
   function mission() { return MISSIONS[S.m - 1]; }
 
   /* ---------- helpers ---------- */
@@ -55,6 +68,9 @@
 
   function render() {
     root.innerHTML = "";
+    if (G) root.appendChild(modeBar());
+    var raw = document.getElementById("rrb-reset-all-wrap");
+    if (raw) raw.hidden = GRADED;
     root.appendChild(missionBar());
     var m = mission();
     var brief = el("div", "rrb-brief");
@@ -81,6 +97,40 @@
     var done = docs.every(function (d) { return S.posted[d.id]; });
     if (done) root.appendChild(complete());
     root.appendChild(books());
+  }
+
+  function modeBar() {
+    var box = el("div", "rrb-mode" + (GRADED ? " graded" : ""));
+    var sw = el("div", "rrb-modesw"); sw.setAttribute("role", "group"); sw.setAttribute("aria-label", "Mode");
+    [[false, "Practice"], [true, "Graded"]].forEach(function (o) {
+      var b = el("button", "rrb-modebtn" + (GRADED === o[0] ? " on" : ""), o[1]); b.type = "button";
+      b.setAttribute("aria-pressed", GRADED === o[0] ? "true" : "false");
+      b.onclick = function () { if (GRADED !== o[0]) setMode(o[0]); };
+      sw.appendChild(b);
+    });
+    box.appendChild(sw);
+    if (!GRADED) {
+      box.appendChild(el("p", "rrb-modenote", "Practice mode: try each entry as often as you like, and see the answer after two tries. Switch to Graded mode when you are ready to hand in a mission."));
+      return box;
+    }
+    box.appendChild(el("p", "rrb-modenote", "Graded mode: each entry scores 1 point if it is right first time, ½ on the second try and 0 after that. There is no answer button; after three wrong tries you can skip a document for 0. Finish a mission to get a report to hand in. Use the same browser and device for the whole mission."));
+    if (!SG.name) {
+      var f = el("form", "rrb-name");
+      var lab = el("label", null, "Your full name, as it appears in D2L"), inp = el("input"), go = el("button", "rrb-btn", "Start graded mode");
+      inp.type = "text"; inp.id = "rrb-name-in"; inp.autocomplete = "name"; inp.required = true; lab.htmlFor = "rrb-name-in"; go.type = "submit";
+      f.appendChild(lab); f.appendChild(inp); f.appendChild(go);
+      f.onsubmit = function (e) { e.preventDefault(); var v = inp.value.trim().replace(/\s+/g, " "); if (v.length < 2) return; SG.name = v; save(); render(); };
+      box.appendChild(f);
+    } else {
+      var nl = el("p", "rrb-namel", "Graded as: " + SG.name);
+      if (!Object.keys(SG.posted).length && !Object.keys(SG.att).length && !Object.keys(SG.fin).length) {
+        var ch = el("button", "rrb-link", "change"); ch.type = "button";
+        ch.onclick = function () { SG.name = ""; save(); render(); };
+        nl.appendChild(document.createTextNode(" · ")); nl.appendChild(ch);
+      }
+      box.appendChild(nl);
+    }
+    return box;
   }
 
   function missionBar() {
@@ -157,10 +207,11 @@
   function entryForm(doc, next) {
     var box = el("div", "rrb-entry");
     box.appendChild(el("h3", "rrb-h", "Journal entry · " + doc.date));
+    if (GRADED && !SG.name) { box.appendChild(el("p", "rrb-sub", "Enter your name above to start graded mode.")); return box; }
     if (S.posted[doc.id]) {
       box.appendChild(entryTable(doc.lines));
       var ok = el("div", "rrb-fb ok");
-      ok.appendChild(el("p", "rrb-fb-msg", "Posted."));
+      ok.appendChild(el("p", "rrb-fb-msg", GRADED ? (SG.skipped[doc.id] ? "Skipped: the correct entry is posted, for 0 points." : "Posted: " + ptsText(docPoints(doc)) + (docPoints(doc) === 1 ? " point." : " points.")) : "Posted."));
       ok.appendChild(el("p", null, doc.why));
       box.appendChild(ok);
       if (next) {
@@ -203,7 +254,17 @@
     more.onclick = function () { addLine(); };
     var post = el("button", "rrb-btn", "Post entry"); post.type = "button";
     var show = el("button", "rrb-btn ghost", "Show me the answer"); show.type = "button"; show.hidden = true;
-    acts.appendChild(more); acts.appendChild(post); acts.appendChild(show);
+    var skip = el("button", "rrb-btn ghost", "Skip this document (0 points)"); skip.type = "button";
+    skip.hidden = !(GRADED && (SG.tries[doc.id] || 0) >= 3);
+    acts.appendChild(more); acts.appendChild(post); acts.appendChild(GRADED ? skip : show);
+    if (GRADED) {
+      var gt = SG.tries[doc.id] || 0;
+      if (gt) box.appendChild(el("p", "rrb-sub", "Wrong tries so far: " + gt + ". This entry now scores " + ptsText(gt === 1 ? 0.5 : 0) + "."));
+    }
+    skip.onclick = function () {
+      if (!window.confirm("Skip this document? The correct entry will be posted and shown, and it scores 0.")) return;
+      SG.skipped[doc.id] = true; S.posted[doc.id] = true; lastPosted = doc.id; S.cur[mission().n] = doc.id; save(); render();
+    };
     box.appendChild(acts);
     var fb = el("div", "rrb-fb"); fb.setAttribute("aria-live", "polite"); box.appendChild(fb);
     var tries = 0;
@@ -222,7 +283,12 @@
       fb.className = "rrb-fb";
       fb.appendChild(el("p", "rrb-fb-msg", res.msg));
       (res.bad || []).forEach(function (L) { L.r.classList.add("wrong"); });
-      if (tries >= 2) show.hidden = false;
+      if (GRADED) {
+        if (!res.fmt) { SG.tries[doc.id] = (SG.tries[doc.id] || 0) + 1; save(); }
+        var n = SG.tries[doc.id] || 0;
+        if (n) fb.appendChild(el("p", null, "Wrong tries: " + n + ". This entry now scores " + ptsText(n === 1 ? 0.5 : 0) + "." + (n >= 3 ? " You can keep trying, or skip it." : "")));
+        if (n >= 3) skip.hidden = false;
+      } else if (tries >= 2) show.hidden = false;
     };
     show.onclick = function () {
       while (lines.length) { var L = lines.pop(); rows.removeChild(L.r); }
@@ -241,12 +307,12 @@
     for (var i = 0; i < lines.length; i++) {
       var L = lines[i], a = L.s.value, d = parse(L.d.value), c = parse(L.c.value);
       if (!a && d === null && c === null) continue;
-      if (!a) return { ok: false, msg: "Choose an account for every line that has an amount.", bad: [L] };
-      if (d === null && c === null) return { ok: false, msg: "Enter an amount for " + a + ", in the debit or the credit column.", bad: [L] };
-      if ((d !== null && isNaN(d)) || (c !== null && isNaN(c))) return { ok: false, msg: "Amounts must be numbers.", bad: [L] };
+      if (!a) return { ok: false, msg: "Choose an account for every line that has an amount.", bad: [L], fmt: true };
+      if (d === null && c === null) return { ok: false, msg: "Enter an amount for " + a + ", in the debit or the credit column.", bad: [L], fmt: true };
+      if ((d !== null && isNaN(d)) || (c !== null && isNaN(c))) return { ok: false, msg: "Amounts must be numbers.", bad: [L], fmt: true };
       got[a] = (got[a] || 0) + (d || 0) - (c || 0); td += d || 0; tc += c || 0; used.push(L);
     }
-    if (used.length < 2) return { ok: false, msg: "A journal entry needs at least two lines: something debited and something credited." };
+    if (used.length < 2) return { ok: false, msg: "A journal entry needs at least two lines: something debited and something credited.", fmt: true };
     if (Math.abs(td - tc) > 0.005) return { ok: false, msg: "Debits (" + fmt(td) + ") don't equal credits (" + fmt(tc) + "). Every entry must balance." };
     var want = {}; doc.lines.forEach(function (l) { want[l[0]] = (want[l[0]] || 0) + l[1] - l[2]; });
     function rowsFor(a) { return used.filter(function (L) { return L.s.value === a; }); }
@@ -280,6 +346,10 @@
     var m = mission(), L = ledger(), bal = L.bal;
     var b = el("div", "rrb-complete");
     b.appendChild(el("h3", null, "Mission " + m.n + " complete"));
+    if (GRADED) {
+      if (!SG.fin[m.n]) { SG.fin[m.n] = { at: new Date().toISOString().slice(0, 16) + "Z", name: SG.name, att: SG.att[m.n] || 1 }; save(); }
+      b.appendChild(report(m));
+    }
     var dr = 0, cr = 0; Object.keys(bal).forEach(function (a) { if (bal[a] > 0) dr += bal[a]; else cr -= bal[a]; });
     var ni = netIncome(bal);
     b.appendChild(el("p", null, "Every document is posted. The trial balance totals " + fmt(dr) + " = " + fmt(cr) + ". Net income since the last closing is " + fmt(ni.ni) + "."));
@@ -289,6 +359,42 @@
       b.appendChild(nb);
     } else b.appendChild(el("p", null, "That's the whole year. Look through the statements below: this is Redwood River Supply's first year in numbers."));
     return b;
+  }
+
+  function report(m) {
+    var f = SG.fin[m.n], pts = 0, first = 0, skipped = 0, codes = [];
+    var box = el("div", "rrb-report");
+    box.appendChild(el("p", "rrb-kicker", "ACCT 211 · Redwood River Books · Graded report"));
+    box.appendChild(el("h4", "rrb-rtitle", "Mission " + m.n + ": " + m.title));
+    var t = el("table", "rrb-rtab");
+    var h = el("tr"); ["Document", "Date", "Result", "Points"].forEach(function (x) { h.appendChild(el("th", null, x)); }); t.appendChild(h);
+    m.docs.forEach(function (d, i) {
+      var p = docPoints(d), n = SG.tries[d.id] || 0, sk = !!SG.skipped[d.id];
+      pts += p; if (!sk && n === 0) first++; if (sk) skipped++;
+      codes.push(sk ? "S" : String(n));
+      var tr = el("tr");
+      tr.appendChild(el("td", null, (i + 1) + ". " + d.kind)); tr.appendChild(el("td", null, d.date));
+      tr.appendChild(el("td", null, sk ? "Skipped" : n === 0 ? "Right first time" : "Right after " + n + (n === 1 ? " wrong try" : " wrong tries")));
+      tr.appendChild(el("td", "num", ptsText(p))); t.appendChild(tr);
+    });
+    var total = m.docs.length, rec = G.record(m.n, f.name, f.at, f.att, pts, total, codes);
+    var when = new Date(f.at.replace("Z", ":00Z"));
+    var dl = el("dl", "rrb-rfacts");
+    [["Student", f.name],
+     ["Score", G.fmtPts(pts) + " / " + total + " (" + Math.round(pts / total * 100) + "%)"],
+     ["Right first time", first + " of " + total + (skipped ? " · skipped " + skipped : "")],
+     ["Attempt", String(f.att)],
+     ["Completed", isNaN(when) ? f.at : when.toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })]].forEach(function (r) {
+      dl.appendChild(el("dt", null, r[0])); dl.appendChild(el("dd", null, r[1]));
+    });
+    box.appendChild(dl); box.appendChild(t);
+    var rp = el("p", "rrb-rrec"); rp.appendChild(el("span", null, "Record: ")); rp.appendChild(el("code", null, rec)); box.appendChild(rp);
+    var cp = el("p", "rrb-rrec"); cp.appendChild(el("span", null, "Check code: ")); cp.appendChild(el("code", "rrb-rcode", G.code(rec))); box.appendChild(cp);
+    box.appendChild(el("p", "rrb-rhelp", "Print this report or save it as a PDF, and upload it to this mission's practice-set assignment in D2L."));
+    var pr = el("button", "rrb-btn", "Print or save as PDF"); pr.type = "button";
+    pr.onclick = function () { window.print(); };
+    box.appendChild(pr);
+    return box;
   }
 
   /* ---------- the books: tabs ---------- */
@@ -450,8 +556,17 @@
 
   /* reset controls */
   var resetM = document.getElementById("rrb-reset-mission"), resetAll = document.getElementById("rrb-reset-all");
-  if (resetM) resetM.onclick = function () { mission().docs.forEach(function (d) { delete S.posted[d.id]; }); delete S.cur[S.m]; save(); lastPosted = null; render(); };
-  if (resetAll) resetAll.onclick = function () { S = { m: 1, posted: {}, cur: {} }; save(); lastPosted = null; render(); };
+  if (resetM) resetM.onclick = function () {
+    var m = mission();
+    if (GRADED) {
+      var a = (SG.att[m.n] || 1) + 1;
+      if (!window.confirm("Start mission " + m.n + " again? Your score for it is cleared, and its report will show attempt " + a + ".")) return;
+      SG.att[m.n] = a; delete SG.fin[m.n];
+      m.docs.forEach(function (d) { delete SG.tries[d.id]; delete SG.skipped[d.id]; });
+    }
+    m.docs.forEach(function (d) { delete S.posted[d.id]; }); delete S.cur[S.m]; save(); lastPosted = null; render();
+  };
+  if (resetAll) resetAll.onclick = function () { if (GRADED) return; SP = S = { m: 1, posted: {}, cur: {} }; save(); lastPosted = null; render(); };
 
   render();
 })();
