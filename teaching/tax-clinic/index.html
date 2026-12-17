@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tax Clinic Practice: Minnesota Returns 2026 &middot; Andrew Primmer</title>
+<meta name="description" content="Practise preparing 2026 federal and Minnesota income tax returns for low-income Minnesota residents, as at the free VITA tax clinic where SMSU accounting students volunteer: EIC, child tax credit, Working Family Credit and renter's credit.">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .callout{border-left:3px solid var(--accent);padding:2px 0 2px 20px;margin:24px 0;font-style:italic;color:var(--soft)}
+  .steps{margin:12px 0 0;padding-left:1.3rem}.steps li{margin:.35em 0}
+  #cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:16px}
+  .case-btn{display:grid;grid-template-columns:2rem 1fr;text-align:left;gap:2px 10px;background:none;border:1px solid var(--rule);color:var(--ink);padding:12px 14px;cursor:pointer;font-family:var(--body)}
+  .case-btn:hover,.case-btn:focus-visible{border-color:var(--accent)}
+  .case-btn[aria-pressed="true"]{border-color:var(--ink);outline:1px solid var(--ink);outline-offset:2px}
+  .cb-n{grid-row:span 2;font-family:var(--display);color:var(--accent);font-size:1.3rem}
+  .cb-name{font-family:var(--display);font-size:1.05rem}
+  .cb-tag{font-size:.82rem;color:var(--soft)}
+  .case-btn.done .cb-n::after{content:" ✓";font-size:.9rem}
+  .case-btn.rand{border-style:dashed}
+  #workbench{scroll-margin-top:16px}
+  .bench{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px;align-items:start}
+  @media (max-width:860px){.bench{grid-template-columns:1fr}}
+  .panel{border:1px solid var(--rule);padding:18px 20px}
+  .cl-name{font-family:var(--display);font-weight:400;font-size:1.4rem;margin:0}
+  .cl-tag{margin:2px 0 10px;color:var(--accent);font-size:.9rem}
+  .intake{width:100%;border-collapse:collapse;margin-top:16px;font-size:.9rem}
+  .intake caption{text-align:left;font-family:var(--display);color:var(--accent);padding-bottom:6px}
+  .intake th,.intake td{border-top:1px solid var(--rule);padding:6px 6px 6px 0;vertical-align:top;text-align:left}
+  .intake tbody th{font-weight:400;color:var(--soft);width:34%}
+  .intake thead th{color:var(--soft);font-weight:400;font-size:.8rem;border-top:none}
+  .intake .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .intake .sub{color:var(--soft);font-size:.85rem}
+  .docs td:first-child{color:var(--accent);white-space:nowrap;width:4.5rem}
+  .q-status{border:1px solid var(--rule);padding:10px 14px;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+  .q-status legend{font-family:var(--display);color:var(--accent);padding:0 4px}
+  .q-status label{font-size:.92rem;cursor:pointer}
+  .q-status input{accent-color:var(--accent)}
+  .ret-h{font-family:var(--display);font-weight:400;font-size:1.15rem;margin:20px 0 4px;border-bottom:1px solid var(--ink);padding-bottom:4px}
+  .line{display:grid;grid-template-columns:1fr 8.5rem 1.4rem;gap:10px;align-items:center;border-bottom:1px solid var(--rule);padding:8px 0}
+  .l-lab{font-size:.92rem}
+  @media (max-width:560px){.line{grid-template-columns:1fr 6.6rem 1.1rem;gap:8px}.panel{padding:14px}}
+  .l-form{display:block;font-size:.76rem;color:var(--soft);font-style:italic}
+  .l-in{display:flex;align-items:center;border:1px solid var(--rule);background:rgba(0,0,0,.15)}
+  .l-in:focus-within{border-color:var(--accent)}
+  .dollar{padding:0 4px 0 8px;color:var(--soft)}
+  .l-in input{width:100%;background:none;border:none;color:var(--ink);font:inherit;font-variant-numeric:tabular-nums;padding:7px 8px 7px 0;text-align:right;outline:none}
+  .l-in input.is-ok{color:var(--accent)}
+  .l-in input.is-bad{color:#E8A87C}
+  .mark{font-size:1.05rem;text-align:center}
+  .mark.ok{color:var(--accent)}.mark.bad{color:#E8A87C}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .btn{font-family:var(--display);font-size:1rem;padding:9px 18px;border:1px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer}
+  .btn.ghost{background:none;color:var(--accent)}
+  .btn:hover{filter:brightness(1.08)}
+  .score{margin:16px 0 0;font-size:1rem}
+  #solution{margin-top:28px;border-top:1px solid var(--ink);padding-top:10px}
+  #solution h3{font-family:var(--display);font-weight:400;font-size:1.3rem}
+  .sol-point{font-style:italic;color:var(--soft);border-left:3px solid var(--accent);padding-left:16px}
+  .sol{width:100%;border-collapse:collapse;margin-top:20px;font-size:.92rem}
+  .sol caption{text-align:left;font-family:var(--display);color:var(--accent);font-size:1.05rem;padding-bottom:6px}
+  .sol td{border-top:1px solid var(--rule);padding:7px 8px 7px 0;vertical-align:top}
+  .sol .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;width:7rem}
+  .why{display:block;font-size:.82rem;color:var(--soft);margin-top:2px}
+  .sol-total{margin-top:18px;font-size:1.05rem}
+  details.ref{margin-top:18px;border:1px solid var(--rule);padding:12px 16px}
+  details.ref summary{cursor:pointer;font-family:var(--display);color:var(--accent)}
+  .reftab{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:12px}
+  .reftab th,.reftab td{border-top:1px solid var(--rule);padding:5px 8px 5px 0;text-align:left;vertical-align:top}
+  .reftab th{font-weight:400;color:var(--soft)}
+  .reftab td.n{text-align:right;white-space:nowrap}
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="../../index.html" class="site-wordmark">
+      Andrew Primmer
+      <span class="site-wordmark-sub">Accounting Historian</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../../research.html">Research</a>
+      <a href="../../publications.html">Publications</a>
+      <a href="../../cv.html">CV</a>
+      <a href="../../sources/">Primary Sources</a>
+      <a href="../../teaching/" aria-current="page">Teaching</a>
+      <a href="../../teaching/acca/">ACCA</a>
+      <a href="../../teaching/accounting-information-systems/railway/">Rails &amp; Ledgers</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="site-main">
+  <div class="site-wide" style="max-width:1100px;margin:0 auto;padding:0 20px">
+
+    <header class="page-header">
+      <div class="page-eyebrow"><a href="../">Teaching</a> &middot; Tax clinic</div>
+      <h1 class="page-title">Tax Clinic Practice: Minnesota Returns</h1>
+      <p class="page-lede">Prepare 2026 federal and Minnesota income tax returns for low-income households in and around Marshall, the kind of returns SMSU accounting students complete at the free VITA tax clinic. Read the intake sheet and the documents, fill in the key lines, check your work and study the worked solution.</p>
+    </header>
+
+    <section class="page-section">
+      <h2 class="section-heading">How to use it</h2>
+      <ol class="steps">
+        <li>Pick a client. The six casebook clients each teach one point; the random client gives you a new household every time.</li>
+        <li>Choose the filing status, then work out each line from the documents. Round to whole dollars. Enter an amount owed as a negative number.</li>
+        <li>Press <em>Check my return</em>. Lines marked ✗ need another look. Tax and the EIC are accepted from the tax tables or the exact formula.</li>
+        <li>Open the worked solution to see every figure with its reason, then try a random client.</li>
+      </ol>
+      <div class="callout">Practice only. Every figure is for tax year 2026 (returns filed in 2027), from IRS Revenue Procedure 2025-32 and the Minnesota Department of Revenue’s 2026 inflation-adjusted amounts. At the clinic you will prepare returns in the IRS-provided software and work from Publication 4012 after passing VITA certification; this tool is for learning the logic behind what the software does.</div>
+    </section>
+
+    <section class="page-section">
+      <h2 class="section-heading">Clients</h2>
+      <div id="cases"></div>
+    </section>
+
+    <section class="page-section" id="workbench">
+      <div class="bench">
+        <div class="panel" id="intake"></div>
+        <div>
+          <div class="panel">
+            <div id="form"></div>
+            <div class="actions">
+              <button type="button" class="btn" id="btn-check">Check my return</button>
+              <button type="button" class="btn ghost" id="btn-sol">Show worked solution</button>
+              <button type="button" class="btn ghost" id="btn-clear">Clear</button>
+            </div>
+            <div id="result" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+      <div id="solution" hidden></div>
+
+      <details class="ref">
+        <summary>2026 quick reference</summary>
+        <table class="reftab">
+          <thead><tr><th>Item</th><th>Single</th><th>Head of household</th><th>Married filing jointly</th></tr></thead>
+          <tbody>
+            <tr><td>Federal standard deduction</td><td class="n">$16,100</td><td class="n">$24,150</td><td class="n">$32,200</td></tr>
+            <tr><td>Additional, age 65+ (each)</td><td class="n">$2,050</td><td class="n">$2,050</td><td class="n">$1,650</td></tr>
+            <tr><td>Senior deduction, age 65+ (each, 2025–2028)</td><td class="n">$6,000</td><td class="n">$6,000</td><td class="n">$6,000</td></tr>
+            <tr><td>Federal 10% bracket up to</td><td class="n">$12,400</td><td class="n">$17,700</td><td class="n">$24,800</td></tr>
+            <tr><td>Federal 12% bracket up to</td><td class="n">$50,400</td><td class="n">$67,450</td><td class="n">$100,800</td></tr>
+            <tr><td>Minnesota standard deduction</td><td class="n">$15,300</td><td class="n">$23,000</td><td class="n">$30,600</td></tr>
+            <tr><td>Minnesota 5.35% bracket up to</td><td class="n">$33,310</td><td class="n">$41,010</td><td class="n">$48,700</td></tr>
+            <tr><td>Minnesota 6.8% bracket up to</td><td class="n">$109,430</td><td class="n">$164,800</td><td class="n">$193,480</td></tr>
+            <tr><td>MN child credit / WFC phase-out starts</td><td class="n">$32,680</td><td class="n">$32,680</td><td class="n">$38,770</td></tr>
+          </tbody>
+        </table>
+        <table class="reftab">
+          <thead><tr><th>Earned income credit</th><th>0 children</th><th>1</th><th>2</th><th>3+</th></tr></thead>
+          <tbody>
+            <tr><td>Credit rate / maximum credit</td><td class="n">7.65% / $664</td><td class="n">34% / $4,427</td><td class="n">40% / $7,316</td><td class="n">45% / $8,231</td></tr>
+            <tr><td>Phase-out starts (other / joint)</td><td class="n">$10,860 / $18,140</td><td class="n">$23,890 / $31,160</td><td class="n">$23,890 / $31,160</td><td class="n">$23,890 / $31,160</td></tr>
+            <tr><td>Phase-out rate</td><td class="n">7.65%</td><td class="n">15.98%</td><td class="n">21.06%</td><td class="n">21.06%</td></tr>
+            <tr><td>Phase-out complete (other / joint)</td><td class="n">$19,540 / $26,820</td><td class="n">$51,593 / $58,863</td><td class="n">$58,629 / $65,899</td><td class="n">$62,974 / $70,244</td></tr>
+          </tbody>
+        </table>
+        <table class="reftab">
+          <tbody>
+            <tr><th>Federal child tax credit</th><td>$2,200 per child under 17 with an SSN; up to $1,700 refundable, limited to 15% of earned income over $2,500. Other dependents: $500, not refundable.</td></tr>
+            <tr><th>EIC without a child</th><td>Filer or spouse aged 25–64. Investment income limit $12,200. Phase-out uses the larger of earned income and AGI.</td></tr>
+            <tr><th>Minnesota child tax credit</th><td>$1,800 per qualifying child under 18, refundable.</td></tr>
+            <tr><th>Working Family Credit</th><td>4% of earned income, maximum $388. Without a qualifying child the filer or spouse must be aged 19–64. Combined with the child credit, phased out at 12% of the larger of AGI or earned income over the threshold, child credit first.</td></tr>
+            <tr><th>Minnesota dependent exemption</th><td>$5,300 per dependent.</td></tr>
+            <tr><th>Renter’s credit</th><td>Rent constituting property tax is 17% of rent paid (CRP). Income is AGI less a dependent subtraction ($5,300 × 1.4, 1.3, 1.2, 1.1, 1.0 for the first five dependents). Credit = (17% of rent − table % × income) × (100% − claimant’s share), up to the table maximum; none at income of $79,330 or more.</td></tr>
+          </tbody>
+        </table>
+      </details>
+
+      <p style="margin-top:22px;color:var(--muted);font-size:.9rem">Scope: full-year Minnesota residents with wages, interest, unemployment and Social Security, the standard deduction, and the credits most clinic clients claim. It leaves out itemizing, self-employment, education credits, the dependent care credit, the 65+/disabled renter’s subtraction and the M1PR homeowner refund. Households and employers are fictional. Corrections welcome at <a href="mailto:a.primmer@aston.ac.uk">a.primmer@aston.ac.uk</a>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <span>&copy; Andrew Primmer. All rights reserved.</span>
+    <span>Aston Business School &middot; Aston University</span>
+  </div>
+</footer>
+<script src="clinic.js"></script>
+</body>
+</html>
