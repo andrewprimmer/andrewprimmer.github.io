@@ -11,6 +11,8 @@ Source files for the 84 ACCT 211 microteach videos.
 
 Kokoro v1.0 (open source, via `kokoro-onnx`): a blend of **60% `am_fenrir` and 40% `am_michael`** at **speed 0.95**, US English. Each scene's narration is voiced as one passage, which sounds more natural than voicing it sentence by sentence.
 
+Recorded narration replaces Kokoro for any video that has it: `voice/<id>/01.flac`, `02.flac` … one clip per narration passage in scene order (a quick check's answer is its own passage), mono 24 kHz. Microteach 1.1 uses the author's own voice.
+
 ## Re-render a video after editing its script
 
 ```

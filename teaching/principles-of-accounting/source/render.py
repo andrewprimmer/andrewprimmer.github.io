@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Render ACCT 211 microteach videos in the ACCT 360 house style.
 
-Voice: Kokoro v1.0 (kokoro-onnx), blend 0.6 am_fenrir + 0.4 am_michael, speed 0.95.
+Voice: Kokoro v1.0 (kokoro-onnx), blend 0.6 am_fenrir + 0.4 am_michael, speed 0.95, unless a
+recorded voice exists: voice/<id>/NN.flac (01, 02 ... one per narration passage, in scene order,
+with a quiz's reveal as its own passage). A video with recordings uses them and never calls Kokoro.
 Usage: render.py scripts.json OUTDIR [ids...]
 """
 import json, os, re, subprocess, sys, tempfile, math
@@ -11,7 +13,8 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS, SR = 1080, 1920, 30, 24000
 BG = (12, 25, 44); GOLD = (242, 183, 66); TEAL = (63, 201, 172); CARD = (25, 41, 66)
 WHITE = (244, 246, 250); SOFT = (150, 166, 190); CAPBG = (5, 10, 20); DIM = (70, 84, 108); NAVY = (12, 25, 44)
-FD = "/usr/share/fonts/truetype/google-fonts/ofl/firasans/FiraSans-"
+FD = os.environ.get("FIRA_DIR", "/usr/share/fonts/truetype/google-fonts/ofl/firasans/") + "FiraSans-"
+VOICE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice")
 _fc = {}
 def F(size, w="Bold"):
     k = (size, w)
@@ -34,6 +37,17 @@ def tts(text):
     a = np.abs(y); idx = np.where(a > 0.01)[0]
     if len(idx): y = y[max(0, idx[0] - 600): idx[-1] + 1200]
     return y.astype(np.float32)
+
+def recorded(vid_id, k):
+    """The author's recording of passage k (1-based) of a video, or None."""
+    p = os.path.join(VOICE_DIR, vid_id.replace(".", "-"), f"{k:02d}.flac")
+    if not os.path.exists(p): return None
+    y, sr = sf.read(p, dtype="float32")
+    if y.ndim > 1: y = y.mean(axis=1)
+    assert sr == SR, f"{p}: expected {SR} Hz"
+    a = np.abs(y); idx = np.where(a > 0.02)[0]
+    if len(idx): y = y[max(0, idx[0] - 1200): idx[-1] + 2400]
+    return y
 
 def say_text(s):
     """Text for the voice: spell out symbols the model may misread."""
@@ -272,19 +286,22 @@ GAP_SENT, GAP_SCENE, COUNT = 0.32, 0.55, 3.0
 def render(vid, outdir, work):
     audio = []; t = 0.0
     segs = []  # (start, end, scene_index, caption, reveal, state)
-    scenes = vid["scenes"]
+    scenes = vid["scenes"]; npass = 0
     # expand quiz into question + countdown + reveal
     for si, sc in enumerate(scenes):
         texts = [("say", sc["say"])]
         if sc["type"] == "quiz": texts.append(("reveal", sc["reveal"]))
         scene_start = t; nrev = n_reveal(sc); sent_spans = []
         for kind, txt in texts:
+            npass = npass + 1
             if kind == "reveal":
                 for c in (3, 2, 1):
                     segs.append([t, t + 1.0, si, "", 0, f"count{c}"])
                     audio.append(np.zeros(int(SR * 1.0), np.float32)); t += 1.0
             # voice the whole passage in one go for natural prosody
-            y = tts(say_text(txt)); dur = len(y) / SR
+            y = recorded(vid["id"], npass)
+            if y is None: y = tts(say_text(txt))
+            dur = len(y) / SR
             audio.append(y)
             sents = split_sentences(txt)
             pieces = []  # (chunk, weight)
