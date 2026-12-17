@@ -1,6 +1,6 @@
 """Build the ACCT 211 lecture slide decks as web pages in the work-through style.
 
-Reads slides/ACCT211-Lecture-NN.pptx (the PowerPoint lectures), recognises each
+Reads source/lecture-pptx/ACCT211-Lecture-NN.pptx (the original PowerPoint lectures), recognises each
 slide's type from its shape names, and writes lecture-slides/NN.html plus the QR
 code images in lecture-slides/qr/. The page styling and slide viewer are copied
 from work-throughs/1a.html so the two sets of decks stay identical in look.
@@ -502,7 +502,7 @@ def build_slide(s, kind, L, idx, qrname):
 
 
 def build(L):
-    src = os.path.join(ROOT, 'slides', f'ACCT211-Lecture-{L:02d}.pptx')
+    src = os.path.join(ROOT, 'source', 'lecture-pptx', f'ACCT211-Lecture-{L:02d}.pptx')
     prs = Presentation(src)
     slides = list(prs.slides)
     secs = []
