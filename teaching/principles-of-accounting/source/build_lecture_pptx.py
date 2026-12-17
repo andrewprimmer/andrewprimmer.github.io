@@ -3,7 +3,8 @@
 Reads source/lecture-pptx/ACCT211-Lecture-NN.pptx (the original lectures), uses the
 same slide recognition as build_lecture_decks.py, and writes editable decks to
 slides/ACCT211-Lecture-NN.pptx with the brown and gold look of the web slides.
-Speaker notes and QR codes are carried over; worked figures appear on click.
+Speaker notes come from the recording scripts in source/lecture-scripts/; QR codes are
+carried over, and worked figures appear on click.
 
 Fonts are ones that ship with Microsoft Office (Arial Black, Calibri, Rockwell),
 standing in for the web fonts Titillium Web and Roboto Slab.
@@ -574,7 +575,7 @@ def minutes(d, s, sl):
     text(s, 128, 250, 360, 330, [P((mins, dict(font=HEAD, size=150 if len(mins) == 1 else 120, color=BROWN, spc=-300)), line=0.85)],
          anchor=MSO_ANCHOR.BOTTOM)
     text(s, 128, 590, 360, 50, [P((word.upper(), dict(font=SLAB, size=17, bold=True, color=BROWN)))])
-    text(s, 128, 670, 50 + len(who) * 22, 60, [P((who.upper(), dict(font=HEAD, size=16, color=BROWN, spc=150)), align=PP_ALIGN.CENTER)],
+    text(s, 110, 670, 70 + len(who) * 27, 60, [P((who.upper(), dict(font=HEAD, size=16, color=BROWN, spc=150)), align=PP_ALIGN.CENTER)],
          anchor=MSO_ANCHOR.MIDDLE, line=BROWN, lw=5, rot=-7)
     x, w = 540, 1252
     chip(s, a or 'Activity', x=x, y=190)
@@ -609,7 +610,7 @@ def block_card(d, s, sl):
 def warmup(d, s, sl):
     q = ' '.join(sl.texts[0][1])
     chip(s, 'Warm-up')
-    text(s, 128, 172, 1664, 150, [P(*title_runs(s, 'Before we start: talk it through', 34, n_words=3))])
+    text(s, 128, 172, 1664, 150, [P(*title_runs(s, 'Before we start: think it through', 34, n_words=3))])
     paper(s, 128, 360, 960, 470, rot=-2.2)
     text(s, 128, 360, 960, 470, [
         P(('THINK ABOUT THIS', dict(font=SLAB, size=13, bold=True, color=RUST, spc=120)), after=12),
@@ -700,6 +701,7 @@ def build(L):
     src = Presentation(os.path.join(ROOT, 'source', 'lecture-pptx', f'ACCT211-Lecture-{L:02d}.pptx'))
     d = Deck(L)
     slides = list(src.slides)
+    script = decks.load_script(L)
     for i, x in enumerate(slides, 1):
         sl = S(x)
         kind = sl.kind(i == len(slides))
@@ -709,8 +711,9 @@ def build(L):
         BUILD[kind](d, s, sl)
         if kind != 'cover':
             d.footer(s)
-        if sl.notes:
-            s.notes_slide.notes_text_frame.text = sl.notes
+        notes = script.get(i, sl.notes)
+        if notes:
+            s.notes_slide.notes_text_frame.text = notes
     core = d.prs.core_properties
     core.title = f'ACCT 211 Lecture {L}'
     core.author = 'Andrew Primmer'

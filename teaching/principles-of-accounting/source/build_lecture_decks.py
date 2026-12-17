@@ -1,6 +1,7 @@
 """Build the ACCT 211 lecture slide decks as web pages in the work-through style.
 
-Reads source/lecture-pptx/ACCT211-Lecture-NN.pptx (the original PowerPoint lectures), recognises each
+Reads source/lecture-pptx/ACCT211-Lecture-NN.pptx (the original PowerPoint lectures) and the
+recording scripts in source/lecture-scripts/lecture-NN.txt (the speaker notes), recognises each
 slide's type from its shape names, and writes lecture-slides/NN.html plus the QR
 code images in lecture-slides/qr/. The page styling and slide viewer are copied
 from work-throughs/1a.html so the two sets of decks stay identical in look.
@@ -178,6 +179,35 @@ def num(v):
     return bool(re.match(r'^[\(\-–−+]?[$]?[\d,]+(\.\d+)?\)?%?$', v.strip()))
 
 
+# The course is asynchronous: students watch the recorded lecture alone. The original decks were
+# written for a live room, so their in-room instructions are swapped for solo ones here.
+ASYNC = {
+    'Bring your phone': 'Six microteaches',
+    'Six two-minute videos, one QR code each': 'Pause the lecture to watch each two-minute video',
+    'Watch the video on your phone': 'Pause and watch the microteach',
+    'Activity in pairs': 'Try the activity on your own',
+    'Talk with the person next to you for two minutes.': 'Pause the video and give yourself two minutes.',
+    'Be ready to share one answer with the room.': 'Write your answer down, then press play.',
+    "We'll come back to your answers during the lecture.": "We'll come back to your answer during the lecture.",
+    'Watch it on your phone': 'Pause the lecture and watch it',
+    'Scan the code with your phone camera.': 'Scan the code, or open the link below.',
+    'Watch the video. Use headphones or keep the sound low.': 'Watch the video, then come back and press play.',
+    'In pairs': 'On your own',
+    'Be ready to share': 'Pause and try it',
+    "Write down your answer, compare it with your partner's, and agree on one to share with the room.":
+        'Pause the video and write your answer down. Then press play to check it against mine.',
+    'In your group': 'Your turn',
+}
+
+
+def load_script(L):
+    """Recording script for lecture L: {slide number: text}, from source/lecture-scripts."""
+    path = os.path.join(ROOT, 'source', 'lecture-scripts', f'lecture-{L:02d}.txt')
+    raw = open(path, encoding='utf8').read()
+    return {int(m.group(1)): m.group(2).strip()
+            for m in re.finditer(r'^== Slide (\d+) .*?==\n(.*?)(?=^== Slide |\Z)', raw, re.S | re.M)}
+
+
 def neg(v):
     return v.strip().startswith('(')
 
@@ -200,7 +230,7 @@ class S:
             elif sh.shape_type == 13:
                 self.pic = sh.image
             elif sh.has_text_frame and sh.text_frame.text.strip():
-                lines = [p.text for p in sh.text_frame.paragraphs if p.text.strip()]
+                lines = [ASYNC.get(p.text.strip(), p.text) for p in sh.text_frame.paragraphs if p.text.strip()]
                 if self.title is None and sh.is_placeholder and sh.top < 914400:
                     self.title = '\n'.join(lines)
                 else:
@@ -305,7 +335,7 @@ def build_slide(s, kind, L, idx, qrname):
         q = ' '.join(s.texts[0][1])
         ins = '\n'.join(f'<p class="rise d{i+2}">{e(x)}</p>' for i, x in enumerate(s.texts[1][1]))
         body = f'''<p class="chip">Warm-up</p>
-<h2>Before we start: <span class="hl">talk it through</span></h2>
+<h2>Before we start: <span class="hl">think it through</span></h2>
 <div class="warm">
 <div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">{e(q)}</p></div>
 <div class="ins">{ins}</div>
@@ -505,6 +535,7 @@ def build(L):
     src = os.path.join(ROOT, 'source', 'lecture-pptx', f'ACCT211-Lecture-{L:02d}.pptx')
     prs = Presentation(src)
     slides = list(prs.slides)
+    script = load_script(L)
     secs = []
     title = None
     for i, sl in enumerate(slides, 1):
@@ -523,6 +554,7 @@ def build(L):
         foot = '' if kind == 'cover' else f'\n<div class="footer"><p>ACCT 211 · LECTURE {L}</p><p class="brand">SMSU</p></div>'
         cls = ' class="gold"' if gold else ''
         sid = sid or f's{i}'
+        s.notes = script.get(i, s.notes)
         notes = f'\n<aside>{e(s.notes)}</aside>' if s.notes else ''
         secs.append(f'<section id="{sid}"{cls} data-kind="{kind}">\n{body}{foot}{notes}\n</section>')
     n = len(secs)
