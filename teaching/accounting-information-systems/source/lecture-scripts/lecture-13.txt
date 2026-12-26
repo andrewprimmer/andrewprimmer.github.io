@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 13: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 13: Auditing computerized information systems ==
+Hi everyone, and welcome to Lecture 13 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is auditing computerized information systems.
+
+Imagine that you've been handed the keys to a system that processes four million sales a year, and asked one question: can we trust it? You can't check four million sales by hand. So how do you get to a confident answer? That's what auditors of information systems do, and today you'll see how they do it.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: distinguish the main types of audit and auditor. Two: apply the risk-based audit approach. Three: compare auditing around, through and with the computer. Four: use CAATs and data analytics to test whole populations. Five: explain continuous auditing and monitoring. Six: interpret SOC 1 and SOC 2 reports.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 13.1, Types of audit; 13.2, The risk-based audit approach; 13.3, Auditing around, through and with the computer; 13.4, CAATs and audit data analytics; 13.5, Continuous auditing and monitoring; 13.6, SOC 1 and SOC 2 reports.
+
+There's a break after topic 13.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. An auditor checks 25 invoices out of 2 million and finds no problems. How confident should we be?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. How confident should we be? Not very. Twenty-five invoices out of two million is a tiny fraction. If one invoice in a thousand is wrong, a sample of twenty-five will usually miss it completely, and yet there'd be two thousand bad invoices in there. That's sampling risk. Later today, you'll see how auditors can use analytics to test all two million instead.
+
+== Slide 5 · Microteach 13.1: Types of audit ==
+Now it's time for microteach 13.1, Types of audit. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Types of audit ==
+There are four types of audit, and each answers a different question. A financial audit asks whether the statements are fairly presented, and it's done by an external CPA firm. An information systems audit asks whether the controls in the system work. It's done by IT auditors, who often hold a certification called CISA. An operational audit asks whether something is efficient and effective, and it's usually internal audit. And a compliance audit asks whether laws and rules are being followed, by internal audit or by regulators. When somebody says "we're being audited", don't panic until you've asked which kind. The person looking at whether your warehouse runs well wants something very different from the person looking at your tax return.
+
+== Slide 7 · Internal versus external audit ==
+Internal and external auditors do similar work for different people. Internal auditors are employed by the company. They report to the audit committee, look at risk, controls and operations, and work all year round. External auditors come from an independent CPA firm. They report to shareholders, and give an opinion on the financial statements, and for larger public companies on internal control too. They work to PCAOB or AICPA standards. The word to focus on is independence. An external auditor has to be independent of the company. An internal auditor can't be, fully, because the company pays their salary. That's why they report to the audit committee, and not to the CFO whose work they may be checking.
+
+== Slide 8 · Activity: Which audit? ==
+Your turn. Which type of audit would answer: are our warehouses run efficiently; are our SOX controls working; did we follow HIPAA rules; are the 10-K figures fairly stated?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Are our warehouses run efficiently? That's operational. Are our SOX controls working? That's an information systems audit, along with testing for SOX. Did we follow HIPAA rules? Compliance. HIPAA is the law that protects patient health information. And are the 10-K figures fairly stated? Financial. You can usually spot the type from a key word: efficient, controls, rules, or fairly stated.
+
+== Slide 9 · Microteach 13.2: The risk-based audit approach ==
+Next up is microteach 13.2: The risk-based audit approach. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · The risk-based approach ==
+Auditors don't check everything equally. They follow the risk, in four steps. Threats: what could go wrong? Controls: what should prevent or detect it? Evaluate: is the control well designed, and does it really operate? And compensate: if there's a gap, is there another control that covers it? The third step has two halves, and students often forget the second. Design asks whether the control would work if people did it. Operating effectiveness asks whether they do. A rule that two people must approve every large payment is well designed. If one of them has given the other their password, it isn't operating. You have to test both.
+
+== Slide 11 · Audit evidence ==
+Not all evidence is equal. Inquiry means asking, for example, how invoices get approved. It's the weakest on its own, because people tell you what should happen, or what they think you want to hear. Observation means watching, but people behave differently when an auditor's in the room, and it only shows you that moment. Inspection means examining documents and logs, and that's stronger. And reperformance means doing it again yourself, like redoing a bank reconciliation, and that's the strongest. In practice, you start with inquiry to understand the process, and then move up the table until you have enough. Never stop at "they told me it was done".
+
+== Slide 12 · Activity: Plan the test ==
+Now it's your turn. Plan how you would test the control 'all vendor bank detail changes are approved by a second person'.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's a plan. Start with inquiry: ask the accounts payable team how a change gets made and approved. Then get the complete change log from the ERP. The word complete matters. Take it from the system yourself, rather than from a spreadsheet someone sends you. Choose a sample of changes, or test them all if you can. And for each one, inspect the evidence: who made the change, who approved it, whether they were different people, and whether there's a record of the call to the vendor. If you find a change with no approval, don't stop there. Find out whether any money was sent to that account.
+
+== Slide 13 · Microteach 13.3: Auditing around, through and with the computer ==
+Time for the next video: microteach 13.3, Auditing around, through and with the computer. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Around versus through ==
+There are two ways to audit a system. Auditing around the computer means comparing the inputs with the outputs, and treating everything in between as a black box. If ten invoices go in and the total coming out is right, you assume the processing was right. It's simple, and it doesn't need much IT skill. But you never see how the system works, so you could miss something that only happens with an eleventh invoice. Auditing through the computer means testing the processing itself. It takes more skill, but it confirms that the program does what it should. With today's systems, where an ERP makes most of the decisions, testing around it leaves too much out.
+
+== Slide 15 · Techniques ==
+Here are the techniques. Test data means you create fake transactions, some valid and some deliberately wrong, and see whether the program handles them correctly. An integrated test facility puts a dummy entity, like a fake customer or department, in the live system, so that you can test it while it's really running. You just have to be sure that the fake transactions get removed. Parallel simulation is the reverse. You take real data, run it through your own program, and compare your results with the company's. And auditing with the computer means using software to do the audit work, which is our next topic. To keep the first and third apart: test data uses fake data on their program, and parallel simulation uses real data on your program.
+
+== Slide 16 · Activity: Design test data ==
+Time to try it yourself. Design five test transactions to check a payroll program's controls.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are five. Hours over the limit. An employee number that doesn't exist. A negative pay rate. A missing department code. And one perfectly valid transaction. The program should reject the first four and process the fifth correctly. Did you include a valid one? It's easy to forget, but without it, a program that rejected absolutely everything would pass your test. And write down what you expect to happen before you run it. Otherwise it's tempting to look at the result and decide it's probably fine.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover CAATs and audit data analytics; continuous auditing and monitoring; and SOC 1 and SOC 2 reports.
+
+== Slide 18 · Microteach 13.4: CAATs and audit data analytics ==
+Now it's time for microteach 13.4, CAATs and audit data analytics. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Analytics tests ==
+These six tests can run on every transaction. Duplicates: the same vendor, invoice number and amount. Gaps: missing numbers in a sequence, like a missing check. Benford's law, which looks at leading digits. We'll come to that next. Journal entries posted at weekends, or for round amounts, or by senior people. Matches between vendors and employees. And stratification, which means sorting payments into size bands, so that you can see where the money is. These replace the old question, "is this sample all right?", with a better one, "which of these two million look different from the rest?". The computer finds the unusual ones. Working out why they're unusual is still your job.
+
+== Slide 20 · Benford's law ==
+Benford's law sounds strange, but it works. In many real sets of numbers, like payments or populations, the leading digit is 1 about 30 percent of the time, and 9 less than 5 percent. You might expect each digit to come up equally often. When people invent numbers, that's often what they do, so invented numbers break the pattern. It works on large, natural sets of data. It doesn't work where there's a built-in limit or a fixed price. If everything you sell costs forty-nine dollars, you'll see a lot of fours, and no one's done anything wrong. So a deviation is a reason to look, not proof. Tools like IDEA and Diligent have the test built in, and you can do it in Excel.
+
+== Slide 21 · Activity: Read the results ==
+Your turn. Analytics on 80,000 payments find 37 possible duplicates and a spike of amounts starting with 4. What do you do next?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Start with the thirty-seven possible duplicates. Check each one with the paperwork and the vendor, and recover anything that really was paid twice. Then the spike at four. Drill into those payments, and I'd bet that a lot of them fall between forty-five hundred and five thousand. If approval is needed at five thousand, that suggests people are splitting purchases to stay under the limit. So group them by vendor and by employee, and see who keeps appearing. See how the analytics didn't give you an answer. They took eighty thousand payments and turned them into a short list worth a day of your time.
+
+== Slide 22 · Microteach 13.5: Continuous auditing and monitoring ==
+Next up is microteach 13.5: Continuous auditing and monitoring. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Continuous assurance ==
+Traditional audits look back once a year. Continuous auditing gathers evidence as the transactions happen, often with small programs built into the system, called embedded audit modules. It's run by the auditors. Continuous monitoring looks similar, with automated checks, dashboards and alerts, but it's run by management, and it's part of COSO's monitoring component. The difference is who owns it, and that matters for independence. If internal audit runs a check every day and tells staff to fix what it finds, it has started to become part of the process, and it can't audit itself. So the usual arrangement is that management monitors, and audit checks that the monitoring works.
+
+== Slide 24 · An automated alert ==
+Here's one alert, from start to finish. The rule is that payments over fifty thousand dollars need two approvals. The event is a payment with only one. An alert goes straight to internal audit. And the response is that someone investigates the same day. In an annual audit, that payment might be found eleven months later, if it's found at all, and by then the money's long gone. But the weak link is usually the response. If a rule is too sensitive, it produces hundreds of alerts, and people stop reading them. A good rule goes off rarely, and when it does, it's worth getting up from your desk.
+
+== Slide 25 · Activity: Write the rules ==
+Now it's your turn. Write three continuous monitoring rules for the revenue cycle.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. You could use any three of these. Alert when somebody overrides a credit limit. When a credit memo is over ten thousand dollars. When there's a large sale to a customer who was created in the last seven days. When a price is overridden by more than the tolerance. Or when goods have shipped, but there's no invoice within twenty-four hours. A good rule has a measure and a threshold, so that a computer can decide without asking anybody. "Watch out for strange sales" isn't a rule. "A sale over fifty thousand dollars to a customer less than a week old" is.
+
+== Slide 26 · Microteach 13.6: SOC 1 and SOC 2 reports ==
+Time for the next video: microteach 13.6, SOC 1 and SOC 2 reports. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · SOC reports ==
+We met SOC reports in the payroll lecture. Here's the full picture. SOC 1 covers controls that matter to your financial reporting. It's for customers and their auditors. SOC 2 covers security, availability, processing integrity, confidentiality and privacy. It's shared with customers, usually under a nondisclosure agreement. SOC 3 is a short summary for the public. Then there's the type. Type 1 looks at whether controls are well designed, at a point in time. Type 2 tests whether they worked over a period. So there are two separate questions: which subject, and how deep? If you're auditing financial statements, you'll normally want a SOC 1, Type 2.
+
+== Slide 28 · Reading a SOC report ==
+When you get a SOC report, and they can run to a hundred pages, go to four places. The opinion: is it unqualified, meaning clean, or qualified? The period: does it cover your financial year? The exceptions: which tests failed, and do they matter to you? And the user controls: what does the provider expect you to do? Many companies collect these reports, put them in a folder, and never open them. If that's you, you don't have evidence. You have a folder. The value comes from reading it, and writing down what you did about what you found.
+
+== Slide 29 · Activity: Use the SOC report ==
+Time to try it yourself. Your cloud ERP provider's SOC 1 Type 2 covers January to September. Your year ends December 31. What else do you need?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. There's a gap of three months, October to December, that the report doesn't cover. Ask the provider for a bridge letter, also called a gap letter, which confirms whether anything significant has changed since the report ended. It isn't as strong as an audit report, because it comes from the provider itself. So back it up with your own monitoring of the provider during those months, and make sure that your own user controls operated all the way through to December 31. When the next SOC report comes out, check that it doesn't contradict the letter.
+
+== Slide 30 · Case study: Auditing Meridian Retail ==
+Now for this lecture's case study: Auditing Meridian Retail. Here's the situation. Meridian Retail runs SAP S/4HANA in the cloud and processes 4 million sales a year. Its payroll is outsourced. Last year, internal audit tested 25 invoices and found nothing. This year, a whistleblower claims a buyer has been splitting purchases to avoid approval limits. You lead the IT audit.
+
+There are four questions on screen. First: Which risks would you focus on first? Second: Which analytics would you run? Third: What do you need from the cloud and payroll providers? Fourth: How would you test the buyer allegation?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: I'd focus first on purchasing approvals and the vendor master, because that's where the allegation points. Then access and segregation of duties in SAP, and manual journal entries. Question 2: run payments just under each approval limit, duplicates, matches between vendors and employees, and Benford's law. And run them on every purchase, not on twenty-five invoices. Question 3: from the cloud and payroll providers, get SOC 1 Type 2 reports covering your year, bridge letters for any gap, and the list of user controls. Question 4: for the buyer, pull all of their purchase orders, and sort them by vendor, date and amount. Look for several orders to the same vendor, close together, each just under the limit. Then check the approvals, and who owns those vendors. Keep it confidential, and protect the whistleblower. And remember that it's an allegation. The same evidence that could prove it could also clear them.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Compare auditing around the computer with auditing through the computer, and describe two through-the-computer techniques.
+
+Question 2, for 6 marks: Explain the difference between SOC 1 and SOC 2 reports, and between Type 1 and Type 2.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, around the computer means comparing inputs with outputs and ignoring the processing. Through the computer means testing the processing itself. Then describe two techniques. Test data, where you put valid and invalid transactions through the client's program. And an integrated test facility, or parallel simulation, where you run the client's real data through your own program. Say what each one does, rather than just naming it. For Question 2, take it as two separate comparisons. SOC 1 covers controls relevant to financial reporting, and SOC 2 covers security and the other trust services criteria. Type 1 looks at design at a point in time, and Type 2 looks at operating effectiveness over a period. If you mix the two comparisons together, it's very easy to lose marks.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Audits are financial, systems, operational or compliance. Two: Start from threats, then test the controls. Three: Test through the computer, not just around it. Four: Analytics test whole populations. Five: Continuous auditing finds problems fast. Six: SOC reports give assurance over service providers.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 13. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 13 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 14: Emerging technologies and course review. I'll see you then.

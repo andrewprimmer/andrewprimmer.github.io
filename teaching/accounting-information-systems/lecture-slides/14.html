@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 14: Emerging technologies and course review &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 14 slides: Emerging technologies and course review.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-14.html">&larr; Lecture 14</a>
+  <span class="wt-title">Lecture 14 &middot; Emerging technologies and course review</span>
+  <a href="../slides/ACCT360-Lecture-14.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 14</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:112px">Emerging technologies and course <span class="hl">review</span></h1>
+<p class="read rise d2" style="font-size:36px">RPA, machine learning, generative AI, blockchain and process mining, and a review of the whole course</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 14 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is emerging technologies and course review.
+
+Every few years, someone announces that a new technology will replace accountants. It&#x27;s been said about spreadsheets, about ERP, and now about AI. So for our last lecture, let&#x27;s look at five technologies that really are changing the work, and ask two questions about each. What&#x27;s it good at? And what controls does it need? Then we&#x27;ll pull the whole course together.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Explain RPA and the controls bots need</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Describe how machine learning is used in accounting</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Identify the risks and controls for generative AI</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Evaluate what blockchain means for audit</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Use process mining to find how processes really run</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Connect the course&#x27;s ideas for the final exam</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: explain RPA and the controls bots need. Two: describe how machine learning is used in accounting. Three: identify the risks and controls for generative AI. Four: evaluate what blockchain means for audit. Five: use process mining to find how processes really run. Six: connect the course&#x27;s ideas for the final exam.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>14.1 Robotic process automation</td><td>15</td></tr>
+<tr><td>14.2 AI and machine learning in accounting</td><td>15</td></tr>
+<tr><td>14.3 Generative AI and its controls</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>14.4 Blockchain and distributed ledgers</td><td>15</td></tr>
+<tr><td>14.5 Process mining</td><td>15</td></tr>
+<tr><td>14.6 Course recap: the AIS in 2 minutes</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the plan. It&#x27;s the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 14.1, Robotic process automation; 14.2, AI and machine learning in accounting; 14.3, Generative AI and its controls; 14.4, Blockchain and distributed ledgers; 14.5, Process mining; 14.6, Course recap: the AIS in 2 minutes.
+
+There&#x27;s a break after topic 14.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">Which part of an accountant&#x27;s job do you think AI will change the most in the next five years?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. Which part of an accountant&#x27;s job do you think AI will change the most in the next five years?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You probably said data entry, reconciliations, reports, or testing in an audit. Those are all likely to change a lot, and some already have. But think about what&#x27;s left when the routine work is done by a machine. Someone has to decide whether the answer makes sense, explain it to people, and take responsibility for it. My view is that judgment and controls become more important, not less. See whether you agree by the end.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 14.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Robotic process <span class="hl">automation</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#video-14-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">14.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 14.1, Robotic process automation. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Robotic process <span class="hl">automation</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">What</p><p class="tx">Software bots that mimic clicks and keystrokes</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Best for</p><p class="tx">High-volume, rule-based, stable tasks</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Tools</p><p class="tx">UiPath, Automation Anywhere, Power Automate</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Limits</p><p class="tx">Breaks when screens change; no judgment</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Robotic process automation, or RPA, uses software bots that copy what a person does on a screen: clicking, typing, copying, pasting. It works best on tasks that are high in volume, based on clear rules, and stable. Tools include UiPath, Automation Anywhere and Power Automate. The limits come from how it works. A bot follows instructions exactly. If a supplier&#x27;s website moves a button, the bot may stop, or worse, carry on and click the wrong thing. And it has no judgment. It won&#x27;t notice that an invoice for a million dollars looks odd. So think of a bot as an extremely fast new employee who does exactly what they&#x27;re told, and never asks a question.</aside>
+</section>
+<section id="s7" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Controls for <span class="hl">bots</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Risk</th><th>Control</th></tr>
+<tr><td class=lab>Bot uses a person&#x27;s login</td><td>Each bot has its own credentials</td></tr>
+<tr><td class=lab>Bot has too much access</td><td>Least privilege for bots</td></tr>
+<tr><td class=lab>Unapproved bot changes</td><td>Change management, as for programs</td></tr>
+<tr><td class=lab>Errors repeated at scale</td><td>Exception reports and human review</td></tr>
+<tr><td class=lab>No audit trail</td><td>Log every bot action</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>If a bot is like an employee, it needs controls like an employee. A bot shouldn&#x27;t use a person&#x27;s login, or you can&#x27;t tell which of them did something, so give each bot its own. It shouldn&#x27;t have more access than it needs: least privilege applies to bots too. Changes to a bot should be approved and tested, like any other program. Errors need exception reports, and a person to look at them, because a human who makes a mistake makes it once, and a bot makes it ten thousand times before lunch. And every action needs logging. Nothing here is new. These are the general controls from Lecture 12, applied to a new kind of user.</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Automate or <span class="hl">not?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Should these tasks be automated with RPA: posting bank statement lines; deciding on an impairment; downloading daily sales reports; approving credit for new customers?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Should these tasks be automated with RPA: posting bank statement lines; deciding on an impairment; downloading daily sales reports; approving credit for new customers?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Posting bank statement lines: yes, automate it. It&#x27;s high volume with clear rules. Downloading daily sales reports: yes, for the same reason. Deciding on an impairment: no, because that needs judgment about the future. Approving credit for new customers is the interesting one. Let the bot collect the data, the credit score, the accounts and the payment history, and leave the decision to a person. That split, where the machine gathers and the human decides, is a good answer to a lot of automation questions.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 14.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">AI and machine learning in <span class="hl">accounting</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#video-14-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">14.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 14.2: AI and machine learning in accounting. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Machine learning in <span class="hl">accounting</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Document reading</p><p class="tx">Extract data from invoices and receipts</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Matching</p><p class="tx">Payments to invoices</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Forecasting</p><p class="tx">Cash flow and demand</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Anomaly detection</p><p class="tx">Unusual transactions flagged</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Machine learning is different from RPA. Instead of following rules you wrote, it learns patterns from examples. In accounting, it&#x27;s used for reading documents, pulling the vendor, date and amount from an invoice, even if every invoice looks different. For matching payments to invoices, where the reference is missing or wrong. For forecasting cash flow and demand. And for anomaly detection, flagging transactions that look unusual. What these have in common is that there&#x27;s a lot of past data to learn from, and it&#x27;s hard to write down the rules. You know a strange invoice when you see one, but try writing down exactly how you know. That&#x27;s the kind of problem machine learning is good at.</aside>
+</section>
+<section id="s11" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Rules versus <span class="hl">learning</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Rule-based</p><p class="li">A person writes the rules</p><p class="li">Predictable and explainable</p><p class="li">Misses new patterns</p><p class="li">Example: block invoices over $10,000</p></div>
+<div class="pan dk rise d2"><p class="ph">Machine learning</p><p class="li">Learns patterns from data</p><p class="li">Adapts to new patterns</p><p class="li">Harder to explain</p><p class="li">Example: flag invoices unlike this vendor&#x27;s history</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Compare the two. A rule-based system does what a person told it, such as &quot;block invoices over ten thousand dollars&quot;. It&#x27;s predictable, and you can explain it, but it misses anything the rule didn&#x27;t think of. Machine learning works out its own patterns, such as &quot;flag invoices that don&#x27;t look like this vendor&#x27;s history&quot;. It can adapt, and it can find things you&#x27;d never have thought to look for. The price is that it&#x27;s harder to explain. If an auditor asks why the first system blocked an invoice, you can point to the rule. If they ask why the second one flagged it, you may struggle. So many companies use both: rules where you have to be certain, and learning where you want to be alert.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Train it <span class="hl">fairly</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">A model learns which invoices to flag from five years of past audit findings. What could go wrong with the training data?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. A model learns which invoices to flag from five years of past audit findings. What could go wrong with the training data?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. The main problem is that past findings show where auditors looked, not where all the fraud was. If they always checked large invoices, the model will learn that large invoices are suspicious, and it&#x27;ll go on missing the small ones. Other good answers: processes have changed over five years, so old patterns may not apply. Real fraud is rare, so there are few examples to learn from. And some of the labels may be wrong. The idea to take away is that a model trained on the past can repeat the past&#x27;s blind spots, with more confidence than any human.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 14.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Generative AI and its <span class="hl">controls</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#video-14-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">14.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 14.3, Generative AI and its controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Generative AI: uses and <span class="hl">risks</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Use</th><th>Risk</th><th>Control</th></tr>
+<tr><td class=lab>Draft variance commentary</td><td>Invented explanations</td><td>Review against the data</td></tr>
+<tr><td class=lab>Summarize contracts</td><td>Missed clauses</td><td>Check key terms yourself</td></tr>
+<tr><td class=lab>Write SQL or formulas</td><td>Wrong logic</td><td>Test on known results</td></tr>
+<tr><td class=lab>Answer policy questions</td><td>Outdated or wrong rules</td><td>Cite the source policy</td></tr>
+<tr><td class=lab>Any use</td><td>Confidential data leaks</td><td>Approved tools only</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Generative AI writes text, code and summaries. It&#x27;s useful, but every use has a risk and needs a control. Ask it to draft commentary on variances, and it may invent an explanation, so check it against the data. Ask it to summarize a contract, and it may miss a clause, so check the key terms yourself. Ask it for SQL or formulas, and the logic may be wrong, so test it on results you already know. Ask it a policy question, and it may give you an old rule, so go to the source. And with any use at all, confidential data can leak, so use only approved tools. The pattern in the last column is always the same. Someone who knows the subject checks the output before anybody relies on it.</aside>
+</section>
+<section id="s15" data-kind="statement">
+<p class="chip">The big idea</p>
+<h2 class="rise sm">Draft with AI, verify like an <span class="hl">accountant</span></h2>
+<div class="row"><div class="paper big1 tn drop d1"><p>The accountant remains responsible for every number and every word.</p></div><div class="pts">
+<div class="pt rise d1"><span class="dot"></span><p class="t" style="font-size:42px">Hallucinations look confident</p></div>
+<div class="pt rise d2"><span class="dot"></span><p class="t" style="font-size:42px">Keep client data out of public tools</p></div>
+<div class="pt rise d3"><span class="dot"></span><p class="t" style="font-size:42px">Log prompts and outputs for audit</p></div>
+<div class="pt rise d4"><span class="dot"></span><p class="t" style="font-size:42px">Human review before anything is relied on</p></div>
+</div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>If you remember one line about AI from this course, make it this one: draft with AI, verify like an accountant. You remain responsible for every number and every word. When these tools are wrong, they don&#x27;t sound unsure. They&#x27;re wrong in the same confident tone they use when they&#x27;re right, and people call that a hallucination. So keep client data out of public tools. Keep a record of prompts and outputs where they support your work, because an auditor may ask. And have a person review everything before it&#x27;s used. Your manager won&#x27;t accept &quot;the AI told me&quot; any more than they&#x27;d accept &quot;I found it on the internet&quot;. Your name is on it.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Write an AI <span class="hl">policy</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Write four rules for your firm&#x27;s use of generative AI in accounting work.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Write four rules for your firm&#x27;s use of generative AI in accounting work.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here&#x27;s a reasonable set of rules. One: use only tools that the firm has approved. Two: never put confidential or personal data into a public tool. Three: a qualified person reviews every output before it&#x27;s used. Four: keep a record of how AI was used in client work, and tell people where you&#x27;re required to. Now look at yours, and ask whether you could tell if someone had broken each rule. &quot;Use AI responsibly&quot; sounds good, but nobody could ever check it. A policy that can&#x27;t be checked is just a wish.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>Blockchain and distributed ledgers<br>Process mining<br>Course recap: the AIS in 2 minutes</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover blockchain and distributed ledgers; process mining; and course recap: the AIS in 2 minutes.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 14.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Blockchain and distributed <span class="hl">ledgers</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#video-14-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">14.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 14.4, Blockchain and distributed ledgers. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise sm">How a blockchain records a <span class="hl">transaction</span></h2>
+<div class="moves fl five">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Propose</p><p class="txt">A transaction is broadcast</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Validate</p><p class="txt">Nodes check it</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Block</p><p class="txt">Grouped with others</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Chain</p><p class="txt">Linked by cryptographic hash</p></div>
+<p class="arr">→</p>
+<div class="move rise d4"><p class="n">5</p><p class="hd">Copy</p><p class="txt">Every node holds the ledger</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>A blockchain is a shared ledger, and here&#x27;s how a transaction gets on to it. Someone proposes it, and it&#x27;s broadcast to the network. The computers on the network, called nodes, validate it. It&#x27;s grouped with other transactions into a block. That block is linked to the one before by a cryptographic hash, the digital fingerprint from Lecture 12. And every node keeps a copy. So if you wanted to change an old record, you&#x27;d have to change every block after it, on most of the copies, at the same time. That&#x27;s why it&#x27;s called tamper-evident. It&#x27;s very difficult to change the history without everyone noticing.</aside>
+</section>
+<section id="s20" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Blockchain and <span class="hl">audit</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">What it can help with</p><p class="li">Shared evidence between parties</p><p class="li">Tamper-evident history</p><p class="li">Fewer confirmations</p><p class="li">Smart contracts automate settlement</p></div>
+<div class="pan dk rise d2"><p class="ph">What it doesn&#x27;t solve</p><p class="li">Whether a transaction is genuine</p><p class="li">Valuation and classification</p><p class="li">Off-chain events</p><p class="li">Private key and code risks</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>So does blockchain replace auditors? No, but it can help them. Two parties can share the same evidence. The history is hard to alter. Auditors may need fewer confirmations. And smart contracts can settle a transaction automatically when the conditions are met. Now for what it doesn&#x27;t solve. It can&#x27;t tell you whether a transaction was genuine in the first place. It can&#x27;t tell you what an asset is worth, or how to classify it. It doesn&#x27;t know about anything that happened off the chain. And it adds new risks, like losing a private key, or an error in a smart contract. Tamper-evident doesn&#x27;t mean true. If somebody records a lie on a blockchain, you have a permanent, beautifully protected lie.</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Is it <span class="hl">enough?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">A supplier and a buyer record every shipment on a shared blockchain. As auditor of the buyer, what would you still need to check?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. A supplier and a buyer record every shipment on a shared blockchain. As auditor of the buyer, what would you still need to check?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Quite a lot. Did the goods actually arrive, and are they what the record says? The blockchain shows that both parties agreed. It doesn&#x27;t show that the box was full. Are the goods valued properly? Was the shipment recorded in the right period? Are the buyer and the supplier related, because two related companies could agree on a transaction that never happened? Who&#x27;s allowed to post to the chain? And are the private keys kept secure? So blockchain gives you good evidence that a record hasn&#x27;t changed. The rest of the audit is still there.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 14.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Process <span class="hl">mining</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#video-14-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">14.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 14.5: Process mining. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">Process <span class="hl">mining</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Event log</p><p class="txt">Case, activity, timestamp from the ERP</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Discover</p><p class="txt">Draw the real process map</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Compare</p><p class="txt">Against the designed process</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Act</p><p class="txt">Fix bottlenecks and control gaps</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Process mining may be the most practical of the five, because it uses data you already have. Every time somebody does something in an ERP, it leaves a trace: which case, which activity, and when. That&#x27;s the event log. The software uses those traces to draw a map of how the process really runs. Then you compare it with how it&#x27;s supposed to run. And then you act, fixing the bottlenecks and closing the gaps in control. Remember Lecture 2, where we drew flowcharts by asking people what they do? Process mining draws the flowchart from what they actually did. The two are often very different, and the differences are where you learn something.</aside>
+</section>
+<section id="s24" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">What it <span class="hl">finds</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Maverick buying</p><p class="tx">Invoices before purchase orders</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Skipped steps</p><p class="tx">Approvals bypassed</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Rework</p><p class="tx">Orders changed again and again</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Delays</p><p class="tx">Where cases wait longest</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s what it tends to find. Maverick buying, where the invoice arrives before the purchase order, so someone bought first and did the paperwork later. Skipped steps, where an approval never happened. Rework, where an order was changed over and over. And delays, showing exactly where cases sit and wait. For an auditor, the first two are control failures, and you can see every one of them, not a sample. For a manager, the last two are cost. So one analysis answers both sets of questions. Do be thoughtful about it, though. The log also shows what each person did and when, so people should know it&#x27;s being used, and it shouldn&#x27;t turn into a way of spying on staff.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Read the process <span class="hl">map</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Process mining shows 18% of purchase orders are created after the invoice arrives. What does this tell you, and what would you recommend?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Process mining shows 18% of purchase orders are created after the invoice arrives. What does this tell you, and what would you recommend?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. It tells you that nearly one purchase in five was made without approval in advance. Staff buy what they need, and the purchase order gets raised afterward, just so the invoice can be paid. By then, the company&#x27;s already committed, so the approval means very little. I&#x27;d recommend a policy of no purchase order, no pay, and I&#x27;d tell the vendors as well as the staff. Block any invoice that has no earlier purchase order. And find out why it&#x27;s happening. If raising a purchase order takes nine days, people will always go around it, and the process is what needs fixing.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 14.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Course recap: the AIS in 2 <span class="hl">minutes</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#video-14-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">14.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 14.6, Course recap: the AIS in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">The course on one <span class="hl">slide</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger mid">
+<tr><th>Part</th><th>Big idea</th></tr>
+<tr><td class=lab>Foundations</td><td>An AIS turns data into decisions, documented and stored well</td></tr>
+<tr><td class=lab>ERP systems</td><td>One integrated database runs the business</td></tr>
+<tr><td class=lab>Transaction cycles</td><td>Order to cash, procure to pay, plan to produce, hire to retire, record to report</td></tr>
+<tr><td class=lab>Control and audit</td><td>COSO, SOX, ITGCs and analytics keep it reliable</td></tr>
+<tr><td class=lab>Emerging tech</td><td>Tools change; controls and judgment stay</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the whole course on one slide. Foundations: an accounting information system turns data into decisions, and the data has to be documented and stored well. ERP systems: one integrated database runs the business. The transaction cycles: order to cash, procure to pay, plan to produce, hire to retire, and record to report. Control and audit: COSO, SOX, IT general controls and analytics keep it all reliable. And emerging technology: the tools change, but controls and judgment stay. Try something with this. Pick any company you know, and talk yourself through each row for that company. If you can do that, you understand this course. If you get stuck on a row, you know which lectures to go back to.</aside>
+</section>
+<section id="s28" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Final exam <span class="hl">tips</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Use the cycles</p><p class="tx">Structure answers by activity, document, threat, control</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Be specific</p><p class="tx">Name the control and the risk it addresses</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Show workings</p><p class="tx">For payroll, matches and reconciliations</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Link frameworks</p><p class="tx">COSO component, SOX section, control type</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Some advice for the exam. Use the cycles to structure your answers. For almost any question on a process, you can go through the activity, the document, the threat and the control. Be specific. &quot;Improve security&quot; earns nothing. &quot;Require a second person to approve changes to vendor bank details, to prevent payment fraud&quot; names a control and the risk it addresses. Show your workings on payroll, matches and reconciliations, because the method earns marks even when the answer&#x27;s wrong. And link to the frameworks: which COSO component it is, which section of SOX, which type of control. And one more: answer the question that&#x27;s there, not the one you hoped for.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">6</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Write your own exam <span class="hl">question</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Write one exam-style question on any lecture. Put your notes away and answer it in three minutes, then check it against the slides.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Write one exam-style question on any lecture. Put your notes away and answer it in three minutes, then check it against the slides.
+
+Pause the video now and give yourself about six minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. There&#x27;s no single answer to this one, so here&#x27;s how to judge yours. Was it a real exam question, with a verb like explain, compare or recommend, and a number of marks? Did your answer have at least one clear point for each mark? And when you checked it against the slides, what had you left out? Whatever you missed is what you should review next. Writing questions is one of the best ways to study, because it makes you think like the person setting the exam. Try to write one for each of the fourteen lectures.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise sm">Apex Distribution&#x27;s automation <span class="hl">plan</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Apex Distribution wants to cut finance costs by 30%. Its plan: RPA bots for invoice entry and bank reconciliations, a generative AI tool to write monthly management commentary, a shared blockchain with its two biggest suppliers, and process mining on its SAP purchasing data. The CFO asks you, the internal auditor, for your view.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Which parts of the plan are good fits, and why?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">What risks does each technology bring?</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">Which controls must be in place before go-live?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">What should stay with people?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Apex Distribution&#x27;s automation plan. Here&#x27;s the situation. Apex Distribution wants to cut finance costs by 30%. Its plan: RPA bots for invoice entry and bank reconciliations, a generative AI tool to write monthly management commentary, a shared blockchain with its two biggest suppliers, and process mining on its SAP purchasing data. The CFO asks you, the internal auditor, for your view.
+
+There are four questions on screen. First: Which parts of the plan are good fits, and why? Second: What risks does each technology bring? Third: Which controls must be in place before go-live? Fourth: What should stay with people?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: RPA is a good fit for invoice entry and bank reconciliations, because they&#x27;re high in volume and follow rules. Process mining is a good fit for purchasing, and I&#x27;d do it first, because it&#x27;ll show which processes need fixing before anyone automates them. The blockchain looks weakest. With only two suppliers, a normal shared system may do the job. Question 2: with RPA, errors at scale and too much access. With generative AI, invented explanations and leaked data. With blockchain, lost keys, and false comfort about what happens off the chain. Question 3: before go-live, give each bot its own login and least privilege, control changes, log everything, approve the AI tool, and require a person to review the commentary. Check that the general controls are sound underneath it all. Question 4: people should keep the judgments, the approvals, and the final sign-off on anything that&#x27;s published. And I&#x27;d challenge the 30 percent. It&#x27;s a target that somebody chose. It isn&#x27;t yet a plan.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:42px">Discuss the risks of using generative AI to prepare management commentary, and recommend controls.</p><p class="mk">6 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Explain what process mining is and give two control weaknesses it could reveal.</p><p class="mk">5 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 6 marks: Discuss the risks of using generative AI to prepare management commentary, and recommend controls.
+
+Question 2, for 5 marks: Explain what process mining is and give two control weaknesses it could reveal.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, start with the risks: invented explanations that sound convincing, confidential data leaking, inconsistent results, and a weak audit trail. Then the controls, matched to them: approved tools only, no confidential data in public tools, checking every statement against the numbers, keeping a record, and a named person who&#x27;s accountable. The word &quot;discuss&quot; means more than a list, so explain why each risk matters for management commentary. For Question 2, process mining rebuilds how a process actually runs, from the event logs in an ERP. Two weaknesses it could reveal are invoices dated before their purchase orders, and approvals that were skipped. You could also use rework, or one person doing two steps that should be separated. Mention the event log, because that&#x27;s what makes it process mining rather than just asking people.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">RPA bots need credentials, change control and logs</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Machine learning learns patterns but needs review</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Draft with AI, verify like an accountant</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Tamper-evident does not mean error-free</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Process mining shows how processes really run</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Tools change; controls and judgment stay</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: RPA bots need credentials, change control and logs. Two: Machine learning learns patterns but needs review. Three: Draft with AI, verify like an accountant. Four: Tamper-evident does not mean error-free. Five: Process mining shows how processes really run. Six: Tools change; controls and judgment stay.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 14 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next: review for the final exam</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-14.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L14-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 14</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 14. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 14 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+And that&#x27;s the last lecture of ACCT 360. You can now look at almost any business and see the systems underneath it: where the data comes from, where it goes, and what could go wrong on the way. Thank you for all your work this semester, and good luck with the final exam.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

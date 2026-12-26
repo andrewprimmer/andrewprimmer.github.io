@@ -1,0 +1,94 @@
+{
+ "videos": [
+  {
+   "id": "1.1",
+   "title": "What is an AIS?",
+   "lecture": "Lecture 1 · Intro to AIS",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "Every time you tap your card for a coffee, at least three accounting systems wake up. So what actually is an accounting system?"
+    },
+    {
+     "type": "define",
+     "big": "AIS",
+     "size": 150,
+     "sub": [
+      "Accounting Information System",
+      "People + procedures + technology"
+     ],
+     "say": "An accounting information system, or AIS, is the people, procedures and technology that collect, store and process financial data, and turn it into information people can use to make decisions."
+    },
+    {
+     "type": "flow",
+     "heading": "The AIS pipeline",
+     "items": [
+      "Data",
+      "Processing",
+      "Information",
+      "Decisions"
+     ],
+     "say": "Think of it as a pipeline. Raw data comes in: a sale, a delivery, a timesheet. The system processes it by recording, classifying and summarizing. Out comes information: an invoice, a balance, a report. And that information drives decisions."
+    },
+    {
+     "type": "key",
+     "big": "Data ≠ Information",
+     "size": 120,
+     "sub": [
+      "10,000 rows of sales = data",
+      "“Monday sales down 12% downtown” = information"
+     ],
+     "say": "Here's the key distinction. Data is just facts. Ten thousand rows of coffee sales is data. Information is data organized so it's useful. Sales are down twelve percent at the downtown store on Mondays: that's information."
+    },
+    {
+     "type": "list",
+     "heading": "Good information is…",
+     "items": [
+      "Relevant",
+      "Reliable",
+      "Complete",
+      "Timely",
+      "Understandable",
+      "Verifiable",
+      "Accessible"
+     ],
+     "say": "Not all information is good information. To be valuable it must be relevant, reliable, complete, timely, understandable, verifiable and accessible. A perfect report that arrives two weeks after the decision is worthless."
+    },
+    {
+     "type": "flow",
+     "heading": "Back to that coffee",
+     "items": [
+      "Tap card at the register",
+      "POS records the sale",
+      "Inventory drops: 1 cup, 1 shot",
+      "Ledger: cash up, revenue up",
+      "Manager's dashboard updates"
+     ],
+     "say": "Back to that coffee. The point-of-sale terminal records the sale. Inventory drops by one cup and one shot of espresso. The general ledger picks up cash and revenue. And by tomorrow morning, a manager's dashboard shows how the store did."
+    },
+    {
+     "type": "recap",
+     "big": "Transactions → Decisions",
+     "size": 120,
+     "sub": [
+      "That is what this course is about."
+     ],
+     "say": "So an AIS doesn't just keep the books. It's the system that turns everyday transactions into decisions. That's what this whole course is about."
+    },
+    {
+     "type": "quiz",
+     "q": "Which of these is INFORMATION, not data?",
+     "opts": [
+      "A list of 10,000 transactions",
+      "A single sales receipt",
+      "Monday sales down 12% at one store",
+      "A customer's card number"
+     ],
+     "answer": 2,
+     "say": "Quick check. Which of these is information rather than data? Pause and pick.",
+     "reveal": "The answer is C. It's been processed into something a manager can act on."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 9: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 9: HR and payroll cycle: hire to retire ==
+Hi everyone, and welcome to Lecture 9 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is the HR and payroll cycle, hire to retire.
+
+Everybody notices payroll when it goes wrong. For most companies it's one of the biggest costs they have, it's full of personal data, and it has to be right, on time, every time. It's also a cycle where money can go to people who don't exist. Today we'll follow an employee from the day they're hired to the day they leave.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: describe the hire-to-retire cycle and its documents. Two: explain what HCM systems do and where payroll runs. Three: process a payroll from gross to net. Four: calculate US payroll withholdings and employer taxes. Five: detect and prevent payroll fraud. Six: evaluate outsourcing payroll and the role of SOC 1 reports.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 9.1, Hire to retire in 2 minutes; 9.2, HCM systems; 9.3, Processing a payroll; 9.4, US payroll taxes and forms; 9.5, Ghost employees and payroll fraud; 9.6, Outsourcing payroll.
+
+There's a break after topic 9.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. Look at a pay stub, yours or a sample. Which deductions surprised you the first time you saw one?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. If you've had a job, you probably remember your first pay stub, and how much smaller the number was than you expected. Federal income tax, Social Security, Medicare, perhaps state tax, health insurance, and a retirement plan. Later in this lecture, you'll be able to calculate the main ones yourself. And you'll find out something that surprises a lot of people: your employer is paying payroll taxes for you as well.
+
+== Slide 5 · Microteach 9.1: Hire to retire in 2 minutes ==
+Now it's time for microteach 9.1, Hire to retire in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Hire to retire ==
+Hire to retire has five stages. Recruit and hire: make an offer, and run a background check. Onboard: create the employee's master record, and complete the forms, such as the W-4 for tax and the I-9 to confirm they can work in the US. Time: record hours and leave. Pay: run payroll and benefits. And exit: the final pay, and removing access. Companies usually do the first four fairly well. Exit is the one they forget. If nobody tells payroll that someone's left, they might go on being paid. And if nobody tells IT, they can still log in. So one of the most useful documents in this whole cycle is a simple leaver's checklist.
+
+== Slide 7 · HR versus payroll ==
+HR and payroll sound similar, but they do different jobs, and they should be kept apart. HR hires and terminates people, sets pay rates and job grades, looks after the employee master record, and manages benefits. Payroll collects and checks the time, calculates gross to net, pays the employees and the taxes, and posts the journal. Put simply, HR decides who works here and what they earn. Payroll works out what they're owed. If you keep that line clear, nobody can invent an employee and pay them, because it takes one department to create the person and another to send the money.
+
+== Slide 8 · Activity: Why separate? ==
+Your turn. Explain what could go wrong if the payroll clerk could also add new employees and change pay rates.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. There are two obvious problems. They could add a ghost employee, somebody who doesn't exist, with pay going into their own bank account. Or they could raise their own pay, or a friend's, and then process it. And because they also run the payroll, nobody else would see it. So separate the two. HR controls the master data, and payroll does the processing. You might recognize this from the other cycles. It's the same principle as not letting one person create a vendor and approve its invoices.
+
+== Slide 9 · Microteach 9.2: HCM systems ==
+Next up is microteach 9.2: HCM systems. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Major HCM systems ==
+Human capital management systems, or HCM, look after everything about employees. Workday is common in large employers, universities and healthcare. SAP SuccessFactors tends to go with companies that already run SAP. Oracle Cloud HCM is similar for Oracle customers. ADP Workforce Now suits mid-sized firms that want payroll included. And UKG is strong with hourly workforces, such as retail and hospitals, where scheduling and time clocks matter most. So, as with ERP, look at what kind of workforce the system was built for. A law firm and a hospital both employ people, but one has to schedule three shifts a day and the other doesn't.
+
+== Slide 11 · HCM features ==
+Here's what these systems do. Self-service lets staff update their own details, so HR doesn't have to type them in. Time and attendance covers clocks, schedules and leave. Talent covers recruiting, performance and learning. And analytics covers headcount, turnover and labor cost. Self-service is a good example of a trade-off. It's convenient, and it can improve accuracy, because you know your own address better than HR does. But it also means that anybody who gets hold of your password can change your bank details. So the more you let people do for themselves, the stronger the login has to be.
+
+== Slide 12 · Activity: Self-service risk ==
+Now it's your turn. Employees can change their own bank details in the HCM. Describe how a fraudster could exploit this, and two controls to stop it.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The usual attack is a phishing email. The employee clicks a link, types their password into a fake page, and the fraudster logs in and changes the bank account. On payday, the salary goes somewhere else. Now two controls. First, multi-factor authentication, so that a stolen password isn't enough. Second, send a notification to the employee's existing email and phone whenever bank details change. It has to be the old contact details, because the fraudster may have changed those too. A waiting period, or a review before the change takes effect, is also a good answer.
+
+== Slide 13 · Microteach 9.3: Processing a payroll ==
+Time for the next video: microteach 9.3, Processing a payroll. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Processing a payroll ==
+Processing a payroll takes seven steps. Update the master data for hires and changes. Validate the time. Prepare the payroll, calculating gross to net. Pay employees, usually by direct deposit. Calculate the employer's own costs, taxes and benefits. Remit the taxes and deductions to whoever they belong to. And post the payroll journal. The order matters. If you calculate pay before you've validated the hours, you're just doing accurate sums with wrong numbers. And step six is the one with real consequences. The tax you hold back from employees was never the company's money. You're holding it for the government, and paying it late brings penalties.
+
+== Slide 15 · The payroll journal ==
+Here's the payroll journal. We debit wages expense for gross pay, the full amount before deductions. We debit payroll tax expense for the employer's taxes. Then we credit taxes payable for the tax withheld from employees plus the employer's own. We credit benefits payable for deductions like health insurance. And we credit cash, or wages payable, for net pay. The common mistake is to use net pay as the expense. It isn't. The company's cost is the gross amount. The employee just chooses, or is required, to have some of it sent elsewhere. So the total cost of employing someone is gross pay plus the employer's taxes and benefits, which is a good deal more than the number on their pay stub.
+
+== Slide 16 · Activity: Review the register ==
+Time to try it yourself. The payroll register shows a new employee paid 84 hours in one week and a manager with no tax withheld. What do you do before releasing payment?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Hold both of them. Eighty-four hours in a week is twelve hours a day for seven days, so go back to the time records and find out who approved them. It might be a typing error for forty-eight. For the manager, check the W-4 and the master record. There may be a valid reason, like claiming exemption, but it needs to be on file. Release the payment only when both are resolved and approved. The payroll register is your last chance to catch an error cheaply. After payday, you'll be asking people to give money back.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover US payroll taxes and forms; ghost employees and payroll fraud; and outsourcing payroll.
+
+== Slide 18 · Microteach 9.4: US payroll taxes and forms ==
+Now it's time for microteach 9.4, US payroll taxes and forms. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · US payroll taxes ==
+Here are the main US payroll taxes. Federal income tax is withheld from the employee, based on their W-4 and their pay. Social Security is 6.2 percent from the employee and another 6.2 from the employer, up to an annual limit called the wage base. Medicare is 1.45 percent each, with no limit. Together, Social Security and Medicare are known as FICA. Then there's federal unemployment tax, or FUTA, paid only by the employer, and state unemployment tax, SUTA, paid by the employer in most states. And finally state income tax, where there is one. The number worth memorizing is 7.65 percent. That's 6.2 plus 1.45, and both sides pay it. The wage base changes every year, so always look it up.
+
+== Slide 20 · Key forms ==
+Four forms to know. The W-4 is what the employee fills in, to tell the employer how much income tax to withhold. Form 941 is the employer's quarterly federal payroll return. The W-2 is the annual statement each employee gets, showing their wages and the tax withheld. And Form 940 is the employer's annual federal unemployment tax return. An easy way to sort them is to ask who fills it in, and how often. The W-4 comes from the employee, when they start or their circumstances change. The W-2 goes to the employee, once a year. The 941 is quarterly, and the 940 is annual. Mixing up the W-2 and the W-4 is very common, so if you do it once, you're not alone. Just don't do it on a test.
+
+== Slide 21 · Activity: Gross to net ==
+Your turn. An employee earns $1,500 gross. Federal income tax withheld is $160, and $75 goes to a 401(k). Calculate net pay and the employer's FICA.
+
+Pause the video now and give yourself about six minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Social Security is 6.2 percent of fifteen hundred, which is ninety-three dollars. Medicare is 1.45 percent, which is twenty-one seventy-five. So net pay is fifteen hundred, minus one hundred and sixty federal income tax, minus seventy-five for the 401(k), minus ninety-three, minus twenty-one seventy-five. That's one thousand one hundred and fifty dollars and twenty-five cents. The employer pays the same FICA: ninety-three plus twenty-one seventy-five, which is a hundred and fourteen seventy-five. And here's the trap. I calculated FICA on the full fifteen hundred. Putting money into a traditional 401(k) lowers your federal income tax, but it doesn't reduce your FICA wages.
+
+== Slide 22 · Microteach 9.5: Ghost employees and payroll fraud ==
+Next up is microteach 9.5: Ghost employees and payroll fraud. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Payroll fraud schemes ==
+Four schemes to watch for. Ghost employees are people who are paid but don't work there. They might be invented, or they might be real people who've left. Inflated hours means padding time and overtime. Rate changes means raising someone's pay without approval. And buddy punching means clocking in for a friend who's running late. They're very different in size. Buddy punching might cost a few dollars at a time, but across hundreds of people it adds up. A ghost employee costs a whole salary, every pay period, for as long as nobody notices. And ghosts are easiest to hide in big organizations, where no one manager could name everybody on the list.
+
+== Slide 24 · Controls ==
+To prevent these, separate HR, timekeeping and payroll. Use biometric time clocks, which make buddy punching much harder. Have supervisors approve hours. And only let HR change pay rates. To detect them, compare payroll with the HR headcount. Use analytics to find duplicate bank accounts. Look for pay after termination dates. And, now and then, hand out paychecks in person and ask for ID. It's an old-fashioned control, but no ghost has ever come to collect a paycheck. One thing to be careful with: biometric data is sensitive, and some states have strict laws about collecting it. A control that fixes one risk can create another.
+
+== Slide 25 · Activity: Ghost hunt ==
+Now it's your turn. Write three analytics tests to find ghost employees in a payroll file of 4,000 people.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Good tests include these. Find duplicate bank accounts or addresses, two employees whose pay goes to the same place. Find employees with no tax withheld, or no deductions at all, because whoever invents a ghost often doesn't bother with health insurance. Find anyone paid after their termination date. And find people who never take any leave. Each of these will also find honest cases. A married couple may share a bank account. So the result is a list of people to check, not a list of guilty people. Any three, with a reason for each, would earn full marks.
+
+== Slide 26 · Microteach 9.6: Outsourcing payroll ==
+Time for the next video: microteach 9.6, Outsourcing payroll. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Outsourcing payroll ==
+Many companies pay somebody else to run their payroll. The benefits are clear. It can cost less, the provider knows the tax rules, you're less likely to miss a filing, and your staff have time for other things. The risks are just as real. You have less direct control. Very sensitive data is held by a third party. You depend on that provider. And the last one is the most important. You're still liable for the taxes. If the provider doesn't send the money to the IRS, the IRS will generally come to you. So you can outsource the work, but you can't outsource the responsibility. That's a line you can use in an exam, and at work.
+
+== Slide 28 · SOC 1 reports ==
+So how do you trust a provider whose office you've never seen? You ask for a SOC 1 report. It's written by an independent auditor, and it covers the provider's controls that matter to your financial reporting. Look for a Type 2 report, which tests whether the controls worked over a period, rather than just on one day. Then actually read it. What exceptions did the auditor find? And what are the complementary user controls, the things the provider assumes you're doing? It might say, for example, that you're expected to review each payroll before it's released. If you're not doing that, the provider's controls have a gap, and the gap is you.
+
+== Slide 29 · Activity: Read the SOC 1 ==
+Time to try it yourself. A provider's SOC 1 Type 2 report lists one exception: two of 25 tested payroll changes lacked approval. What does this mean for you?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Two out of twenty-five is 8 percent, so the provider's control over payroll changes isn't fully reliable. It doesn't mean your payroll is wrong. It means you can't lean on that control as heavily. So increase your own checks. Review every change report, and compare it with the changes you actually asked for. Then talk to the provider about what went wrong and how they've fixed it. The wrong response is to file the report because it's long. The exceptions are the most useful pages in it.
+
+== Slide 30 · Case study: Riverbend Home Care ==
+Now for this lecture's case study: Riverbend Home Care. Here's the situation. Riverbend Home Care employs 600 care workers paid hourly. Supervisors email hours to the payroll clerk, who also sets up new staff and changes pay rates. Payroll is run in-house. Last quarter, the IRS sent a penalty notice for a late Form 941 deposit. An internal check found 11 people paid who no longer work there.
+
+There are four questions on screen. First: What control weaknesses do you see? Second: How might the 11 payments have happened? Third: Would you recommend outsourcing payroll? Why? Fourth: What controls would you add either way?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1, the weaknesses. One clerk sets up staff, changes pay rates and runs payroll. Hours arrive by email. There's no process for people leaving. And tax deposits are being missed. Question 2: the eleven payments could simply be leavers whom nobody removed. Or somebody could be using those records on purpose. The way to tell is to follow the money. Did it go to the former employees' bank accounts, or to accounts that were changed after they left? Question 3: outsourcing would help with tax deposits and filing. I think it's reasonable here, but it won't fix the hours or the leavers, and the company remains responsible, so it needs to read the SOC 1 report. Question 4: either way, only HR should change master data, hours should go through an approved time system, there should be a leaver's checklist, and someone should reconcile headcount to payroll every pay period. Notice how much of the problem has to be fixed whichever way they decide.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 5 marks: Calculate net pay and employer FICA for an employee with gross pay of $2,000 and federal income tax withheld of $220, with no other deductions.
+
+Question 2, for 5 marks: Explain what a ghost employee is and describe three controls to prevent or detect one.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, show every line. Social Security is 6.2 percent of two thousand, which is one hundred and twenty-four. Medicare is 1.45 percent, which is twenty-nine. Net pay is two thousand, minus two hundred and twenty, minus one hundred and twenty-four, minus twenty-nine, which is one thousand six hundred and twenty-seven. The employer's FICA is one hundred and fifty-three. Showing your workings means you'll still get most of the marks if you slip on the arithmetic. For Question 2, a ghost employee is a fake person, or somebody who's left, who's still being paid. Then three controls: separate HR from payroll, remove leavers promptly and check pay against termination dates, and compare payroll with headcount, or use analytics to find duplicate bank accounts.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Hire to retire covers the whole employee journey. Two: HCM systems hold sensitive people data. Three: Payroll goes from validated time to gross to net. Four: Withhold, match, file and pay taxes on time. Five: Separate HR, timekeeping and payroll. Six: You can outsource payroll, not responsibility.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 9. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 9 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 10: General ledger and reporting: record to report. I'll see you then.

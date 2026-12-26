@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 1: Introduction to accounting information systems &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 1 slides: Introduction to accounting information systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-01.html">&larr; Lecture 1</a>
+  <span class="wt-title">Lecture 1 &middot; Introduction to accounting information systems</span>
+  <a href="../slides/ACCT360-Lecture-01.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 1</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:92px">Introduction to accounting information <span class="hl">systems</span></h1>
+<p class="read rise d2" style="font-size:36px">What an AIS is, what it is made of, and why accountants need to understand it</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 1 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is introduction to accounting information systems.
+
+Think about the last coffee you paid for by card. You tapped, a light went green, and you walked off. But behind that tap, a sale was recorded, stock went down, a bank moved money, and somewhere a manager&#x27;s daily report changed. This course is about the systems that make all of that happen, and about why accountants need to understand them.
+
+The lecture is built around six short microteach videos, each about two minutes long. Whenever we reach one, I&#x27;ll ask you to pause this recording, watch the video, and then come back. There are short activities along the way too, so have a pen and paper ready before we start.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Define an AIS and tell data apart from information</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Identify the six components of an AIS</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Explain how an AIS adds value across the value chain</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Describe the five transaction cycles and how they link</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Match AIS users to the outputs they need</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Explain the four roles accountants play in systems</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: define an AIS and tell data apart from information. Two: identify the six components of an AIS. Three: explain how an AIS adds value across the value chain. Four: describe the five transaction cycles and how they link. Five: match AIS users to the outputs they need. Six: explain the four roles accountants play in systems.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>1.1 What is an AIS?</td><td>15</td></tr>
+<tr><td>1.2 The six components of an AIS</td><td>15</td></tr>
+<tr><td>1.3 AIS and the value chain</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>1.4 The five transaction cycles</td><td>15</td></tr>
+<tr><td>1.5 Who relies on the AIS?</td><td>15</td></tr>
+<tr><td>1.6 Why accountants need systems skills</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s how this lecture works. There are six topics, and each one follows the same pattern. First, you pause this recording and watch a two-minute microteach video. Then I take the idea further. Then there&#x27;s a short activity for you to try on your own. When you reach one, pause the video, write your answer down, and press play when you&#x27;re ready. I&#x27;ll then go through the answer with you.
+
+The six topics are: 1.1, What is an AIS; 1.2, The six components of an AIS; 1.3, AIS and the value chain; 1.4, The five transaction cycles; 1.5, Who relies on the AIS; 1.6, Why accountants need systems skills.
+
+There&#x27;s a break after topic 1.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">Think of the last thing you bought. How many systems recorded it, and who used that data afterwards?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. Think of the last thing you bought. How many systems recorded it, and who used that data afterwards?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. If you bought something in a store, you probably thought of the register. But there&#x27;s also the inventory system, the card network, two banks, perhaps a loyalty scheme, and the company&#x27;s general ledger. And who used the data? The store manager, to plan staffing. The buyer, to reorder. Finance, to report revenue. The tax authorities, eventually. One small purchase, many systems, many users. That&#x27;s an accounting information system at work.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 1.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">What is an <span class="hl">AIS?</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#video-1-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 1.1, What is an AIS? Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">From data to <span class="hl">decisions</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Data</p><p class="txt">Raw facts: a sale, a delivery, a timesheet</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Processing</p><p class="txt">Record, classify, summarize and store</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Information</p><p class="txt">Invoices, balances, reports, dashboards</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Decisions</p><p class="txt">Price, reorder, hire, invest, lend</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s follow that idea of turning data into decisions. It starts with data: raw facts like a sale, a delivery, or a timesheet. On its own, a single fact doesn&#x27;t tell you much. Next comes processing. The system records those facts, classifies them, summarizes them, and stores them. What comes out is information: an invoice, a balance, a report, a dashboard. And the point of information is the last step, a decision. What price should we charge? When should we reorder? Should we lend to this customer? Notice that none of this depends on technology. A shoebox of receipts and a paper ledger is an accounting information system too. It&#x27;s just a slow one.</aside>
+</section>
+<section id="s7" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise sm">What makes information <span class="hl">valuable</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Relevant</p><p class="what">It could change the decision being made</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Reliable</p><p class="what">Free from error and bias; it represents what happened</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Complete</p><p class="what">Nothing important is missing</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Timely</p><p class="what">It arrives before the decision, not after</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">Understandable</p><p class="what">Presented in a form its user can use</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Verifiable</p><p class="what">Two people working independently reach the same result</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Not all information is equally useful. Here are six qualities that make it valuable. Relevant means it could change the decision you&#x27;re making. Reliable means it&#x27;s free from error and bias. Complete means nothing important is missing. Timely means it arrives before the decision, not after. Understandable means the user can actually read it. And verifiable means two people working independently would reach the same result. These can pull against each other. A store manager deciding tonight&#x27;s staffing cares most about timeliness, and a rough number now beats a perfect one next week. An auditor cares far more about reliability and verifiability. So good system design always starts with one question: who is this for?</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Data or <span class="hl">information?</span></h2>
+<div class="paper prompt rise d1" style="font-size:36px">Classify each item as data or information. For each piece of information, name the decision it supports.<ul class="lst"><li>10,000 point-of-sale transactions</li><li>“Monday sales are down 12% at the downtown store”</li><li>A timesheet entry of 7.5 hours</li><li>Overtime cost by store against budget</li></ul></div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Classify each item as data or information. For each piece of information, name the decision it supports. Here they are. 10,000 point-of-sale transactions. “Monday sales are down 12% at the downtown store”. A timesheet entry of 7.5 hours. Overtime cost by store against budget.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. The ten thousand point-of-sale transactions are data. So is the timesheet entry of 7.5 hours. They&#x27;re raw facts, and nobody could act on them as they stand. The other two are information. Monday sales down 12 percent at the downtown store might lead a manager to change staffing or run a promotion. Overtime cost against budget might lead to a new schedule, or to hiring someone. A good test is to ask: could someone make a decision from this, right now?</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 1.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The six components of an <span class="hl">AIS</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#video-1-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 1.2: The six components of an AIS. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">The six components of an <span class="hl">AIS</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">People</p><p class="what">Staff who run the system and those who use its outputs</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Procedures</p><p class="what">Manual and automated steps for handling data</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Data</p><p class="what">Facts about customers, vendors, products and events</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Software</p><p class="what">From QuickBooks to a full ERP</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">IT infrastructure</p><p class="what">Devices, networks, servers and the cloud</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Internal controls</p><p class="what">Safeguards for data and assets</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>You met the six components in the video. Let me add why each one matters. People come first, because they enter the data and use the results. Procedures are the steps they follow, whether manual or automated. Data is what the system holds about customers, vendors, products and events. Software could be anything from QuickBooks to a full ERP system. IT infrastructure is the devices, networks and servers it all runs on. And internal controls are the safeguards that protect both the data and the assets. Controls are the easiest one to forget. Accountants shouldn&#x27;t, because controls are where we add the most value.</aside>
+</section>
+<section id="s11" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">When one component <span class="hl">fails</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger mid">
+<tr><th>Component</th><th>Example failure</th><th>Consequence</th></tr>
+<tr><td class=lab>People</td><td>Untrained clerks key prices by hand</td><td>Billing errors and lost margin</td></tr>
+<tr><td class=lab>Procedures</td><td>No written refund process</td><td>Inconsistent refunds and fraud risk</td></tr>
+<tr><td class=lab>Data</td><td>Duplicate customer records</td><td>Wrong credit decisions</td></tr>
+<tr><td class=lab>Software</td><td>Unpatched accounting package</td><td>Security breach</td></tr>
+<tr><td class=lab>IT infrastructure</td><td>Network outage at the registers</td><td>Lost sales</td></tr>
+<tr><td class=lab>Internal controls</td><td>Shared passwords</td><td>No audit trail of who did what</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s why all six matter: a system is only as strong as its weakest component. Untrained clerks key in the wrong prices, and margin leaks away. With no written refund process, refunds become inconsistent, and an opening for fraud appears. Duplicate customer records lead to bad credit decisions. Unpatched software invites a security breach. A network outage means the registers stop. And if people share passwords, there&#x27;s no audit trail showing who did what. Look at that list again. Only two of the six, software and infrastructure, are really about technology. The rest are about people, process, data and control. So buying better software won&#x27;t, by itself, fix a broken system.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Spot the <span class="hl">components</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Take your college&#x27;s course registration system. Give one example of each of the six components.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Take your college&#x27;s course registration system. Give one example of each of the six components.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here&#x27;s my version. The people are the students, advisors and registrars. The procedures are the add and drop rules, and the order you register in. The data is student records and course records. The software is the student information system. The infrastructure is the servers, the campus network, and the laptop or phone you register on. And the controls are your login, the prerequisite checks that stop you taking a course too early, and the approval you need for an override. If you found an example of all six, you can now do this for any organization.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 1.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">AIS and the value <span class="hl">chain</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#video-1-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 1.3, AIS and the value chain. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise sm">Porter&#x27;s value chain: primary <span class="hl">activities</span></h2>
+<div class="moves fl five">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Inbound logistics</p><p class="txt">Receiving and storing materials</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Operations</p><p class="txt">Turning inputs into products</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Outbound logistics</p><p class="txt">Delivering to customers</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Marketing and sales</p><p class="txt">Pricing, promotion, selling</p></div>
+<p class="arr">→</p>
+<div class="move rise d4"><p class="n">5</p><p class="hd">Service</p><p class="txt">Support after the sale</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Porter&#x27;s value chain describes a business as a series of activities, each of which should add value. The five primary activities run in order. Inbound logistics is receiving and storing materials. Operations turns those inputs into products. Outbound logistics delivers them to customers. Marketing and sales covers pricing, promotion and selling. And service is the support you give after the sale. Supporting all five are activities like human resources, technology, purchasing, and firm infrastructure, which is where accounting sits. So accounting is a support activity. It doesn&#x27;t make the product, but it can make every one of these five steps work better, and that&#x27;s what we&#x27;ll look at next.</aside>
+</section>
+<section id="s15" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Six ways an AIS adds <span class="hl">value</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Quality and cost</p><p class="what">Spot defects and waste early</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Efficiency</p><p class="what">Automate routine processing</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Decisions</p><p class="what">Better, faster information</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Knowledge</p><p class="what">Share best practice across sites</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">Supply chain</p><p class="what">Share data with suppliers and customers</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Control</p><p class="what">Protect assets and data</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>So how does an information system add value? Here are six ways. It improves quality and lowers cost, by spotting defects and waste early. It improves efficiency, by automating routine processing. It leads to better decisions, because information is faster and more accurate. It shares knowledge, so that something that works at one site can be copied at the others. It strengthens the supply chain, by sharing data with suppliers and customers. And it improves control, protecting assets and data. A useful habit: whenever somebody proposes a new system, ask which of these six it delivers. If the answer is none, it&#x27;s a cost and nothing more.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Value at the coffee <span class="hl">chain</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Pick a coffee chain. For each primary activity, name one decision that better information would improve.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Pick a coffee chain. For each primary activity, name one decision that better information would improve.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Your answers will depend on the chain you picked, so compare the reasoning rather than the exact words. For inbound logistics, better information improves how much milk and coffee to reorder. For operations, it&#x27;s how many staff to schedule for each hour. For outbound, it might be how delivery app orders are routed. For marketing, it&#x27;s knowing which promotions really brought in extra sales. And for service, it&#x27;s handling complaints and rewarding loyal customers. In every case there&#x27;s a decision, and there&#x27;s data already being collected that could improve it.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>The five transaction cycles<br>Who relies on the AIS?<br>Why accountants need systems skills</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover the five transaction cycles; who relies on the AIS; and why accountants need systems skills.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 1.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The five transaction <span class="hl">cycles</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#video-1-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 1.4, The five transaction cycles. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">The five transaction <span class="hl">cycles</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Cycle</th><th>Give and get</th><th>Key documents</th></tr>
+<tr><td class=lab>Revenue (order to cash)</td><td>Give goods or services, get cash</td><td>Sales order, invoice, remittance</td></tr>
+<tr><td class=lab>Expenditure (procure to pay)</td><td>Give cash, get goods and services</td><td>Requisition, PO, receiving report</td></tr>
+<tr><td class=lab>Production (plan to produce)</td><td>Give labor and materials, get products</td><td>Bill of materials, production order</td></tr>
+<tr><td class=lab>HR and payroll (hire to retire)</td><td>Give cash, get labor</td><td>Time card, payroll register</td></tr>
+<tr><td class=lab>General ledger (record to report)</td><td>Collects data from every cycle</td><td>Journal voucher, trial balance</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s go through the five cycles, using the idea of give and get. In the revenue cycle, you give goods or services and get cash. In the expenditure cycle, you give cash and get goods and services. In the production cycle, you give labor and materials and get finished products. In the HR and payroll cycle, you give cash and get people&#x27;s labor. The general ledger is the odd one out. It doesn&#x27;t exchange anything. It collects the results of all the others and reports them. Notice the key documents in the right-hand column too. We&#x27;ll spend a whole lecture on each of these cycles, so for now, just get comfortable with the names.</aside>
+</section>
+<section id="s20" data-kind="statement">
+<p class="chip">The big idea</p>
+<h2 class="rise">The cycles are <span class="hl">linked</span></h2>
+<div class="row"><div class="paper big1 tn drop d1"><p>Every cycle posts to the general ledger, and cash from one cycle funds the others.</p></div><div class="pts">
+<div class="pt rise d1"><span class="dot"></span><p class="t" style="font-size:42px">Revenue posts sales, receivables and cash</p></div>
+<div class="pt rise d2"><span class="dot"></span><p class="t" style="font-size:42px">Expenditure posts purchases, payables and inventory</p></div>
+<div class="pt rise d3"><span class="dot"></span><p class="t" style="font-size:42px">Production posts work in process and cost of goods sold</p></div>
+<div class="pt rise d4"><span class="dot"></span><p class="t" style="font-size:42px">Payroll posts wages and payroll liabilities</p></div>
+<div class="pt rise d5"><span class="dot"></span><p class="t" style="font-size:42px">The ledger produces the financial statements</p></div>
+</div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>These cycles aren&#x27;t five separate systems. They&#x27;re linked. The revenue cycle posts sales, receivables and cash. The expenditure cycle posts purchases, payables and inventory. Production posts work in process and cost of goods sold. Payroll posts wages and payroll liabilities. And every one of those postings lands in the general ledger, which produces the financial statements. They&#x27;re linked by cash as well. The money you collect from customers pays the suppliers and the staff, who make the next batch of goods to sell. So a problem in one cycle never stays there. If billing is slow, cash is slow, and before long you&#x27;re paying suppliers late.</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Which <span class="hl">cycle?</span></h2>
+<div class="paper prompt rise d1" style="font-size:36px">Assign each bakery event to a cycle.<ul class="lst"><li>Order 500 kg of flour</li><li>Bake 2,000 loaves</li><li>Pay the night-shift bakers</li><li>Sell bread to a café on credit</li><li>Post a month-end accrual</li><li>The café pays its invoice</li></ul></div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Assign each bakery event to a cycle. Here they are. Order 500 kg of flour. Bake 2,000 loaves. Pay the night-shift bakers. Sell bread to a café on credit. Post a month-end accrual. The café pays its invoice.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Ordering five hundred kilos of flour is the expenditure cycle. Baking two thousand loaves is production. Paying the night-shift bakers is HR and payroll. Selling bread to a café on credit is the revenue cycle. Posting a month-end accrual is the general ledger. And when the café pays its invoice, that&#x27;s the revenue cycle again. That last one catches people out, because it&#x27;s tempting to give cash a cycle of its own. But collecting cash is the final step of revenue, just as paying a supplier is the final step of expenditure.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 1.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Who relies on the <span class="hl">AIS?</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#video-1-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 1.5: Who relies on the AIS? Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Internal and external <span class="hl">users</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper tight rise d1"><p class="ph">Inside the company</p><p class="li">Executives: KPIs and strategy reports</p><p class="li">Managers: budgets and variances</p><p class="li">Operations staff: real-time orders and stock</p><p class="li">Internal auditors: evidence that controls work</p></div>
+<div class="pan dk tight rise d2"><p class="ph">Outside the company</p><p class="li">Investors and analysts: financial statements</p><p class="li">Lenders: covenants and cash flow</p><p class="li">SEC and IRS: filings and tax returns</p><p class="li">External auditors: audit evidence</p><p class="li">Customers and suppliers: invoices and orders</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Who uses all this? Inside the company, executives look at key performance indicators and strategy reports. Managers look at budgets and variances. Operations staff need orders and stock in real time. And internal auditors want evidence that the controls work. Outside the company, investors and analysts read the financial statements. Lenders check covenants and cash flow. The SEC and the IRS receive filings and tax returns. External auditors need audit evidence. And customers and suppliers just want the right invoice and the right order. The biggest difference is choice. Internal users can ask for any report they like. Most external users have to rely on what they&#x27;re given, which is why outside reporting has so many rules.</aside>
+</section>
+<section id="s24" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">One sale, many <span class="hl">views</span></h2>
+<div class="moves fl five">
+<div class="move rise d0"><p class="n">1</p><p class="hd">The sale</p><p class="txt">Recorded once at the register</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Dashboard</p><p class="txt">Sales manager&#x27;s daily view</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Invoice</p><p class="txt">What the customer sees</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Tax return</p><p class="txt">Sales tax owed</p></div>
+<p class="arr">→</p>
+<div class="move rise d4"><p class="n">5</p><p class="hd">10-K</p><p class="txt">Part of reported revenue</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s a single sale seen by five different people. It&#x27;s recorded once, at the register. The sales manager sees it as part of today&#x27;s dashboard. The customer sees an invoice or a receipt. The tax return includes the sales tax owed on it. And at the end of the year, it&#x27;s a tiny part of the revenue reported in the 10-K, the company&#x27;s annual report to the SEC. One event, one record, four different views. That&#x27;s the design principle to remember: store each fact once, then present it in whatever way each user needs. When companies store the same fact in several places instead, those copies start to disagree, and somebody has to find out which one is right.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Design a <span class="hl">dashboard</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Design a one-page dashboard for a coffee store manager. Which five numbers would you show, and how often would each update?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Design a one-page dashboard for a coffee store manager. Which five numbers would you show, and how often would each update?
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. There isn&#x27;t one right answer, but here&#x27;s a sensible set. Sales compared with the same day last week, updated hourly. Labor cost as a percentage of sales, daily. Waste, daily. The average amount each customer spends, daily. And items out of stock, in real time. Check yours against two questions. Would the manager do something different if this number moved? And does it update often enough to act on? If a number fails either test, it&#x27;s decoration.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 1.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Why accountants need systems <span class="hl">skills</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#video-1-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">1.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 1.6, Why accountants need systems skills. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Four roles accountants <span class="hl">play</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">User</p><p class="tx">Records and reports through the system every day</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Designer</p><p class="tx">Says what the system must capture and report</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Evaluator</p><p class="tx">Audits the system and its controls</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Analyst</p><p class="tx">Uses the data to answer business questions</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>So where do you come in? Accountants play four roles. You&#x27;ll be a user, recording and reporting through the system every working day. You may be a designer, telling the technical team what the system must capture and report, because they won&#x27;t know what a lender or a tax return needs. You may be an evaluator, auditing the system and its controls. And increasingly you&#x27;ll be an analyst, using the data to answer business questions. Most careers include all four at different times. And you don&#x27;t need to be a programmer for any of them. You need to understand the business well enough to ask the system the right question, and to doubt the answer when it looks wrong.</aside>
+</section>
+<section id="s28" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Skills employers ask for</h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">ERP systems</p><p class="what">SAP, Oracle, NetSuite, Dynamics, Workday</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Excel and analytics</p><p class="what">Power Query, pivots, modeling</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">SQL and databases</p><p class="what">Query data directly</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Visualization</p><p class="what">Power BI and Tableau</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">Controls and IT audit</p><p class="what">SOX, COSO, IT general controls</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Documentation</p><p class="what">Flowcharts and process maps</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here are the skills that come up again and again in accounting job ads. Experience with an ERP system, such as SAP, Oracle, NetSuite, Dynamics or Workday. Excel, including Power Query and pivot tables. SQL, so you can query data directly. Visualization tools like Power BI and Tableau. Controls and IT audit, which means Sarbanes-Oxley, COSO and IT general controls. And documentation, being able to draw and read process maps. This course touches every one of them. It also lines up with the CPA exam. Since 2024, candidates have chosen one of three discipline sections, and one of those choices, Information Systems and Controls, covers a lot of what we&#x27;ll study.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Read a job <span class="hl">ad</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Find one accounting job ad online. Which systems skills does it ask for, and which do you already have?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Find one accounting job ad online. Which systems skills does it ask for, and which do you already have?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Everybody&#x27;s ad is different, but there are patterns. Many staff accountant ads ask for experience with an ERP system and strong Excel skills, and some ask for Power BI or SQL. If you saw a skill you don&#x27;t have yet, don&#x27;t be put off. Write it down, and keep the list. By the end of this course, you should be able to cross several of them off, and you&#x27;ll have something specific to say about each one in an interview.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise">Brewed <span class="hl">Awakening</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Brewed Awakening runs 12 coffee shops. Each shop keeps sales and stock in its own spreadsheet and emails a summary to head office every Monday. Shops regularly run out of oat milk while others throw away pastries. The owner says she “finds out what happened last week, every week” and wants to open six more shops next year.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Which AIS components are weakest here?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">Which qualities of good information are missing?</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">Which decisions suffer most?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">What would you change first, and why?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Brewed Awakening. Here&#x27;s the situation. Brewed Awakening runs 12 coffee shops. Each shop keeps sales and stock in its own spreadsheet and emails a summary to head office every Monday. Shops regularly run out of oat milk while others throw away pastries. The owner says she “finds out what happened last week, every week” and wants to open six more shops next year.
+
+There are four questions on screen. First: Which AIS components are weakest here? Second: Which qualities of good information are missing? Third: Which decisions suffer most? Fourth: What would you change first, and why?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: the weakest components are data, because every shop has its own spreadsheet, procedures, because the numbers arrive by email once a week, and software and infrastructure, because there&#x27;s no shared system. Question 2: the missing qualities are timeliness, since the owner finds out a week late, and completeness and consistency, since nobody can see all twelve shops together. Question 3: the decisions that suffer are ordering, staffing and waste, and that&#x27;s exactly why oat milk runs out in one shop while pastries are thrown away in another. Question 4: I&#x27;d start with a shared point-of-sale and inventory system feeding one database, and I&#x27;d do it before opening six more shops. If you expand on a broken system, you just get a bigger version of the same problem. If you chose something else, that&#x27;s fine, as long as you gave a reason linked to the facts.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:42px">Distinguish data from information, using an example from the revenue cycle.</p><p class="mk">4 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">List the six components of an AIS and give an example of each for a retail business.</p><p class="mk">6 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 4 marks: Distinguish data from information, using an example from the revenue cycle.
+
+Question 2, for 6 marks: List the six components of an AIS and give an example of each for a retail business.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, say that data is raw facts, such as individual sales transactions, and that information is data that has been processed so it supports a decision, such as sales by product compared with last month. You need both definitions and an example from the revenue cycle to get all four marks. For Question 2, list all six components, each with a retail example. People, such as cashiers. Procedures, such as the steps for a refund. Data, such as customer and sales records. Software, such as the point-of-sale system. Infrastructure, such as the registers and the network. And internal controls, such as passwords and approvals. That&#x27;s one mark each. A list with no examples would only earn part of the marks, so always read the second half of the question.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">An AIS turns transaction data into information for decisions</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Six components: if one fails, the whole system fails</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">A well-run AIS adds value across the value chain</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Five transaction cycles, all feeding the general ledger</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Many users draw different views from one database</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Accountants use, design, evaluate and analyze systems</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: An AIS turns transaction data into information for decisions. Two: Six components: if one fails, the whole system fails. Three: A well-run AIS adds value across the value chain. Four: Five transaction cycles, all feeding the general ledger. Five: Many users draw different views from one database. Six: Accountants use, design, evaluate and analyze systems.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 1 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next lecture: Documenting business processes</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-01.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L01-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 1</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 1. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 1 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it&#x27;s Lecture 2: Documenting business processes. I&#x27;ll see you then.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

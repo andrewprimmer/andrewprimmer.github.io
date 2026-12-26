@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 11: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 11: Fraud and internal control ==
+Hi everyone, and welcome to Lecture 11 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is fraud and internal control.
+
+Most people who commit fraud at work aren't career criminals. They're often trusted, experienced, and well liked. Afterward, their colleagues say the same thing: "I'd never have believed it." Today is about why that happens, what the law asks companies to do about it, and how to design controls that protect the business, and protect honest people as well.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: explain the fraud triangle and the two main types of fraud. Two: describe SOX Sections 302 and 404 and the PCAOB. Three: apply COSO's five components of internal control. Four: use COSO ERM to choose a response to risk. Five: classify controls as preventive, detective or corrective. Six: design segregation of duties in an ERP.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 11.1, The fraud triangle; 11.2, SOX Sections 302 and 404; 11.3, COSO Internal Control framework; 11.4, COSO ERM; 11.5, Preventive, detective and corrective controls; 11.6, Segregation of duties in an ERP.
+
+There's a break after topic 11.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. Why do you think a trusted, long-serving employee would steal from their employer?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. Your answer probably had something to do with money problems, or resentment, or simply having the chance. Those are three different things, and you'll see in a moment that they fit a famous model. Notice something else, too. "Trusted" and "long-serving" are in the question for a reason. The longer we trust someone, the less we check. Trust is a good thing to have in a workplace, but it isn't a control.
+
+== Slide 5 · Microteach 11.1: The fraud triangle ==
+Now it's time for microteach 11.1, The fraud triangle. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · The fraud triangle ==
+The fraud triangle goes back to research on embezzlers by Donald Cressey in the 1950s. It says that three things are usually present. Pressure: debts, addiction, impossible targets, or an expensive lifestyle. Opportunity: weak controls, or too much trust. And rationalization: the story people tell themselves, like "I'm only borrowing it" or "they owe me". Now ask which of the three a company can control. You can't see everyone's debts, and you can't read their thoughts. But opportunity is in your hands. That's what internal controls do. They take away the opportunity. And auditors are required to think about all three when they assess the risk of fraud.
+
+== Slide 7 · Two kinds of fraud ==
+There are two main kinds of fraud. Misappropriation of assets means stealing cash, inventory or time. It's usually done by employees, it's the more common kind, and the losses are smaller. You've already seen examples: lapping and ghost employees. Fraudulent financial reporting means misstating the financial statements. It's usually done by management, it's less common, and the losses are far bigger. Think of fake revenue, or hidden liabilities. The difference matters for control design. Segregation of duties works well against an employee. It works much less well against a CFO who can tell everyone what to do. That's called management override, and it's why the board and the audit committee matter so much.
+
+== Slide 8 · Activity: Triangle in the news ==
+Your turn. Think of a corporate fraud you know, such as Enron or WorldCom. Identify the pressure, the opportunity and the rationalization.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Take WorldCom. The pressure was to keep meeting the expectations of Wall Street. The opportunity was that senior people could override the controls, and ordinary operating costs were recorded as assets, which made profit look higher. The rationalization, as far as we can tell, was that it was temporary, until results recovered. It started small and grew to billions of dollars. If you chose Enron, you'll have found something similar: huge pressure on the share price, complicated structures that few people understood, and a culture that told itself it was smarter than everyone else.
+
+== Slide 9 · Microteach 11.2: SOX Sections 302 and 404 ==
+Next up is microteach 11.2: SOX Sections 302 and 404. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Sarbanes-Oxley Act, 2002 ==
+After Enron and WorldCom, Congress passed the Sarbanes-Oxley Act in 2002, usually called SOX. Here are the parts to know. Section 302: the CEO and CFO personally certify each annual and quarterly report. Section 404(a): management assesses internal control over financial reporting. Section 404(b): for larger public companies, the auditor has to report on it too. Section 906: criminal penalties for false certification. And the PCAOB, a board that sets auditing standards and inspects audit firms. The heart of it is Section 302. Before SOX, an executive could say "I didn't know". Now they sign their name to say that they do.
+
+== Slide 11 · SOX and the AIS ==
+What does SOX mean for the information system? Four things. Documentation: processes and key controls have to be written down, which is why Lecture 2 was about flowcharts. IT controls: access, changes and operations are tested, because the numbers come out of systems. Segregation of duties: it's built into the roles in the ERP. And evidence: you have to be able to prove that each key control actually worked. That last one changes behavior. If a manager reviews a reconciliation but doesn't sign it, then as far as an auditor's concerned, it may as well not have happened. In a SOX company, you don't just perform the control. You show that you performed it.
+
+== Slide 12 · Activity: Certify it? ==
+Now it's your turn. You are the CFO. Your controller tells you a key reconciliation hasn't been done for two quarters. Can you sign the Section 302 certification? What do you do?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. You can't simply sign it. A key control hasn't worked for half a year, and now you know about it. So first, get the reconciliation done, and find out whether the numbers are wrong. Next, assess how serious it is. It might be a significant deficiency, or a material weakness. Then tell the audit committee and the external auditors, and make whatever disclosures are needed. The tempting answer is to sign now and fix it quietly. But a certification you know to be false is exactly what Section 906 is about. The law is designed to make this moment uncomfortable.
+
+== Slide 13 · Microteach 11.3: COSO Internal Control framework ==
+Time for the next video: microteach 11.3, COSO Internal Control framework. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · COSO's five components ==
+COSO is the framework most US companies use for internal control. It has five components. The control environment: the tone at the top, ethics and oversight. Risk assessment: what could go wrong? Control activities: approvals, reconciliations and IT controls. Information and communication: getting the right information to the right people. And monitoring: checking that it all still works, both continually and through separate reviews. Behind those five sit seventeen principles, but learn the five first. When students hear "internal control", they think of the third one, control activities. The point of COSO is that activities are only one part out of five, and they don't last long without the other four.
+
+== Slide 15 · The control environment ==
+COSO starts with the control environment for good reason. Without the right tone at the top, the other four don't hold. It means a board and an audit committee that really do oversee management. A commitment to integrity and ethics. A clear structure, so people know who's responsible. Competent people. And accountability when controls aren't followed. How would you judge it? Don't read the poster on the wall. Look at what happens when the best salesperson breaks the expense policy. If nothing happens, everybody has learned what the real rules are, and no amount of software will fix that.
+
+== Slide 16 · Activity: Classify the evidence ==
+Time to try it yourself. Assign each item to a COSO component: whistleblower hotline; annual fraud risk assessment; three-way match; internal audit review; code of conduct.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The whistleblower hotline is information and communication, because it's a channel for getting bad news to the right people. The annual fraud risk assessment is risk assessment. The three-way match is a control activity. The internal audit review is monitoring. And the code of conduct is the control environment. If you put the hotline under monitoring, I can see why, since it does help to detect problems. But the main purpose is to carry information. In an exam, explain your choice in a few words, and a marker can give you credit for the reasoning.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover COSO ERM; preventive, detective and corrective controls; and segregation of duties in an ERP.
+
+== Slide 18 · Microteach 11.4: COSO ERM ==
+Now it's time for microteach 11.4, COSO ERM. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · COSO ERM (2017) ==
+COSO has a second framework, for enterprise risk management, or ERM, updated in 2017. It also has five components. Governance and culture: board oversight and values. Strategy and objectives: setting your risk appetite along with your strategy. Performance: identifying, assessing and prioritizing risks. Review and revision: adapting as things change. And information, communication and reporting. How is it different from the internal control framework? Internal control asks, "Are we doing things right?" ERM starts earlier, and asks, "Are we taking the right risks in the first place?" Every business has to take some. The question is whether it chose them on purpose.
+
+== Slide 20 · Four responses to risk ==
+Once you've found a risk, there are four things you can do. Accept it: live with it, like small losses from petty cash. Avoid it: stop the activity, such as leaving a market where fraud is everywhere. Reduce it: add controls, like dual approval of payments. Or share it: pass part of it to someone else, through insurance or outsourcing. To choose, think about how likely it is, how much it would hurt, and what the response would cost. A control that costs ten thousand dollars a year to prevent losses of five hundred isn't good control. And accepting a risk is a perfectly respectable decision, as long as somebody actually made it.
+
+== Slide 21 · Activity: Choose a response ==
+Your turn. For each risk, choose a response: cyberattack on customer data; theft of office stationery; operating in a country with high bribery risk; payroll errors.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. For the cyberattack, reduce and share: strong controls, plus cyber insurance. For the stationery, accept it. Locking up the pens would cost more than the pens. For the country with high bribery risk, either avoid it, or go in with strong anti-bribery controls. That's a strategic decision for the board. For payroll errors, reduce them with better checks, or share by outsourcing. Remember from Lecture 9 that outsourcing shares the work, not the liability. If your answers were different but you weighed likelihood, impact and cost, that's the right way to think.
+
+== Slide 22 · Microteach 11.5: Preventive, detective and corrective controls ==
+Next up is microteach 11.5: Preventive, detective and corrective controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Three types of control ==
+Controls come in three types. Preventive controls stop a problem from happening: passwords, approvals, edit checks, segregation of duties. Detective controls find a problem after it's happened: reconciliations, exception reports, audit logs. And corrective controls fix the damage: backups, correcting errors, patching the hole. Think about your home. A lock prevents, an alarm detects, and insurance corrects. You wouldn't rely on just one. Preventive controls are usually cheapest, because you never pay for the damage. But none of them is perfect, so you need detection behind them. And detecting something is no use unless somebody puts it right.
+
+== Slide 24 · Manual versus automated controls ==
+There's another way to sort controls. Manual controls are done by people. They're flexible and use judgment, but they can be skipped, or done badly on a busy Friday. Auditors test them by sampling. Automated controls are done by the system. They work the same way every time. But they depend on IT general controls, which is our next lecture. If anyone can change the program, you can't be sure that the control still works. When those general controls are effective, an auditor may need to test an automated control only once, because it'll do the same thing the millionth time. So automate what's routine, and save people for the decisions that need judgment.
+
+== Slide 25 · Activity: Layer the controls ==
+Now it's your turn. For the risk 'vendor paid twice for the same invoice', design one preventive, one detective and one corrective control.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. A preventive control is the ERP blocking an invoice with the same vendor and number as one that's already in the system. A detective control is a monthly report looking for possible duplicate payments, including near misses, because someone may have typed an extra zero or a dash and got past the block. A corrective control is getting the money back from the vendor, and cleaning up the vendor file if that was the cause, for example where the same vendor was set up twice. See how each one covers for the one before. That's what layering means.
+
+== Slide 26 · Microteach 11.6: Segregation of duties in an ERP ==
+Time for the next video: microteach 11.6, Segregation of duties in an ERP. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Separate three functions ==
+Segregation of duties comes down to three functions. Authorization: approving the transaction. Recording: entering it in the system. And custody: handling the asset. No one person should have more than one of these for the same transaction. Think about why. If you have custody but you don't keep the records, you can take something, but the records will show it's missing. If you keep the records but can't touch the asset, there's nothing for you to take. Put the two together, and you can take it and hide it. So whenever you meet a new process, label each person's job with one of these three words. If someone has two labels, you've found a weakness.
+
+== Slide 28 · Common SoD conflicts ==
+In an ERP, duties are separated through access rights, so a conflict is a combination of permissions. Create a vendor and release a payment: you could pay a fake vendor. Enter an invoice and approve it: you could approve your own fake invoice. Post cash and handle cash: you could steal receipts and hide it. Change pay rates and run payroll: you could raise your own pay. Change programs and move them into production: you could insert code that no one's checked. Tools such as SAP GRC can scan every user for conflicts like these. They usually find plenty, often because someone changed jobs and kept their old access. No one planned it. It just built up.
+
+== Slide 29 · Activity: Small business fix ==
+Time to try it yourself. A five-person firm can't separate duties. The bookkeeper handles invoices, payments and the bank reconciliation. Suggest three compensating controls.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. When you can't separate the duties, use compensating controls, and most of those involve the owner. The owner reviews invoices and signs the payments. The owner receives the bank statements directly, unopened, and looks through them before passing them on. The bookkeeper has to take a vacation, with someone else doing the work. And an outside accountant reviews the books each quarter. Any three of those would do. If I could only have one, it would be the owner opening the bank statement. It costs ten minutes a month, and it's the thing a dishonest bookkeeper would most like you not to do.
+
+== Slide 30 · Case study: Harbor Freight Logistics ==
+Now for this lecture's case study: Harbor Freight Logistics. Here's the situation. Harbor Freight Logistics' controller, under pressure to meet a loan covenant, posted $3.2 million of manual revenue entries at year end, reversing them in January. She can post journal entries without approval. The CFO signed the SOX certifications without asking how the numbers were reached. The board's audit committee meets once a year.
+
+There are four questions on screen. First: Identify the fraud triangle elements. Second: Which COSO components failed? Third: What are the SOX consequences? Fourth: Recommend controls to prevent a repeat.
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: the pressure is the loan covenant. The opportunity is that she can post entries without approval, and no one was asking questions. The rationalization is probably "it's just until January", and reversing the entries fits that. Question 2: the control environment failed, because the CFO signed without asking and the audit committee meets once a year. Control activities failed, because manual entries needed no approval. And monitoring failed, because nobody reviewed large entries at year end. Question 3: the certifications were false, there's a material weakness, and the accounts may have to be restated. The executives could face penalties. Question 4: require approval for every manual entry, review all large entries posted near year end and anything reversed soon afterward, have the audit committee meet at least quarterly, and set up a hotline. Notice that this was fraudulent financial reporting. No money was stolen, but the lender was misled.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 5 marks: Explain the fraud triangle and how internal controls address it.
+
+Question 2, for 10 marks: Describe the five components of the COSO Internal Control Integrated Framework, with an example of each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, define all three parts, pressure, opportunity and rationalization, with a quick example of each. Then answer the second half. Controls can't do much about pressure or rationalization, but they reduce opportunity, by preventing fraud or making it likely to be caught. For Question 2, it's ten marks for five components, so two each: one for describing it, and one for an example. The control environment, with a code of conduct. Risk assessment, with a fraud risk review. Control activities, with approvals. Information and communication, with a hotline. And monitoring, with internal audit. If you forget one in the exam, ask yourself: who sets the tone, what could go wrong, what do we do about it, who needs to know, and is it still working?
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Fraud needs pressure, opportunity and rationalization. Two: SOX makes executives certify and assess controls. Three: COSO: five components, 17 principles. Four: ERM links risk responses to strategy. Five: Layer preventive, detective and corrective controls. Six: Separate authorization, recording and custody.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 11. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 11 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 12: IT controls and cybersecurity. I'll see you then.

@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 4: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 4: ERP fundamentals ==
+Hi everyone, and welcome to Lecture 4 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is ERP fundamentals.
+
+Imagine a company where sales, the warehouse and accounting each have their own system, and none of them talk to each other. A customer calls to ask where their order is, and three people give three different answers. ERP systems were built to end that. They can transform a business. They can also go badly wrong, and we'll look at both sides today.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: explain what an ERP system is and how it integrates a business. Two: trace how ERP evolved from MRP to the cloud. Three: map ERP modules to the transaction cycles. Four: distinguish master data from transaction data and control it. Five: compare on-premise, cloud and SaaS deployment. Six: explain why ERP projects fail and how to avoid it.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 4.1, What is ERP; 4.2, From MRP to cloud ERP; 4.3, ERP modules and the cycles; 4.4, Master data versus transaction data; 4.5, On-premise, cloud and SaaS; 4.6, Why ERP projects fail.
+
+There's a break after topic 4.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. Name a company you think runs on an ERP system. What would happen to it if the system stopped for a day?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You might have named a large retailer, an airline or a manufacturer, and you're almost certainly right. Now, the second half of the question. If the system stopped for a day, orders couldn't be taken, goods couldn't be shipped, staff might not be paid, and nobody could see the numbers, all at the same time. That's the strength and the danger of ERP. One system runs everything.
+
+== Slide 5 · Microteach 4.1: What is ERP? ==
+Now it's time for microteach 4.1, What is ERP? Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Before and after ERP ==
+Here's the difference ERP makes. Before, an order was typed into several systems. Each department had its own numbers, so month-end meant reconciling them, and reports took days. After, you enter it once and use it everywhere. There's one version of the truth. Postings happen in real time, and reports are there on demand. The phrase to remember is "enter once, use everywhere". For accountants, this changes the job. Much less time goes on typing and reconciling, and much more on checking exceptions and explaining what the numbers mean. The entries still happen. It's just that the system makes most of them.
+
+== Slide 7 · Benefits and costs ==
+ERP has real benefits. Integration means every module shares one database. Best practice means standard processes are already built in, so you don't have to invent your own. And control means approvals and audit trails are part of the design. But there are costs. A large implementation can cost millions and take years. The systems are complex, with thousands of settings to configure. And people have to change how they work, which is usually the hardest part. So think of it this way. A company buys ERP software, but what it's really signing up for is a change in how the whole business operates.
+
+== Slide 8 · Activity: One order, everywhere ==
+Your turn. A customer orders 200 units online. List every department that sees this order in an ERP, and what each does with it.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Follow the order through. Sales confirms it with the customer. Inventory reserves the stock. If there isn't enough, production schedules more. The warehouse picks and ships. Billing sends the invoice. Finance sees a receivable and revenue. And management sees it on a dashboard. Now count how many times someone typed the order in. Once. If you had anyone re-entering the order in your answer, you were describing the old world of separate systems.
+
+== Slide 9 · Microteach 4.2: From MRP to cloud ERP ==
+Next up is microteach 4.2: From MRP to cloud ERP. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · ERP's family tree ==
+ERP didn't appear overnight. In the 1960s, manufacturers used material requirements planning, or MRP, to work out which materials they needed, how many, and when. In the 1980s, MRP II added capacity, labor and finance. In the 1990s, the idea spread to the whole enterprise, and that's when it became ERP. In the 2000s, ERP II connected customers and suppliers online. And today we have cloud ERP, with AI features built in. Knowing this history explains something odd. Many ERP systems still feel as though they were designed for a factory, because their ancestors were. It's also why manufacturing words, like bill of materials, turn up all over them.
+
+== Slide 11 · Why the 1990s boom? ==
+Why did ERP take off in the 1990s? Several things came together. Multinational companies needed consolidated numbers from all over the world. Many old systems stored the year as two digits, so there was real fear that they'd fail when the year 2000 arrived, and replacing them was often easier than fixing them. Client-server technology, and then the web, made it possible to connect everyone. And vendors such as SAP, Oracle and PeopleSoft grew quickly to meet the demand. So one integrated system finally looked worth the cost. Keep that Y2K deadline in mind, because it comes back later in this lecture, in a story about chocolate.
+
+== Slide 12 · Activity: Then and now ==
+Now it's your turn. Compare buying an ERP in 1998 with subscribing to cloud ERP today. List two differences for cost, upgrades and access.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. On cost, in 1998 you bought licenses and servers up front. Today you pay a subscription. On upgrades, in 1998 each one was a project, every few years, and companies often put them off. Today they arrive automatically, a few times a year, whether you're ready or not. On access, in 1998 you mostly had to be in the office. Today you can log in from anywhere. That last one is convenient, but it also means that a stolen password is far more dangerous than it was in 1998.
+
+== Slide 13 · Microteach 4.3: ERP modules and the cycles ==
+Time for the next video: microteach 4.3, ERP modules and the cycles. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Modules and cycles ==
+ERP modules match the transaction cycles you already know. Sales and distribution is the revenue cycle, with sales orders, deliveries and invoices. Materials management is expenditure, with purchase orders and goods receipts. Production planning is the production cycle. Human capital management is HR and payroll. Financial accounting is the general ledger, for reporting outside the company. And controlling is management accounting, with cost centers and product costs, for use inside. These names come from SAP, but every vendor has something similar. So if you understand the cycles, you can sit down in front of an ERP you've never seen and find your way around.
+
+== Slide 15 · A goods receipt posts itself ==
+Here's integration in action. A delivery arrives, and the warehouse records a goods receipt. Straight away, the inventory quantity goes up, and the ledger posts a debit to inventory and a credit to an account called GR/IR clearing. That stands for goods received, invoice received. It's a holding account. We have the goods, so we owe the money, but the bill hasn't come yet. When the invoice arrives, it clears that account and credits accounts payable. Notice that the warehouse worker made an accounting entry without knowing it. And if a balance sits in GR/IR for months, that tells you something: goods without an invoice, or an invoice without goods.
+
+== Slide 16 · Activity: Which module? ==
+Time to try it yourself. Name the ERP module for each transaction: hire a new analyst; post a depreciation entry; release a production order; deliver an order to a customer; receive steel from a supplier.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Hiring a new analyst is human capital management. The depreciation entry is financial accounting. Releasing a production order is production planning. Delivering an order to a customer is sales and distribution. And receiving steel from a supplier is materials management. If you mixed up the last two, think about which way the goods are moving. Going out is sales and distribution. Coming in is materials management.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover master data versus transaction data; on-premise, cloud and SaaS; and why ERP projects fail.
+
+== Slide 18 · Microteach 4.4: Master data versus transaction data ==
+Now it's time for microteach 4.4, Master data versus transaction data. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Master data and transaction data ==
+An ERP holds two kinds of data. Master data is the stable reference records: customers, vendors, materials. It rarely changes. Transaction data is the individual events: orders, receipts, invoices. That changes constantly. Now look at the risk row, because it's the most important on the slide. An error in one transaction affects one transaction. An error in master data affects every transaction that uses it. Put the wrong price on a product, and every sale is wrong until someone notices. So the controls differ. Transactions need edit checks and approvals. Master data needs restricted access, approval of every change, and a log.
+
+== Slide 20 · Master data controls ==
+Four controls protect master data. Restrict: only a few users can change it. Approve: a second person has to agree to every change. Log: the system records who changed what, and when, and someone actually reviews that log. And verify: changes to bank details are confirmed by phone. That last one deserves attention. If a fraudster can change a vendor's bank account number, they don't need to steal anything. Your own system will send them the money on the next payment run, with a perfectly good invoice behind it. That's why bank detail changes are treated as one of the riskiest edits in the whole system.
+
+== Slide 21 · Activity: Bank detail fraud ==
+Your turn. An email from a 'vendor' asks you to update its bank account before tomorrow's payment run. Walk through what you do.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. First, don't reply to the email, and don't call any number that's in it. If it's a scam, that number belongs to the scammer. Instead, call the vendor on a number you already have in the master file. If they confirm the change, a second person approves it. And before the payment run, someone reviews the change log. Notice the pressure in the message: "before tomorrow's payment run". Urgency is a warning sign, not a reason to hurry. A real vendor can wait a day. A fraudster can't.
+
+== Slide 22 · Microteach 4.5: On-premise, cloud and SaaS ==
+Next up is microteach 4.5: On-premise, cloud and SaaS. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Deployment options ==
+There are four ways to run an ERP. On-premise means your own IT team, on your own servers. You get control and customization, with a high upfront cost. A private cloud is run by a provider, but just for you, so there's less hardware to manage, though it's still your own version. Public cloud, or software as a service, is run by the vendor for all of its customers. The upfront cost is low, but you can customize less. And hybrid is a mix, which is flexible but more complex. There's one trade-off running through the whole table: control against convenience. The more the provider does for you, the less you get to decide.
+
+== Slide 24 · Questions for the accountant ==
+Accountants belong in this decision, so here's what to ask. Before choosing: what will it cost over five years, not just this year? How much customization do we truly need? Where will our data be stored? And who handles security and backups? If you choose software as a service, there's more to do afterward. Get the provider's SOC 1 and SOC 2 reports, which tell you whether their controls work. Read the list of user controls, because those are the ones they expect you to operate. Plan for regular updates. And have an exit plan, so that you can get your data back if you leave. It's much easier to negotiate that before you sign.
+
+== Slide 25 · Activity: Recommend a deployment ==
+Now it's your turn. A 60-person distributor with no IT staff is choosing an ERP. Recommend a deployment option and give two reasons.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. I'd recommend software as a service. First, they have no IT staff, so somebody else needs to run the servers, the security and the upgrades. Second, the upfront cost is lower, which suits a business of sixty people. For an extra mark, say what they should do about the risk: get the provider's SOC reports, and check what happens to their data if they leave. If you chose something else, ask yourself who would fix the server on a Saturday night.
+
+== Slide 26 · Microteach 4.6: Why ERP projects fail ==
+Time for the next video: microteach 4.6, Why ERP projects fail. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Hershey, 1999 ==
+Here's the chocolate story. In 1999, Hershey was putting in a new ERP system along with other new software. The timeline was squeezed so it would finish before the year 2000. That pushed the go-live into the summer, just as orders were building for Halloween, the biggest season of the year for candy. Testing had been cut short. When problems appeared, the company couldn't ship many of its orders, even though it had the chocolate. The lesson everybody takes from it is never go live at your busiest time. But look at the chain. A fixed deadline led to less testing, and less testing met peak demand. Any one of those would have been survivable. Together, they weren't.
+
+== Slide 28 · Failure versus success ==
+Put failures and successes side by side, and the pattern is clear. Projects fail because of unrealistic timelines, heavy customization, poor data migration, too little testing and training, and no executive sponsor. Successful projects do the opposite. They plan realistically and leave some contingency. They adopt the standard processes where they can. They clean the data before they move it. They test, train, and test again. And their leaders are visible. Look for the technology in that list. There's hardly any. The software is rarely the reason these projects fail. It's planning, people and process, and those are things accountants can influence.
+
+== Slide 29 · Activity: Big bang or phased? ==
+Time to try it yourself. A retailer with 300 stores is moving to a new ERP. Argue for a big bang or a phased go-live, and name your biggest risk.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. I'd argue for a phased go-live. Pilot it in one region, learn from the mistakes, then roll it out to the rest. The biggest risk is stores that can't sell or restock, and with a pilot that hits a few stores rather than three hundred. But there's a fair case for a big bang. Phasing means running two systems side by side for months, with the cost and the reconciling that goes with it. Either answer can earn full marks if you name the risk and say how you'd manage it.
+
+== Slide 30 · Case study: Lakeside Foods goes live ==
+Now for this lecture's case study: Lakeside Foods goes live. Here's the situation. Lakeside Foods, a $400 million food distributor, plans to switch from five old systems to one ERP on November 1, just before the holiday rush. The project is behind schedule, so testing has been cut from eight weeks to two. Customer and product master data will be copied across as is. The CFO is the only executive involved.
+
+There are four questions on screen. First: List the risks in this plan. Second: Which risks are most serious, and why? Third: What would you recommend to the board? Fourth: Which controls matter most in the first month after go-live?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1, the risks: going live just before the peak season, testing cut from eight weeks to two, unclean master data copied straight across, five systems replaced at once, and only one executive involved. Question 2: the most serious is the timing combined with the lack of testing, because if it fails in November, the company loses its best weeks of the year. That should sound familiar. Question 3: I'd tell the board to delay until January or later, or go live in phases, and use the time to clean the data, test fully and train people. I'd also want a sponsor from operations, not just the CFO. Question 4: in the first month, reconcile the ledger, inventory and orders every day, review all changes to master data, and watch the backlog of unshipped orders. That backlog is your early warning.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain how an ERP system integrates the revenue and expenditure cycles, using one transaction from each.
+
+Question 2, for 6 marks: Give three reasons ERP implementations fail and one way to prevent each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, the central idea is one shared database. Take one transaction from each cycle. In revenue, a sales order reserves inventory, and when the goods ship, the system posts to the ledger automatically. In expenditure, a goods receipt increases inventory and posts to GR/IR clearing. Both use the same inventory record, and that's the integration. Make that link clear, because it's what the question is asking for. For Question 2, give three pairs. Unrealistic timelines, prevented by a plan with contingency. Poor data, prevented by cleaning it before migration. Too little testing, prevented by full testing and training. That's one mark for each reason and one for each way of preventing it, so don't leave out the second half.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: ERP integrates every function around one database. Two: It grew from MRP planning to today's cloud ERP. Three: Modules mirror the transaction cycles and post to the GL. Four: Master data needs the strongest controls. Five: Deployment trades control against convenience. Six: ERP failures are about people, planning and process.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 4. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 4 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 5: The ERP landscape in US companies. I'll see you then.

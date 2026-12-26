@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 2: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 2: Documenting business processes ==
+Hi everyone, and welcome to Lecture 2 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is documenting business processes.
+
+Have you ever tried to explain a process to someone and ended up drawing it on the back of an envelope? You were doing what auditors do every day. When an accountant wants to understand how a company really works, a good diagram beats ten pages of writing. Today you'll learn to read those diagrams, and to draw them.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: read and draw a data flow diagram at different levels. Two: recognize the core flowchart symbols and flowchart types. Three: read a document flowchart and find its controls. Four: model a process in BPMN with pools, lanes and gateways. Five: distinguish source documents from turnaround documents. Six: find and fix common documentation errors.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 2.1, Data flow diagrams; 2.2, Flowchart symbols you must know; 2.3, Reading a document flowchart; 2.4, BPMN basics; 2.5, Source documents and turnaround documents; 2.6, Five common documentation mistakes.
+
+There's a break after topic 2.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. If you had to explain how your college processes a tuition payment to a new employee, would you use words, a list, or a picture? Why?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. Most people start with words, then find themselves reaching for a picture. Words are fine for one step. But a process has a sequence, hand-offs between people, and decisions that send the work in different directions. A picture shows all three at a glance. That's why auditors rely on flowcharts, and why we're spending a whole lecture on them.
+
+== Slide 5 · Microteach 2.1: Data flow diagrams ==
+Now it's time for microteach 2.1, Data flow diagrams. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · The four DFD symbols ==
+Data flow diagrams are the simplest place to start, because there are only four symbols. A square is a source or a destination: somebody outside the system, such as a customer, a supplier or a bank. An arrow is a data flow, and it must always be labeled with the data that's moving. A circle is a process, something that transforms data, and you name it with a verb, like "approve order". And an open-ended rectangle is a data store, where data rests. That's the whole language. One warning: these diagrams show data, not things. If you've drawn a truck or a box of goods moving along an arrow, you've drawn the wrong thing. What moves is the shipping notice.
+
+== Slide 7 · DFD levels ==
+You wouldn't put a whole company on one page, so data flow diagrams come in levels. The context diagram is the widest view. It shows the entire system as a single process, with the outside parties around it. For a payroll system, that's one circle in the middle, with employees, the HR department, the bank and the IRS around the edge. Level zero opens that circle up and shows the main processes inside, usually five to nine of them. Level one, and below, breaks each of those down further. The rule that ties it all together is balancing. The flows going in and out of a process must match at every level. If a tax payment leaves the system at the top, it has to appear lower down too.
+
+== Slide 8 · Activity: Draw a context diagram ==
+Your turn. Draw a context diagram for a university's tuition payment system. Show the outside entities and the main data flows.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Your diagram should have one process in the middle, called something like "tuition payment system". Around it, the outside parties are the student, the bank, the financial aid office and the registrar. Now the flows. An invoice goes to the student, and a payment comes back. A deposit goes to the bank. An aid award comes in from financial aid. And if the bill isn't paid, an enrollment hold goes to the registrar. Check two things on yours. Is there only one process? And does every arrow have a label? If you had arrows between two outside parties, take them out, because they're not part of this system.
+
+== Slide 9 · Microteach 2.2: Flowchart symbols you must know ==
+Next up is microteach 2.2: Flowchart symbols you must know. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Core flowchart symbols ==
+Flowcharts have more symbols, but these six do most of the work. A document is a rectangle with a wavy bottom, like a torn sheet of paper. A manual operation, something done by hand, is a trapezoid. A computer process is a plain rectangle. A decision is a diamond, with one exit for each possible answer. A database is a cylinder. And a connector is a small circle that links one part of the page to another, so your lines don't cross. The one people get wrong most is the difference between the rectangle and the trapezoid. Ask yourself who's doing the work. If it's a person, draw a trapezoid. If it's a computer, draw a rectangle.
+
+== Slide 11 · DFDs versus flowcharts ==
+So when would you use a data flow diagram, and when would you use a flowchart? A data flow diagram shows what happens to data. It's logical rather than physical, so it leaves out people, devices and paper, and that makes it good for designing a new system. You can agree what needs to happen before you argue about how. A flowchart shows how the process really runs, with physical documents, devices, and a column for each department. That makes it good for audit and for reviewing controls, because controls live in the details of who does what. If you remember one line, make it this one: a data flow diagram shows what, and a flowchart shows how and who.
+
+== Slide 12 · Activity: Name that symbol ==
+Now it's your turn. Draw five flowchart symbols from memory. Name each one and give an accounting example of where it would appear.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are five examples. A document symbol for a sales invoice. A manual operation for a clerk checking a signature. A computer process for posting to the ledger. A decision for "is credit approved?". And a database for the customer master file. If you couldn't remember one of the shapes, go back and draw it three times. It sounds old-fashioned, but it works, and you'll need these shapes for the case study at the end of this lecture.
+
+== Slide 13 · Microteach 2.3: Reading a document flowchart ==
+Time for the next video: microteach 2.3, Reading a document flowchart. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · A sales order flowchart ==
+Let's walk through a sales order. The customer places an order by phone or online. In sales, a clerk enters the sales order. In credit, there's a decision: do we approve this customer? If not, the order is rejected. If so, it goes to the warehouse, where the goods are picked, packed and shipped. Then billing invoices the customer. On a document flowchart, each of these would be its own column, and you'd see the documents crossing from one to the next. Every time a document crosses a line, responsibility changes hands. Those crossing points are where things get lost, and where controls are most useful.
+
+== Slide 15 · Reading for controls ==
+Here's how an auditor reads a flowchart: column by column, looking for four things. Authorization: where is each approval, and who gives it? Segregation: who records the transaction, who authorizes it, and who handles the goods? It shouldn't be one person doing all three. Documents: is every copy filed, sent or destroyed, or does one just disappear? And reconciliation: does anybody compare totals between departments? At every hand-off, ask what could go wrong here, and what would catch it. If you can't point to something on the diagram that would catch it, you've found a weakness.
+
+== Slide 16 · Activity: Find the weakness ==
+Time to try it yourself. In this flowchart, the warehouse clerk ships goods and also keys the shipment into billing. What could go wrong, and how would you fix it?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The problem is that one person controls both the goods and the record. The warehouse clerk could ship goods and never bill them, or send them to a friend, and nothing on the system would show it. So the fix has two parts. First, billing should be triggered automatically by the recorded shipment, so the clerk doesn't choose what gets billed. Second, somebody independent should reconcile the shipping documents to the invoices, so that any shipment without a bill stands out. If you spotted that it's a segregation problem, you've got the main point.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover BPMN basics; source documents and turnaround documents; and five common documentation mistakes.
+
+== Slide 18 · Microteach 2.4: BPMN basics ==
+Now it's time for microteach 2.4, BPMN basics. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · BPMN building blocks ==
+BPMN stands for Business Process Model and Notation. It's a modern standard, and it's designed so that business people and technical people can read the same diagram. There are four building blocks. Events are circles: a thin line for the start, a double line for something that happens in the middle, and a thick line for the end. Activities are rounded boxes, and they show the work being done. Gateways are diamonds, where the path splits or joins. And pools and lanes show who does the work, with one lane for each role. If you've ever seen a swim-lane diagram, it's the same idea.
+
+== Slide 20 · A purchase approval in BPMN ==
+Here's a purchase approval. It starts when a request is submitted. The manager reviews it. Then there's a gateway: is it over five thousand dollars? If it is, it goes to the CFO, who approves large requests. If it isn't, it skips that step. Either way, the process ends when a purchase order is issued. This is called an exclusive gateway, because only one path is taken. There's another kind, a parallel gateway, which sends work down both paths at the same time, for example ordering a laptop and setting up a login for a new employee. The label on a gateway should be a question, and every way out should be one of the answers.
+
+== Slide 21 · Activity: Model it in BPMN ==
+Your turn. Sketch a BPMN diagram for an employee expense claim, with lanes for employee, manager and accounts payable.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. You should have three lanes. In the employee lane, the start event, then "submit claim with receipts". In the manager lane, "review claim", followed by a gateway: approved? If no, an arrow goes back to the employee, who can correct it and send it again. If yes, it moves to the accounts payable lane, where they check it against policy and pay it by direct deposit. The end event is "claim paid". The part people most often miss is the rejected path. If the answer to a gateway can be no, the diagram has to show what happens next. Keep this diagram, because you'll need it again later.
+
+== Slide 22 · Microteach 2.5: Source documents and turnaround documents ==
+Next up is microteach 2.5: Source documents and turnaround documents. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Source documents by cycle ==
+Every cycle begins with a source document, the first record of a transaction. In revenue, it's the sales order, with the customer, the items, the quantities and the price. In expenditure, it's the purchase requisition: what's needed, by whom, and when. In production, it's the job time ticket, showing the hours worked on each job. In payroll, it's the time card. And in the general ledger, it's the journal voucher, with the account, the amount and the approval. The video also introduced turnaround documents. They're produced by the system, sent out, and come back as input, like the slip you return with a payment. Because the data is already printed on it, nobody has to key it in again.
+
+== Slide 24 · Designing better data capture ==
+Most errors get in at the moment data is captured, so that's the cheapest place to stop them. On paper, prenumber your forms, so that a missing one shows up as a gap. Prefill what you already know. Leave a clear space for approval signatures. And use turnaround documents when you ask for the same data again. Electronically, scan barcodes or RFID tags instead of typing. Use drop-down lists and edit checks. Capture the data where the event happens, at the point of sale. And use mobile apps and e-forms. All of these share one idea: type less. Every time somebody types something, there's another chance to get it wrong.
+
+== Slide 25 · Activity: Improve this form ==
+Now it's your turn. A paper expense form has free-text fields for department, date and amount, and no number. List three improvements.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's what I'd change. Prenumber the form, so none can go missing without anyone noticing. Replace the free-text department field with a drop-down or a list of codes, because otherwise you'll get accounting spelled five different ways. Fix the date format, so nobody has to guess whether it's March or April. Add a total and a box for the manager's approval. Better still, turn it into an e-form that checks each field as it's filled in. Any three of those would do. For full marks, say what error each change prevents.
+
+== Slide 26 · Microteach 2.6: Five common documentation mistakes ==
+Time for the next video: microteach 2.6, Five common documentation mistakes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Five documentation mistakes ==
+Here are five mistakes to watch for. One, unlabeled flows. Every arrow should say what data it carries. Two, mixed notations. Don't put flowchart symbols in a data flow diagram. Three, black holes and miracles. A black hole is a process with inputs but no outputs. A miracle is a process with outputs but no inputs. Both mean you've missed something. Four, the wrong level of detail. A context diagram with thirty processes isn't a context diagram. And five, vanishing documents. Every copy has to end up somewhere, whether it's filed, sent or destroyed. If a document disappears from your diagram, an auditor will ask whether it disappears in real life too.
+
+== Slide 28 · A checklist before you submit ==
+Before you hand in any diagram, use this test. Could someone who's never seen this process follow it without asking you a question? To get there, check five things. Every symbol comes from one technique. Every arrow is labeled. Every process has an input and an output. Every copy of every document is accounted for. And there's a column or a lane for each department or role. It takes about two minutes, and it's worth doing at work as well as here, because a process diagram often outlives the person who drew it.
+
+== Slide 29 · Activity: Review your own diagram ==
+Time to try it yourself. Go back to the BPMN expense diagram you drew earlier. Check it against the five mistakes and fix one thing.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. What did you find? The three most common problems are arrows with no label, a gateway with only one way out, and a rejected path that never ends, so the claim goes back to the employee and stays there forever. If you had one of those, you're in good company. If you found nothing at all, try showing it to a friend who isn't studying accounting, and ask them to explain the process back to you. That's the quickest way to find out what's missing.
+
+== Slide 30 · Case study: Prairie Office Supply ==
+Now for this lecture's case study: Prairie Office Supply. Here's the situation. Prairie Office Supply's purchasing manager emails orders to vendors from her personal mailbox. Goods arrive at the loading dock, where whoever is free signs the delivery note. Invoices go to the manager, who approves and pays them online. The auditors have asked for documentation of the purchasing process before their visit next month.
+
+There are four questions on screen. First: Draw a document flowchart of the current process. Second: Mark every point where a control is missing. Third: Redraw the process with the controls added. Fourth: Which diagram would you give the auditors, and why?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Your flowchart of the current process should show the manager emailing an order, goods arriving with whoever's free signing for them, and the invoice going back to the same manager, who approves and pays it. Now the missing controls. There's no approved purchase order, only an email from a personal mailbox. There's no independent receiving, and no receiving report. Nobody matches the order, the receipt and the invoice. And one person orders, approves and pays. In your redrawn version, a requisition gets approved, purchasing sends a numbered purchase order, a receiving clerk counts the goods and records them, and accounts payable matches the three documents before someone else releases the payment. For the auditors, I'd choose the document flowchart, because it shows the people, the documents and the hand-offs, and that's where the control questions are.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain the difference between a data flow diagram and a document flowchart. Give one situation where each is the better choice.
+
+Question 2, for 3 marks: Define a turnaround document and give an example from the revenue cycle.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, say that a data flow diagram shows the logical movement of data, without people or paper, so it suits designing a new system. A document flowchart shows the physical documents, the people and the sequence, so it suits an audit or a control review. The six marks are for the difference and for one good situation for each, so make sure you gave both. For Question 2, a turnaround document is output from the system that is later returned as input, already coded. The revenue cycle example is the remittance slip a customer tears off a statement and sends back with a payment. The words to include are output, returned, and input.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: DFDs show what happens to data, at different levels. Two: Flowcharts show how a process runs, with documents and people. Three: Read flowcharts column by column, looking for controls. Four: BPMN uses events, activities, gateways and lanes. Five: Good capture design prevents errors at the source. Six: Check every diagram for the five common mistakes.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 2. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 2 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 3: Data and databases. I'll see you then.

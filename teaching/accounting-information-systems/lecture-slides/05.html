@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 5: The ERP landscape in US companies &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 5 slides: The ERP landscape in US companies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-05.html">&larr; Lecture 5</a>
+  <span class="wt-title">Lecture 5 &middot; The ERP landscape in US companies</span>
+  <a href="../slides/ACCT360-Lecture-05.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 5</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:112px">The ERP landscape in US <span class="hl">companies</span></h1>
+<p class="read rise d2" style="font-size:36px">The main ERP systems used by US companies, who uses them, and how companies choose</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 5 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is the ERP landscape in US companies.
+
+If you read job ads for accountants, you&#x27;ll see the same names again and again: SAP, Oracle, NetSuite, Dynamics, Workday. They can look like a wall of brand names. By the end of today, you&#x27;ll know what each one is, what kind of company uses it, and how companies decide between them.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Describe SAP S/4HANA and its classic modules</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Compare Oracle Fusion Cloud ERP with Oracle NetSuite</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Explain the Microsoft Dynamics 365 ERP products</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Describe Workday&#x27;s people-first approach</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Identify common mid-market and small-business systems</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Explain how companies select an ERP</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: describe SAP S/4HANA and its classic modules. Two: compare Oracle Fusion Cloud ERP with Oracle NetSuite. Three: explain the Microsoft Dynamics 365 ERP products. Four: describe Workday&#x27;s people-first approach. Five: identify common mid-market and small-business systems. Six: explain how companies select an ERP.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>5.1 SAP S/4HANA</td><td>15</td></tr>
+<tr><td>5.2 Oracle Fusion Cloud ERP and Oracle NetSuite</td><td>15</td></tr>
+<tr><td>5.3 Microsoft Dynamics 365</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>5.4 Workday</td><td>15</td></tr>
+<tr><td>5.5 Mid-market and small-business systems</td><td>15</td></tr>
+<tr><td>5.6 How companies choose an ERP</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the plan. It&#x27;s the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 5.1, SAP S/4HANA; 5.2, Oracle Fusion Cloud ERP and Oracle NetSuite; 5.3, Microsoft Dynamics 365; 5.4, Workday; 5.5, Mid-market and small-business systems; 5.6, How companies choose an ERP.
+
+There&#x27;s a break after topic 5.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">If you could learn just one ERP system before graduating, which would it be, and why?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. If you could learn just one ERP system before graduating, which would it be, and why?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. There&#x27;s no single right answer, but there is a sensible way to think about it. SAP and Oracle show up a lot in jobs at very large companies. NetSuite and Dynamics are common at mid-sized firms. So the best system for you depends on where you&#x27;d like to work. And here&#x27;s some good news. Once you know one ERP well, the second is much easier, because the underlying cycles are the same.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 5.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">SAP <span class="hl">S/4HANA</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#video-5-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">5.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 5.1, SAP S/4HANA. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">SAP at a <span class="hl">glance</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Founded</p><p class="tx">1972 in Germany by five former IBM engineers</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Customers</p><p class="tx">Large, complex, global companies</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Current suite</p><p class="tx">S/4HANA on the HANA in-memory database</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Interface</p><p class="tx">Fiori web and mobile apps</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>SAP was founded in Germany in 1972 by five former IBM engineers. Its typical customers are large, complex, global companies, the kind with factories in several countries and dozens of legal entities. Its current suite is called S/4HANA. The HANA part is an in-memory database, which means it works on data held in memory rather than on disk, so reports that used to run overnight can run in seconds. And the modern interface is called Fiori, which works in a browser or on a phone. You&#x27;ll still see the older screens in many companies, though. If someone gives you a transaction code to type in, that&#x27;s classic SAP.</aside>
+</section>
+<section id="s7" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Classic SAP <span class="hl">modules</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger mid">
+<tr><th>Code</th><th>Module</th><th>Cycle</th></tr>
+<tr><td class=lab>FI</td><td>Financial Accounting</td><td>General ledger</td></tr>
+<tr><td class=lab>CO</td><td>Controlling</td><td>Management accounting</td></tr>
+<tr><td class=lab>SD</td><td>Sales and Distribution</td><td>Revenue</td></tr>
+<tr><td class=lab>MM</td><td>Materials Management</td><td>Expenditure</td></tr>
+<tr><td class=lab>PP</td><td>Production Planning</td><td>Production</td></tr>
+<tr><td class=lab>HCM</td><td>Human Capital Management</td><td>HR and payroll</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>SAP people talk in two-letter codes, so it&#x27;s worth learning these. FI is financial accounting, the general ledger. CO is controlling, which is management accounting. SD is sales and distribution, the revenue cycle. MM is materials management, the expenditure cycle. PP is production planning. And HCM is human capital management. You&#x27;ll often see FI and CO written together as FICO, because they&#x27;re so closely linked. One more thing to know. SAP&#x27;s older system is called ECC, and mainstream maintenance for it ends in 2027. So a lot of companies are moving to S/4HANA right now, and that means work for accountants who understand both.</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Read an SAP job <span class="hl">ad</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">An ad asks for &#x27;SAP FI/CO with S/4HANA migration experience&#x27;. Explain in plain English what the employer wants.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. An ad asks for &#x27;SAP FI/CO with S/4HANA migration experience&#x27;. Explain in plain English what the employer wants.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. In plain English, the employer wants someone who knows SAP&#x27;s financial accounting and controlling modules, and who has helped a company move from the older ECC system to S/4HANA. So they&#x27;re probably in the middle of that move, or about to start. That tells you something useful for an interview. You could ask how far along the project is, how they&#x27;re cleaning their data, and who&#x27;s testing the reports. You&#x27;d sound like someone who understands what they&#x27;re going through.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 5.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Oracle Fusion Cloud ERP and Oracle <span class="hl">NetSuite</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#video-5-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">5.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 5.2: Oracle Fusion Cloud ERP and Oracle NetSuite. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Oracle&#x27;s two <span class="hl">ERPs</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Oracle Fusion Cloud ERP</p><p class="li">Large enterprises</p><p class="li">SaaS, updated quarterly</p><p class="li">Strong financials and planning (EPM)</p><p class="li">Procurement, projects, risk</p></div>
+<div class="pan dk rise d2"><p class="ph">Oracle NetSuite</p><p class="li">Small and mid-sized, fast-growing firms</p><p class="li">One of the first cloud ERPs</p><p class="li">ERP, CRM and e-commerce in one</p><p class="li">Quick to implement</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Oracle has two different ERP systems, and people often mix them up. Oracle Fusion Cloud ERP is for large enterprises. It&#x27;s software as a service, updated every quarter, with strong financials and planning, plus procurement, projects and risk management. NetSuite is for small and mid-sized companies, especially those growing fast. It was one of the first cloud ERPs, and it puts ERP, customer management and e-commerce together in one system. Oracle bought NetSuite in 2016. So if somebody says &quot;we use Oracle&quot;, your next question should be &quot;which one?&quot;, because the two are very different to work with.</aside>
+</section>
+<section id="s11" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">A growth <span class="hl">path</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Startup</p><p class="txt">Spreadsheets and QuickBooks</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Scale-up</p><p class="txt">Outgrows QuickBooks: subsidiaries, inventory</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Mid-market</p><p class="txt">Moves to NetSuite or Dynamics</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Enterprise</p><p class="txt">Fusion or SAP as complexity grows</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Companies tend to move through stages. A startup runs on spreadsheets and QuickBooks. As it grows, it opens subsidiaries, holds inventory in more than one place, and starts to feel the limits. In the mid-market, it moves to something like NetSuite or Dynamics. And if it becomes large and complex, it may move again, to Fusion or SAP. Not every company goes all the way, and that&#x27;s fine. The signs that it&#x27;s time to move are practical ones: the month-end close keeps getting longer, people keep key numbers in private spreadsheets, and consolidating the subsidiaries takes days. The system hasn&#x27;t broken. The company has outgrown it.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Which <span class="hl">Oracle?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Recommend Fusion or NetSuite for: a 40-person software startup with three subsidiaries; a global bank. Explain why.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Recommend Fusion or NetSuite for: a 40-person software startup with three subsidiaries; a global bank. Explain why.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. For the startup, NetSuite. It&#x27;s quicker to put in, it&#x27;s priced for smaller firms, and it handles several subsidiaries, which is exactly what QuickBooks struggles with. For the global bank, Fusion, because it needs scale, strong financials, and the risk and planning tools. If you based your answer only on size, take it one step further. The three subsidiaries are the real clue in the startup&#x27;s case. Forty people is small. Forty people across three legal entities is a consolidation problem.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 5.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Microsoft Dynamics <span class="hl">365</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#video-5-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">5.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 5.3, Microsoft Dynamics 365. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Microsoft Dynamics <span class="hl">365</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Finance and Supply Chain</p><p class="tx">For larger and international companies</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Business Central</p><p class="tx">For small and mid-sized businesses</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Microsoft 365</p><p class="tx">Works with Excel, Outlook and Teams</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Power Platform</p><p class="tx">Power BI reports, Power Automate, Copilot</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Microsoft Dynamics 365 is really a family of products. Finance and Supply Chain Management are for larger and international companies. Business Central is for small and mid-sized businesses. The big attraction is that they work closely with Microsoft 365, so people can use Excel, Outlook and Teams, which they already know. And then there&#x27;s the Power Platform: Power BI for reports, Power Automate for workflows, and Copilot for AI help. For a finance team that lives in Excel, that&#x27;s appealing. Just remember, as with Oracle, that &quot;Dynamics&quot; isn&#x27;t precise enough. Always ask which product.</aside>
+</section>
+<section id="s15" data-kind="statement">
+<p class="chip">The big idea</p>
+<h2 class="rise">Sold through <span class="hl">partners</span></h2>
+<div class="row"><div class="paper big1 tn drop d1"><p>Most Dynamics customers buy and implement through a Microsoft partner, not from Microsoft directly.</p></div><div class="pts">
+<div class="pt rise d1"><span class="dot"></span><p class="t" style="font-size:42px">Partners configure and migrate data</p></div>
+<div class="pt rise d2"><span class="dot"></span><p class="t" style="font-size:42px">They provide training and support</p></div>
+<div class="pt rise d3"><span class="dot"></span><p class="t" style="font-size:42px">Many hire accounting graduates</p></div>
+<div class="pt rise d4"><span class="dot"></span><p class="t" style="font-size:42px">Choosing the partner matters as much as the product</p></div>
+</div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>There&#x27;s something different about how Dynamics is sold. Most customers buy it and put it in through a Microsoft partner, not from Microsoft directly. The partner configures the system, moves the data, and provides training and support. So choosing the right partner matters as much as choosing the right product. A good partner who knows your industry can rescue an average fit. A poor one can ruin a good fit. This matters to you for another reason. Those partners hire accounting graduates, because they need people who can talk to a finance team in its own language. If you like both accounting and technology, that&#x27;s a career worth knowing about.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Make the <span class="hl">case</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">A 150-person firm already uses Microsoft 365 for everything. Give two reasons for and one against choosing Business Central.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. A 150-person firm already uses Microsoft 365 for everything. Give two reasons for and one against choosing Business Central.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. In favor: staff already know the interface, and it works with the Excel, Outlook and Teams they use every day, so there&#x27;s less training. And Power BI gives them good reporting at a reasonable cost. Against: they may need add-ons from a partner for anything specific to their industry, or they may outgrow it if they expand fast. Notice that &quot;we already use Microsoft&quot; is a real advantage, but it isn&#x27;t a requirement. If the system can&#x27;t do what the business needs, familiar buttons won&#x27;t help.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>Workday<br>Mid-market and small-business systems<br>How companies choose an ERP</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover Workday; mid-market and small-business systems; and how companies choose an ERP.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 5.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Workday</h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#video-5-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">5.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 5.4, Workday. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Workday</h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Founded 2005</p><p class="tx">Cloud-only from day one</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">HCM</p><p class="tx">HR, recruiting, payroll, talent</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Financials</p><p class="tx">Accounting, procurement, expenses</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">One data model</p><p class="tx">People and money in one place</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Workday was founded in 2005, and it&#x27;s been cloud-only from its first day, so there&#x27;s no older version to look after. It started with people: HR, recruiting, payroll and talent. Then it added financials: accounting, procurement and expenses. Its main selling point is one data model, with people and money in the same place. Why does that matter? Because in many organizations, people are the biggest cost. If you hire someone, the salary flows into the budget and the forecast without anybody typing it into a second system. SAP started with the factory. Workday started with the people.</aside>
+</section>
+<section id="s20" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Where Workday <span class="hl">fits</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Strong fit</p><p class="li">Services firms</p><p class="li">Higher education</p><p class="li">Healthcare</p><p class="li">Public sector</p></div>
+<div class="pan dk rise d2"><p class="ph">Why</p><p class="li">People are the biggest cost</p><p class="li">Headcount and budgets must align</p><p class="li">Self-service for large workforces</p><p class="li">Two updates a year, for everyone</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Workday fits best where people are the main cost, and that&#x27;s services firms, higher education, healthcare and the public sector. Headcount and budgets have to line up, and there are large numbers of staff who can look after their own details, book leave and see their pay through self-service. Everybody gets the same updates, twice a year. It&#x27;s a weaker fit where the heart of the business is making and moving things. A manufacturer with complex production and warehouses will usually look elsewhere. So the question to ask isn&#x27;t &quot;is Workday good?&quot;. It&#x27;s &quot;what is this organization mostly made of, people or products?&quot;</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">People-first <span class="hl">ERP</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Why might a university choose Workday over SAP? Give three reasons.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Why might a university choose Workday over SAP? Give three reasons.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Three reasons. First, a university&#x27;s biggest cost is its people, and that&#x27;s where Workday is strongest. Second, thousands of staff can use self-service for leave, pay and personal details, which takes work away from HR. Third, a university has no factory, so it doesn&#x27;t need the manufacturing depth that SAP is known for. You could also mention regular cloud updates, and the fact that many other universities already use it, so there are people to learn from. Reasons that connect to the organization always beat a list of features.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 5.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Mid-market and small-business <span class="hl">systems</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#video-5-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">5.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 5.5: Mid-market and small-business systems. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Smaller-company <span class="hl">systems</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger mid">
+<tr><th>System</th><th>Best for</th><th>Note</th></tr>
+<tr><td class=lab>QuickBooks Online</td><td>Small businesses</td><td>Accounting software, not ERP</td></tr>
+<tr><td class=lab>Xero</td><td>Small businesses</td><td>Popular with accountants and advisers</td></tr>
+<tr><td class=lab>Sage Intacct</td><td>Services firms, nonprofits</td><td>Strong cloud financials</td></tr>
+<tr><td class=lab>Acumatica</td><td>Mid-market</td><td>Flexible cloud ERP</td></tr>
+<tr><td class=lab>Epicor</td><td>Manufacturing, distribution</td><td>Industry features</td></tr>
+<tr><td class=lab>Infor CloudSuite</td><td>Specific industries</td><td>Built for sectors</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Most businesses aren&#x27;t giant corporations, so these names matter too. QuickBooks Online and Xero suit small businesses. They&#x27;re accounting software rather than ERP, and a lot of accountants and advisers use them with clients every day. Sage Intacct is strong on cloud financials, and it&#x27;s popular with services firms and nonprofits. Acumatica is a flexible cloud ERP for the mid-market. Epicor suits manufacturing and distribution. And Infor CloudSuite is built for specific industries. You don&#x27;t have to memorize the table. What matters is the middle column. Each system is best for somebody, and the skill is matching it to the business in front of you.</aside>
+</section>
+<section id="s24" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Accounting software versus <span class="hl">ERP</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Accounting software</p><p class="li">Records transactions and reports</p><p class="li">General ledger, AR, AP, payroll add-ons</p><p class="li">Low cost, fast setup</p><p class="li">Limited operations features</p></div>
+<div class="pan dk rise d2"><p class="ph">ERP</p><p class="li">Integrates every business process</p><p class="li">Inventory, production, HR, CRM</p><p class="li">Higher cost, longer projects</p><p class="li">One database for everything</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>So what&#x27;s the difference between accounting software and ERP? Accounting software records transactions and produces reports. It has a general ledger, receivables and payables, with payroll often added on. It&#x27;s cheap and quick to set up, but it does little for operations. ERP connects every business process: inventory, production, HR and customers, all in one database. It costs more, and it takes longer. Neither one is better. A two-person firm with an ERP is wasting money. A two-thousand-person firm on accounting software is wasting something more expensive, its people&#x27;s time. The test is how many departments need to share the same data.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Right-size it</h2>
+<div class="paper prompt rise d1" style="font-size:42px">Choose a suitable system for each: a two-person design agency; a 300-person food manufacturer; a national nonprofit with grants.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Choose a suitable system for each: a two-person design agency; a 300-person food manufacturer; a national nonprofit with grants.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. For the design agency, QuickBooks Online or Xero. Two people don&#x27;t need an ERP. For the food manufacturer, something like Epicor, Infor, Dynamics or NetSuite. The deciding need here is lot tracking. If there&#x27;s a food safety problem, they have to know which batch went to which customer. For the nonprofit, Sage Intacct, because it handles fund accounting, keeping each grant&#x27;s money separate. In all three, you find one need the business can&#x27;t live without, and you start from there.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 5.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">How companies choose an <span class="hl">ERP</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#video-5-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">5.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 5.6, How companies choose an ERP. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Selecting an <span class="hl">ERP</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Requirements</p><p class="what">What the business must do</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">RFP</p><p class="what">Invite vendor proposals</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Demos</p><p class="what">Scripted to your processes</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Fit-gap</p><p class="what">What fits, what doesn&#x27;t</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">TCO</p><p class="what">Five- to ten-year cost</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Select</p><p class="what">Negotiate and decide</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Choosing an ERP is a process, and it runs in this order. Start with requirements: what must the business be able to do? Then a request for proposal, or RFP, inviting vendors to show how they&#x27;d meet them. Then demonstrations, and these should follow a script you write, using your own processes. If you let the vendor choose, you&#x27;ll see their best features rather than your hardest problems. Then fit-gap analysis: what fits, and what doesn&#x27;t? Then total cost of ownership, over five to ten years. And finally, select, negotiate and decide. The most common mistake is to start with the demo, fall in love with a screen, and write the requirements afterward to match.</aside>
+</section>
+<section id="s28" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Total cost of <span class="hl">ownership</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Software</p><p class="what">Licenses or subscription</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Implementation</p><p class="what">Partner fees, often more than software</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Data</p><p class="what">Cleansing and migration</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">People</p><p class="what">Training and backfill</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">Running</p><p class="what">Support, hosting and upgrades</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Change</p><p class="what">Process redesign</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>The price of the software is only part of the cost. Total cost of ownership also includes implementation, meaning the partner&#x27;s fees, which are often more than the software itself. Then data, cleaning it and moving it. People, training them and covering their normal jobs while they work on the project. Running costs, like support, hosting and upgrades. And change, redesigning the way work gets done. The one companies forget is backfill. Your best people will be on the project, so someone else has to do their jobs. If you&#x27;re ever shown a comparison of ERP prices, look for what&#x27;s missing before you look at the total.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Score the <span class="hl">vendors</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Build a simple scorecard for choosing an ERP. List five criteria and give each a weight that adds to 100%.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Build a simple scorecard for choosing an ERP. List five criteria and give each a weight that adds to 100%.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here&#x27;s an example. Functional fit, 30 percent. Total cost, 25. The vendor&#x27;s long-term stability, 15. Ease of use, 15. And the implementation partner, 15. That adds to a hundred. Your weights can be different, but they should reflect what matters to that company. And set them before you see any demonstrations. If you choose the weights afterward, it&#x27;s very easy to adjust them, perhaps without noticing, until your favorite wins.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise">Granite Peak <span class="hl">Outdoors</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Granite Peak Outdoors sells hiking gear online and through 25 stores, with revenue of $180 million. It runs QuickBooks, a separate inventory system and spreadsheets. It plans to open in Canada next year. The CFO has shortlisted SAP S/4HANA, Oracle NetSuite and Microsoft Dynamics 365 Finance and Supply Chain, with a budget of $1.5 million.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">What are Granite Peak&#x27;s key requirements?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">How does each shortlisted system fit?</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">Which would you recommend, and why?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">What would you check before signing?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Granite Peak Outdoors. Here&#x27;s the situation. Granite Peak Outdoors sells hiking gear online and through 25 stores, with revenue of $180 million. It runs QuickBooks, a separate inventory system and spreadsheets. It plans to open in Canada next year. The CFO has shortlisted SAP S/4HANA, Oracle NetSuite and Microsoft Dynamics 365 Finance and Supply Chain, with a budget of $1.5 million.
+
+There are four questions on screen. First: What are Granite Peak&#x27;s key requirements? Second: How does each shortlisted system fit? Third: Which would you recommend, and why? Fourth: What would you check before signing?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: the key requirements are retail and online sales in one place, inventory visible across twenty-five stores, Canadian dollars and a second legal entity, and a budget of one and a half million dollars. Question 2: SAP S/4HANA could do all of it, but it&#x27;s likely to be too expensive and too complex for this company. NetSuite is strong on e-commerce and multiple subsidiaries. Dynamics is strong too, especially if they already rely on Microsoft. Question 3: I&#x27;d lean toward NetSuite, because online sales and a new country are exactly what it&#x27;s built for. Dynamics is defensible, if you gave reasons. Question 4: before signing, talk to similar customers, check the total cost over at least five years, meet the partner&#x27;s actual team, read the SOC reports, and agree on a plan for moving the data. Remember that one and a half million has to cover all of that, not just the software.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:42px">Compare Oracle Fusion Cloud ERP with Oracle NetSuite, including the type of company each suits.</p><p class="mk">5 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Explain fit-gap analysis and total cost of ownership in ERP selection.</p><p class="mk">6 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 5 marks: Compare Oracle Fusion Cloud ERP with Oracle NetSuite, including the type of company each suits.
+
+Question 2, for 6 marks: Explain fit-gap analysis and total cost of ownership in ERP selection.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, compare them point by point. Fusion suits large enterprises, with quarterly updates and strong financials and planning. NetSuite suits small and mid-sized companies growing quickly, combining ERP, customer management and e-commerce, and it&#x27;s faster to implement. The question asks for the type of company, so say it clearly. For Question 2, fit-gap analysis compares the company&#x27;s processes with the system&#x27;s standard features. Each gap has to be closed, by configuring the system, customizing it, or changing the process. Total cost of ownership is everything the system costs over its life: software, implementation, data, training, support and upgrades. Finish with why it matters. The cheapest license isn&#x27;t always the cheapest system.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">SAP S/4HANA leads in large, complex companies</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Oracle offers Fusion for enterprises and NetSuite for growth</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Dynamics 365 suits Microsoft-centric firms of all sizes</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Workday is the people-first cloud ERP</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Smaller firms use QuickBooks, Xero or mid-market ERPs</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Choose on requirements, fit-gap and total cost</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: SAP S/4HANA leads in large, complex companies. Two: Oracle offers Fusion for enterprises and NetSuite for growth. Three: Dynamics 365 suits Microsoft-centric firms of all sizes. Four: Workday is the people-first cloud ERP. Five: Smaller firms use QuickBooks, Xero or mid-market ERPs. Six: Choose on requirements, fit-gap and total cost.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 5 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next lecture: Revenue cycle: order to cash</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-05.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L05-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 5</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 5. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 5 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it&#x27;s Lecture 6: Revenue cycle: order to cash. I&#x27;ll see you then.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

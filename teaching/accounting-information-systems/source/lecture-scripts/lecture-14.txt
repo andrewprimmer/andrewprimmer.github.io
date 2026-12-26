@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 14: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 14: Emerging technologies and course review ==
+Hi everyone, and welcome to Lecture 14 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is emerging technologies and course review.
+
+Every few years, someone announces that a new technology will replace accountants. It's been said about spreadsheets, about ERP, and now about AI. So for our last lecture, let's look at five technologies that really are changing the work, and ask two questions about each. What's it good at? And what controls does it need? Then we'll pull the whole course together.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: explain RPA and the controls bots need. Two: describe how machine learning is used in accounting. Three: identify the risks and controls for generative AI. Four: evaluate what blockchain means for audit. Five: use process mining to find how processes really run. Six: connect the course's ideas for the final exam.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 14.1, Robotic process automation; 14.2, AI and machine learning in accounting; 14.3, Generative AI and its controls; 14.4, Blockchain and distributed ledgers; 14.5, Process mining; 14.6, Course recap: the AIS in 2 minutes.
+
+There's a break after topic 14.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. Which part of an accountant's job do you think AI will change the most in the next five years?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You probably said data entry, reconciliations, reports, or testing in an audit. Those are all likely to change a lot, and some already have. But think about what's left when the routine work is done by a machine. Someone has to decide whether the answer makes sense, explain it to people, and take responsibility for it. My view is that judgment and controls become more important, not less. See whether you agree by the end.
+
+== Slide 5 · Microteach 14.1: Robotic process automation ==
+Now it's time for microteach 14.1, Robotic process automation. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Robotic process automation ==
+Robotic process automation, or RPA, uses software bots that copy what a person does on a screen: clicking, typing, copying, pasting. It works best on tasks that are high in volume, based on clear rules, and stable. Tools include UiPath, Automation Anywhere and Power Automate. The limits come from how it works. A bot follows instructions exactly. If a supplier's website moves a button, the bot may stop, or worse, carry on and click the wrong thing. And it has no judgment. It won't notice that an invoice for a million dollars looks odd. So think of a bot as an extremely fast new employee who does exactly what they're told, and never asks a question.
+
+== Slide 7 · Controls for bots ==
+If a bot is like an employee, it needs controls like an employee. A bot shouldn't use a person's login, or you can't tell which of them did something, so give each bot its own. It shouldn't have more access than it needs: least privilege applies to bots too. Changes to a bot should be approved and tested, like any other program. Errors need exception reports, and a person to look at them, because a human who makes a mistake makes it once, and a bot makes it ten thousand times before lunch. And every action needs logging. Nothing here is new. These are the general controls from Lecture 12, applied to a new kind of user.
+
+== Slide 8 · Activity: Automate or not? ==
+Your turn. Should these tasks be automated with RPA: posting bank statement lines; deciding on an impairment; downloading daily sales reports; approving credit for new customers?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Posting bank statement lines: yes, automate it. It's high volume with clear rules. Downloading daily sales reports: yes, for the same reason. Deciding on an impairment: no, because that needs judgment about the future. Approving credit for new customers is the interesting one. Let the bot collect the data, the credit score, the accounts and the payment history, and leave the decision to a person. That split, where the machine gathers and the human decides, is a good answer to a lot of automation questions.
+
+== Slide 9 · Microteach 14.2: AI and machine learning in accounting ==
+Next up is microteach 14.2: AI and machine learning in accounting. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Machine learning in accounting ==
+Machine learning is different from RPA. Instead of following rules you wrote, it learns patterns from examples. In accounting, it's used for reading documents, pulling the vendor, date and amount from an invoice, even if every invoice looks different. For matching payments to invoices, where the reference is missing or wrong. For forecasting cash flow and demand. And for anomaly detection, flagging transactions that look unusual. What these have in common is that there's a lot of past data to learn from, and it's hard to write down the rules. You know a strange invoice when you see one, but try writing down exactly how you know. That's the kind of problem machine learning is good at.
+
+== Slide 11 · Rules versus learning ==
+Compare the two. A rule-based system does what a person told it, such as "block invoices over ten thousand dollars". It's predictable, and you can explain it, but it misses anything the rule didn't think of. Machine learning works out its own patterns, such as "flag invoices that don't look like this vendor's history". It can adapt, and it can find things you'd never have thought to look for. The price is that it's harder to explain. If an auditor asks why the first system blocked an invoice, you can point to the rule. If they ask why the second one flagged it, you may struggle. So many companies use both: rules where you have to be certain, and learning where you want to be alert.
+
+== Slide 12 · Activity: Train it fairly ==
+Now it's your turn. A model learns which invoices to flag from five years of past audit findings. What could go wrong with the training data?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The main problem is that past findings show where auditors looked, not where all the fraud was. If they always checked large invoices, the model will learn that large invoices are suspicious, and it'll go on missing the small ones. Other good answers: processes have changed over five years, so old patterns may not apply. Real fraud is rare, so there are few examples to learn from. And some of the labels may be wrong. The idea to take away is that a model trained on the past can repeat the past's blind spots, with more confidence than any human.
+
+== Slide 13 · Microteach 14.3: Generative AI and its controls ==
+Time for the next video: microteach 14.3, Generative AI and its controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Generative AI: uses and risks ==
+Generative AI writes text, code and summaries. It's useful, but every use has a risk and needs a control. Ask it to draft commentary on variances, and it may invent an explanation, so check it against the data. Ask it to summarize a contract, and it may miss a clause, so check the key terms yourself. Ask it for SQL or formulas, and the logic may be wrong, so test it on results you already know. Ask it a policy question, and it may give you an old rule, so go to the source. And with any use at all, confidential data can leak, so use only approved tools. The pattern in the last column is always the same. Someone who knows the subject checks the output before anybody relies on it.
+
+== Slide 15 · Draft with AI, verify like an accountant ==
+If you remember one line about AI from this course, make it this one: draft with AI, verify like an accountant. You remain responsible for every number and every word. When these tools are wrong, they don't sound unsure. They're wrong in the same confident tone they use when they're right, and people call that a hallucination. So keep client data out of public tools. Keep a record of prompts and outputs where they support your work, because an auditor may ask. And have a person review everything before it's used. Your manager won't accept "the AI told me" any more than they'd accept "I found it on the internet". Your name is on it.
+
+== Slide 16 · Activity: Write an AI policy ==
+Time to try it yourself. Write four rules for your firm's use of generative AI in accounting work.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's a reasonable set of rules. One: use only tools that the firm has approved. Two: never put confidential or personal data into a public tool. Three: a qualified person reviews every output before it's used. Four: keep a record of how AI was used in client work, and tell people where you're required to. Now look at yours, and ask whether you could tell if someone had broken each rule. "Use AI responsibly" sounds good, but nobody could ever check it. A policy that can't be checked is just a wish.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover blockchain and distributed ledgers; process mining; and course recap: the AIS in 2 minutes.
+
+== Slide 18 · Microteach 14.4: Blockchain and distributed ledgers ==
+Now it's time for microteach 14.4, Blockchain and distributed ledgers. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · How a blockchain records a transaction ==
+A blockchain is a shared ledger, and here's how a transaction gets on to it. Someone proposes it, and it's broadcast to the network. The computers on the network, called nodes, validate it. It's grouped with other transactions into a block. That block is linked to the one before by a cryptographic hash, the digital fingerprint from Lecture 12. And every node keeps a copy. So if you wanted to change an old record, you'd have to change every block after it, on most of the copies, at the same time. That's why it's called tamper-evident. It's very difficult to change the history without everyone noticing.
+
+== Slide 20 · Blockchain and audit ==
+So does blockchain replace auditors? No, but it can help them. Two parties can share the same evidence. The history is hard to alter. Auditors may need fewer confirmations. And smart contracts can settle a transaction automatically when the conditions are met. Now for what it doesn't solve. It can't tell you whether a transaction was genuine in the first place. It can't tell you what an asset is worth, or how to classify it. It doesn't know about anything that happened off the chain. And it adds new risks, like losing a private key, or an error in a smart contract. Tamper-evident doesn't mean true. If somebody records a lie on a blockchain, you have a permanent, beautifully protected lie.
+
+== Slide 21 · Activity: Is it enough? ==
+Your turn. A supplier and a buyer record every shipment on a shared blockchain. As auditor of the buyer, what would you still need to check?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Quite a lot. Did the goods actually arrive, and are they what the record says? The blockchain shows that both parties agreed. It doesn't show that the box was full. Are the goods valued properly? Was the shipment recorded in the right period? Are the buyer and the supplier related, because two related companies could agree on a transaction that never happened? Who's allowed to post to the chain? And are the private keys kept secure? So blockchain gives you good evidence that a record hasn't changed. The rest of the audit is still there.
+
+== Slide 22 · Microteach 14.5: Process mining ==
+Next up is microteach 14.5: Process mining. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Process mining ==
+Process mining may be the most practical of the five, because it uses data you already have. Every time somebody does something in an ERP, it leaves a trace: which case, which activity, and when. That's the event log. The software uses those traces to draw a map of how the process really runs. Then you compare it with how it's supposed to run. And then you act, fixing the bottlenecks and closing the gaps in control. Remember Lecture 2, where we drew flowcharts by asking people what they do? Process mining draws the flowchart from what they actually did. The two are often very different, and the differences are where you learn something.
+
+== Slide 24 · What it finds ==
+Here's what it tends to find. Maverick buying, where the invoice arrives before the purchase order, so someone bought first and did the paperwork later. Skipped steps, where an approval never happened. Rework, where an order was changed over and over. And delays, showing exactly where cases sit and wait. For an auditor, the first two are control failures, and you can see every one of them, not a sample. For a manager, the last two are cost. So one analysis answers both sets of questions. Do be thoughtful about it, though. The log also shows what each person did and when, so people should know it's being used, and it shouldn't turn into a way of spying on staff.
+
+== Slide 25 · Activity: Read the process map ==
+Now it's your turn. Process mining shows 18% of purchase orders are created after the invoice arrives. What does this tell you, and what would you recommend?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. It tells you that nearly one purchase in five was made without approval in advance. Staff buy what they need, and the purchase order gets raised afterward, just so the invoice can be paid. By then, the company's already committed, so the approval means very little. I'd recommend a policy of no purchase order, no pay, and I'd tell the vendors as well as the staff. Block any invoice that has no earlier purchase order. And find out why it's happening. If raising a purchase order takes nine days, people will always go around it, and the process is what needs fixing.
+
+== Slide 26 · Microteach 14.6: Course recap: the AIS in 2 minutes ==
+Time for the next video: microteach 14.6, Course recap: the AIS in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · The course on one slide ==
+Here's the whole course on one slide. Foundations: an accounting information system turns data into decisions, and the data has to be documented and stored well. ERP systems: one integrated database runs the business. The transaction cycles: order to cash, procure to pay, plan to produce, hire to retire, and record to report. Control and audit: COSO, SOX, IT general controls and analytics keep it all reliable. And emerging technology: the tools change, but controls and judgment stay. Try something with this. Pick any company you know, and talk yourself through each row for that company. If you can do that, you understand this course. If you get stuck on a row, you know which lectures to go back to.
+
+== Slide 28 · Final exam tips ==
+Some advice for the exam. Use the cycles to structure your answers. For almost any question on a process, you can go through the activity, the document, the threat and the control. Be specific. "Improve security" earns nothing. "Require a second person to approve changes to vendor bank details, to prevent payment fraud" names a control and the risk it addresses. Show your workings on payroll, matches and reconciliations, because the method earns marks even when the answer's wrong. And link to the frameworks: which COSO component it is, which section of SOX, which type of control. And one more: answer the question that's there, not the one you hoped for.
+
+== Slide 29 · Activity: Write your own exam question ==
+Time to try it yourself. Write one exam-style question on any lecture. Put your notes away and answer it in three minutes, then check it against the slides.
+
+Pause the video now and give yourself about six minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. There's no single answer to this one, so here's how to judge yours. Was it a real exam question, with a verb like explain, compare or recommend, and a number of marks? Did your answer have at least one clear point for each mark? And when you checked it against the slides, what had you left out? Whatever you missed is what you should review next. Writing questions is one of the best ways to study, because it makes you think like the person setting the exam. Try to write one for each of the fourteen lectures.
+
+== Slide 30 · Case study: Apex Distribution's automation plan ==
+Now for this lecture's case study: Apex Distribution's automation plan. Here's the situation. Apex Distribution wants to cut finance costs by 30%. Its plan: RPA bots for invoice entry and bank reconciliations, a generative AI tool to write monthly management commentary, a shared blockchain with its two biggest suppliers, and process mining on its SAP purchasing data. The CFO asks you, the internal auditor, for your view.
+
+There are four questions on screen. First: Which parts of the plan are good fits, and why? Second: What risks does each technology bring? Third: Which controls must be in place before go-live? Fourth: What should stay with people?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: RPA is a good fit for invoice entry and bank reconciliations, because they're high in volume and follow rules. Process mining is a good fit for purchasing, and I'd do it first, because it'll show which processes need fixing before anyone automates them. The blockchain looks weakest. With only two suppliers, a normal shared system may do the job. Question 2: with RPA, errors at scale and too much access. With generative AI, invented explanations and leaked data. With blockchain, lost keys, and false comfort about what happens off the chain. Question 3: before go-live, give each bot its own login and least privilege, control changes, log everything, approve the AI tool, and require a person to review the commentary. Check that the general controls are sound underneath it all. Question 4: people should keep the judgments, the approvals, and the final sign-off on anything that's published. And I'd challenge the 30 percent. It's a target that somebody chose. It isn't yet a plan.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Discuss the risks of using generative AI to prepare management commentary, and recommend controls.
+
+Question 2, for 5 marks: Explain what process mining is and give two control weaknesses it could reveal.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, start with the risks: invented explanations that sound convincing, confidential data leaking, inconsistent results, and a weak audit trail. Then the controls, matched to them: approved tools only, no confidential data in public tools, checking every statement against the numbers, keeping a record, and a named person who's accountable. The word "discuss" means more than a list, so explain why each risk matters for management commentary. For Question 2, process mining rebuilds how a process actually runs, from the event logs in an ERP. Two weaknesses it could reveal are invoices dated before their purchase orders, and approvals that were skipped. You could also use rework, or one person doing two steps that should be separated. Mention the event log, because that's what makes it process mining rather than just asking people.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: RPA bots need credentials, change control and logs. Two: Machine learning learns patterns but needs review. Three: Draft with AI, verify like an accountant. Four: Tamper-evident does not mean error-free. Five: Process mining shows how processes really run. Six: Tools change; controls and judgment stay.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 14. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 14 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+And that's the last lecture of ACCT 360. You can now look at almost any business and see the systems underneath it: where the data comes from, where it goes, and what could go wrong on the way. Thank you for all your work this semester, and good luck with the final exam.

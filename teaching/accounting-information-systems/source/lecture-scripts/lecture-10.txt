@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 10: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 10: General ledger and reporting: record to report ==
+Hi everyone, and welcome to Lecture 10 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is general ledger and reporting, record to report.
+
+We've now been through four cycles: revenue, expenditure, production and payroll. Every one of them has been sending numbers to the same place. Today we finally go there. The general ledger is where everything meets, where the books get closed, and where the financial statements come from. It's also where some of the biggest frauds in history were carried out, one journal entry at a time.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: explain how every cycle feeds the general ledger. Two: design a chart of accounts with segments. Three: assess the risk of manual journal entries. Four: describe the month-end close and its reconciliations. Five: explain XBRL and SEC reporting. Six: design a balanced scorecard and dashboard.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 10.1, Record to report in 2 minutes; 10.2, Designing a chart of accounts; 10.3, Automated and manual journal entries; 10.4, The month-end close; 10.5, XBRL and SEC reporting; 10.6, Dashboards and the balanced scorecard.
+
+There's a break after topic 10.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. A company closes its books in three days; another takes three weeks. What might explain the difference?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You might have listed automation, or one ERP instead of several systems, or clean data, or fewer manual entries, or better reconciliations. All of those are right, and all of them are in this lecture. It matters because of timing. If it takes three weeks to close March, managers are making their April decisions with February's numbers.
+
+== Slide 5 · Microteach 10.1: Record to report in 2 minutes ==
+Now it's time for microteach 10.1, Record to report in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Record to report ==
+Record to report has four steps. Collect: the subledgers post to the general ledger. Adjust: we record accruals, deferrals and corrections. Close: we reconcile and review. And report: we produce the financial statements and the management reports. The first step is mostly automatic now. The work, and the risk, is in the second and third. Adjustments involve judgment. How much of this customer balance won't be paid? How much work have we done but not billed? No system can fully answer those, so a person has to. And wherever a person makes a judgment, someone else should review it.
+
+== Slide 7 · Subledgers and control accounts ==
+A subledger holds the detail. A control account in the general ledger holds the total. Accounts receivable has a subledger with every customer, and one control account for trade receivables. The rule is that they have to agree. The aged receivables total should equal the ledger. The open payables should equal the ledger. The inventory valuation, the fixed asset register and the payroll register all work in the same way. Why check, if the system posts both? Because people can post directly to a control account, interfaces can fail, and timing can differ. If the two agree, that's good evidence that nothing got lost on the way. If they don't, you know something's wrong, and you know which area to look in.
+
+== Slide 8 · Activity: Out of balance ==
+Your turn. The AR aging totals $1,204,000 but the GL control account shows $1,215,000. List three possible causes.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The difference is eleven thousand dollars, with the ledger higher than the subledger. One cause could be a manual journal posted straight to the control account, so the customer detail never saw it. Another is timing, a batch that posted to one and not yet to the other. A third is a cash receipt or a credit memo recorded for the customer that hasn't reached the ledger. I'd start by looking for a transaction of exactly eleven thousand, or for half of it, fifty-five hundred, in case something was posted on the wrong side. Don't just write the difference off. It's telling you something.
+
+== Slide 9 · Microteach 10.2: Designing a chart of accounts ==
+Next up is microteach 10.2: Designing a chart of accounts. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Typical numbering ==
+A chart of accounts is simply a numbered list of every account, and most follow the same pattern. The one thousands are assets, like 1010 for cash. The two thousands are liabilities, like 2010 for accounts payable. The three thousands are equity. The four thousands are revenue. And from five thousand up, expenses, like 6200 for rent. The order isn't random. It follows the balance sheet and then the income statement. When you design one, leave gaps between the numbers, because the business will change, and you'll want room. And resist adding an account every time somebody asks. A chart with thousands of accounts that nobody understands makes reporting harder, not easier.
+
+== Slide 11 · A segmented account code ==
+A modern account code has several parts, called segments. Take 10, 4100, 20, NY, B. The 10 is the company, the US entity. The 4100 is the account, product sales. The 20 is the department, retail. NY is the location. And B is the product, bikes. So one code answers five questions. Now you can add up sales by company, department, location or product, without needing a separate account for each combination. That's the key design idea. Without segments, bike sales in New York and bike sales in Texas would be two accounts, and you'd soon have thousands. With segments, there's one account, used in many ways.
+
+== Slide 12 · Activity: Design the code ==
+Now it's your turn. Design a segmented account code for a hotel chain that needs results by hotel, department (rooms, food, events) and account.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. You could use a three-digit hotel, a four-digit account and a two-digit department. So 104, 4100, 10 would be Hotel 104, room revenue, rooms department. Why does hotel come first? It doesn't have to, but putting the biggest unit first makes the codes easier to read and to sort. Check yours by asking whether you can answer three questions with it. How did Hotel 104 do? How did the food department do across every hotel? And what was total rent? If your code can do all three, it works.
+
+== Slide 13 · Microteach 10.3: Automated and manual journal entries ==
+Time for the next video: microteach 10.3, Automated and manual journal entries. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Automated versus manual entries ==
+Most journal entries are automated. They come from the subledgers, they're controlled by how the system is configured, there are huge numbers of them, and each one is low risk. You test them by testing the system. Then there are manual entries, typed in by people: accruals, corrections, reclassifications. There are far fewer, but they carry more risk, because they skip the normal checks. A sale has a customer, an order and a shipment behind it. A manual entry might have nothing behind it but an explanation. That's why each one needs support, and approval from someone other than the person who wrote it. It's also why auditors go straight to them.
+
+== Slide 15 · Red flags auditors test ==
+Here are six things that make an auditor look twice. Round amounts, like exactly five hundred thousand dollars. Real transactions are rarely that tidy. Odd timing, like weekends, holidays or the middle of the night. Senior authors. A CFO doesn't normally type in journal entries, so why this one? Entries posted right at the end of the period. Odd pairs of accounts, like revenue against a reserve. And no support. One of these alone may mean nothing, because people do work on Sundays. But a round amount, posted by the CFO, on the last night of the quarter, with no documents? That's four at once. The combination is what counts.
+
+== Slide 16 · Activity: Would you test it? ==
+Time to try it yourself. Rank these entries by risk: monthly depreciation; a $250,000 entry by the CFO on December 31 crediting revenue; an accrual for utilities with an invoice attached.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The highest risk is the CFO's entry. It's a senior author, on the last day of the year, it's a round number, and it increases revenue. Next is the utilities accrual. It's manual and it involves an estimate, but there's an invoice attached, so you can check it quickly. Lowest is the monthly depreciation, which is automated, regular and predictable. That doesn't mean you never test depreciation. You test the setup once, the asset lives and the method, and then rely on the system to repeat it.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover the month-end close; XBRL and SEC reporting; and dashboards and the balanced scorecard.
+
+== Slide 18 · Microteach 10.4: The month-end close ==
+Now it's time for microteach 10.4, The month-end close. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Closing the books ==
+Closing the books has five steps. Cutoff: stop posting to the period, so that December's transactions stay in December. Reconcile: the bank, the subledgers, and the balances between group companies. Adjust: accruals and estimates. Review: look at the trial balance, and use analytics to find anything strange. And report: statements and commentary. Review is where experience shows. Suppose travel expense has doubled. The books balance perfectly, so no reconciliation will tell you. A person looking at it, asking "does this make sense?", will. A set of books can balance and still be wrong. That's one of the most useful things to remember from this lecture.
+
+== Slide 20 · Faster closes ==
+How do companies close faster? Four things. A checklist, with every task, an owner and a due day. It sounds basic, but plenty of slow closes come down to someone waiting for a file that nobody knew they were waiting for. Automation, like automatic reconciliation and recurring entries. Continuous accounting, which means reconciling through the month instead of saving it all for the end. And close management tools, such as BlackLine and FloQast, or the ones built into the ERP. Of these, continuous accounting makes the biggest change to how the work feels. It's the difference between washing the dishes every day and doing them once a month.
+
+== Slide 21 · Activity: Bank reconciliation ==
+Your turn. Ledger cash: $82,400. Outstanding checks: $6,100. Deposits in transit: $3,500. Bank fee not recorded: $40. What should the bank statement show, and what entry is needed?
+
+Pause the video now and give yourself about six minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Work on the book side first. The ledger shows eighty-two thousand four hundred. There's a forty-dollar bank fee that we haven't recorded, so the correct balance is eighty-two thousand three hundred and sixty. Now go to the bank. Outstanding checks haven't cleared, so the bank still shows that money: add sixty-one hundred. Deposits in transit haven't reached the bank: subtract thirty-five hundred. So the bank statement should show eighty-four thousand nine hundred and sixty. And the entry is a debit to bank fees and a credit to cash, for forty dollars. Only the fee needs an entry. The checks and the deposits are already in our books.
+
+== Slide 22 · Microteach 10.5: XBRL and SEC reporting ==
+Next up is microteach 10.5: XBRL and SEC reporting. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · SEC reporting ==
+If a company is listed in the US, it reports to the Securities and Exchange Commission. The 10-K is the annual report, and it's audited. The 10-Q is the quarterly report, which is reviewed rather than audited. That's a lower level of assurance. The 8-K is a current report, filed when something major happens, like a merger, or the CEO leaving. And EDGAR is the SEC's filing system, where all of these are free for anyone to read. So here's a suggestion. Before an interview with a public company, go to EDGAR and read part of its latest 10-K, especially the risk factors. Very few candidates do, and it shows.
+
+== Slide 24 · XBRL ==
+XBRL stands for eXtensible Business Reporting Language. Every number in a filing gets a tag, taken from a common list, or taxonomy, based on US GAAP. With inline XBRL, the tags sit inside the readable document, so a person sees a normal page while a computer reads the data underneath. Why does it matter? Investors can compare hundreds of companies at once. The SEC can spot anomalies. And data providers build their databases from it. But it depends entirely on the tags being right. If you tag net income as revenue, a person reading the page won't notice, and every computer in the world will get it wrong. So tagging needs reviewing like any other part of the report.
+
+== Slide 25 · Activity: Tag it ==
+Now it's your turn. Which XBRL tag concept would you expect for: total revenue; cash and cash equivalents; net income? Why must the tags be consistent each year?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Total revenue would be tagged Revenues. Cash is CashAndCashEquivalentsAtCarryingValue, all run together as one word. And net income is NetIncomeLoss, which covers both a profit and a loss. Don't worry if you didn't get the exact names. The idea is that each concept has one standard tag. And they need to be consistent from year to year, because the software compares tags. If you changed the tag for revenue, it could look as though last year's revenue had vanished and something new had appeared.
+
+== Slide 26 · Microteach 10.6: Dashboards and the balanced scorecard ==
+Time for the next video: microteach 10.6, Dashboards and the balanced scorecard. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · The balanced scorecard ==
+Profit isn't the whole story, and that's the idea behind the balanced scorecard, developed by Robert Kaplan and David Norton. It has four perspectives, and each asks a question. Financial: how do we look to shareholders? An example is return on capital. Customer: how do customers see us? For example, net promoter score. Internal process: what must we excel at? For example, order cycle time. And learning and growth: can we keep improving? For example, training hours per employee. Read it from the bottom up, and you can see the logic. Better-trained people run better processes, which please customers, which produces financial results.
+
+== Slide 28 · Leading and lagging ==
+Some measures tell you what's already happened. Those are lagging indicators, like profit, revenue and margin. They're reliable and often audited, but by the time you see them, it's too late to change them. Others hint at what's going to happen. Those are leading indicators, like customer satisfaction, the order backlog, and training. They're less precise, but you still have time to act. Think of driving. Lagging indicators are the mirror, and leading ones are the windshield. You need both, but you wouldn't want to steer using just the mirror. A lot of management reporting does exactly that.
+
+== Slide 29 · Activity: Build a scorecard ==
+Time to try it yourself. Choose one KPI for each balanced scorecard perspective for a regional airline. Mark each as leading or lagging.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's a good set. Financial: revenue per seat for each mile flown, which is lagging. Customer: on-time performance, which is leading, because late flights today mean fewer bookings tomorrow. Internal process: turnaround time at the gate, also leading, since it drives on-time performance. And learning and growth: the share of crew who've completed their training, leading as well. You could argue that on-time performance lags turnaround time, and you'd be right. Whether a measure leads or lags depends on what you're comparing it with. If you explained your reasoning, take the marks.
+
+== Slide 30 · Case study: Summit Health Group's slow close ==
+Now for this lecture's case study: Summit Health Group's slow close. Here's the situation. Summit Health Group takes 18 days to close each month. It runs four ledgers from acquired clinics, each with a different chart of accounts. Staff post 1,200 manual journal entries a month, many by email request. Last quarter, the auditors found a $2 million revenue error from a manual entry posted twice.
+
+There are four questions on screen. First: Why is the close so slow? Second: What risks do the manual entries create? Third: How would you redesign the chart of accounts? Fourth: Set a target close and plan to reach it.
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: it's slow because there are four ledgers with four charts of accounts, so the group has to translate everything before it can add it up. And there are twelve hundred manual entries a month. Question 2: those entries could be duplicated, as this one was, or unauthorized, because an email request isn't an approval. Any of them could misstate the results. Question 3: use one chart for the whole group, with a segment for the clinic. That way every clinic uses the same account for the same thing, and you can still report on each one. Question 4: I'd aim for five days, but not next month. First, one chart of accounts. Next, an approval workflow for manual entries, with recurring ones automated. Then a reconciliation tool, and in time a single ERP. Take it in stages, say from eighteen days to twelve, then eight, then five. A target with no steps isn't a plan.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain why manual journal entries carry more risk than automated entries, and list four red flags an auditor would look for.
+
+Question 2, for 4 marks: Describe the four perspectives of the balanced scorecard, with one KPI for each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, explain the risk first. Manual entries bypass the normal controls in the subledgers, they depend on judgment, and they've been used in many financial reporting frauds. Then list four red flags from the six we covered: round amounts, odd timing, senior authors, period-end posting, unusual account pairs, and missing support. That's two marks for the explanation and four for the list. For Question 2, it's one mark for each perspective with its KPI. Financial, with return on investment. Customer, with satisfaction. Internal process, with cycle time. And learning and growth, with training hours. For four marks, keep it to four lines and move on.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Every cycle feeds the general ledger. Two: A segmented chart of accounts drives reporting. Three: Scrutinize manual journal entries. Four: A fast close relies on reconciliation and automation. Five: XBRL makes SEC filings machine-readable. Six: Balance leading and lagging KPIs.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 10. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 10 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 11: Fraud and internal control. I'll see you then.

@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 3: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 3: Data and databases ==
+Hi everyone, and welcome to Lecture 3 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is data and databases.
+
+Moving house is a pain, and one of the worst parts is telling everybody. Your bank, your phone company, your college, your insurer. Each of them has its own copy of your address, and if you miss one, your mail goes to a stranger. Companies used to run on exactly that kind of data, and some still do. Today we'll look at the fix: the relational database.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: explain why databases replaced department files. Two: use primary and foreign keys to link tables. Three: model accounting data with resources, events and agents. Four: normalize a table to remove anomalies. Five: write basic SQL queries to answer accounting questions. Six: explain data warehouses, ETL and analytics.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 3.1, Files versus databases; 3.2, Tables, keys and relationships; 3.3, The REA model; 3.4, Normalization; 3.5, SQL for accountants; 3.6, Data warehouses and analytics.
+
+There's a break after topic 3.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. Your bank, your phone and your college all hold your address. What goes wrong when you move house?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You probably listed missed mail, bills going to the old address, and having to update every organization one at a time. And if you forget one, your records disagree, with nothing to show which is right. There are two words for this. Redundancy means the same fact is stored many times. Inconsistency is what happens when those copies drift apart. A database is designed to solve both.
+
+== Slide 5 · Microteach 3.1: Files versus databases ==
+Now it's time for microteach 3.1, Files versus databases. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Files versus databases ==
+On the left is the old way. Each department keeps its own files, so the same customer is stored in sales, in billing and in shipping. Those copies drift out of step. It's hard to combine them across functions. And each program is tied to its own file format, so changing one thing breaks another. On the right is a shared database. Each fact is stored once, everybody sees the same value, and reports that cross departments become easy. The programs also stop depending on how the data is stored. There is a trade-off. When everyone shares one database, one error or one breach affects everyone. So sharing data makes controls more important, not less.
+
+== Slide 7 · Inside a database system ==
+Four terms are worth knowing. The database itself is the shared, integrated data. The DBMS, the database management system, is the software that manages storage, access and security. Examples are SQL Server, Oracle Database, SAP HANA and PostgreSQL. The schema is the logical structure: which tables exist, and which fields they have. And the data dictionary defines every field, who owns it, and the rules it has to follow. If you're ever auditing a system, ask for the data dictionary first. It tells you what a field called something like "amount two" really means, and it's surprising how often nobody in the building knows.
+
+== Slide 8 · Activity: Count the copies ==
+Your turn. A student's address is held by admissions, housing, the bursar and the library. List three problems this causes and how a shared database fixes them.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are three problems. Mail goes to old addresses. The records disagree, and nobody knows which is right. And staff in four offices each waste time making the same change. A shared database fixes all three, because the address is stored once, and every office reads the same record. Change it in one place, and it's changed for everyone. You might also have mentioned privacy: four copies means four places where your address could leak. That's a good point, and a real one.
+
+== Slide 9 · Microteach 3.2: Tables, keys and relationships ==
+Next up is microteach 3.2: Tables, keys and relationships. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Keys in action ==
+Let's see how tables connect. A primary key identifies each row. Every customer has a customer number, every invoice has an invoice number. A foreign key is another table's primary key, used as a link. So the sales invoice table contains a customer number, and that's how you get from an invoice to the customer. Look at invoice lines. Its primary key is two fields together, the invoice number plus the line number, because line one appears on every invoice. That's called a composite key. And notice that the customers table has no foreign key at all. It's on the "one" side. One customer can have many invoices, so the link is stored on the invoice.
+
+== Slide 11 · Integrity rules ==
+Two rules keep those links honest. Entity integrity says every row has a primary key, that it's unique, and that it's never blank. So there are no anonymous records. Referential integrity says every foreign key has to match a real record in the other table. So you can't record a sale to a customer who doesn't exist, and you can't delete a customer who still has invoices. For an accountant, these aren't technical details. They're controls. Referential integrity is what stops an invoice being paid to a vendor who was never set up. And the database enforces it every time, without getting tired and without making exceptions for someone in a hurry.
+
+== Slide 12 · Activity: Find the keys ==
+Now it's your turn. For a payroll database with tables for employees, departments and time cards, name the primary key of each table and the foreign keys that link them.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. For employees, the primary key is the employee ID, with the department ID as a foreign key. For departments, it's the department ID. For time cards, you could give each card its own ID, or use the employee ID and the week together. Either way, the employee ID is the foreign key that links back. If you chose the employee's name as a primary key, think about what happens when two people share a name, or when someone gets married. Names make poor keys. That's why your college gave you a number.
+
+== Slide 13 · Microteach 3.3: The REA model ==
+Time for the next video: microteach 3.3, The REA model. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · The REA model ==
+REA is a way of modeling a business, rather than its accounts. The letters stand for resources, events and agents. Resources are things of value, like cash, inventory and equipment. Events are activities you want to track, like sales, receipts and purchases. Agents are the people and organizations who take part. What ties it together is duality. Every event where you give something is paired with an event where you get something. You ship goods, and you get cash. You pay cash, and you get supplies. Notice what's missing. There are no debits and credits. The idea is to record what actually happened, and let the system work out the accounts from that.
+
+== Slide 15 · REA for the revenue cycle ==
+Here's REA for the revenue cycle. Taking an order involves inventory, which gets reserved, plus the customer and the salesperson. The sale, meaning the shipment, sends inventory out, and involves the customer and the shipping clerk. Receiving cash brings cash in, from the customer, through the cashier. Now for the clever part. Pair up the sales and the cash receipts, and look for sales with no receipt yet. That's accounts receivable. You never had to store it as an account, because the system can work it out at any moment from the events. That's what we mean when we say the accounts come out of the data.
+
+== Slide 16 · Activity: Model a purchase ==
+Time to try it yourself. Use REA to model buying office supplies. Identify the events, resources and agents, and the give-get pair.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The events are ordering the supplies, receiving them, and paying for them. The resources are the supplies and the cash. The agents are the supplier, the buyer, the receiving clerk and the cashier. And the give-get pair is receiving the goods, which is the get, matched with paying cash, which is the give. If you made the order part of the pair, look again. An order is a commitment, but nothing of value has changed hands yet. You can also use the same trick as before. Goods received with no payment yet gives you accounts payable.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover normalization; SQL for accountants; and data warehouses and analytics.
+
+== Slide 18 · Microteach 3.4: Normalization ==
+Now it's time for microteach 3.4, Normalization. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Three anomalies ==
+Normalization exists to prevent three kinds of trouble, called anomalies. An update anomaly: a customer's address is stored on every sale, so when they move, you have to change it in many rows, and if you miss one, your data disagrees with itself. An insert anomaly: customers only exist as part of a sale, so you can't add a new customer until they buy something. And a delete anomaly: you delete a customer's only sale, and you've lost the customer as well. All three have the same cause. One table is trying to describe two different things. The cure is to give each thing its own table.
+
+== Slide 20 · Normalizing a sales table ==
+Let's normalize a sales table, step by step. We start with one wide table: the invoice, the customer's details, and the items. First normal form removes repeating columns, so instead of item one, item two and item three, each item gets its own row. Second normal form moves product details into a product table, because a product's name depends on the product, not on the invoice. Third normal form moves customer details into a customer table, because the address depends on the customer. The result is four linked tables: invoices, invoice lines, products and customers. One fact, in one place. There's an old saying that helps: every field should depend on the key, the whole key, and nothing but the key.
+
+== Slide 21 · Activity: Normalize it ==
+Your turn. A table holds: invoice number, date, customer number, customer name, customer city, product code, product name, quantity. Split it into normalized tables.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. You should have four tables. Invoices, with invoice number, date and customer number. Customers, with customer number, name and city. Products, with product code and name. And invoice lines, with invoice number, product code and quantity. The table people forget is invoice lines. But quantity doesn't belong to the invoice, because an invoice can have many products. And it doesn't belong to the product, because a product is on many invoices. It belongs to the combination of the two, so it needs its own table.
+
+== Slide 22 · Microteach 3.5: SQL for accountants ==
+Next up is microteach 3.5: SQL for accountants. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · SQL clauses ==
+SQL is how you ask a database a question, and these six clauses will take you a long way. SELECT picks the columns you want to see. FROM names the table. WHERE filters the rows, for example amounts over ten thousand. GROUP BY gives you totals by category, such as by customer. JOIN links tables using a key. And ORDER BY sorts the results. DESC means descending, so the largest comes first. Try reading one out loud. Select customer and amount, from sales, where the amount is more than ten thousand, ordered by amount, largest first. It's almost English. You don't have to be a programmer to use this. You just have to know what you want to ask.
+
+== Slide 24 · Audit queries ==
+For an auditor, SQL is a superpower, because you can test every transaction instead of a sample. Here are four queries worth knowing. Duplicates: invoices with the same vendor, the same number and the same amount. Over limit: payments above the approval threshold. Odd timing: journal entries posted at weekends. And conflicts: vendors who share an address with an employee. That last one means joining two tables that normally have nothing to do with each other, vendors and employees, which is exactly why nobody notices the match by accident. None of these proves that something is wrong. They tell you where to look.
+
+== Slide 25 · Activity: Write the query ==
+Now it's your turn. Write a query that lists every vendor paid more than $50,000 in total during 2026, largest first.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's mine. Select vendor and the sum of amount. From payments. Where the year is 2026. Group by vendor. Having a sum of amount greater than fifty thousand. Order by the total, descending. The tricky part is HAVING. WHERE filters individual rows before they're added up, while HAVING filters the totals afterward. The question asks about vendors paid more than fifty thousand in total, so you need HAVING. If you put fifty thousand in the WHERE clause, you'd only find single payments that big, and you'd miss a vendor who was paid ten thousand every month.
+
+== Slide 26 · Microteach 3.6: Data warehouses and analytics ==
+Time for the next video: microteach 3.6, Data warehouses and analytics. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · OLTP versus OLAP ==
+Companies use databases for two very different jobs. Online transaction processing runs the business. It handles many small, fast transactions, using current data. That's the ERP system itself. Online analytical processing analyzes the business. It handles a few large queries, over years of history. That's the data warehouse. Why not use one system for both? Because a query that adds up ten years of sales could slow down the system that's trying to take orders right now. It's the difference between a checkout and a library. You wouldn't want someone doing their research in the checkout line.
+
+== Slide 28 · From ERP to dashboard ==
+So how does data get from the ERP to a dashboard? In four steps. Extract: pull the data out of the ERP and other systems. Transform: clean it, standardize it and combine it, so that "Minnesota" and "MN" become the same thing. Load: put it into the warehouse. Then analyze it, with business intelligence tools and dashboards. The first three together are called ETL. The control risk is in the middle. If the transformation is wrong, every chart built on it is wrong, and the chart will still look perfect. So whenever you're shown a dashboard, it's fair to ask whether its total agrees with the general ledger.
+
+== Slide 29 · Activity: Warehouse or ERP? ==
+Time to try it yourself. For each question, decide whether to ask the ERP or the data warehouse: today's open orders; ten-year sales trend by region; a customer's current balance; margin by product over five years.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Today's open orders and a customer's current balance should come from the ERP, because you need them right now, and they're small lookups. The ten-year sales trend by region and the five-year margin by product should come from the warehouse, because they need history and large totals. A quick rule: if the question is about now, use the ERP. If it's about a trend, use the warehouse.
+
+== Slide 30 · Case study: Northstar Fitness ==
+Now for this lecture's case study: Northstar Fitness. Here's the situation. Northstar Fitness runs 20 gyms. Each gym keeps members in a spreadsheet with columns for member name, address, plan, monthly fee and up to 12 payment dates. When a member moves gym, a new row is created. Head office wants to know how many members are behind on payments, and its last report double-counted 600 people.
+
+There are four questions on screen. First: Which anomalies does this design cause? Second: Design normalized tables, with their keys. Third: Write the SQL to list members behind on payments. Fourth: What controls would stop double-counting?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: this design causes update anomalies, because a member's address can be on several rows. It has insert and delete anomalies too, and repeating columns for the twelve payment dates. Question 2: I'd use five tables. Members, with a member ID. Gyms, with a gym ID. Plans, with the monthly fee. Memberships, linking a member to a gym and a plan. And payments, each linked to a membership. Question 3: your query should compare what each membership owes with what's been paid, and list those where the payments are less. Don't worry if your SQL isn't perfect, as long as you joined memberships to payments and grouped by member. Question 4: double-counting stops when each person has one unique member ID, and moving gym changes the gym on their membership instead of creating a new person. That's where the extra 600 people came from: people who moved, counted twice.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain the update, insert and delete anomalies, using an example from the revenue cycle.
+
+Question 2, for 5 marks: Distinguish a primary key from a foreign key, and explain referential integrity.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, take the three anomalies in turn, each with a revenue cycle example. Update: a customer's address has to be changed on every sale row. Insert: you can't add a new customer until they've made a purchase. Delete: removing a customer's only sale removes the customer too. That's two marks each, one for the explanation and one for the example. For Question 2, a primary key uniquely identifies each row in its own table. A foreign key is another table's primary key, used to link the two. And referential integrity means every foreign key must match a record that exists, so you can't have an invoice for a customer who isn't there. Adding a quick example, like the customer number on an invoice, makes the answer much clearer.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Databases store each fact once, for everyone. Two: Primary keys identify rows; foreign keys link tables. Three: REA models resources, events, agents and give-get pairs. Four: Normalization removes update, insert and delete anomalies. Five: SQL lets accountants and auditors ask the data directly. Six: Record in the ERP; analyze in the warehouse.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 3. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 3 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 4: ERP fundamentals. I'll see you then.

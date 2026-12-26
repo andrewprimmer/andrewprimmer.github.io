@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 12: IT controls and cybersecurity &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 12 slides: IT controls and cybersecurity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-12.html">&larr; Lecture 12</a>
+  <span class="wt-title">Lecture 12 &middot; IT controls and cybersecurity</span>
+  <a href="../slides/ACCT360-Lecture-12.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 12</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:112px">IT controls and <span class="hl">cybersecurity</span></h1>
+<p class="read rise d2" style="font-size:36px">How IT general controls, application controls, security and recovery keep an AIS reliable</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 12 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is IT controls and cybersecurity.
+
+Everything we&#x27;ve covered so far, the three-way match, the credit limit, the edit check, runs on a computer. So here&#x27;s an uncomfortable question. What if somebody could log in and quietly switch it off? Today is about the controls underneath the controls: who gets in, who can change things, and whether you could recover if it all went down tonight.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Distinguish IT general controls from application controls</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Explain the purpose and structure of COBIT</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Design access controls using MFA and least privilege</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Explain encryption and its uses in an AIS</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Apply input, processing and output controls</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Plan for availability with backups and recovery</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: distinguish IT general controls from application controls. Two: explain the purpose and structure of COBIT. Three: design access controls using MFA and least privilege. Four: explain encryption and its uses in an AIS. Five: apply input, processing and output controls. Six: plan for availability with backups and recovery.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>12.1 General controls versus application controls</td><td>15</td></tr>
+<tr><td>12.2 COBIT 2019</td><td>15</td></tr>
+<tr><td>12.3 Access controls</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>12.4 Encryption and confidentiality</td><td>15</td></tr>
+<tr><td>12.5 Input, processing and output controls</td><td>15</td></tr>
+<tr><td>12.6 Availability and disaster recovery</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the plan. It&#x27;s the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 12.1, General controls versus application controls; 12.2, COBIT 2019; 12.3, Access controls; 12.4, Encryption and confidentiality; 12.5, Input, processing and output controls; 12.6, Availability and disaster recovery.
+
+There&#x27;s a break after topic 12.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">How many of your online accounts use the same password? What would a hacker get if they found it?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. How many of your online accounts use the same password? What would a hacker get if they found it?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You don&#x27;t have to tell me the number. But most people reuse passwords, and that&#x27;s the problem. Suppose a small website you signed up to years ago gets hacked. The attackers take your email address and password, and try them everywhere else: your email, your bank, your employer. You didn&#x27;t do anything wrong at work, but someone can now log in as you. Keep that in mind when we get to multi-factor authentication.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 12.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">General controls versus application <span class="hl">controls</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#video-12-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">12.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 12.1, General controls versus application controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Two layers of IT <span class="hl">control</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th></th><th>IT general controls</th><th>Application controls</th></tr>
+<tr><td class=lab>Scope</td><td>The whole IT environment</td><td>One application or process</td></tr>
+<tr><td class=lab>Examples</td><td>Access, change management, backups</td><td>Edit checks, three-way match, credit limits</td></tr>
+<tr><td class=lab>Owner</td><td>IT</td><td>Business process owners</td></tr>
+<tr><td class=lab>If weak</td><td>No application control can be relied on</td><td>Errors in specific transactions</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>There are two layers of IT control. General controls cover the whole IT environment: access, change management, backups. They&#x27;re owned by IT. Application controls work inside one process: edit checks, the three-way match, credit limits. They&#x27;re owned by the business. Now look at the last row. If an application control is weak, you get errors in that one process. If general controls are weak, you can&#x27;t rely on any application control at all, because anyone might have changed it. Think of a house. Application controls are the locks on the doors, and general controls are the foundations. The best locks in the world don&#x27;t help much if the house is sinking.</aside>
+</section>
+<section id="s7" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">The four ITGC <span class="hl">areas</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Access</p><p class="tx">Who can use programs and data</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Change management</p><p class="tx">Approved, tested program changes</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Development</p><p class="tx">Controlled new systems</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Operations</p><p class="tx">Jobs, backups and incidents</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>IT general controls fall into four areas. Access to programs and data: who can get in, and what can they do? Program changes: is every change approved and tested before it goes live? Program development: are new systems built and introduced in a controlled way? And computer operations: do jobs run properly, are backups made, and are incidents dealt with? When auditors test these, they ask for ordinary evidence. A list of users and who approved them. A ticket showing that a change was tested. A log of a successful restore. So if you work in finance and IT asks you to sign off a list of who has access, please read it. That signature is a control.</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">ITGC or <span class="hl">application?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Classify: quarterly user access review; ERP blocks invoices over the PO price; developers can&#x27;t move code to production; required field check on vendor setup.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Classify: quarterly user access review; ERP blocks invoices over the PO price; developers can&#x27;t move code to production; required field check on vendor setup.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. The quarterly review of user access is a general control. So is stopping developers from moving their own code to production. Both of those apply across the whole IT environment. The ERP blocking an invoice that&#x27;s over the purchase order price is an application control, and so is the required field check when a vendor is set up. They work inside one process. The quick test is to ask how much it covers. One process, or everything? And notice how they connect. If a developer could change live code, they could remove that price check, and nobody would know.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 12.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">COBIT <span class="hl">2019</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#video-12-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">12.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 12.2: COBIT 2019. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">COBIT <span class="hl">2019</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Governance (the board)</p><p class="li">Evaluate</p><p class="li">Direct</p><p class="li">Monitor</p><p class="li">Sets IT direction and risk appetite</p></div>
+<div class="pan dk rise d2"><p class="ph">Management (IT leaders)</p><p class="li">Align, plan and organize</p><p class="li">Build, acquire and implement</p><p class="li">Deliver, service and support</p><p class="li">Monitor, evaluate and assess</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>COBIT is a framework for managing and governing IT, published by ISACA. Its big idea is to separate governance from management. Governance belongs to the board. It evaluates, directs and monitors, setting the direction and deciding how much risk to take. Management belongs to the IT leaders, and it has four areas. Align, plan and organize. Build, acquire and implement. Deliver, service and support. And monitor, evaluate and assess. In short, plan it, build it, run it, check it. Why separate the two? Because IT shouldn&#x27;t be marking its own homework. A board that says &quot;we leave all that to the technical people&quot; isn&#x27;t governing. It&#x27;s hoping.</aside>
+</section>
+<section id="s11" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Frameworks <span class="hl">compared</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Framework</th><th>Focus</th><th>From</th></tr>
+<tr><td class=lab>COSO</td><td>Internal control overall</td><td>COSO</td></tr>
+<tr><td class=lab>COBIT</td><td>IT governance and management</td><td>ISACA</td></tr>
+<tr><td class=lab>NIST CSF</td><td>Cybersecurity risk</td><td>NIST</td></tr>
+<tr><td class=lab>ISO 27001</td><td>Information security management</td><td>ISO</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>There are lots of frameworks, and they aren&#x27;t rivals. Each has a different focus. COSO covers internal control as a whole. COBIT, from ISACA, covers governing and managing IT. The NIST Cybersecurity Framework, from a US government agency, covers cybersecurity risk. And ISO 27001 is an international standard for managing information security, and a company can be certified against it. They nest inside each other. COSO asks whether the business is under control. COBIT asks whether IT is. NIST and ISO ask whether the data is secure. If someone throws one of these names at you in a meeting, ask what it&#x27;s being used for.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Which <span class="hl">framework?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Which framework would you reach for: the CFO&#x27;s SOX assessment; the CIO&#x27;s IT governance review; a cybersecurity maturity assessment?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Which framework would you reach for: the CFO&#x27;s SOX assessment; the CIO&#x27;s IT governance review; a cybersecurity maturity assessment?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. For the CFO&#x27;s SOX assessment, COSO, because it&#x27;s about internal control over financial reporting, and you&#x27;d use COBIT to help with the IT part. For the CIO&#x27;s governance review, COBIT. For the cybersecurity assessment, the NIST framework, or ISO 27001. If you had more than one for the first, that&#x27;s fine. Companies often combine them. What you&#x27;d want to avoid is using a cybersecurity framework to assess whether the revenue figure is right. It&#x27;s a good tool for a different job.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 12.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Access <span class="hl">controls</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#video-12-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">12.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 12.3, Access controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise sm">Authentication and <span class="hl">authorization</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Something you know</p><p class="tx">Password, PIN</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Something you have</p><p class="tx">Phone, security key</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Something you are</p><p class="tx">Fingerprint, face</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Authorization</p><p class="tx">Roles set what you can do</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Two questions control access. Authentication asks: are you who you say you are? You can prove it with something you know, like a password. Something you have, like a phone or a security key. Or something you are, like a fingerprint. Multi-factor authentication uses at least two different types. Two passwords don&#x27;t count, because they&#x27;re both things you know. The second question is authorization: now that we know who you are, what are you allowed to do? That&#x27;s set by your role. People mix these up, so think of a hotel. Showing ID at the desk is authentication. A key card that only opens your own room is authorization.</aside>
+</section>
+<section id="s15" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Access control in <span class="hl">practice</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Principles</p><p class="li">Least privilege</p><p class="li">Unique user IDs, no sharing</p><p class="li">MFA for remote and privileged access</p><p class="li">Segregation through roles</p></div>
+<div class="pan dk rise d2"><p class="ph">Processes</p><p class="li">Joiners: access approved by manager</p><p class="li">Movers: old access removed</p><p class="li">Leavers: access removed on day one</p><p class="li">Quarterly access reviews</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>A few principles go a long way. Least privilege: give people the access they need for their job, and nothing more. Unique IDs: no sharing, because if five people use one login, you can&#x27;t tell who did what. Multi-factor authentication for remote and privileged access. And segregation of duties through roles. Then there&#x27;s the process, usually called joiners, movers and leavers. Joiners get access when a manager approves it. Movers have their old access removed. Leavers lose access on the day they go. And every quarter, someone reviews the lot. Joiners take care of themselves, because a new person with no access will complain loudly. No one has ever complained that they still have too much.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Joiner, mover, <span class="hl">leaver</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">An AP clerk transfers to payroll. Six months later she still has her AP access. What is the risk, and which control failed?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. An AP clerk transfers to payroll. Six months later she still has her AP access. What is the risk, and which control failed?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. She can approve invoices and she can process payroll, and that&#x27;s a conflict in segregation of duties. She might never misuse it, but a hacker who stole her login could, and an auditor will certainly raise it. Two controls failed. The mover process should have taken away the accounts payable access when she transferred. And the access review should have caught it in the next quarter, but six months have gone by. When you&#x27;re asked which control failed, look for the second one. There&#x27;s usually a control that should have prevented it, and another that should have noticed.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>Encryption and confidentiality<br>Input, processing and output controls<br>Availability and disaster recovery</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover encryption and confidentiality; input, processing and output controls; and availability and disaster recovery.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 12.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Encryption and <span class="hl">confidentiality</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#video-12-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">12.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 12.4, Encryption and confidentiality. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Two kinds of <span class="hl">encryption</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Symmetric</p><p class="li">One shared key</p><p class="li">Fast, for large data</p><p class="li">Key must be shared securely</p><p class="li">Used for data at rest</p></div>
+<div class="pan dk rise d2"><p class="ph">Asymmetric</p><p class="li">Public and private key pair</p><p class="li">Slower, for small data and keys</p><p class="li">No shared secret needed</p><p class="li">Used for digital signatures and HTTPS</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Encryption scrambles data so that only someone with the right key can read it. There are two kinds. Symmetric encryption uses one shared key. It&#x27;s fast, so it&#x27;s good for large amounts of data, like a database or a laptop&#x27;s hard drive. The problem is getting the key to the other person safely. Asymmetric encryption uses a pair: a public key you can give to anyone, and a private key you keep to yourself. It&#x27;s slower, so it&#x27;s used for small things, like keys and digital signatures. In practice, they work together. When you visit a secure website, asymmetric encryption is used to agree on a shared key safely, and then symmetric encryption does the heavy work.</aside>
+</section>
+<section id="s20" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">A digital <span class="hl">signature</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Hash</p><p class="txt">Fingerprint the document</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Sign</p><p class="txt">Encrypt the hash with the private key</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Send</p><p class="txt">Document plus signature</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Verify</p><p class="txt">Decrypt with the public key and compare</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>A digital signature uses those keys the other way around. First, the software makes a hash of the document, a kind of fingerprint. Change one comma, and the hash is completely different. Second, the sender encrypts that hash with their private key. That&#x27;s the signature. Third, they send the document and the signature. Fourth, the receiver uses the sender&#x27;s public key to unlock the hash, makes their own hash of the document, and compares the two. If they match, you know two things. It came from that sender, because only they have the private key. And it hasn&#x27;t been changed. Notice what you don&#x27;t get: secrecy. A signed document can still be read by anyone, unless you encrypt it as well.</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Protect the payroll <span class="hl">file</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">A payroll file goes from the company to its bank every week. How would you protect it in transit and at rest?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. A payroll file goes from the company to its bank every week. How would you protect it in transit and at rest?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. In transit, send it over an encrypted channel, such as secure file transfer, and ideally sign it digitally, so the bank knows it came from you and hasn&#x27;t been altered. At rest, keep it in encrypted storage at both ends, restrict who can open it, and delete it when you no longer need it. People often forget that last step. A payroll file from three years ago, sitting in someone&#x27;s downloads folder, has the same names, pay and bank details as this week&#x27;s. The data you&#x27;ve deleted is the only data that can&#x27;t be stolen.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 12.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Input, processing and output <span class="hl">controls</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#video-12-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">12.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 12.5: Input, processing and output controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Input <span class="hl">controls</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger mid">
+<tr><th>Control</th><th>Checks that…</th><th>Example</th></tr>
+<tr><td class=lab>Field check</td><td>Data is the right type</td><td>Numbers only in amount</td></tr>
+<tr><td class=lab>Limit check</td><td>Value is within a limit</td><td>Hours ≤ 60 a week</td></tr>
+<tr><td class=lab>Validity check</td><td>Value exists in master data</td><td>Real vendor number</td></tr>
+<tr><td class=lab>Completeness check</td><td>Required fields are filled</td><td>Tax ID present</td></tr>
+<tr><td class=lab>Check digit</td><td>A number is keyed correctly</td><td>Account number</td></tr>
+<tr><td class=lab>Batch totals</td><td>A batch was entered in full</td><td>Total of invoice amounts</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Input controls catch errors on the way in. A field check makes sure that the data is the right type, so there are no letters in an amount. A limit check makes sure it&#x27;s within bounds, like no more than sixty hours a week. A validity check makes sure it exists in the master data, like a real vendor number. A completeness check makes sure that nothing required is blank. A check digit is an extra digit, calculated from the others, that catches typing errors in an account number. And batch totals confirm that a whole batch went in. Ask what each one can&#x27;t do. A validity check proves the vendor exists. It doesn&#x27;t prove you picked the right vendor.</aside>
+</section>
+<section id="s24" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Processing and output <span class="hl">controls</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Processing</p><p class="li">Data matching (three-way match)</p><p class="li">Recalculation of totals</p><p class="li">Concurrent update controls</p><p class="li">Run-to-run totals</p></div>
+<div class="pan dk rise d2"><p class="ph">Output</p><p class="li">User review of reports</p><p class="li">Reconcile outputs to inputs</p><p class="li">Restrict distribution</p><p class="li">Shred sensitive printouts</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Controls carry on after the data&#x27;s in. During processing, the system matches data, like the three-way match. It recalculates totals. It has concurrent update controls, so that two people can&#x27;t change the same record at once and overwrite each other. And it uses run-to-run totals, checking that what came out of one step is what went into the next. On output, users review their reports, reconcile them to the inputs, restrict who gets them, and shred sensitive printouts. We tend to forget output, because it feels finished. But a confidential payroll report left on a printer is a data breach, no matter how well the system behind it was protected.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Design the edit <span class="hl">checks</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Design four edit checks for a new-employee entry screen.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Design four edit checks for a new-employee entry screen.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are four, with one spare. A format check on the Social Security number, so it has nine digits. A validity check on the department code, so it&#x27;s a real department. A limit check on the pay rate, so it falls inside the range for that grade. A completeness check on the W-4 and the bank details. And a check that the Social Security number isn&#x27;t already in the system, because a duplicate might be a mistake, or a ghost employee. For full marks, name the type of check and the field it&#x27;s on. &quot;Check the data is right&quot; isn&#x27;t a control.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 12.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Availability and disaster <span class="hl">recovery</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#video-12-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">12.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 12.6, Availability and disaster recovery. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Planning for <span class="hl">availability</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">RPO</p><p class="tx">How much data can we afford to lose?</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">RTO</p><p class="tx">How fast must we recover?</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Backups</p><p class="tx">Full, incremental, off-site, offline</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Testing</p><p class="tx">Restore drills, not just backups</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Things will go wrong, so plan for it with two questions. The recovery point objective, or RPO: how much data can we afford to lose? If your RPO is one hour, you need to back up at least every hour. The recovery time objective, or RTO: how quickly must we be running again? One looks backward from the disaster, and the other looks forward. To meet them you need backups: full, incremental, off-site, and offline. Offline matters because ransomware looks for backups it can reach, and encrypts those too. And you need testing. Plenty of companies have backups. Fewer have ever tried to restore one, and the day of the disaster is a terrible time to find out it doesn&#x27;t work.</aside>
+</section>
+<section id="s28" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Plans and <span class="hl">sites</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Item</th><th>What it is</th></tr>
+<tr><td class=lab>Disaster recovery plan</td><td>How IT systems are restored</td></tr>
+<tr><td class=lab>Business continuity plan</td><td>How the whole business keeps running</td></tr>
+<tr><td class=lab>Hot site</td><td>Ready to run immediately</td></tr>
+<tr><td class=lab>Warm site</td><td>Equipment ready, data to load</td></tr>
+<tr><td class=lab>Cold site</td><td>Space and power only</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Two plans and three sites. The disaster recovery plan is about restoring the IT systems. The business continuity plan is wider: how does the whole business keep going in the meantime? How do we take orders, pay people, and talk to customers with no system? Then there&#x27;s where you recover to. A hot site is ready to run immediately, and it&#x27;s expensive. A warm site has the equipment, but you need to load the data. A cold site is just space and power, so it&#x27;s cheap and slow. The choice comes straight from your RTO. If you must be back in an hour, a cold site won&#x27;t do. If you can wait a week, a hot site is a waste of money. Many companies now use the cloud for this, but the same questions apply.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Set RPO and <span class="hl">RTO</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Set an RPO and RTO for: an online store&#x27;s order system; a monthly management reporting tool. Justify your choices.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Set an RPO and RTO for: an online store&#x27;s order system; a monthly management reporting tool. Justify your choices.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. For the online store, an RPO of a few minutes, and an RTO of less than an hour. Every minute offline is lost sales, and losing an order that a customer has already paid for is worse. For the monthly reporting tool, an RPO of one day and an RTO of a few days is fine. The data still exists in the ledger, so you can rebuild it. If you gave both systems the strictest targets, think about cost. Near-instant recovery is expensive. The skill is spending that money where an hour really matters.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise">Pinecrest Credit <span class="hl">Union</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Pinecrest Credit Union&#x27;s IT team shares one administrator login. Developers change programs directly in the live system. Former employees&#x27; accounts are removed &#x27;when someone remembers&#x27;. Backups run nightly to a server in the same building, and have never been restored. Last month, ransomware encrypted the main server.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Which ITGCs are weak?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">Why can&#x27;t auditors rely on application controls here?</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">What should the recovery plan have included?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">Prioritize five fixes.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Pinecrest Credit Union. Here&#x27;s the situation. Pinecrest Credit Union&#x27;s IT team shares one administrator login. Developers change programs directly in the live system. Former employees&#x27; accounts are removed &#x27;when someone remembers&#x27;. Backups run nightly to a server in the same building, and have never been restored. Last month, ransomware encrypted the main server.
+
+There are four questions on screen. First: Which ITGCs are weak? Second: Why can&#x27;t auditors rely on application controls here? Third: What should the recovery plan have included? Fourth: Prioritize five fixes.
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: all of them are weak. Access, because of the shared administrator login and the former employees who still have accounts. Change management, because developers change the live system. And operations, because backups sit in the same building and have never been tested. Question 2: auditors can&#x27;t rely on the application controls because anyone with that shared login could have changed them, and there&#x27;d be no record of who. Question 3: the recovery plan should have had off-site and offline backups, tested restores, and an agreed RPO and RTO. Question 4: my order would be, first, offline and off-site backups, tested straight away, because they&#x27;ve just been attacked. Second, unique administrator accounts with multi-factor authentication. Third, remove the leavers&#x27; accounts today, and then set up a proper process. Fourth, a change process that keeps developers out of the live system. Fifth, regular restore drills. Your order might differ, but backups and access should be near the top.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:42px">Distinguish IT general controls from application controls, and explain why weak ITGCs matter to auditors.</p><p class="mk">6 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Explain RPO and RTO, and how backups support each.</p><p class="mk">4 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 6 marks: Distinguish IT general controls from application controls, and explain why weak ITGCs matter to auditors.
+
+Question 2, for 4 marks: Explain RPO and RTO, and how backups support each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, define both. General controls cover access, change, development and operations, across all systems. Application controls check transactions within one process. Then the &quot;why&quot; part. If general controls are weak, automated controls could have been changed or bypassed, so auditors can&#x27;t rely on them and have to do much more testing themselves. That final point earns the higher marks. For Question 2, RPO is the most data you can afford to lose, and it&#x27;s met by how often you back up. RTO is the longest you can be down, and it&#x27;s met by how quickly you can restore. Add that backups need to be off-site, offline and tested, and you&#x27;ve linked them to both.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">ITGCs are the foundation for every application control</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">COBIT governs and manages enterprise IT</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">MFA and least privilege protect access</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Encryption protects data in transit and at rest</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Control data going in, through and out</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Backups only count if you can restore them</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: ITGCs are the foundation for every application control. Two: COBIT governs and manages enterprise IT. Three: MFA and least privilege protect access. Four: Encryption protects data in transit and at rest. Five: Control data going in, through and out. Six: Backups only count if you can restore them.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 12 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next lecture: Auditing computerized information systems</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-12.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L12-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 12</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 12. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 12 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it&#x27;s Lecture 13: Auditing computerized information systems. I&#x27;ll see you then.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

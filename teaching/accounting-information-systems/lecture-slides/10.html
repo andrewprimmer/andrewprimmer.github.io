@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 10: General ledger and reporting: record to report &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 10 slides: General ledger and reporting: record to report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-10.html">&larr; Lecture 10</a>
+  <span class="wt-title">Lecture 10 &middot; General ledger and reporting: record to report</span>
+  <a href="../slides/ACCT360-Lecture-10.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 10</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:92px">General ledger and reporting: record to <span class="hl">report</span></h1>
+<p class="read rise d2" style="font-size:36px">How the ledger collects every cycle, how the books are closed, and how results are reported inside and out</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 10 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is general ledger and reporting, record to report.
+
+We&#x27;ve now been through four cycles: revenue, expenditure, production and payroll. Every one of them has been sending numbers to the same place. Today we finally go there. The general ledger is where everything meets, where the books get closed, and where the financial statements come from. It&#x27;s also where some of the biggest frauds in history were carried out, one journal entry at a time.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Explain how every cycle feeds the general ledger</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Design a chart of accounts with segments</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Assess the risk of manual journal entries</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Describe the month-end close and its reconciliations</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Explain XBRL and SEC reporting</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Design a balanced scorecard and dashboard</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: explain how every cycle feeds the general ledger. Two: design a chart of accounts with segments. Three: assess the risk of manual journal entries. Four: describe the month-end close and its reconciliations. Five: explain XBRL and SEC reporting. Six: design a balanced scorecard and dashboard.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>10.1 Record to report in 2 minutes</td><td>15</td></tr>
+<tr><td>10.2 Designing a chart of accounts</td><td>15</td></tr>
+<tr><td>10.3 Automated and manual journal entries</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>10.4 The month-end close</td><td>15</td></tr>
+<tr><td>10.5 XBRL and SEC reporting</td><td>15</td></tr>
+<tr><td>10.6 Dashboards and the balanced scorecard</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the plan. It&#x27;s the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 10.1, Record to report in 2 minutes; 10.2, Designing a chart of accounts; 10.3, Automated and manual journal entries; 10.4, The month-end close; 10.5, XBRL and SEC reporting; 10.6, Dashboards and the balanced scorecard.
+
+There&#x27;s a break after topic 10.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">A company closes its books in three days; another takes three weeks. What might explain the difference?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. A company closes its books in three days; another takes three weeks. What might explain the difference?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You might have listed automation, or one ERP instead of several systems, or clean data, or fewer manual entries, or better reconciliations. All of those are right, and all of them are in this lecture. It matters because of timing. If it takes three weeks to close March, managers are making their April decisions with February&#x27;s numbers.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 10.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Record to report in 2 <span class="hl">minutes</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#video-10-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">10.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 10.1, Record to report in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">Record to <span class="hl">report</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Collect</p><p class="txt">Subledgers post to the GL</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Adjust</p><p class="txt">Accruals, deferrals, corrections</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Close</p><p class="txt">Reconcile and review</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Report</p><p class="txt">Statements and management reports</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Record to report has four steps. Collect: the subledgers post to the general ledger. Adjust: we record accruals, deferrals and corrections. Close: we reconcile and review. And report: we produce the financial statements and the management reports. The first step is mostly automatic now. The work, and the risk, is in the second and third. Adjustments involve judgment. How much of this customer balance won&#x27;t be paid? How much work have we done but not billed? No system can fully answer those, so a person has to. And wherever a person makes a judgment, someone else should review it.</aside>
+</section>
+<section id="s7" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise sm">Subledgers and control <span class="hl">accounts</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Subledger</th><th>GL control account</th><th>Reconcile</th></tr>
+<tr><td class=lab>Accounts receivable</td><td>Trade receivables</td><td>Aged AR total = GL</td></tr>
+<tr><td class=lab>Accounts payable</td><td>Trade payables</td><td>Open items total = GL</td></tr>
+<tr><td class=lab>Inventory</td><td>Inventory</td><td>Valuation report = GL</td></tr>
+<tr><td class=lab>Fixed assets</td><td>PP&amp;E and depreciation</td><td>Asset register = GL</td></tr>
+<tr><td class=lab>Payroll</td><td>Wages and liabilities</td><td>Payroll register = GL</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>A subledger holds the detail. A control account in the general ledger holds the total. Accounts receivable has a subledger with every customer, and one control account for trade receivables. The rule is that they have to agree. The aged receivables total should equal the ledger. The open payables should equal the ledger. The inventory valuation, the fixed asset register and the payroll register all work in the same way. Why check, if the system posts both? Because people can post directly to a control account, interfaces can fail, and timing can differ. If the two agree, that&#x27;s good evidence that nothing got lost on the way. If they don&#x27;t, you know something&#x27;s wrong, and you know which area to look in.</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Out of <span class="hl">balance</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">The AR aging totals $1,204,000 but the GL control account shows $1,215,000. List three possible causes.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. The AR aging totals $1,204,000 but the GL control account shows $1,215,000. List three possible causes.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. The difference is eleven thousand dollars, with the ledger higher than the subledger. One cause could be a manual journal posted straight to the control account, so the customer detail never saw it. Another is timing, a batch that posted to one and not yet to the other. A third is a cash receipt or a credit memo recorded for the customer that hasn&#x27;t reached the ledger. I&#x27;d start by looking for a transaction of exactly eleven thousand, or for half of it, fifty-five hundred, in case something was posted on the wrong side. Don&#x27;t just write the difference off. It&#x27;s telling you something.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 10.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Designing a chart of <span class="hl">accounts</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#video-10-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">10.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 10.2: Designing a chart of accounts. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Typical <span class="hl">numbering</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Range</th><th>Account type</th><th>Example</th></tr>
+<tr><td class=lab>1000s</td><td>Assets</td><td>1010 Cash</td></tr>
+<tr><td class=lab>2000s</td><td>Liabilities</td><td>2010 Accounts payable</td></tr>
+<tr><td class=lab>3000s</td><td>Equity</td><td>3100 Retained earnings</td></tr>
+<tr><td class=lab>4000s</td><td>Revenue</td><td>4100 Product sales</td></tr>
+<tr><td class=lab>5000s and up</td><td>Expenses</td><td>6200 Rent expense</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>A chart of accounts is simply a numbered list of every account, and most follow the same pattern. The one thousands are assets, like 1010 for cash. The two thousands are liabilities, like 2010 for accounts payable. The three thousands are equity. The four thousands are revenue. And from five thousand up, expenses, like 6200 for rent. The order isn&#x27;t random. It follows the balance sheet and then the income statement. When you design one, leave gaps between the numbers, because the business will change, and you&#x27;ll want room. And resist adding an account every time somebody asks. A chart with thousands of accounts that nobody understands makes reporting harder, not easier.</aside>
+</section>
+<section id="s11" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">A segmented account <span class="hl">code</span></h2>
+<div class="moves fl five">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Company</p><p class="txt">10: US entity</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Account</p><p class="txt">4100: product sales</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Department</p><p class="txt">20: retail</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Location</p><p class="txt">NY: New York</p></div>
+<p class="arr">→</p>
+<div class="move rise d4"><p class="n">5</p><p class="hd">Product</p><p class="txt">B: bikes</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>A modern account code has several parts, called segments. Take 10, 4100, 20, NY, B. The 10 is the company, the US entity. The 4100 is the account, product sales. The 20 is the department, retail. NY is the location. And B is the product, bikes. So one code answers five questions. Now you can add up sales by company, department, location or product, without needing a separate account for each combination. That&#x27;s the key design idea. Without segments, bike sales in New York and bike sales in Texas would be two accounts, and you&#x27;d soon have thousands. With segments, there&#x27;s one account, used in many ways.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Design the <span class="hl">code</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Design a segmented account code for a hotel chain that needs results by hotel, department (rooms, food, events) and account.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Design a segmented account code for a hotel chain that needs results by hotel, department (rooms, food, events) and account.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. You could use a three-digit hotel, a four-digit account and a two-digit department. So 104, 4100, 10 would be Hotel 104, room revenue, rooms department. Why does hotel come first? It doesn&#x27;t have to, but putting the biggest unit first makes the codes easier to read and to sort. Check yours by asking whether you can answer three questions with it. How did Hotel 104 do? How did the food department do across every hotel? And what was total rent? If your code can do all three, it works.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 10.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Automated and manual journal <span class="hl">entries</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#video-10-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">10.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 10.3, Automated and manual journal entries. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise sm">Automated versus manual <span class="hl">entries</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Automated</p><p class="li">Posted from subledgers</p><p class="li">Controlled by configuration</p><p class="li">High volume, low risk</p><p class="li">Tested through IT controls</p></div>
+<div class="pan dk rise d2"><p class="ph">Manual</p><p class="li">Typed in by people</p><p class="li">Accruals, corrections, reclasses</p><p class="li">Low volume, higher risk</p><p class="li">Need support and approval</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Most journal entries are automated. They come from the subledgers, they&#x27;re controlled by how the system is configured, there are huge numbers of them, and each one is low risk. You test them by testing the system. Then there are manual entries, typed in by people: accruals, corrections, reclassifications. There are far fewer, but they carry more risk, because they skip the normal checks. A sale has a customer, an order and a shipment behind it. A manual entry might have nothing behind it but an explanation. That&#x27;s why each one needs support, and approval from someone other than the person who wrote it. It&#x27;s also why auditors go straight to them.</aside>
+</section>
+<section id="s15" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Red flags auditors <span class="hl">test</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Round amounts</p><p class="what">$500,000.00 exactly</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Odd timing</p><p class="what">Weekends, holidays, late nights</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Senior authors</p><p class="what">Entries by the CFO or controller</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Period end</p><p class="what">Posted just before the close</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">Odd pairs</p><p class="what">Revenue against reserves</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">No support</p><p class="what">Missing documentation</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here are six things that make an auditor look twice. Round amounts, like exactly five hundred thousand dollars. Real transactions are rarely that tidy. Odd timing, like weekends, holidays or the middle of the night. Senior authors. A CFO doesn&#x27;t normally type in journal entries, so why this one? Entries posted right at the end of the period. Odd pairs of accounts, like revenue against a reserve. And no support. One of these alone may mean nothing, because people do work on Sundays. But a round amount, posted by the CFO, on the last night of the quarter, with no documents? That&#x27;s four at once. The combination is what counts.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Would you test it?</h2>
+<div class="paper prompt rise d1" style="font-size:42px">Rank these entries by risk: monthly depreciation; a $250,000 entry by the CFO on December 31 crediting revenue; an accrual for utilities with an invoice attached.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Rank these entries by risk: monthly depreciation; a $250,000 entry by the CFO on December 31 crediting revenue; an accrual for utilities with an invoice attached.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. The highest risk is the CFO&#x27;s entry. It&#x27;s a senior author, on the last day of the year, it&#x27;s a round number, and it increases revenue. Next is the utilities accrual. It&#x27;s manual and it involves an estimate, but there&#x27;s an invoice attached, so you can check it quickly. Lowest is the monthly depreciation, which is automated, regular and predictable. That doesn&#x27;t mean you never test depreciation. You test the setup once, the asset lives and the method, and then rely on the system to repeat it.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>The month-end close<br>XBRL and SEC reporting<br>Dashboards and the balanced scorecard</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover the month-end close; XBRL and SEC reporting; and dashboards and the balanced scorecard.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 10.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The month-end <span class="hl">close</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#video-10-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">10.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 10.4, The month-end close. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">Closing the <span class="hl">books</span></h2>
+<div class="moves fl five">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Cutoff</p><p class="txt">Stop the period&#x27;s postings</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Reconcile</p><p class="txt">Bank, subledgers, intercompany</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Adjust</p><p class="txt">Accruals and estimates</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Review</p><p class="txt">Trial balance and analytics</p></div>
+<p class="arr">→</p>
+<div class="move rise d4"><p class="n">5</p><p class="hd">Report</p><p class="txt">Statements and commentary</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Closing the books has five steps. Cutoff: stop posting to the period, so that December&#x27;s transactions stay in December. Reconcile: the bank, the subledgers, and the balances between group companies. Adjust: accruals and estimates. Review: look at the trial balance, and use analytics to find anything strange. And report: statements and commentary. Review is where experience shows. Suppose travel expense has doubled. The books balance perfectly, so no reconciliation will tell you. A person looking at it, asking &quot;does this make sense?&quot;, will. A set of books can balance and still be wrong. That&#x27;s one of the most useful things to remember from this lecture.</aside>
+</section>
+<section id="s20" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Faster <span class="hl">closes</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Checklist</p><p class="tx">Every task, owner and due day</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Automation</p><p class="tx">Auto-reconciliation and recurring entries</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Continuous accounting</p><p class="tx">Reconcile through the month</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Close tools</p><p class="tx">BlackLine, FloQast, ERP close managers</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>How do companies close faster? Four things. A checklist, with every task, an owner and a due day. It sounds basic, but plenty of slow closes come down to someone waiting for a file that nobody knew they were waiting for. Automation, like automatic reconciliation and recurring entries. Continuous accounting, which means reconciling through the month instead of saving it all for the end. And close management tools, such as BlackLine and FloQast, or the ones built into the ERP. Of these, continuous accounting makes the biggest change to how the work feels. It&#x27;s the difference between washing the dishes every day and doing them once a month.</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">6</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Bank <span class="hl">reconciliation</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Ledger cash: $82,400. Outstanding checks: $6,100. Deposits in transit: $3,500. Bank fee not recorded: $40. What should the bank statement show, and what entry is needed?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Ledger cash: $82,400. Outstanding checks: $6,100. Deposits in transit: $3,500. Bank fee not recorded: $40. What should the bank statement show, and what entry is needed?
+
+Pause the video now and give yourself about six minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Work on the book side first. The ledger shows eighty-two thousand four hundred. There&#x27;s a forty-dollar bank fee that we haven&#x27;t recorded, so the correct balance is eighty-two thousand three hundred and sixty. Now go to the bank. Outstanding checks haven&#x27;t cleared, so the bank still shows that money: add sixty-one hundred. Deposits in transit haven&#x27;t reached the bank: subtract thirty-five hundred. So the bank statement should show eighty-four thousand nine hundred and sixty. And the entry is a debit to bank fees and a credit to cash, for forty dollars. Only the fee needs an entry. The checks and the deposits are already in our books.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 10.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">XBRL and SEC <span class="hl">reporting</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#video-10-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">10.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 10.5: XBRL and SEC reporting. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">SEC <span class="hl">reporting</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">10-K</p><p class="tx">Annual report, audited</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">10-Q</p><p class="tx">Quarterly report, reviewed</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">8-K</p><p class="tx">Current report on major events</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">EDGAR</p><p class="tx">The SEC&#x27;s public filing system</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>If a company is listed in the US, it reports to the Securities and Exchange Commission. The 10-K is the annual report, and it&#x27;s audited. The 10-Q is the quarterly report, which is reviewed rather than audited. That&#x27;s a lower level of assurance. The 8-K is a current report, filed when something major happens, like a merger, or the CEO leaving. And EDGAR is the SEC&#x27;s filing system, where all of these are free for anyone to read. So here&#x27;s a suggestion. Before an interview with a public company, go to EDGAR and read part of its latest 10-K, especially the risk factors. Very few candidates do, and it shows.</aside>
+</section>
+<section id="s24" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">XBRL</h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">What it is</p><p class="li">Tags every number in a filing</p><p class="li">Common taxonomy (US GAAP)</p><p class="li">Inline XBRL: tags in the readable document</p><p class="li">Machine-readable financial data</p></div>
+<div class="pan dk rise d2"><p class="ph">Why it matters</p><p class="li">Investors compare companies instantly</p><p class="li">SEC reviewers spot anomalies</p><p class="li">Data providers build databases</p><p class="li">Wrong tags mean wrong data</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>XBRL stands for eXtensible Business Reporting Language. Every number in a filing gets a tag, taken from a common list, or taxonomy, based on US GAAP. With inline XBRL, the tags sit inside the readable document, so a person sees a normal page while a computer reads the data underneath. Why does it matter? Investors can compare hundreds of companies at once. The SEC can spot anomalies. And data providers build their databases from it. But it depends entirely on the tags being right. If you tag net income as revenue, a person reading the page won&#x27;t notice, and every computer in the world will get it wrong. So tagging needs reviewing like any other part of the report.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Tag it</h2>
+<div class="paper prompt rise d1" style="font-size:42px">Which XBRL tag concept would you expect for: total revenue; cash and cash equivalents; net income? Why must the tags be consistent each year?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Which XBRL tag concept would you expect for: total revenue; cash and cash equivalents; net income? Why must the tags be consistent each year?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Total revenue would be tagged Revenues. Cash is CashAndCashEquivalentsAtCarryingValue, all run together as one word. And net income is NetIncomeLoss, which covers both a profit and a loss. Don&#x27;t worry if you didn&#x27;t get the exact names. The idea is that each concept has one standard tag. And they need to be consistent from year to year, because the software compares tags. If you changed the tag for revenue, it could look as though last year&#x27;s revenue had vanished and something new had appeared.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 10.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Dashboards and the balanced <span class="hl">scorecard</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#video-10-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">10.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 10.6, Dashboards and the balanced scorecard. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">The balanced <span class="hl">scorecard</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Perspective</th><th>Question</th><th>Example KPI</th></tr>
+<tr><td class=lab>Financial</td><td>How do we look to shareholders?</td><td>Return on capital</td></tr>
+<tr><td class=lab>Customer</td><td>How do customers see us?</td><td>Net promoter score</td></tr>
+<tr><td class=lab>Internal process</td><td>What must we excel at?</td><td>Order cycle time</td></tr>
+<tr><td class=lab>Learning and growth</td><td>Can we keep improving?</td><td>Training hours per employee</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Profit isn&#x27;t the whole story, and that&#x27;s the idea behind the balanced scorecard, developed by Robert Kaplan and David Norton. It has four perspectives, and each asks a question. Financial: how do we look to shareholders? An example is return on capital. Customer: how do customers see us? For example, net promoter score. Internal process: what must we excel at? For example, order cycle time. And learning and growth: can we keep improving? For example, training hours per employee. Read it from the bottom up, and you can see the logic. Better-trained people run better processes, which please customers, which produces financial results.</aside>
+</section>
+<section id="s28" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Leading and <span class="hl">lagging</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Lagging</p><p class="li">Report what happened</p><p class="li">Profit, revenue, margin</p><p class="li">Audited and reliable</p><p class="li">Too late to change</p></div>
+<div class="pan dk rise d2"><p class="ph">Leading</p><p class="li">Predict what will happen</p><p class="li">Satisfaction, backlog, training</p><p class="li">Less precise</p><p class="li">Time to act</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Some measures tell you what&#x27;s already happened. Those are lagging indicators, like profit, revenue and margin. They&#x27;re reliable and often audited, but by the time you see them, it&#x27;s too late to change them. Others hint at what&#x27;s going to happen. Those are leading indicators, like customer satisfaction, the order backlog, and training. They&#x27;re less precise, but you still have time to act. Think of driving. Lagging indicators are the mirror, and leading ones are the windshield. You need both, but you wouldn&#x27;t want to steer using just the mirror. A lot of management reporting does exactly that.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Build a <span class="hl">scorecard</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Choose one KPI for each balanced scorecard perspective for a regional airline. Mark each as leading or lagging.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Choose one KPI for each balanced scorecard perspective for a regional airline. Mark each as leading or lagging.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here&#x27;s a good set. Financial: revenue per seat for each mile flown, which is lagging. Customer: on-time performance, which is leading, because late flights today mean fewer bookings tomorrow. Internal process: turnaround time at the gate, also leading, since it drives on-time performance. And learning and growth: the share of crew who&#x27;ve completed their training, leading as well. You could argue that on-time performance lags turnaround time, and you&#x27;d be right. Whether a measure leads or lags depends on what you&#x27;re comparing it with. If you explained your reasoning, take the marks.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise sm">Summit Health Group&#x27;s slow <span class="hl">close</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Summit Health Group takes 18 days to close each month. It runs four ledgers from acquired clinics, each with a different chart of accounts. Staff post 1,200 manual journal entries a month, many by email request. Last quarter, the auditors found a $2 million revenue error from a manual entry posted twice.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Why is the close so slow?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">What risks do the manual entries create?</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">How would you redesign the chart of accounts?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">Set a target close and plan to reach it.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Summit Health Group&#x27;s slow close. Here&#x27;s the situation. Summit Health Group takes 18 days to close each month. It runs four ledgers from acquired clinics, each with a different chart of accounts. Staff post 1,200 manual journal entries a month, many by email request. Last quarter, the auditors found a $2 million revenue error from a manual entry posted twice.
+
+There are four questions on screen. First: Why is the close so slow? Second: What risks do the manual entries create? Third: How would you redesign the chart of accounts? Fourth: Set a target close and plan to reach it.
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: it&#x27;s slow because there are four ledgers with four charts of accounts, so the group has to translate everything before it can add it up. And there are twelve hundred manual entries a month. Question 2: those entries could be duplicated, as this one was, or unauthorized, because an email request isn&#x27;t an approval. Any of them could misstate the results. Question 3: use one chart for the whole group, with a segment for the clinic. That way every clinic uses the same account for the same thing, and you can still report on each one. Question 4: I&#x27;d aim for five days, but not next month. First, one chart of accounts. Next, an approval workflow for manual entries, with recurring ones automated. Then a reconciliation tool, and in time a single ERP. Take it in stages, say from eighteen days to twelve, then eight, then five. A target with no steps isn&#x27;t a plan.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:37px">Explain why manual journal entries carry more risk than automated entries, and list four red flags an auditor would look for.</p><p class="mk">6 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Describe the four perspectives of the balanced scorecard, with one KPI for each.</p><p class="mk">4 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain why manual journal entries carry more risk than automated entries, and list four red flags an auditor would look for.
+
+Question 2, for 4 marks: Describe the four perspectives of the balanced scorecard, with one KPI for each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, explain the risk first. Manual entries bypass the normal controls in the subledgers, they depend on judgment, and they&#x27;ve been used in many financial reporting frauds. Then list four red flags from the six we covered: round amounts, odd timing, senior authors, period-end posting, unusual account pairs, and missing support. That&#x27;s two marks for the explanation and four for the list. For Question 2, it&#x27;s one mark for each perspective with its KPI. Financial, with return on investment. Customer, with satisfaction. Internal process, with cycle time. And learning and growth, with training hours. For four marks, keep it to four lines and move on.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Every cycle feeds the general ledger</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">A segmented chart of accounts drives reporting</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Scrutinize manual journal entries</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">A fast close relies on reconciliation and automation</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">XBRL makes SEC filings machine-readable</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Balance leading and lagging KPIs</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: Every cycle feeds the general ledger. Two: A segmented chart of accounts drives reporting. Three: Scrutinize manual journal entries. Four: A fast close relies on reconciliation and automation. Five: XBRL makes SEC filings machine-readable. Six: Balance leading and lagging KPIs.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 10 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next lecture: Fraud and internal control</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-10.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L10-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 10</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 10. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 10 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it&#x27;s Lecture 11: Fraud and internal control. I&#x27;ll see you then.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 13: Auditing computerized information systems &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 13 slides: Auditing computerized information systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-13.html">&larr; Lecture 13</a>
+  <span class="wt-title">Lecture 13 &middot; Auditing computerized information systems</span>
+  <a href="../slides/ACCT360-Lecture-13.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 13</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:92px">Auditing computerized information <span class="hl">systems</span></h1>
+<p class="read rise d2" style="font-size:36px">How auditors plan, test and gain assurance over systems, from test data to SOC reports</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 13 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is auditing computerized information systems.
+
+Imagine that you&#x27;ve been handed the keys to a system that processes four million sales a year, and asked one question: can we trust it? You can&#x27;t check four million sales by hand. So how do you get to a confident answer? That&#x27;s what auditors of information systems do, and today you&#x27;ll see how they do it.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Distinguish the main types of audit and auditor</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Apply the risk-based audit approach</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Compare auditing around, through and with the computer</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Use CAATs and data analytics to test whole populations</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Explain continuous auditing and monitoring</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Interpret SOC 1 and SOC 2 reports</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: distinguish the main types of audit and auditor. Two: apply the risk-based audit approach. Three: compare auditing around, through and with the computer. Four: use CAATs and data analytics to test whole populations. Five: explain continuous auditing and monitoring. Six: interpret SOC 1 and SOC 2 reports.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>13.1 Types of audit</td><td>15</td></tr>
+<tr><td>13.2 The risk-based audit approach</td><td>15</td></tr>
+<tr><td>13.3 Auditing around, through and with the computer</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>13.4 CAATs and audit data analytics</td><td>15</td></tr>
+<tr><td>13.5 Continuous auditing and monitoring</td><td>15</td></tr>
+<tr><td>13.6 SOC 1 and SOC 2 reports</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the plan. It&#x27;s the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 13.1, Types of audit; 13.2, The risk-based audit approach; 13.3, Auditing around, through and with the computer; 13.4, CAATs and audit data analytics; 13.5, Continuous auditing and monitoring; 13.6, SOC 1 and SOC 2 reports.
+
+There&#x27;s a break after topic 13.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">An auditor checks 25 invoices out of 2 million and finds no problems. How confident should we be?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. An auditor checks 25 invoices out of 2 million and finds no problems. How confident should we be?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. How confident should we be? Not very. Twenty-five invoices out of two million is a tiny fraction. If one invoice in a thousand is wrong, a sample of twenty-five will usually miss it completely, and yet there&#x27;d be two thousand bad invoices in there. That&#x27;s sampling risk. Later today, you&#x27;ll see how auditors can use analytics to test all two million instead.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 13.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Types of <span class="hl">audit</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#video-13-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">13.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 13.1, Types of audit. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Types of <span class="hl">audit</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Type</th><th>Question</th><th>Typical auditor</th></tr>
+<tr><td class=lab>Financial</td><td>Are the statements fairly presented?</td><td>External CPA firm</td></tr>
+<tr><td class=lab>Information systems</td><td>Do the AIS controls work?</td><td>IT auditors (often CISA)</td></tr>
+<tr><td class=lab>Operational</td><td>Is it efficient and effective?</td><td>Internal audit</td></tr>
+<tr><td class=lab>Compliance</td><td>Are laws and rules followed?</td><td>Internal audit or regulators</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>There are four types of audit, and each answers a different question. A financial audit asks whether the statements are fairly presented, and it&#x27;s done by an external CPA firm. An information systems audit asks whether the controls in the system work. It&#x27;s done by IT auditors, who often hold a certification called CISA. An operational audit asks whether something is efficient and effective, and it&#x27;s usually internal audit. And a compliance audit asks whether laws and rules are being followed, by internal audit or by regulators. When somebody says &quot;we&#x27;re being audited&quot;, don&#x27;t panic until you&#x27;ve asked which kind. The person looking at whether your warehouse runs well wants something very different from the person looking at your tax return.</aside>
+</section>
+<section id="s7" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Internal versus external <span class="hl">audit</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Internal audit</p><p class="li">Employed by the company</p><p class="li">Reports to the audit committee</p><p class="li">Risk, controls and operations</p><p class="li">Year-round</p></div>
+<div class="pan dk rise d2"><p class="ph">External audit</p><p class="li">Independent CPA firm</p><p class="li">Reports to shareholders</p><p class="li">Opinion on the statements (and ICFR)</p><p class="li">Annual, under PCAOB or AICPA standards</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Internal and external auditors do similar work for different people. Internal auditors are employed by the company. They report to the audit committee, look at risk, controls and operations, and work all year round. External auditors come from an independent CPA firm. They report to shareholders, and give an opinion on the financial statements, and for larger public companies on internal control too. They work to PCAOB or AICPA standards. The word to focus on is independence. An external auditor has to be independent of the company. An internal auditor can&#x27;t be, fully, because the company pays their salary. That&#x27;s why they report to the audit committee, and not to the CFO whose work they may be checking.</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Which <span class="hl">audit?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Which type of audit would answer: are our warehouses run efficiently; are our SOX controls working; did we follow HIPAA rules; are the 10-K figures fairly stated?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Which type of audit would answer: are our warehouses run efficiently; are our SOX controls working; did we follow HIPAA rules; are the 10-K figures fairly stated?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Are our warehouses run efficiently? That&#x27;s operational. Are our SOX controls working? That&#x27;s an information systems audit, along with testing for SOX. Did we follow HIPAA rules? Compliance. HIPAA is the law that protects patient health information. And are the 10-K figures fairly stated? Financial. You can usually spot the type from a key word: efficient, controls, rules, or fairly stated.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 13.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The risk-based audit <span class="hl">approach</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#video-13-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">13.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 13.2: The risk-based audit approach. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">The risk-based <span class="hl">approach</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Threats</p><p class="txt">What could go wrong?</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Controls</p><p class="txt">What should prevent or detect it?</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Evaluate</p><p class="txt">Design and operating effectiveness</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Compensate</p><p class="txt">Other controls covering gaps</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Auditors don&#x27;t check everything equally. They follow the risk, in four steps. Threats: what could go wrong? Controls: what should prevent or detect it? Evaluate: is the control well designed, and does it really operate? And compensate: if there&#x27;s a gap, is there another control that covers it? The third step has two halves, and students often forget the second. Design asks whether the control would work if people did it. Operating effectiveness asks whether they do. A rule that two people must approve every large payment is well designed. If one of them has given the other their password, it isn&#x27;t operating. You have to test both.</aside>
+</section>
+<section id="s11" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Audit <span class="hl">evidence</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Procedure</th><th>Example</th><th>Strength</th></tr>
+<tr><td class=lab>Inquiry</td><td>Ask how invoices are approved</td><td>Weakest on its own</td></tr>
+<tr><td class=lab>Observation</td><td>Watch the receiving count</td><td>Only shows that moment</td></tr>
+<tr><td class=lab>Inspection</td><td>Examine signed POs and logs</td><td>Stronger</td></tr>
+<tr><td class=lab>Reperformance</td><td>Redo the reconciliation</td><td>Strongest</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Not all evidence is equal. Inquiry means asking, for example, how invoices get approved. It&#x27;s the weakest on its own, because people tell you what should happen, or what they think you want to hear. Observation means watching, but people behave differently when an auditor&#x27;s in the room, and it only shows you that moment. Inspection means examining documents and logs, and that&#x27;s stronger. And reperformance means doing it again yourself, like redoing a bank reconciliation, and that&#x27;s the strongest. In practice, you start with inquiry to understand the process, and then move up the table until you have enough. Never stop at &quot;they told me it was done&quot;.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Plan the <span class="hl">test</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Plan how you would test the control &#x27;all vendor bank detail changes are approved by a second person&#x27;.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Plan how you would test the control &#x27;all vendor bank detail changes are approved by a second person&#x27;.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here&#x27;s a plan. Start with inquiry: ask the accounts payable team how a change gets made and approved. Then get the complete change log from the ERP. The word complete matters. Take it from the system yourself, rather than from a spreadsheet someone sends you. Choose a sample of changes, or test them all if you can. And for each one, inspect the evidence: who made the change, who approved it, whether they were different people, and whether there&#x27;s a record of the call to the vendor. If you find a change with no approval, don&#x27;t stop there. Find out whether any money was sent to that account.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 13.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise xs">Auditing around, through and with the <span class="hl">computer</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#video-13-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">13.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 13.3, Auditing around, through and with the computer. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Around versus <span class="hl">through</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Around the computer</p><p class="li">Compare inputs with outputs</p><p class="li">Processing is a black box</p><p class="li">Simple, little IT skill</p><p class="li">Misses how the system works</p></div>
+<div class="pan dk rise d2"><p class="ph">Through the computer</p><p class="li">Test the processing itself</p><p class="li">Test data, ITF, parallel simulation</p><p class="li">Needs IT skills</p><p class="li">Confirms programs work as intended</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>There are two ways to audit a system. Auditing around the computer means comparing the inputs with the outputs, and treating everything in between as a black box. If ten invoices go in and the total coming out is right, you assume the processing was right. It&#x27;s simple, and it doesn&#x27;t need much IT skill. But you never see how the system works, so you could miss something that only happens with an eleventh invoice. Auditing through the computer means testing the processing itself. It takes more skill, but it confirms that the program does what it should. With today&#x27;s systems, where an ERP makes most of the decisions, testing around it leaves too much out.</aside>
+</section>
+<section id="s15" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Techniques</h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Test data</p><p class="tx">Fake valid and invalid transactions</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Integrated test facility</p><p class="tx">A dummy entity in the live system</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Parallel simulation</p><p class="tx">Rerun real data on the auditor&#x27;s program</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">With the computer</p><p class="tx">Software does the audit work</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here are the techniques. Test data means you create fake transactions, some valid and some deliberately wrong, and see whether the program handles them correctly. An integrated test facility puts a dummy entity, like a fake customer or department, in the live system, so that you can test it while it&#x27;s really running. You just have to be sure that the fake transactions get removed. Parallel simulation is the reverse. You take real data, run it through your own program, and compare your results with the company&#x27;s. And auditing with the computer means using software to do the audit work, which is our next topic. To keep the first and third apart: test data uses fake data on their program, and parallel simulation uses real data on your program.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Design test <span class="hl">data</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Design five test transactions to check a payroll program&#x27;s controls.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Design five test transactions to check a payroll program&#x27;s controls.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are five. Hours over the limit. An employee number that doesn&#x27;t exist. A negative pay rate. A missing department code. And one perfectly valid transaction. The program should reject the first four and process the fifth correctly. Did you include a valid one? It&#x27;s easy to forget, but without it, a program that rejected absolutely everything would pass your test. And write down what you expect to happen before you run it. Otherwise it&#x27;s tempting to look at the result and decide it&#x27;s probably fine.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>CAATs and audit data analytics<br>Continuous auditing and monitoring<br>SOC 1 and SOC 2 reports</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover CAATs and audit data analytics; continuous auditing and monitoring; and SOC 1 and SOC 2 reports.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 13.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">CAATs and audit data <span class="hl">analytics</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#video-13-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">13.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 13.4, CAATs and audit data analytics. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Analytics <span class="hl">tests</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Duplicates</p><p class="what">Same vendor, invoice number and amount</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Gaps</p><p class="what">Missing numbers in sequences</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Benford&#x27;s law</p><p class="what">Leading-digit patterns</p></div>
+<div class="receipt tn drop d3"><p class="meta">4</p><p class="hd">Journal entries</p><p class="what">Weekend, round or senior-author entries</p></div>
+<div class="receipt tr drop d4"><p class="meta">5</p><p class="hd">Matches</p><p class="what">Vendors vs employees</p></div>
+<div class="receipt tl drop d5"><p class="meta">6</p><p class="hd">Stratification</p><p class="what">Payments by size band</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>These six tests can run on every transaction. Duplicates: the same vendor, invoice number and amount. Gaps: missing numbers in a sequence, like a missing check. Benford&#x27;s law, which looks at leading digits. We&#x27;ll come to that next. Journal entries posted at weekends, or for round amounts, or by senior people. Matches between vendors and employees. And stratification, which means sorting payments into size bands, so that you can see where the money is. These replace the old question, &quot;is this sample all right?&quot;, with a better one, &quot;which of these two million look different from the rest?&quot;. The computer finds the unusual ones. Working out why they&#x27;re unusual is still your job.</aside>
+</section>
+<section id="s20" data-kind="statement">
+<p class="chip">The big idea</p>
+<h2 class="rise">Benford&#x27;s <span class="hl">law</span></h2>
+<div class="row"><div class="paper big1 tn drop d1"><p>In many real data sets, 1 is the leading digit about 30% of the time, and 9 under 5%.</p></div><div class="pts">
+<div class="pt rise d1"><span class="dot"></span><p class="t" style="font-size:42px">Works for large, natural data sets</p></div>
+<div class="pt rise d2"><span class="dot"></span><p class="t" style="font-size:42px">Invented numbers often break the pattern</p></div>
+<div class="pt rise d3"><span class="dot"></span><p class="t" style="font-size:42px">A deviation is a reason to look, not proof</p></div>
+<div class="pt rise d4"><span class="dot"></span><p class="t" style="font-size:42px"><b>Tools:</b> IDEA, Diligent, Excel, Python</p></div>
+</div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Benford&#x27;s law sounds strange, but it works. In many real sets of numbers, like payments or populations, the leading digit is 1 about 30 percent of the time, and 9 less than 5 percent. You might expect each digit to come up equally often. When people invent numbers, that&#x27;s often what they do, so invented numbers break the pattern. It works on large, natural sets of data. It doesn&#x27;t work where there&#x27;s a built-in limit or a fixed price. If everything you sell costs forty-nine dollars, you&#x27;ll see a lot of fours, and no one&#x27;s done anything wrong. So a deviation is a reason to look, not proof. Tools like IDEA and Diligent have the test built in, and you can do it in Excel.</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Read the <span class="hl">results</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Analytics on 80,000 payments find 37 possible duplicates and a spike of amounts starting with 4. What do you do next?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. Analytics on 80,000 payments find 37 possible duplicates and a spike of amounts starting with 4. What do you do next?
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Start with the thirty-seven possible duplicates. Check each one with the paperwork and the vendor, and recover anything that really was paid twice. Then the spike at four. Drill into those payments, and I&#x27;d bet that a lot of them fall between forty-five hundred and five thousand. If approval is needed at five thousand, that suggests people are splitting purchases to stay under the limit. So group them by vendor and by employee, and see who keeps appearing. See how the analytics didn&#x27;t give you an answer. They took eighty thousand payments and turned them into a short list worth a day of your time.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 13.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise sm">Continuous auditing and <span class="hl">monitoring</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#video-13-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">13.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 13.5: Continuous auditing and monitoring. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Continuous <span class="hl">assurance</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Continuous auditing</p><p class="li">Run by auditors</p><p class="li">Evidence gathered as transactions happen</p><p class="li">Embedded audit modules</p><p class="li">Shorter time to detect</p></div>
+<div class="pan dk rise d2"><p class="ph">Continuous monitoring</p><p class="li">Run by management</p><p class="li">Automated checks on controls</p><p class="li">Dashboards and alerts</p><p class="li">Part of COSO monitoring</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Traditional audits look back once a year. Continuous auditing gathers evidence as the transactions happen, often with small programs built into the system, called embedded audit modules. It&#x27;s run by the auditors. Continuous monitoring looks similar, with automated checks, dashboards and alerts, but it&#x27;s run by management, and it&#x27;s part of COSO&#x27;s monitoring component. The difference is who owns it, and that matters for independence. If internal audit runs a check every day and tells staff to fix what it finds, it has started to become part of the process, and it can&#x27;t audit itself. So the usual arrangement is that management monitors, and audit checks that the monitoring works.</aside>
+</section>
+<section id="s24" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">An automated <span class="hl">alert</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Rule</p><p class="txt">Payments over $50,000 need two approvals</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Event</p><p class="txt">One approval only</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Alert</p><p class="txt">Sent to internal audit instantly</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Response</p><p class="txt">Investigated the same day</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s one alert, from start to finish. The rule is that payments over fifty thousand dollars need two approvals. The event is a payment with only one. An alert goes straight to internal audit. And the response is that someone investigates the same day. In an annual audit, that payment might be found eleven months later, if it&#x27;s found at all, and by then the money&#x27;s long gone. But the weak link is usually the response. If a rule is too sensitive, it produces hundreds of alerts, and people stop reading them. A good rule goes off rarely, and when it does, it&#x27;s worth getting up from your desk.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Write the <span class="hl">rules</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Write three continuous monitoring rules for the revenue cycle.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Write three continuous monitoring rules for the revenue cycle.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. You could use any three of these. Alert when somebody overrides a credit limit. When a credit memo is over ten thousand dollars. When there&#x27;s a large sale to a customer who was created in the last seven days. When a price is overridden by more than the tolerance. Or when goods have shipped, but there&#x27;s no invoice within twenty-four hours. A good rule has a measure and a threshold, so that a computer can decide without asking anybody. &quot;Watch out for strange sales&quot; isn&#x27;t a rule. &quot;A sale over fifty thousand dollars to a customer less than a week old&quot; is.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 13.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">SOC 1 and SOC 2 <span class="hl">reports</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#video-13-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">13.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 13.6, SOC 1 and SOC 2 reports. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">SOC <span class="hl">reports</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Report</th><th>Covers</th><th>Audience</th></tr>
+<tr><td class=lab>SOC 1</td><td>Controls relevant to financial reporting</td><td>Customers and their auditors</td></tr>
+<tr><td class=lab>SOC 2</td><td>Security, availability, processing integrity, confidentiality, privacy</td><td>Customers, under NDA</td></tr>
+<tr><td class=lab>SOC 3</td><td>Short SOC 2 summary</td><td>The public</td></tr>
+<tr><td class=lab>Type 1</td><td>Design at a point in time</td><td></td></tr>
+<tr><td class=lab>Type 2</td><td>Operating effectiveness over a period</td><td>Preferred by auditors</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>We met SOC reports in the payroll lecture. Here&#x27;s the full picture. SOC 1 covers controls that matter to your financial reporting. It&#x27;s for customers and their auditors. SOC 2 covers security, availability, processing integrity, confidentiality and privacy. It&#x27;s shared with customers, usually under a nondisclosure agreement. SOC 3 is a short summary for the public. Then there&#x27;s the type. Type 1 looks at whether controls are well designed, at a point in time. Type 2 tests whether they worked over a period. So there are two separate questions: which subject, and how deep? If you&#x27;re auditing financial statements, you&#x27;ll normally want a SOC 1, Type 2.</aside>
+</section>
+<section id="s28" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Reading a SOC <span class="hl">report</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Opinion</p><p class="tx">Qualified or unqualified?</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Period</p><p class="tx">Does it cover your year?</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Exceptions</p><p class="tx">Which tests failed?</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">User controls</p><p class="tx">What must you do yourself?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>When you get a SOC report, and they can run to a hundred pages, go to four places. The opinion: is it unqualified, meaning clean, or qualified? The period: does it cover your financial year? The exceptions: which tests failed, and do they matter to you? And the user controls: what does the provider expect you to do? Many companies collect these reports, put them in a folder, and never open them. If that&#x27;s you, you don&#x27;t have evidence. You have a folder. The value comes from reading it, and writing down what you did about what you found.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Use the SOC <span class="hl">report</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Your cloud ERP provider&#x27;s SOC 1 Type 2 covers January to September. Your year ends December 31. What else do you need?</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Your cloud ERP provider&#x27;s SOC 1 Type 2 covers January to September. Your year ends December 31. What else do you need?
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. There&#x27;s a gap of three months, October to December, that the report doesn&#x27;t cover. Ask the provider for a bridge letter, also called a gap letter, which confirms whether anything significant has changed since the report ended. It isn&#x27;t as strong as an audit report, because it comes from the provider itself. So back it up with your own monitoring of the provider during those months, and make sure that your own user controls operated all the way through to December 31. When the next SOC report comes out, check that it doesn&#x27;t contradict the letter.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise">Auditing Meridian <span class="hl">Retail</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Meridian Retail runs SAP S/4HANA in the cloud and processes 4 million sales a year. Its payroll is outsourced. Last year, internal audit tested 25 invoices and found nothing. This year, a whistleblower claims a buyer has been splitting purchases to avoid approval limits. You lead the IT audit.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Which risks would you focus on first?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">Which analytics would you run?</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">What do you need from the cloud and payroll providers?</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">How would you test the buyer allegation?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Auditing Meridian Retail. Here&#x27;s the situation. Meridian Retail runs SAP S/4HANA in the cloud and processes 4 million sales a year. Its payroll is outsourced. Last year, internal audit tested 25 invoices and found nothing. This year, a whistleblower claims a buyer has been splitting purchases to avoid approval limits. You lead the IT audit.
+
+There are four questions on screen. First: Which risks would you focus on first? Second: Which analytics would you run? Third: What do you need from the cloud and payroll providers? Fourth: How would you test the buyer allegation?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: I&#x27;d focus first on purchasing approvals and the vendor master, because that&#x27;s where the allegation points. Then access and segregation of duties in SAP, and manual journal entries. Question 2: run payments just under each approval limit, duplicates, matches between vendors and employees, and Benford&#x27;s law. And run them on every purchase, not on twenty-five invoices. Question 3: from the cloud and payroll providers, get SOC 1 Type 2 reports covering your year, bridge letters for any gap, and the list of user controls. Question 4: for the buyer, pull all of their purchase orders, and sort them by vendor, date and amount. Look for several orders to the same vendor, close together, each just under the limit. Then check the approvals, and who owns those vendors. Keep it confidential, and protect the whistleblower. And remember that it&#x27;s an allegation. The same evidence that could prove it could also clear them.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:37px">Compare auditing around the computer with auditing through the computer, and describe two through-the-computer techniques.</p><p class="mk">6 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Explain the difference between SOC 1 and SOC 2 reports, and between Type 1 and Type 2.</p><p class="mk">6 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 6 marks: Compare auditing around the computer with auditing through the computer, and describe two through-the-computer techniques.
+
+Question 2, for 6 marks: Explain the difference between SOC 1 and SOC 2 reports, and between Type 1 and Type 2.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, around the computer means comparing inputs with outputs and ignoring the processing. Through the computer means testing the processing itself. Then describe two techniques. Test data, where you put valid and invalid transactions through the client&#x27;s program. And an integrated test facility, or parallel simulation, where you run the client&#x27;s real data through your own program. Say what each one does, rather than just naming it. For Question 2, take it as two separate comparisons. SOC 1 covers controls relevant to financial reporting, and SOC 2 covers security and the other trust services criteria. Type 1 looks at design at a point in time, and Type 2 looks at operating effectiveness over a period. If you mix the two comparisons together, it&#x27;s very easy to lose marks.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Audits are financial, systems, operational or compliance</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Start from threats, then test the controls</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Test through the computer, not just around it</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Analytics test whole populations</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Continuous auditing finds problems fast</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">SOC reports give assurance over service providers</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: Audits are financial, systems, operational or compliance. Two: Start from threats, then test the controls. Three: Test through the computer, not just around it. Four: Analytics test whole populations. Five: Continuous auditing finds problems fast. Six: SOC reports give assurance over service providers.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 13 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next lecture: Emerging technologies and course review</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-13.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L13-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 13</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 13. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 13 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it&#x27;s Lecture 14: Emerging technologies and course review. I&#x27;ll see you then.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

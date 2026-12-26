@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 7: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 7: Expenditure cycle: procure to pay ==
+Hi everyone, and welcome to Lecture 7 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is the expenditure cycle, procure to pay.
+
+Last time, we followed the money coming in. Today we follow it going out. The steps are almost a mirror image, but the risks are different. In the revenue cycle, the worry is that you won't get paid. In the expenditure cycle, the worry is that you'll pay too much, pay twice, or pay someone who doesn't exist.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: trace the activities and documents of procure to pay. Two: explain requisition and purchase order controls. Three: design receiving controls, including blind counts. Four: perform a three-way match and handle exceptions. Five: explain payment controls, including positive pay. Six: detect and prevent expenditure fraud.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 7.1, Procure to pay in 2 minutes; 7.2, Requisitions and purchase orders; 7.3, Receiving; 7.4, The three-way match; 7.5, Cash disbursements and positive pay; 7.6, Expenditure fraud.
+
+There's a break after topic 7.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. If you wanted to steal from a company without anyone noticing, which would be easier: taking cash or sending a fake invoice? Why?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. Most people say the fake invoice, and they usually give the same reason. If you take cash, it's missing, and somebody notices. If you send a fake invoice and it gets approved, nothing's missing. The company's own system pays you, and files the paperwork. That's why this cycle needs strong controls, and why a lot of them are about proving that what we're paying for is real.
+
+== Slide 5 · Microteach 7.1: Procure to pay in 2 minutes ==
+Now it's time for microteach 7.1, Procure to pay in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Procure to pay ==
+Procure to pay has four steps. Order: somebody requests something, and a purchase order goes to the vendor. Receive: the goods arrive, and we count, inspect and record them. Approve the invoice: we compare it with what we ordered and what we got. And pay: the payment run is prepared and released. A different person should be responsible at each step, and each step checks the one before. Receiving checks the order. The invoice approval checks the receipt. The payment checks the approval. When one person can do all four, there's no check left.
+
+== Slide 7 · Expenditure cycle journal entries ==
+Here are the entries. When the goods arrive, debit inventory and credit GR/IR clearing, the holding account we met in Lecture 4. In a simpler system, you'd credit accounts payable straight away. When the vendor's invoice is approved, debit GR/IR clearing and credit accounts payable. Now we owe a specific vendor a specific amount. When we pay, debit accounts payable and credit cash. If we pay early and take a discount, accounts payable is cleared in full, but less cash goes out, and the difference is credited to purchase discounts. So notice that the expense or the asset is recorded when the goods arrive, not when we pay.
+
+== Slide 8 · Activity: Mirror image ==
+Your turn. List the four revenue cycle activities next to the four expenditure cycle activities. What does each pair have in common?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are the pairs. Order entry matches ordering. Shipping matches receiving. Billing matches approving the invoice. And cash collection matches payment. Each pair is one exchange, seen from the two sides. My sales order is your purchase order. My invoice is your bill. That's useful when you're reviewing, because if you can remember one cycle, you can work out the other. It's also useful to an auditor, since the other company's records are independent evidence about ours.
+
+== Slide 9 · Microteach 7.2: Requisitions and purchase orders ==
+Next up is microteach 7.2: Requisitions and purchase orders. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · From need to purchase order ==
+Before any money is committed, there are four steps. An employee raises a requisition, saying what's needed and why. A manager approves it, within budget. Purchasing chooses a vendor, from an approved list or through bids. And then the purchase order goes out. People mix up the requisition and the purchase order. A requisition is internal. It's a request. A purchase order is external. It goes to the vendor, and once they accept it, it can be a binding commitment. So approval has to come before the purchase order. Approving afterward is just agreeing with something that has already happened.
+
+== Slide 11 · Purchasing controls ==
+Here are six purchasing controls. Approval limits, so bigger amounts need someone more senior. Approved vendors, checked before they're first used. Competitive bids above a certain amount. Budget checks, where the ERP blocks a request that would go over. Blanket purchase orders, for things you buy again and again, so you agree the terms once. And purchasing cards for small items, with a spending limit. Those last two are about proportion. You don't want three signatures for a box of pens. Good control puts the effort where the money and the risk are. If the rules are too heavy for small purchases, people will find a way around them, and then you've lost control of the big ones too.
+
+== Slide 12 · Activity: Set the approval limits ==
+Now it's your turn. Design an approval matrix for purchases: who approves under $1,000, $1,000 to $25,000, and over $25,000?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's an example. Under a thousand dollars, the department manager. From one thousand to twenty-five thousand, a director plus purchasing. Over twenty-five thousand, the CFO, with three competitive bids. Your numbers can differ. What matters is that approval rises with the amount, and that the requester never approves their own request. One more thing to add: what stops somebody splitting a thirty-thousand-dollar purchase into six of five thousand? You need a report that looks for several orders to the same vendor, close together, just under a limit. We'll come back to that.
+
+== Slide 13 · Microteach 7.3: Receiving ==
+Time for the next video: microteach 7.3, Receiving. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Receiving ==
+When a delivery arrives, there are five steps. Check it against an open purchase order. If there isn't one, don't accept it. Count the quantities. Inspect for quality and damage. Record a goods receipt in the ERP. And move the goods to secure storage. The interesting one is the count. It should be blind, which means the clerk can see the purchase order exists, but not the quantity. Why? Because if the screen says five hundred, it's very tempting to glance at the pile and type five hundred. If the quantity is hidden, the only way to fill in the box is to actually count.
+
+== Slide 15 · Receiving controls ==
+To prevent problems, accept only deliveries with a purchase order, use blind counts, keep receiving separate from purchasing, and restrict who can be on the dock. To detect them, compare receipts with purchase orders, investigate anything over or short, do cycle counts of new stock, and review receipts that never got an invoice. Why separate receiving from purchasing? Because if the buyer can also sign for the goods, they can order something, say it arrived, and take it home, or say it arrived when it never existed. The receiving report is only useful as evidence if it comes from someone with nothing to gain.
+
+== Slide 16 · Activity: Short delivery ==
+Time to try it yourself. A PO is for 500 cartons. The driver says 500, but the blind count finds 480. What does the clerk do, and what happens to the invoice?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The clerk records 480, because that's what arrived. It doesn't matter what the driver says. They note the shortage on the delivery note, get the driver to sign it, and tell purchasing. Now the invoice comes in for 500. It fails the three-way match, because we only received 480. So we pay for 480, and purchasing sorts out the other twenty with the vendor. If the clerk had just believed the driver, we'd have paid for twenty cartons that don't exist, and nobody would have known until a stock count.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover the three-way match; cash disbursements and positive pay; and expenditure fraud.
+
+== Slide 18 · Microteach 7.4: The three-way match ==
+Now it's time for microteach 7.4, The three-way match. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · The three-way match ==
+This is the most important control in the cycle, the three-way match. The purchase order shows what we agreed to buy: items, quantity and price. The receiving report shows what actually arrived: items and quantity. The vendor invoice shows what we're being asked to pay for: items, quantity, price and total. If all three agree, we pay. Think about what each comparison proves. The invoice against the purchase order proves the price is what we agreed. The invoice against the receiving report proves we got the goods. You need both. And the three documents come from three different places: purchasing, receiving and the vendor. That's what makes it so hard to fake.
+
+== Slide 20 · When the match fails ==
+What happens when it doesn't match? There are four common exceptions, and each one has a response. We received less than we were invoiced for: pay for what we received. The price is higher than the purchase order: ask purchasing to resolve it with the vendor. An invoice with no purchase order: send it back to whoever asked for it, to get approval. And a duplicate invoice: block it and investigate. Most systems allow a small tolerance, perhaps one or two percent, so that you don't spend fifty dollars of time chasing a two-dollar difference. But set the tolerance carefully. A dishonest vendor who learns that you allow two percent might just charge you two percent extra, every time.
+
+== Slide 21 · Activity: Match these ==
+Your turn. PO: 200 units at $12. Received: 200 units. Invoice: 200 units at $12.60. Within a 2% tolerance, what happens?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The quantities agree, so the problem is price. Twelve sixty against twelve dollars is sixty cents over, which is 5 percent. The tolerance is 2 percent, so the system blocks the invoice. Purchasing contacts the vendor and asks why. If the purchase order price stands, we pay two hundred units at twelve dollars, which is two thousand four hundred, not two thousand five hundred and twenty. One warning. The wrong answer is for accounts payable to change the purchase order so that it matches. That would defeat the whole point of the control.
+
+== Slide 22 · Microteach 7.5: Cash disbursements and positive pay ==
+Next up is microteach 7.5: Cash disbursements and positive pay. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · A payment run ==
+A payment run usually has five steps. The ERP lists approved invoices that are due. It creates a proposal, and somebody reviews it. Two people approve the release of a large run. The payment goes out by ACH, wire or check. And then there's positive pay. Here's how that works. The company sends the bank a list of every check it has issued, with the number, the amount, and often the payee. When a check is presented, the bank compares it with the list. If it doesn't match, the bank flags it before paying. So if someone steals a check and changes nine hundred dollars to nine thousand, it gets stopped.
+
+== Slide 24 · Disbursement controls ==
+Here are four controls over payments. Separate the duties: the person who approves an invoice shouldn't be the person who releases the payment. Cancel the documents: mark an invoice as paid, so that it can't be used again. Use positive pay, so the bank rejects altered or fake checks. And verify changes: if a vendor asks to change its bank details, call them, on a number you already have. If I had to pick just one for a small company today, it would be that last one. Fake requests to change bank details are common, they're convincing, and once the money's been sent, it's very hard to get back.
+
+== Slide 25 · Activity: Discount or not? ==
+Now it's your turn. A $50,000 invoice has terms of 2/10, net 30. Should the company pay on day 10 or day 30? Show the annualized cost of skipping the discount.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The terms 2/10, net 30 mean you can take 2 percent off if you pay within ten days. Otherwise, the full amount is due in thirty. So by skipping the discount, you pay a thousand dollars to keep your money for twenty more days. Annualize it: two divided by ninety-eight, times 365 over 20, which comes to roughly 37 percent a year. Almost no company borrows at 37 percent. So pay on day ten, and pay forty-nine thousand. Pay on day ten, not day one, by the way. There's no extra discount for being early.
+
+== Slide 26 · Microteach 7.6: Expenditure fraud ==
+Time for the next video: microteach 7.6, Expenditure fraud. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Expenditure fraud schemes ==
+Here are five schemes to know. A shell vendor is a fake company that bills for nothing, and a warning sign is a vendor that shares an address with an employee. A kickback is when a buyer favors a vendor in return for money. Look for prices above the market and no bids. A duplicate payment is the same invoice paid twice, sometimes by mistake and sometimes not. Personal purchases mean the company pays private bills, often on a purchasing card. And bank detail fraud uses a fake email to redirect a real payment, typically just before a payment run. Notice that a kickback is the hardest to find. The vendor's real, the goods are real, and the invoice matches. Only the price is wrong.
+
+== Slide 28 · Analytics that find fraud ==
+Fraud leaves patterns, and data can find them. Match vendor addresses and bank accounts against employees. Look for duplicates: the same vendor, amount and date. Look for amounts just under the limit, because a cluster of payments at four thousand nine hundred, when approval starts at five thousand, isn't a coincidence. And list vendors who get paid without purchase orders. You can run all four of these with the SQL from Lecture 3. And remember, a match isn't a conviction. An employee's husband or wife might run a perfectly genuine business that supplies the company. The data gives you the question. You still have to go and find the answer.
+
+== Slide 29 · Activity: Investigate ==
+Time to try it yourself. Analytics show a new vendor paid 14 invoices of $4,950 each this year. Approval is needed above $5,000. What do you do next?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Fourteen invoices at forty-nine fifty is a classic pattern: purchases split to stay under a five-thousand-dollar limit. That's sixty-nine thousand three hundred in total. So first, find out who set up this vendor, and who approved the invoices. Then check the vendor itself: its address, its bank account, and whether it exists. Compare those with employee records. And find out whether anything was actually received. One more point. Do this quietly, with internal audit or legal, before you talk to anyone involved. You don't want to accuse somebody unfairly, and you don't want evidence to disappear.
+
+== Slide 30 · Case study: Bluestem Hospital purchasing ==
+Now for this lecture's case study: Bluestem Hospital purchasing. Here's the situation. At Bluestem Hospital, a purchasing manager can add vendors, raise purchase orders and approve invoices. Receiving staff sign whatever the driver says was delivered. Last year, payments to a cleaning-supplies vendor rose from $40,000 to $310,000. The vendor's address is a mailbox in a nearby town.
+
+There are four questions on screen. First: What fraud might be happening? Second: Which controls are missing? Third: What evidence would you collect? Fourth: Redesign the process with controls.
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: this looks like a shell vendor, or possibly a kickback. The mailbox address and the jump from forty thousand to three hundred and ten thousand are both red flags. Question 2: the missing controls are separation of duties, because one manager adds vendors, orders and approves. There's no control over vendor setup, no independent count, and so no real three-way match. Question 3: for evidence, I'd want the log showing who created the vendor, its address and bank details compared with employee records, the receiving records, and a comparison of what was bought with what the hospital could possibly use. That last one is powerful. Question 4: in the new process, one person sets up vendors, purchasing raises orders, receiving does blind counts, and accounts payable runs the match. And someone reviews spending by vendor each quarter, so a jump like this gets noticed in months rather than at year end.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 5 marks: Explain the three-way match and the action to take when the quantity received is less than the quantity invoiced.
+
+Question 2, for 6 marks: Describe how a shell vendor scheme works and give three controls that prevent or detect it.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, say that the three-way match compares the purchase order, the receiving report and the vendor invoice, for items, quantity and price, before payment. When the quantity received is less than the quantity invoiced, pay only for what was received, and have purchasing resolve the difference with the vendor. For Question 2, explain the scheme first. An employee sets up a fake vendor, submits invoices for goods that were never delivered, and approves them or gets them approved. Then three controls: restrict and review who can create vendors, separate setting up vendors from approving invoices, and match vendor addresses and bank accounts to employee data. The three-way match counts as well, because nobody can produce an honest receiving report for goods that never came.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Procure to pay: order, receive, approve, pay. Two: Approvals and approved vendors come before the PO. Three: Blind counts give independent evidence of receipt. Four: The three-way match decides what to pay. Five: Positive pay and separated duties protect payments. Six: Most expenditure fraud leaves patterns in the data.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 7. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 7 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 8: Production cycle: plan to produce. I'll see you then.

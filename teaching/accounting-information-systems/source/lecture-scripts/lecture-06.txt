@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 6: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 6: Revenue cycle: order to cash ==
+Hi everyone, and welcome to Lecture 6 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is the revenue cycle, order to cash.
+
+A sale isn't finished when the customer says yes. It isn't even finished when the goods leave the building. It's finished when the cash is in the bank. Between those points there are four steps, and at every one of them something can go wrong. Today we'll follow a sale all the way through, and put a control at each step.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: trace the four activities and documents of order to cash. Two: apply credit limits and approval to sales orders. Three: explain the shipping documents and their controls. Four: link billing to ASC 606 revenue recognition. Five: design cash collection controls, including lockboxes. Six: match revenue cycle threats to controls.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 6.1, Order to cash in 2 minutes; 6.2, Sales orders and credit approval; 6.3, Picking, packing and shipping; 6.4, Billing and revenue recognition; 6.5, Cash collections and lockboxes; 6.6, Revenue cycle threats and controls.
+
+There's a break after topic 6.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. When you order online, what has to happen inside the company between your click and the parcel arriving?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. How many steps did you get? The company has to check it has the item, take your payment or check your credit, pick the item off a shelf, pack it, ship it, send you an invoice or a receipt, and make sure the money arrives. That's the revenue cycle, and it's also called order to cash. You've been on the customer's side of it hundreds of times. Now we'll look from the inside.
+
+== Slide 5 · Microteach 6.1: Order to cash in 2 minutes ==
+Now it's time for microteach 6.1, Order to cash in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Order to cash ==
+Four activities, in order. Sales order entry: take the order, and check both credit and stock. Shipping: pick, pack and ship the goods. Billing: send the invoice and record the receivable. And cash collections: receive the money, deposit it, and apply it to the right customer's account. The order matters. Credit is checked before anything ships, and billing happens after shipping, because you can't bill for something that's still on the shelf. When you study controls in this cycle, attach each one to one of these four steps. It gives you a structure for almost any exam question on revenue.
+
+== Slide 7 · Revenue cycle journal entries ==
+Here are the entries. When goods ship on credit, debit accounts receivable and credit sales revenue. At the same moment, debit cost of goods sold and credit inventory. That's the pair people forget. One entry records the sale at its selling price, and the other records what the goods cost us. When the customer pays, debit cash and credit accounts receivable. If goods come back, debit sales returns and credit accounts receivable. Now, in an ERP, nobody types these in. Shipping and billing trigger them automatically. So the accountant's job shifts, from making the entries to making sure the system makes the right ones.
+
+== Slide 8 · Activity: Order to cash in your words ==
+Your turn. Describe the journey of one online order through the four activities, naming the document created at each step.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. At order entry, the document is the sales order. In shipping, there are three: a picking list to pull the item, a packing slip to go in the box, and a bill of lading for the carrier. In billing, it's the sales invoice. And in collection, it's the remittance advice, which says what the payment is for, and the deposit record. If you ordered online and paid by card, collection happened almost straight away, before shipping. The steps are still there. They just happen in a different order.
+
+== Slide 9 · Microteach 6.2: Sales orders and credit approval ==
+Next up is microteach 6.2: Sales orders and credit approval. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Taking an order ==
+Taking an order looks simple, but there are four things to get right. Capture the customer, the items and the quantities. Check credit, by adding the new order to the balance they already owe and comparing it with their limit. Check stock, using what's called available to promise, meaning stock on the shelf that isn't already reserved for someone else. And confirm the order back to the customer. The credit check catches people out. You don't compare the order with the limit. You compare the order plus everything they already owe. A ten-thousand-dollar order can be fine for one customer and far too much for another with the same limit.
+
+== Slide 11 · Credit controls ==
+Who should set a customer's credit limit? Not sales. If a salesperson earns commission, they'd like every customer to have a high limit. So limits are set by the credit department. The ERP then checks every order automatically and blocks anything over the limit. A credit manager can release a held order, but they have to do it deliberately, and the system records who did it. And limits get reviewed against payment history, because a good customer three years ago may not be a good one now. The principle here is one you'll see in every cycle. The person who benefits from a decision shouldn't be the only one making it.
+
+== Slide 12 · Activity: Hold or release? ==
+Now it's your turn. A customer with a $50,000 limit owes $42,000, of which $9,000 is over 60 days old. They place a $12,000 order. What should happen?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Do the sum first. They owe forty-two thousand, and the order is twelve thousand, so that would take them to fifty-four thousand. That's four thousand over the limit, so the ERP holds the order. But the number to focus on is the nine thousand that's more than sixty days old. This customer is already paying slowly. So the credit manager should ask for that nine thousand before releasing the order. If they pay it, the balance after the new order is forty-five thousand, which is inside the limit. The hold gives you leverage. Once the goods have shipped, it's gone.
+
+== Slide 13 · Microteach 6.3: Picking, packing and shipping ==
+Time for the next video: microteach 6.3, Picking, packing and shipping. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Shipping documents ==
+Each shipping document has a job, and each works as a control. The picking list says what to pull from the shelves, and it should only exist for an approved order. The packing slip says what's in the box, and it gets checked against the picking list. The bill of lading is the contract with the carrier, and the carrier signs it at pickup. That signature matters. It's proof from outside the company that the goods really left. And the shipping notice tells billing that the goods have gone, which triggers the invoice. If auditors want to know whether a sale happened, and when, the signed bill of lading is one of the best pieces of evidence they can find.
+
+== Slide 15 · Shipping threats and controls ==
+Match each threat to a control. Wrong items or quantities: scan barcodes when picking and packing, so the system objects before the box is sealed. Wrong address: take it from customer master data, rather than typing it. Theft from the warehouse: restricted access, cameras and regular counts. And shipping unapproved orders: make it impossible for the warehouse to ship anything without an approved sales order. The best of these are the ones built into the process. A sign saying "please check the order" relies on somebody remembering. A scanner that won't let you continue doesn't.
+
+== Slide 16 · Activity: Trace a missing shipment ==
+Time to try it yourself. A customer says a pallet never arrived, but billing has invoiced it. Which documents would you check, in what order?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Work along the chain. Start with the sales order: what was ordered, and for which address? Then the picking list and the packing slip: was it picked and packed? Then the bill of lading: did the carrier sign for it? That's the turning point. If it's signed, the goods left our building, and it becomes a question for the carrier, so check their tracking. If it isn't signed, the pallet may still be in our warehouse, and we billed for something we never shipped. One signature tells you which half of the journey to search.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover billing and revenue recognition; cash collections and lockboxes; and revenue cycle threats and controls.
+
+== Slide 18 · Microteach 6.4: Billing and revenue recognition ==
+Now it's time for microteach 6.4, Billing and revenue recognition. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · ASC 606: five steps ==
+When can you record revenue? The rule is ASC 606, and it has five steps. Identify the contract with the customer. Identify the performance obligations, meaning each separate thing you promised. Determine the transaction price. Allocate that price across the obligations. And recognize revenue as each obligation is satisfied. For a simple sale, all five happen at once, and you barely notice them. They matter when you sell a bundle, like a machine with a year of support. The machine is delivered today, but the support is delivered over twelve months, so the revenue has to be split. And the billing system has to know that, or the revenue will be wrong every time.
+
+== Slide 20 · Billing controls ==
+Billing has two goals. The first is accuracy: is each invoice right? Prices come from approved master data, quantities come from the shipping record, tax is calculated automatically, and credit memos need approval, because a fake credit memo is an easy way to hide a theft. The second goal is completeness: did we bill for everything we shipped? Every shipment should trigger an invoice. Invoices are numbered in sequence, so gaps show up. You reconcile shipments to invoices every day, and review a report of anything shipped but not billed. Completeness is the easy one to miss. A customer will tell you if you bill them too much. Very few will call to say you forgot to bill them.
+
+== Slide 21 · Activity: Bundle allocation ==
+Your turn. A company sells equipment ($9,000 standalone) with one year of support ($3,000 standalone) for $10,800. How much revenue is allocated to each?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Add up the standalone prices: nine thousand plus three thousand is twelve thousand. The equipment is nine-twelfths of that, and the support is three-twelfths. Now apply those shares to the ten thousand eight hundred the customer actually pays. The equipment gets eight thousand one hundred, recognized when it's delivered. The support gets two thousand seven hundred, recognized over the year, which is two hundred and twenty-five a month. The most common mistake is to take the whole discount off one item. The discount is shared across both, in proportion.
+
+== Slide 22 · Microteach 6.5: Cash collections and lockboxes ==
+Next up is microteach 6.5: Cash collections and lockboxes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Collecting cash safely ==
+Cash is the easiest thing in a business to steal, so the aim is for as few people as possible to touch it. A lockbox means customers send payments directly to the bank, so your staff never handle them. Electronic payments, through ACH, wires and cards, reduce handling too. If checks do arrive in the mail, whoever opens them makes a remittance list straight away, and sends a copy to accounts receivable. Then everything received is deposited that day, intact, meaning the whole amount with nothing taken out. With those in place, you have three separate records, the list, the deposit and the postings, made by different people. If they disagree, you'll know.
+
+== Slide 24 · Lapping ==
+Here's a classic fraud, called lapping. An employee steals a payment from Customer A. Sooner or later, Customer A will complain that they've been charged for something they already paid. So the employee uses Customer B's payment to cover A's account, then uses C's to cover B's, and so on. It never ends, and it usually grows. It needs one person to both handle the cash and record it. So the prevention is simple: separate those two jobs. Customer statements and complaints help you detect it. And here's a surprising control that works very well: make people take their vacation. Lapping needs constant attention, and it tends to fall apart when the person running it is away.
+
+== Slide 25 · Activity: Spot the lapping ==
+Now it's your turn. Customer A paid on May 1, but the payment was posted on May 15. Customer B paid on May 15, posted on May 30. What is happening, and how would you confirm it?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. This is lapping. A's payment arrived on May 1 but wasn't posted until May 15, the very day B's money arrived. Then B's payment waited until May 30. Each customer is being covered by the next. To confirm it, compare the deposit slips and remittance dates with the posting dates, looking for this same delay on other accounts. Confirm balances directly with customers. And find out who handles the cash and who posts the receivables. If it's the same person, you have your explanation. Be careful with the word "prove", though. A delay on its own could just be a backlog. It's the pattern that matters.
+
+== Slide 26 · Microteach 6.6: Revenue cycle threats and controls ==
+Time for the next video: microteach 6.6, Revenue cycle threats and controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Threats and controls ==
+Here's the whole cycle in one table. Credit sales to bad risks: use credit limits and approval. Fictitious sales, perhaps to inflate revenue at year end: validate orders, and test the cutoff. Shipping errors: barcode checks. Billing errors: price master data. Theft of cash: separate the duties, or use a lockbox. And loss of data, for example through ransomware: backups and access controls. Read it from left to right: threat, example, control. If you can rebuild this table from memory, you can answer most questions on this cycle. And you can use the same three columns for any other process, including ones you've never seen before.
+
+== Slide 28 · Detective controls ==
+No set of preventive controls is perfect, so you need controls that catch what gets through. Customer statements get your customers checking your records for you, for free. The aging report shows balances getting older, which might be a slow payer, or might be lapping. Reconciling the receivables subledger to the general ledger shows whether anything was posted to one and not the other. And exception reports list the unusual things, like price overrides and released credit holds. But a report only works if someone reads it, asks questions, and follows up. A pile of unread exception reports isn't a control. It's just paper.
+
+== Slide 29 · Activity: Cutoff test ==
+Time to try it yourself. Your client shipped $400,000 of goods on December 31 and recorded them as sales. How would an auditor check that these sales are real and in the right year?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. There are four things to do. Inspect the bills of lading and the carrier's records, to see when the goods really left. Confirm the sale and the balance directly with the customer. Look for returns in January, because goods that come straight back may never have been a real sale. And check the shipping terms and timing: did they leave before midnight on December 31? What you're testing is whether the sale is real, and whether it's in the right year. Year end is where the temptation is greatest, so that's where the auditor looks hardest.
+
+== Slide 30 · Case study: Redline Auto Parts ==
+Now for this lecture's case study: Redline Auto Parts. Here's the situation. Redline Auto Parts sells to 900 repair shops. Sales reps set credit limits for their own customers. One clerk opens the mail, deposits checks and posts them to customer accounts. Invoices are typed by hand from packing slips. Bad debts doubled last year, and three customers say their payments were never credited.
+
+There are four questions on screen. First: Identify the weaknesses in this revenue cycle. Second: What fraud may be happening? Third: Recommend controls for each weakness. Fourth: How would an ERP help?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1, the weaknesses. Sales reps set credit limits for their own customers. One clerk opens the mail, deposits the checks and posts them. And invoices are typed by hand from packing slips. Question 2: lapping is a real possibility, because three customers say their payments were never credited, and one person controls the cash and the records. Question 3: move credit limits to a separate credit function. Use a lockbox, or have one person open the mail, another deposit, and a third post. Generate invoices automatically from shipments. And send monthly statements, with complaints going to someone independent. Question 4: an ERP would block orders over the limit, take prices from master data, and create invoices from shipping records. But notice what it wouldn't do. If you gave that one clerk every access right in the new system, you'd still have the same problem.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 5 marks: Explain how lapping works and recommend two controls that prevent or detect it.
+
+Question 2, for 8 marks: List the four activities of the revenue cycle and one key control for each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, explain the mechanism first. An employee steals one customer's payment, then covers it with a later payment from another customer, and keeps going. Then two controls. To prevent it, separate handling cash from recording it, perhaps with a lockbox. To detect it, send customer statements, or compare deposit dates with posting dates. For Question 2, you need four activities and four controls, two marks each. Order entry: credit limits. Shipping: ship only approved orders, with barcode checks. Billing: prices from master data, and numbered invoices. Collection: segregation of duties, or a lockbox. Set it out as four short points. It's easy for you to check that you have all eight parts, and easy for the marker too.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Order to cash: order, ship, bill, collect. Two: Credit is approved before shipping, by credit staff. Three: Shipping documents prove what left and when. Four: Billing follows ASC 606's five steps. Five: Keep cash handling apart from recording. Six: Every threat needs a matching control.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 6. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 6 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 7: Expenditure cycle: procure to pay. I'll see you then.

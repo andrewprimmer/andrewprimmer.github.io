@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 12: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 12: IT controls and cybersecurity ==
+Hi everyone, and welcome to Lecture 12 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is IT controls and cybersecurity.
+
+Everything we've covered so far, the three-way match, the credit limit, the edit check, runs on a computer. So here's an uncomfortable question. What if somebody could log in and quietly switch it off? Today is about the controls underneath the controls: who gets in, who can change things, and whether you could recover if it all went down tonight.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: distinguish IT general controls from application controls. Two: explain the purpose and structure of COBIT. Three: design access controls using MFA and least privilege. Four: explain encryption and its uses in an AIS. Five: apply input, processing and output controls. Six: plan for availability with backups and recovery.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 12.1, General controls versus application controls; 12.2, COBIT 2019; 12.3, Access controls; 12.4, Encryption and confidentiality; 12.5, Input, processing and output controls; 12.6, Availability and disaster recovery.
+
+There's a break after topic 12.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. How many of your online accounts use the same password? What would a hacker get if they found it?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You don't have to tell me the number. But most people reuse passwords, and that's the problem. Suppose a small website you signed up to years ago gets hacked. The attackers take your email address and password, and try them everywhere else: your email, your bank, your employer. You didn't do anything wrong at work, but someone can now log in as you. Keep that in mind when we get to multi-factor authentication.
+
+== Slide 5 · Microteach 12.1: General controls versus application controls ==
+Now it's time for microteach 12.1, General controls versus application controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Two layers of IT control ==
+There are two layers of IT control. General controls cover the whole IT environment: access, change management, backups. They're owned by IT. Application controls work inside one process: edit checks, the three-way match, credit limits. They're owned by the business. Now look at the last row. If an application control is weak, you get errors in that one process. If general controls are weak, you can't rely on any application control at all, because anyone might have changed it. Think of a house. Application controls are the locks on the doors, and general controls are the foundations. The best locks in the world don't help much if the house is sinking.
+
+== Slide 7 · The four ITGC areas ==
+IT general controls fall into four areas. Access to programs and data: who can get in, and what can they do? Program changes: is every change approved and tested before it goes live? Program development: are new systems built and introduced in a controlled way? And computer operations: do jobs run properly, are backups made, and are incidents dealt with? When auditors test these, they ask for ordinary evidence. A list of users and who approved them. A ticket showing that a change was tested. A log of a successful restore. So if you work in finance and IT asks you to sign off a list of who has access, please read it. That signature is a control.
+
+== Slide 8 · Activity: ITGC or application? ==
+Your turn. Classify: quarterly user access review; ERP blocks invoices over the PO price; developers can't move code to production; required field check on vendor setup.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The quarterly review of user access is a general control. So is stopping developers from moving their own code to production. Both of those apply across the whole IT environment. The ERP blocking an invoice that's over the purchase order price is an application control, and so is the required field check when a vendor is set up. They work inside one process. The quick test is to ask how much it covers. One process, or everything? And notice how they connect. If a developer could change live code, they could remove that price check, and nobody would know.
+
+== Slide 9 · Microteach 12.2: COBIT 2019 ==
+Next up is microteach 12.2: COBIT 2019. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · COBIT 2019 ==
+COBIT is a framework for managing and governing IT, published by ISACA. Its big idea is to separate governance from management. Governance belongs to the board. It evaluates, directs and monitors, setting the direction and deciding how much risk to take. Management belongs to the IT leaders, and it has four areas. Align, plan and organize. Build, acquire and implement. Deliver, service and support. And monitor, evaluate and assess. In short, plan it, build it, run it, check it. Why separate the two? Because IT shouldn't be marking its own homework. A board that says "we leave all that to the technical people" isn't governing. It's hoping.
+
+== Slide 11 · Frameworks compared ==
+There are lots of frameworks, and they aren't rivals. Each has a different focus. COSO covers internal control as a whole. COBIT, from ISACA, covers governing and managing IT. The NIST Cybersecurity Framework, from a US government agency, covers cybersecurity risk. And ISO 27001 is an international standard for managing information security, and a company can be certified against it. They nest inside each other. COSO asks whether the business is under control. COBIT asks whether IT is. NIST and ISO ask whether the data is secure. If someone throws one of these names at you in a meeting, ask what it's being used for.
+
+== Slide 12 · Activity: Which framework? ==
+Now it's your turn. Which framework would you reach for: the CFO's SOX assessment; the CIO's IT governance review; a cybersecurity maturity assessment?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. For the CFO's SOX assessment, COSO, because it's about internal control over financial reporting, and you'd use COBIT to help with the IT part. For the CIO's governance review, COBIT. For the cybersecurity assessment, the NIST framework, or ISO 27001. If you had more than one for the first, that's fine. Companies often combine them. What you'd want to avoid is using a cybersecurity framework to assess whether the revenue figure is right. It's a good tool for a different job.
+
+== Slide 13 · Microteach 12.3: Access controls ==
+Time for the next video: microteach 12.3, Access controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Authentication and authorization ==
+Two questions control access. Authentication asks: are you who you say you are? You can prove it with something you know, like a password. Something you have, like a phone or a security key. Or something you are, like a fingerprint. Multi-factor authentication uses at least two different types. Two passwords don't count, because they're both things you know. The second question is authorization: now that we know who you are, what are you allowed to do? That's set by your role. People mix these up, so think of a hotel. Showing ID at the desk is authentication. A key card that only opens your own room is authorization.
+
+== Slide 15 · Access control in practice ==
+A few principles go a long way. Least privilege: give people the access they need for their job, and nothing more. Unique IDs: no sharing, because if five people use one login, you can't tell who did what. Multi-factor authentication for remote and privileged access. And segregation of duties through roles. Then there's the process, usually called joiners, movers and leavers. Joiners get access when a manager approves it. Movers have their old access removed. Leavers lose access on the day they go. And every quarter, someone reviews the lot. Joiners take care of themselves, because a new person with no access will complain loudly. No one has ever complained that they still have too much.
+
+== Slide 16 · Activity: Joiner, mover, leaver ==
+Time to try it yourself. An AP clerk transfers to payroll. Six months later she still has her AP access. What is the risk, and which control failed?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. She can approve invoices and she can process payroll, and that's a conflict in segregation of duties. She might never misuse it, but a hacker who stole her login could, and an auditor will certainly raise it. Two controls failed. The mover process should have taken away the accounts payable access when she transferred. And the access review should have caught it in the next quarter, but six months have gone by. When you're asked which control failed, look for the second one. There's usually a control that should have prevented it, and another that should have noticed.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover encryption and confidentiality; input, processing and output controls; and availability and disaster recovery.
+
+== Slide 18 · Microteach 12.4: Encryption and confidentiality ==
+Now it's time for microteach 12.4, Encryption and confidentiality. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Two kinds of encryption ==
+Encryption scrambles data so that only someone with the right key can read it. There are two kinds. Symmetric encryption uses one shared key. It's fast, so it's good for large amounts of data, like a database or a laptop's hard drive. The problem is getting the key to the other person safely. Asymmetric encryption uses a pair: a public key you can give to anyone, and a private key you keep to yourself. It's slower, so it's used for small things, like keys and digital signatures. In practice, they work together. When you visit a secure website, asymmetric encryption is used to agree on a shared key safely, and then symmetric encryption does the heavy work.
+
+== Slide 20 · A digital signature ==
+A digital signature uses those keys the other way around. First, the software makes a hash of the document, a kind of fingerprint. Change one comma, and the hash is completely different. Second, the sender encrypts that hash with their private key. That's the signature. Third, they send the document and the signature. Fourth, the receiver uses the sender's public key to unlock the hash, makes their own hash of the document, and compares the two. If they match, you know two things. It came from that sender, because only they have the private key. And it hasn't been changed. Notice what you don't get: secrecy. A signed document can still be read by anyone, unless you encrypt it as well.
+
+== Slide 21 · Activity: Protect the payroll file ==
+Your turn. A payroll file goes from the company to its bank every week. How would you protect it in transit and at rest?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. In transit, send it over an encrypted channel, such as secure file transfer, and ideally sign it digitally, so the bank knows it came from you and hasn't been altered. At rest, keep it in encrypted storage at both ends, restrict who can open it, and delete it when you no longer need it. People often forget that last step. A payroll file from three years ago, sitting in someone's downloads folder, has the same names, pay and bank details as this week's. The data you've deleted is the only data that can't be stolen.
+
+== Slide 22 · Microteach 12.5: Input, processing and output controls ==
+Next up is microteach 12.5: Input, processing and output controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Input controls ==
+Input controls catch errors on the way in. A field check makes sure that the data is the right type, so there are no letters in an amount. A limit check makes sure it's within bounds, like no more than sixty hours a week. A validity check makes sure it exists in the master data, like a real vendor number. A completeness check makes sure that nothing required is blank. A check digit is an extra digit, calculated from the others, that catches typing errors in an account number. And batch totals confirm that a whole batch went in. Ask what each one can't do. A validity check proves the vendor exists. It doesn't prove you picked the right vendor.
+
+== Slide 24 · Processing and output controls ==
+Controls carry on after the data's in. During processing, the system matches data, like the three-way match. It recalculates totals. It has concurrent update controls, so that two people can't change the same record at once and overwrite each other. And it uses run-to-run totals, checking that what came out of one step is what went into the next. On output, users review their reports, reconcile them to the inputs, restrict who gets them, and shred sensitive printouts. We tend to forget output, because it feels finished. But a confidential payroll report left on a printer is a data breach, no matter how well the system behind it was protected.
+
+== Slide 25 · Activity: Design the edit checks ==
+Now it's your turn. Design four edit checks for a new-employee entry screen.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are four, with one spare. A format check on the Social Security number, so it has nine digits. A validity check on the department code, so it's a real department. A limit check on the pay rate, so it falls inside the range for that grade. A completeness check on the W-4 and the bank details. And a check that the Social Security number isn't already in the system, because a duplicate might be a mistake, or a ghost employee. For full marks, name the type of check and the field it's on. "Check the data is right" isn't a control.
+
+== Slide 26 · Microteach 12.6: Availability and disaster recovery ==
+Time for the next video: microteach 12.6, Availability and disaster recovery. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Planning for availability ==
+Things will go wrong, so plan for it with two questions. The recovery point objective, or RPO: how much data can we afford to lose? If your RPO is one hour, you need to back up at least every hour. The recovery time objective, or RTO: how quickly must we be running again? One looks backward from the disaster, and the other looks forward. To meet them you need backups: full, incremental, off-site, and offline. Offline matters because ransomware looks for backups it can reach, and encrypts those too. And you need testing. Plenty of companies have backups. Fewer have ever tried to restore one, and the day of the disaster is a terrible time to find out it doesn't work.
+
+== Slide 28 · Plans and sites ==
+Two plans and three sites. The disaster recovery plan is about restoring the IT systems. The business continuity plan is wider: how does the whole business keep going in the meantime? How do we take orders, pay people, and talk to customers with no system? Then there's where you recover to. A hot site is ready to run immediately, and it's expensive. A warm site has the equipment, but you need to load the data. A cold site is just space and power, so it's cheap and slow. The choice comes straight from your RTO. If you must be back in an hour, a cold site won't do. If you can wait a week, a hot site is a waste of money. Many companies now use the cloud for this, but the same questions apply.
+
+== Slide 29 · Activity: Set RPO and RTO ==
+Time to try it yourself. Set an RPO and RTO for: an online store's order system; a monthly management reporting tool. Justify your choices.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. For the online store, an RPO of a few minutes, and an RTO of less than an hour. Every minute offline is lost sales, and losing an order that a customer has already paid for is worse. For the monthly reporting tool, an RPO of one day and an RTO of a few days is fine. The data still exists in the ledger, so you can rebuild it. If you gave both systems the strictest targets, think about cost. Near-instant recovery is expensive. The skill is spending that money where an hour really matters.
+
+== Slide 30 · Case study: Pinecrest Credit Union ==
+Now for this lecture's case study: Pinecrest Credit Union. Here's the situation. Pinecrest Credit Union's IT team shares one administrator login. Developers change programs directly in the live system. Former employees' accounts are removed 'when someone remembers'. Backups run nightly to a server in the same building, and have never been restored. Last month, ransomware encrypted the main server.
+
+There are four questions on screen. First: Which ITGCs are weak? Second: Why can't auditors rely on application controls here? Third: What should the recovery plan have included? Fourth: Prioritize five fixes.
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: all of them are weak. Access, because of the shared administrator login and the former employees who still have accounts. Change management, because developers change the live system. And operations, because backups sit in the same building and have never been tested. Question 2: auditors can't rely on the application controls because anyone with that shared login could have changed them, and there'd be no record of who. Question 3: the recovery plan should have had off-site and offline backups, tested restores, and an agreed RPO and RTO. Question 4: my order would be, first, offline and off-site backups, tested straight away, because they've just been attacked. Second, unique administrator accounts with multi-factor authentication. Third, remove the leavers' accounts today, and then set up a proper process. Fourth, a change process that keeps developers out of the live system. Fifth, regular restore drills. Your order might differ, but backups and access should be near the top.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Distinguish IT general controls from application controls, and explain why weak ITGCs matter to auditors.
+
+Question 2, for 4 marks: Explain RPO and RTO, and how backups support each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, define both. General controls cover access, change, development and operations, across all systems. Application controls check transactions within one process. Then the "why" part. If general controls are weak, automated controls could have been changed or bypassed, so auditors can't rely on them and have to do much more testing themselves. That final point earns the higher marks. For Question 2, RPO is the most data you can afford to lose, and it's met by how often you back up. RTO is the longest you can be down, and it's met by how quickly you can restore. Add that backups need to be off-site, offline and tested, and you've linked them to both.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: ITGCs are the foundation for every application control. Two: COBIT governs and manages enterprise IT. Three: MFA and least privilege protect access. Four: Encryption protects data in transit and at rest. Five: Control data going in, through and out. Six: Backups only count if you can restore them.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 12. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 12 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 13: Auditing computerized information systems. I'll see you then.

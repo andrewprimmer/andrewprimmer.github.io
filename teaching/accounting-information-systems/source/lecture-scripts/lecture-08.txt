@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 8: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 8: Production cycle: plan to produce ==
+Hi everyone, and welcome to Lecture 8 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is the production cycle, plan to produce.
+
+Pick up anything near you: a mug, a phone, a pen. Someone had to work out exactly what goes into it, how long it takes to make, and what it costs. If they got that last number wrong, they could be selling thousands of them at a loss without knowing. Today's cycle is where products get made, and where costs get built.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: describe the activities and documents of plan to produce. Two: use a bill of materials and routing to build a standard cost. Three: compare push (MRP II) and pull (lean, JIT) production. Four: choose between job-order, process and activity-based costing. Five: design inventory controls, including cycle counts. Six: explain how IoT data changes cost accounting.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 8.1, Plan to produce in 2 minutes; 8.2, Bills of materials and routings; 8.3, MRP II versus lean and JIT; 8.4, Cost accounting systems; 8.5, Inventory controls; 8.6, Smart factories and IoT data.
+
+There's a break after topic 8.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. Pick something on your desk. List every material and every step it took to make it.
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. Suppose you picked a pen. The materials are a plastic barrel, a cap, an ink tube, a metal tip and perhaps a spring. The steps are molding, filling, assembling, testing and packing. You've just written a bill of materials and a routing, the two most important records in this cycle. The first lists what goes in. The second lists what gets done. We'll use both today.
+
+== Slide 5 · Microteach 8.1: Plan to produce in 2 minutes ==
+Now it's time for microteach 8.1, Plan to produce in 2 minutes. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · Plan to produce ==
+Plan to produce has four steps. Design creates the bill of materials and the routing. Planning creates the master production schedule: how many of each product, and when. Operations runs production orders on the factory floor. And cost accounting works out what it all cost, in materials, labor and overhead. Design is where accountants often aren't invited, and that's a mistake. Most of a product's cost is fixed at the design stage. Once you've decided that a bicycle has a certain frame and takes an hour and a half to assemble, there's a limit to how much anyone can save later.
+
+== Slide 7 · Production cycle documents ==
+Six documents drive this cycle. The bill of materials lists components and quantities. The routing lists steps, work centers and times. The production order authorizes making a certain quantity. The materials requisition releases materials from the storeroom. The move ticket tracks work as it goes from one station to the next. And the job time ticket records the labor spent on each job. Try grouping them. The first two describe the product, and they rarely change, so they're master data. The other four describe one particular run, so they're transactions. And that tells you which two need the tightest controls.
+
+== Slide 8 · Activity: Who needs it? ==
+Your turn. For each document, name the department that creates it and the one that uses it: production order, materials requisition, job time ticket.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The production order is created by production planning and used by the shop floor. The materials requisition is created by production and used by the stores, who release the materials. The job time ticket is filled in by the workers and used by two departments: cost accounting, to charge labor to the job, and payroll, to pay people. That's a useful check. If the hours charged to jobs don't agree with the hours payroll paid for, somebody should ask why.
+
+== Slide 9 · Microteach 8.2: Bills of materials and routings ==
+Next up is microteach 8.2: Bills of materials and routings. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · A standard cost for one bicycle ==
+Let's build the cost of one bicycle. The frame comes from the bill of materials: one, at eighty dollars. Two wheels at thirty-five is seventy. Other parts are fifty. So materials come to two hundred. Then the routing says assembly takes an hour and a half. At twenty-four dollars an hour, labor is thirty-six. Overhead is charged at twenty dollars for each labor hour, so that's thirty. Add them up, and the standard cost is two hundred and sixty-six dollars. This is what a bicycle should cost. When the actual cost comes in higher, the difference is a variance, and the detail here tells you where to look: price, quantity or time.
+
+== Slide 11 · Why BOMs and routings need control ==
+What if the bill of materials is wrong? Say it lists one wheel instead of two. Then every bicycle is costed thirty-five dollars too low. Inventory is misstated. We might set a price that loses money. And the planning system will order half the wheels we need. One small error affects everything that uses it, just like the master data we talked about in Lecture 4. So the controls are similar. Engineering changes need approval. Someone reviews the change log. Finance checks the cost roll-up. And only a few people can edit the records. If you're ever asked to look into strange product costs, start with the bill of materials.
+
+== Slide 12 · Activity: Roll up a cost ==
+Now it's your turn. A chair needs 4 legs at $6, 1 seat at $25 and 0.8 hours of labor at $20 an hour, with overhead at $15 per labor hour. What is its standard cost?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Four legs at six dollars is twenty-four. The seat is twenty-five. So materials are forty-nine. Labor is 0.8 hours at twenty dollars, which is sixteen. Overhead is 0.8 hours at fifteen dollars, which is twelve. The total is seventy-seven dollars. If you got eighty, you probably added a full hour of overhead at fifteen. Remember that overhead is charged on the hours used, so it's 0.8 again. The order I used works every time: materials, then labor, then overhead.
+
+== Slide 13 · Microteach 8.3: MRP II versus lean and JIT ==
+Time for the next video: microteach 8.3, MRP II versus lean and JIT. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Push versus pull ==
+There are two philosophies of production. Push means you plan from a sales forecast, make products in long runs, and push them out toward customers. That's MRP II. You get efficient runs, but more inventory, and if the forecast is wrong, you're left with things nobody wants. Pull means you make to actual demand, in small batches, and hold very little inventory. That's lean, or just in time. The danger is on the other side. If one supplier is late, the whole line stops, because there's no spare stock. During the pandemic, many companies found that out and decided to hold a little more. So this isn't old against new. It's a choice about which risk you'd rather manage.
+
+== Slide 15 · Lean tools ==
+Four tools make lean work. Kanban is a signal to make or move more. It might be a card, or an empty bin, or a message, and nothing gets made without it. Takt time is the pace of production, set by demand. If customers want sixty units an hour, you need to finish one every minute. Waste removal means asking of every step whether it adds anything the customer would pay for. Moving, waiting and storing don't. And supplier partnerships mean frequent, reliable deliveries, because without stock you depend on them completely. For the information system, lean means fewer big transactions and many small ones, so capturing them automatically stops being a luxury.
+
+== Slide 16 · Activity: Push or pull? ==
+Time to try it yourself. Which approach suits each: a bakery; a maker of custom wedding dresses; a car assembly plant; a toy maker before the holidays?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. A bakery should pull, because bread doesn't keep, so it bakes to daily demand. The wedding dress maker should pull as well, since each dress is made to order. The car plant uses pull, with just-in-time deliveries and kanban. And the toy maker has to push. It can't make every toy in December, so it builds stock through the year to a forecast, and takes the risk that this year's favorite turns out to be something else. The clues are how long the product lasts, and how much demand varies.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover cost accounting systems; inventory controls; and smart factories and IoT data.
+
+== Slide 18 · Microteach 8.4: Cost accounting systems ==
+Now it's time for microteach 8.4, Cost accounting systems. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Choosing a costing system ==
+There are three costing systems to know. Job-order costing suits custom or batch work. You collect the cost of each job separately, like a builder pricing one kitchen. Process costing suits continuous, identical units, like paint or soft drinks. There's no point costing one can, so you cost the whole process and divide. Activity-based costing suits companies with many products and varied overhead. You cost the activities first, then the products. To choose, ask two questions. Are the units identical, or different? And do they use overhead evenly, or not? Those two answers will usually point to the right system.
+
+== Slide 20 · Activity-based costing ==
+Let's look at activity-based costing more closely. First, identify activities, like setups, inspections and moves. Second, put overhead into a cost pool for each activity. Third, choose a driver, something you can count, like the number of setups. Fourth, work out a rate: the cost in the pool divided by the number of drivers. And fifth, charge each product for the drivers it uses. Compare that with spreading all overhead by labor hours. A simple product made in huge runs has lots of labor hours but only one setup, so it gets overcharged. A complex product made in tiny batches gets undercharged. The total cost is the same. What changes is who carries it.
+
+== Slide 21 · Activity: ABC in action ==
+Your turn. Setup costs total $60,000 for 300 setups. Product A uses 20 setups, Product B uses 5. How much setup cost goes to each?
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. The rate is sixty thousand dollars divided by three hundred setups, so two hundred dollars a setup. Product A uses twenty setups, which is four thousand dollars. Product B uses five, which is one thousand. Now imagine that overhead had been charged on labor hours, and Product B happened to use most of the labor. B would have been charged far more, even though it causes fewer setups. Then managers might drop a good product, or underprice a bad one. That's the real cost of a poor costing system: bad decisions.
+
+== Slide 22 · Microteach 8.5: Inventory controls ==
+Next up is microteach 8.5: Inventory controls. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Inventory threats ==
+Inventory faces four threats. Theft, when materials and finished goods walk out of the door. Obsolescence, when stock no longer sells. Record errors, when the system says one thing and the shelf says another. And over- or under-stocking, which either ties up your cash or loses you sales. Record errors do more damage than you'd expect. If the system thinks you have parts that you don't, the planning runs perfectly on wrong numbers, and you find out when the line stops. Theft shows up in the same way, as a difference between the system and the shelf. So the same control, counting, helps with both.
+
+== Slide 24 · Inventory controls ==
+Physical controls keep the stock safe. Restrict access to the storeroom, release materials only against a requisition, use cameras and secure cages, and document every transfer. Detective controls find what went wrong. Do a full count once a year, called wall to wall. Do cycle counts, which means counting a few high-value items every day. Investigate differences, and have somebody approve the adjustments. And review slow-moving stock. Cycle counting has a big advantage. If you count once a year and find something missing, it could have gone at any time. If you counted it last Tuesday, you know roughly when to look. And whoever approves the adjustment shouldn't be the person who looks after the stock.
+
+== Slide 25 · Activity: Count results ==
+Now it's your turn. A cycle count finds 940 units of a $50 part on the shelf, against 1,000 in the system. What should happen next?
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Sixty units are missing, at fifty dollars each, so that's three thousand dollars. First, recount, because the count itself might be wrong. Then look for ordinary explanations: a delivery recorded twice, or parts issued without a requisition. Then consider theft. A supervisor approves the adjustment to 940, so that the records are right. And here's the step people skip: ask whether this keeps happening. If it does, adjusting the records each time just hides the problem neatly. You need to look at the controls.
+
+== Slide 26 · Microteach 8.6: Smart factories and IoT data ==
+Time for the next video: microteach 8.6, Smart factories and IoT data. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · What the smart factory measures ==
+Factories used to find out how they were doing at the end of the month. Now sensors can tell them in real time. Run time: how long each machine is up, and how long it's down. Output: units made, as they're made. Quality: scrap and defect rates. And energy: the power used for each unit. For cost accountants, that changes the question. Instead of asking what a batch cost last month, you can see what it's costing now, and fix it while it's still running. But more data isn't automatically better data. A sensor that's badly calibrated will give you a wrong number a thousand times a day, with great precision.
+
+== Slide 28 · New performance measures ==
+Here are four measures you'll meet. Overall equipment effectiveness, or OEE, multiplies three things: availability, performance and quality. Say a machine is available 90 percent of the time, runs at 95 percent of its speed, and 98 percent of its output is good. Multiply them, and you get about 84 percent. So three good numbers make one that's less impressive. First-pass yield is the share made right the first time. Cycle time is start to finish. And predictive maintenance uses the data to fix machines before they fail. There's a control point here, too. Every one of these sensors is a device on your network. If it isn't secured, it's a way in.
+
+== Slide 29 · Activity: Design a dashboard ==
+Time to try it yourself. Design a shift dashboard for a factory manager using IoT data. Choose four measures and say what action each would trigger.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's one possible answer. If OEE falls below 75 percent, investigate the line. If scrap goes over 3 percent, do a quality check. If a machine is down for more than twenty minutes, call maintenance. And if energy per unit suddenly jumps, check the equipment, because it may be about to fail. Look at the pattern in those answers. Each has a measure, a threshold and an action. If your dashboard has numbers but no actions, it's something to look at. If it has actions, it's something to manage with.
+
+== Slide 30 · Case study: Cedar Ridge Cabinets ==
+Now for this lecture's case study: Cedar Ridge Cabinets. Here's the situation. Cedar Ridge Cabinets makes both standard and fully custom kitchen cabinets. It applies all overhead using direct labor hours. Custom jobs need many setups and inspections. Sales of custom cabinets are booming, yet profits are falling. The storeroom is open to all staff, and the annual count found a $180,000 shortfall.
+
+There are four questions on screen. First: Why might custom jobs be under-costed? Second: Which costing approach would you recommend? Third: What inventory controls are missing? Fourth: What data would the AIS need to capture?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: overhead is charged on labor hours, but custom jobs cause lots of setups and inspections. So the standard cabinets are carrying costs that the custom ones create. The more custom work they sell, the more hidden cost they take on, and that's why sales are booming while profits fall. Question 2: I'd recommend activity-based costing for overhead, together with job-order costing for each custom kitchen. Question 3: the missing inventory controls are restricted access to the storeroom, requisitions before anything's released, and cycle counts. A shortfall of one hundred and eighty thousand dollars, found once a year, means no one was looking in between. Question 4: the system needs to capture the number of setups and inspections for each job, materials requisitions by job, and job time tickets. You can't have better costing without better data, so question 4 is what makes question 2 possible.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain how activity-based costing differs from a single plant-wide overhead rate, and when it gives better product costs.
+
+Question 2, for 5 marks: Compare push (MRP II) and pull (JIT) production, giving one risk of each.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, say that a single plant-wide rate spreads all overhead on one base, usually labor hours. Activity-based costing assigns overhead using the activities that cause it, with a driver for each. It gives better costs when products use overhead very differently, for example when some need many more setups or inspections. A short numerical example would strengthen it. For Question 2, push plans production from forecasts and holds more stock, and its risk is that the forecast is wrong. Pull makes to actual demand with little stock, and its risk is that a late supplier stops the line. The question says "giving one risk of each", so make sure your answer has two risks in it, clearly labeled.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: Plan to produce: design, plan, operate, cost. Two: BOMs and routings drive the standard cost. Three: Push plans to forecasts; pull makes to demand. Four: Match the costing system to how products are made. Five: Count stock and control access to it. Six: IoT data makes real-time costing possible.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 8. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 8 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 9: HR and payroll cycle: hire to retire. I'll see you then.

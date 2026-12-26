@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Lecture 3: Data and databases &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Accounting Information Systems, Lecture 3 slides: Data and databases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+
+/* ---- Lecture slide types ---- */
+section.gold h2 { line-height: 1.16; }
+section.gold h2 .hl { padding: 0 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.act-r h2 { font-size: 72px; }
+.act-r h2.sm { font-size: 62px; }
+.act-r h2.xs { font-size: 54px; }
+.ledger.big td { font-size: 34px; padding: 12px 20px; }
+.ledger.huge td { font-size: 38px; padding: 14px 22px; }
+.ledger.huge th { font-size: 28px; padding: 12px 22px; }
+.row { display: flex; gap: 64px; flex: 1; align-items: center; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 28px; }
+h2.sm { font-size: 72px; }
+h2.xs { font-size: 60px; }
+.read { font-size: 30px; line-height: 1.35; color: var(--soft); margin: 0; }
+.read b { font-family: 'Roboto Slab', Georgia, serif; color: var(--gold); letter-spacing: 0.12em; margin-right: 14px; }
+.phone .what { font-size: 34px; }
+.phone .amt { font-size: 64px; }
+
+/* numbered cards (outcomes, takeaways) */
+.ogrid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; flex: 1; align-content: center; }
+.oc { display: flex; gap: 28px; align-items: center; border-top: 5px solid var(--gold); padding-top: 18px; }
+.oc .n { font-weight: 900; font-size: 96px; line-height: 0.85; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.oc .t { font-size: 40px; line-height: 1.25; color: var(--cream); margin: 0; }
+
+/* lists of points */
+.pts { display: flex; flex-direction: column; flex: 1; justify-content: center; gap: 10px; }
+.pts.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 56px; align-content: center; }
+.pt { display: flex; gap: 34px; align-items: baseline; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 16px 0; }
+.pt .n { font-weight: 900; font-size: 80px; line-height: 1; color: var(--gold); margin: 0; width: 64px; flex: none; }
+.pt .dot { width: 22px; height: 22px; background: var(--gold); flex: none; transform: rotate(45deg) translateY(-6px); }
+.pt .t { font-size: 48px; line-height: 1.2; color: var(--cream); margin: 0; }
+.pt .t b { color: var(--gold); font-weight: 900; }
+.pts.two .pt .t { font-size: 44px; }
+.pts.two .pt { padding: 22px 0; }
+.pts.two .pt .n { font-size: 64px; width: 52px; }
+
+/* steps */
+.moves .verb.long { font-size: 44px; text-transform: none; line-height: 1.1; }
+.moves .arr { font-weight: 900; font-size: 80px; color: var(--gold); margin: 0; flex: none; align-self: center; }
+
+/* definition */
+.def { flex: 1; display: flex; gap: 56px; align-items: center; }
+.def .paper { width: 1000px; min-height: 420px; padding: 50px 56px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.def .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--rust); margin: 0; }
+.def .term { font-weight: 900; font-size: 96px; line-height: 0.95; color: var(--brown); margin: 0; }
+.def .exp { flex: 1; font-size: 44px; line-height: 1.3; color: var(--cream); margin: 0; align-self: center; }
+
+/* tables on paper */
+.paper.tb { padding: 22px 30px 26px; }
+.ledger.big th { font-size: 26px; }
+.ledger td.lab { font-weight: 700; }
+.ledger td.ind { padding-left: 90px; }
+.ledger tr.brk td { color: #8A7A6A; font-style: italic; }
+.checks { width: 400px; flex: none; background: var(--deep); border: 4px solid var(--gold); padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
+.checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
+.checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks.blk .c::before { content: counter(blk); counter-increment: blk; }
+.checks.blk { counter-reset: blk; }
+.cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* worked figures with reveal */
+.report .paper { padding: 30px 44px; }
+.rl p { font-size: 34px; }
+.rl.tot p { font-size: 38px; }
+.rl .v.neg { color: var(--rust); }
+
+/* T account */
+.tacct { width: 900px; }
+.tacct .nm { text-align: center; font-weight: 900; font-size: 44px; color: var(--brown); margin: 0 0 8px; }
+.tacct .tt { display: flex; border-top: 6px solid var(--brown); }
+.tacct .tt > div { flex: 1; padding: 14px 30px; display: flex; flex-direction: column; gap: 8px; }
+.tacct .tt > div:first-child { border-right: 6px solid var(--brown); }
+.tacct .tt p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 40px; margin: 0; color: var(--ink); text-align: right; }
+.tacct .bal { margin: 18px 0 0; text-align: center; font-weight: 900; font-size: 40px; color: var(--teal); }
+
+/* activity */
+.act { flex: 1; display: flex; gap: 80px; align-items: center; }
+.act-l { width: 330px; flex: none; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.act-l .mega { font-size: 300px; }
+.act-l .stamp { color: var(--brown); border-color: var(--brown); width: auto; font-size: 34px; margin-top: 20px; }
+.act-r { flex: 1; display: flex; flex-direction: column; gap: 30px; }
+.prompt { font-size: 40px; line-height: 1.35; }
+.share { font-size: 28px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+/* warm-up */
+.warm { flex: 1; display: flex; gap: 64px; align-items: center; }
+.warm .receipt { width: 980px; flex: none; padding: 40px 48px; }
+.warm .receipt .what { font-size: 44px; line-height: 1.3; }
+.warm .ins { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+.warm .ins p { font-size: 34px; line-height: 1.3; margin: 0; color: var(--ink); border-left: 8px solid var(--brown); padding-left: 22px; }
+
+/* microteach and before next time */
+.mt { flex: 1; display: flex; gap: 90px; align-items: center; }
+.mt-l { flex: 1; display: flex; flex-direction: column; gap: 26px; }
+.how { margin: 0; padding: 0; list-style: none; counter-reset: how; display: flex; flex-direction: column; gap: 12px; }
+.how li { counter-increment: how; font-size: 34px; line-height: 1.3; color: var(--cream); padding-left: 66px; position: relative; }
+.how li::before { content: counter(how); position: absolute; left: 0; top: -4px; font-weight: 900; font-size: 46px; color: var(--gold); }
+.url { font-size: 24px; color: var(--gold); text-decoration: none; word-break: break-all; }
+.url:hover { text-decoration: underline; }
+.qr { width: 470px; flex: none; align-items: center; padding: 34px 34px 28px; }
+.qr img { width: 360px; height: 360px; image-rendering: pixelated; display: block; }
+.qr .meta { margin-top: 10px; }
+.qr .amt { font-size: 72px; }
+
+/* case study */
+.case { flex: 1; display: flex; gap: 56px; align-items: stretch; min-height: 0; }
+.case .paper { width: 940px; flex: none; display: flex; flex-direction: column; gap: 14px; }
+.case .paper h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rust); margin: 0; }
+.case .paper p { font-size: 36px; line-height: 1.4; color: var(--ink); margin: 0; }
+.case .qs2 { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.case .qs2 .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 28px; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* exam practice */
+.quiz .ask.w { width: auto; flex: 1; }
+.quiz .qn { font-size: 80px; width: 120px; }
+.qs .quiz { padding: 34px 40px; }
+.quiz .mk { flex: none; font-weight: 900; font-size: 30px; color: var(--paper); background: var(--teal); padding: 10px 18px; margin: 0; white-space: nowrap; }
+
+/* ---- ACCT 360 slide types ---- */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; flex: 1; align-content: center; }
+.cards .oc { align-items: flex-start; padding-top: 22px; }
+.cards .oc .n { font-size: 92px; }
+.cards .hd { font-weight: 900; font-size: 46px; line-height: 1.08; color: var(--cream); margin: 0 0 8px; }
+.cards .tx { font-size: 34px; line-height: 1.3; color: var(--soft); margin: 0; }
+.cards.four .hd { font-size: 54px; }
+.cards.four .tx { font-size: 38px; }
+.cards .sym { width: 190px; height: 120px; flex: none; }
+.slipgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 40px; flex: 1; align-content: center; }
+.slipgrid .receipt { min-height: 230px; padding: 28px 32px; }
+.slipgrid .hd { font-weight: 900; font-size: 42px; line-height: 1.05; color: var(--brown); margin: 0; }
+.slipgrid .what { font-size: 31px; line-height: 1.3; }
+.moves.fl { gap: 26px; }
+.moves.fl .move .n { font-size: 130px; }
+.moves.fl .hd { font-weight: 900; font-size: 46px; line-height: 1.05; color: var(--cream); margin: 0; min-height: 97px; }
+.moves.fl.five .hd { font-size: 39px; min-height: 82px; }
+.moves.fl .txt { font-size: 32px; min-height: 172px; }
+.moves.fl.five .txt { font-size: 29px; min-height: 190px; }
+.moves.fl .arr { font-size: 64px; }
+.pan { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 40px 48px; }
+.pan.tight { padding: 26px 48px; }
+.pan.tight .li { padding-top: 11px; padding-bottom: 11px; }
+.pan.tight .li::before { top: 27px; }
+.moves.fl.tall .hd { min-height: 123px; }
+.pan.dk { background: var(--deep); border: 5px solid var(--gold); }
+.pan .ph { font-weight: 900; font-size: 48px; line-height: 1.05; margin: 0 0 12px; color: var(--brown); }
+.pan.dk .ph { color: var(--gold); }
+.pan .li { font-size: 37px; line-height: 1.25; margin: 0; padding: 15px 0 15px 50px; position: relative; border-bottom: 2px dashed #DDD2BC; }
+.pan.dk .li { border-bottom-color: rgba(188,170,113,0.35); color: var(--cream); }
+.pan .li:last-child { border-bottom: none; }
+.pan .li::before { content: ''; position: absolute; left: 6px; top: 31px; width: 16px; height: 16px; background: var(--gold); transform: rotate(45deg); }
+.big1 { width: 700px; flex: none; align-self: center; padding: 56px 58px; }
+.big1 p { font-weight: 900; font-size: 52px; line-height: 1.14; color: var(--brown); margin: 0; }
+.ledger.wide td { font-size: 36px; padding: 17px 22px; line-height: 1.2; }
+.ledger.mid td { font-size: 33px; padding: 13px 20px; line-height: 1.2; }
+.ledger.wide th, .ledger.mid th { font-size: 25px; padding: 13px 20px; }
+.ledger td.code { font-family: Consolas, 'Courier New', monospace; font-size: 31px; }
+.plan td { font-size: 32px; padding: 10px 20px; }
+.plan td:last-child, .plan th:last-child { text-align: right; }
+.plan tr.brk td { color: #8A7A6A; font-style: italic; font-weight: 400; }
+.lst { margin: 22px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 40px; }
+.lst li { padding: 6px 0 6px 40px; position: relative; break-inside: avoid; }
+.lst li::before { content: ''; position: absolute; left: 6px; top: 24px; width: 15px; height: 15px; background: var(--rust); transform: rotate(45deg); }
+.brkw { flex: 1; display: flex; gap: 90px; align-items: center; }
+.brkw .mega { font-size: 420px; }
+.brkw .nx { font-size: 44px; line-height: 1.35; color: var(--ink); margin: 0; }
+
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="../lecture-03.html">&larr; Lecture 3</a>
+  <span class="wt-title">Lecture 3 &middot; Data and databases</span>
+  <a href="../slides/ACCT360-Lecture-03.pptx" download>PowerPoint</a>
+  <span class="wt-count" aria-live="polite">1 / 33</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="cover" data-kind="cover">
+<p class="chip rise">ACCT 360 · Lecture 3</p>
+<div style="display:flex;gap:64px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h1 class="rise d1" style="font-size:150px">Data and <span class="hl">databases</span></h1>
+<p class="read rise d2" style="font-size:36px">How accounting data is stored, structured and queried in relational databases</p>
+</div>
+<div class="receipt tr drop d3 phone" style="width:500px;flex:none"><p class="meta">SIX MICROTEACHES</p><p class="amt">6 × 2 min</p><p class="what">Pause the lecture to watch each two-minute video</p></div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Hi everyone, and welcome to Lecture 3 of ACCT 360, Accounting Information Systems. I&#x27;m Andrew Primmer, and today&#x27;s topic is data and databases.
+
+Moving house is a pain, and one of the worst parts is telling everybody. Your bank, your phone company, your college, your insurer. Each of them has its own copy of your address, and if you miss one, your mail goes to a stranger. Companies used to run on exactly that kind of data, and some still do. Today we&#x27;ll look at the fix: the relational database.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.</aside>
+</section>
+<section id="s2" data-kind="outcome">
+<p class="chip">Learning outcomes</p>
+<h2>By the end of this lecture <span class="hl">you can</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Explain why databases replaced department files</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Use primary and foreign keys to link tables</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">Model accounting data with resources, events and agents</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Normalize a table to remove anomalies</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">Write basic SQL queries to answer accounting questions</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Explain data warehouses, ETL and analytics</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>By the end of this lecture, you&#x27;ll be able to do six things. One: explain why databases replaced department files. Two: use primary and foreign keys to link tables. Three: model accounting data with resources, events and agents. Four: normalize a table to remove anomalies. Five: write basic SQL queries to answer accounting questions. Six: explain data warehouses, ETL and analytics.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you&#x27;ll know exactly which video to go back to.</aside>
+</section>
+<section id="s3" class=gold data-kind="plan">
+<div class="row" style="align-items:stretch">
+<div class="col" style="width:520px;flex:none">
+<p class="chip">Session plan</p>
+<h2>Two <span class="hl">hours</span></h2>
+<div class="checks blk" style="width:auto;margin-top:auto"><p class="h">Each topic block</p>
+<p class="c">Pause and watch the microteach</p>
+<p class="c">Expanded teaching</p>
+<p class="c">Try the activity on your own</p></div>
+</div>
+<div class="paper tb" style="flex:1;align-self:center"><table class="ledger plan">
+<tr><th>Segment</th><th>Minutes</th></tr>
+<tr><td>Welcome, outcomes and warm-up</td><td>8</td></tr>
+<tr><td>3.1 Files versus databases</td><td>15</td></tr>
+<tr><td>3.2 Tables, keys and relationships</td><td>15</td></tr>
+<tr><td>3.3 The REA model</td><td>15</td></tr>
+<tr class="brk"><td>Take a break</td><td>10</td></tr>
+<tr><td>3.4 Normalization</td><td>15</td></tr>
+<tr><td>3.5 SQL for accountants</td><td>15</td></tr>
+<tr><td>3.6 Data warehouses and analytics</td><td>15</td></tr>
+<tr><td>Case study</td><td>10</td></tr>
+<tr><td>Exam practice and summary</td><td>7</td></tr>
+</table></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s the plan. It&#x27;s the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 3.1, Files versus databases; 3.2, Tables, keys and relationships; 3.3, The REA model; 3.4, Normalization; 3.5, SQL for accountants; 3.6, Data warehouses and analytics.
+
+There&#x27;s a break after topic 3.3. At the end there&#x27;s a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there&#x27;s no need to do it all in one sitting.</aside>
+</section>
+<section id="s4" class=gold data-kind="warm">
+<p class="chip">Warm-up</p>
+<h2>Before we start: <span class="hl">think it through</span></h2>
+<div class="warm">
+<div class="receipt tl drop d1"><p class="meta">THINK ABOUT THIS</p><p class="what">Your bank, your phone and your college all hold your address. What goes wrong when you move house?</p></div>
+<div class="ins"><p class="rise d2">Pause the video and give yourself two minutes.</p>
+<p class="rise d3">Write your answer down, then press play.</p>
+<p class="rise d4">We&#x27;ll come back to your answer during the lecture.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Before we start, here&#x27;s something to get you thinking. Your bank, your phone and your college all hold your address. What goes wrong when you move house?
+
+Pause the video now and give yourself two minutes. Write your answer down. There&#x27;s no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. You probably listed missed mail, bills going to the old address, and having to update every organization one at a time. And if you forget one, your records disagree, with nothing to show which is right. There are two words for this. Redundancy means the same fact is stored many times. Inconsistency is what happens when those copies drift apart. A database is designed to solve both.</aside>
+</section>
+<section id="s5" data-kind="micro">
+<p class="chip">Microteach 3.1</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Files versus <span class="hl">databases</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#video-3-1" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-05.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">3.1</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 3.1, Files versus databases. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s6" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Files versus <span class="hl">databases</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Separate department files</p><p class="li">The same data stored many times</p><p class="li">Copies drift out of step</p><p class="li">Hard to combine across functions</p><p class="li">Each program tied to its file format</p></div>
+<div class="pan dk rise d2"><p class="ph">One shared database</p><p class="li">Each fact stored once</p><p class="li">Everyone sees the same value</p><p class="li">Cross-functional reports are easy</p><p class="li">Programs independent of storage</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>On the left is the old way. Each department keeps its own files, so the same customer is stored in sales, in billing and in shipping. Those copies drift out of step. It&#x27;s hard to combine them across functions. And each program is tied to its own file format, so changing one thing breaks another. On the right is a shared database. Each fact is stored once, everybody sees the same value, and reports that cross departments become easy. The programs also stop depending on how the data is stored. There is a trade-off. When everyone shares one database, one error or one breach affects everyone. So sharing data makes controls more important, not less.</aside>
+</section>
+<section id="s7" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Inside a database <span class="hl">system</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">The database</p><p class="tx">The shared, integrated data</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">The DBMS</p><p class="tx">Software that manages storage, access and security</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">The schema</p><p class="tx">The logical structure of tables and fields</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">The data dictionary</p><p class="tx">Definitions of every field, owner and rule</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Four terms are worth knowing. The database itself is the shared, integrated data. The DBMS, the database management system, is the software that manages storage, access and security. Examples are SQL Server, Oracle Database, SAP HANA and PostgreSQL. The schema is the logical structure: which tables exist, and which fields they have. And the data dictionary defines every field, who owns it, and the rules it has to follow. If you&#x27;re ever auditing a system, ask for the data dictionary first. It tells you what a field called something like &quot;amount two&quot; really means, and it&#x27;s surprising how often nobody in the building knows.</aside>
+</section>
+<section id="s8" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Count the <span class="hl">copies</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">A student&#x27;s address is held by admissions, housing, the bursar and the library. List three problems this causes and how a shared database fixes them.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. A student&#x27;s address is held by admissions, housing, the bursar and the library. List three problems this causes and how a shared database fixes them.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here are three problems. Mail goes to old addresses. The records disagree, and nobody knows which is right. And staff in four offices each waste time making the same change. A shared database fixes all three, because the address is stored once, and every office reads the same record. Change it in one place, and it&#x27;s changed for everyone. You might also have mentioned privacy: four copies means four places where your address could leak. That&#x27;s a good point, and a real one.</aside>
+</section>
+<section id="s9" data-kind="micro">
+<p class="chip">Microteach 3.2</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Tables, keys and <span class="hl">relationships</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#video-3-2" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-09.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">3.2</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 3.2: Tables, keys and relationships. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s10" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">Keys in <span class="hl">action</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Table</th><th>Primary key</th><th>Foreign key</th></tr>
+<tr><td class=lab>Customers</td><td>Customer number</td><td>None</td></tr>
+<tr><td class=lab>Sales invoices</td><td>Invoice number</td><td>Customer number</td></tr>
+<tr><td class=lab>Invoice lines</td><td>Invoice number + line number</td><td>Product number</td></tr>
+<tr><td class=lab>Products</td><td>Product number</td><td>Supplier number</td></tr>
+<tr><td class=lab>Suppliers</td><td>Supplier number</td><td>None</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s see how tables connect. A primary key identifies each row. Every customer has a customer number, every invoice has an invoice number. A foreign key is another table&#x27;s primary key, used as a link. So the sales invoice table contains a customer number, and that&#x27;s how you get from an invoice to the customer. Look at invoice lines. Its primary key is two fields together, the invoice number plus the line number, because line one appears on every invoice. That&#x27;s called a composite key. And notice that the customers table has no foreign key at all. It&#x27;s on the &quot;one&quot; side. One customer can have many invoices, so the link is stored on the invoice.</aside>
+</section>
+<section id="s11" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">Integrity <span class="hl">rules</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Entity integrity</p><p class="li">Every row has a primary key</p><p class="li">The key is never blank</p><p class="li">The key is unique</p><p class="li">Stops anonymous records</p></div>
+<div class="pan dk rise d2"><p class="ph">Referential integrity</p><p class="li">Every foreign key matches a real record</p><p class="li">No sales to non-existent customers</p><p class="li">Deletes and changes are controlled</p><p class="li">Stops orphan records</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Two rules keep those links honest. Entity integrity says every row has a primary key, that it&#x27;s unique, and that it&#x27;s never blank. So there are no anonymous records. Referential integrity says every foreign key has to match a real record in the other table. So you can&#x27;t record a sale to a customer who doesn&#x27;t exist, and you can&#x27;t delete a customer who still has invoices. For an accountant, these aren&#x27;t technical details. They&#x27;re controls. Referential integrity is what stops an invoice being paid to a vendor who was never set up. And the database enforces it every time, without getting tired and without making exceptions for someone in a hurry.</aside>
+</section>
+<section id="s12" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Find the <span class="hl">keys</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">For a payroll database with tables for employees, departments and time cards, name the primary key of each table and the foreign keys that link them.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. For a payroll database with tables for employees, departments and time cards, name the primary key of each table and the foreign keys that link them.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. For employees, the primary key is the employee ID, with the department ID as a foreign key. For departments, it&#x27;s the department ID. For time cards, you could give each card its own ID, or use the employee ID and the week together. Either way, the employee ID is the foreign key that links back. If you chose the employee&#x27;s name as a primary key, think about what happens when two people share a name, or when someone gets married. Names make poor keys. That&#x27;s why your college gave you a number.</aside>
+</section>
+<section id="s13" data-kind="micro">
+<p class="chip">Microteach 3.3</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">The REA <span class="hl">model</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#video-3-3" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-13.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">3.3</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 3.3, The REA model. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s14" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">The REA <span class="hl">model</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Resources</p><p class="txt">Things of value: cash, inventory, equipment</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Events</p><p class="txt">Activities to track: sales, receipts, purchases</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Agents</p><p class="txt">People and organizations: customers, staff, suppliers</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Duality</p><p class="txt">Each give event pairs with a get event</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>REA is a way of modeling a business, rather than its accounts. The letters stand for resources, events and agents. Resources are things of value, like cash, inventory and equipment. Events are activities you want to track, like sales, receipts and purchases. Agents are the people and organizations who take part. What ties it together is duality. Every event where you give something is paired with an event where you get something. You ship goods, and you get cash. You pay cash, and you get supplies. Notice what&#x27;s missing. There are no debits and credits. The idea is to record what actually happened, and let the system work out the accounts from that.</aside>
+</section>
+<section id="s15" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">REA for the revenue <span class="hl">cycle</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger wide">
+<tr><th>Event</th><th>Resource</th><th>Agents</th></tr>
+<tr><td class=lab>Take order</td><td>Inventory (reserved)</td><td>Customer, salesperson</td></tr>
+<tr><td class=lab>Sale (ship)</td><td>Inventory out</td><td>Customer, shipping clerk</td></tr>
+<tr><td class=lab>Receive cash</td><td>Cash in</td><td>Customer, cashier</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Here&#x27;s REA for the revenue cycle. Taking an order involves inventory, which gets reserved, plus the customer and the salesperson. The sale, meaning the shipment, sends inventory out, and involves the customer and the shipping clerk. Receiving cash brings cash in, from the customer, through the cashier. Now for the clever part. Pair up the sales and the cash receipts, and look for sales with no receipt yet. That&#x27;s accounts receivable. You never had to store it as an account, because the system can work it out at any moment from the events. That&#x27;s what we mean when we say the accounts come out of the data.</aside>
+</section>
+<section id="s16" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Model a <span class="hl">purchase</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Use REA to model buying office supplies. Identify the events, resources and agents, and the give-get pair.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. Use REA to model buying office supplies. Identify the events, resources and agents, and the give-get pair.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. The events are ordering the supplies, receiving them, and paying for them. The resources are the supplies and the cash. The agents are the supplier, the buyer, the receiving clerk and the cashier. And the give-get pair is receiving the goods, which is the get, matched with paying cash, which is the give. If you made the order part of the pair, look again. An order is a commitment, but nothing of value has changed hands yet. You can also use the same trick as before. Goods received with no payment yet gives you accounts payable.</aside>
+</section>
+<section id="s17" class=gold data-kind="break">
+<p class="chip">Halfway</p>
+<div class="brkw">
+<div><p class="mega rise">10</p><p class="mega-lbl rise d1">MINUTES</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:34px">
+<h2 class="rise d1">Take <span class="hl">a break</span></h2>
+<p class="pause rise d2">PAUSE THE VIDEO HERE</p>
+<p class="nx rise d3">When you come back:<br>Normalization<br>SQL for accountants<br>Data warehouses and analytics</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we&#x27;ll cover normalization; SQL for accountants; and data warehouses and analytics.</aside>
+</section>
+<section id="s18" data-kind="micro">
+<p class="chip">Microteach 3.4</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Normalization</h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#video-3-4" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-18.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">3.4</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s time for microteach 3.4, Normalization. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s19" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Three <span class="hl">anomalies</span></h2>
+<div class="slipgrid">
+<div class="receipt tl drop d0"><p class="meta">1</p><p class="hd">Update</p><p class="what">Change a customer&#x27;s address in many rows</p></div>
+<div class="receipt tn drop d1"><p class="meta">2</p><p class="hd">Insert</p><p class="what">Can&#x27;t add a customer until their first sale</p></div>
+<div class="receipt tr drop d2"><p class="meta">3</p><p class="hd">Delete</p><p class="what">Delete a customer&#x27;s only sale and lose the customer</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Normalization exists to prevent three kinds of trouble, called anomalies. An update anomaly: a customer&#x27;s address is stored on every sale, so when they move, you have to change it in many rows, and if you miss one, your data disagrees with itself. An insert anomaly: customers only exist as part of a sale, so you can&#x27;t add a new customer until they buy something. And a delete anomaly: you delete a customer&#x27;s only sale, and you&#x27;ve lost the customer as well. All three have the same cause. One table is trying to describe two different things. The cure is to give each thing its own table.</aside>
+</section>
+<section id="s20" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">Normalizing a sales <span class="hl">table</span></h2>
+<div class="moves fl five">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Start</p><p class="txt">One wide table: invoice, customer details, items</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">1NF</p><p class="txt">Remove repeating item columns</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">2NF</p><p class="txt">Move product details to a product table</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">3NF</p><p class="txt">Move customer details to a customer table</p></div>
+<p class="arr">→</p>
+<div class="move rise d4"><p class="n">5</p><p class="hd">Result</p><p class="txt">Four linked tables, one fact in one place</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s normalize a sales table, step by step. We start with one wide table: the invoice, the customer&#x27;s details, and the items. First normal form removes repeating columns, so instead of item one, item two and item three, each item gets its own row. Second normal form moves product details into a product table, because a product&#x27;s name depends on the product, not on the invoice. Third normal form moves customer details into a customer table, because the address depends on the customer. The result is four linked tables: invoices, invoice lines, products and customers. One fact, in one place. There&#x27;s an old saying that helps: every field should depend on the key, the whole key, and nothing but the key.</aside>
+</section>
+<section id="s21" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Normalize it</h2>
+<div class="paper prompt rise d1" style="font-size:42px">A table holds: invoice number, date, customer number, customer name, customer city, product code, product name, quantity. Split it into normalized tables.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Your turn. A table holds: invoice number, date, customer number, customer name, customer city, product code, product name, quantity. Split it into normalized tables.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. You should have four tables. Invoices, with invoice number, date and customer number. Customers, with customer number, name and city. Products, with product code and name. And invoice lines, with invoice number, product code and quantity. The table people forget is invoice lines. But quantity doesn&#x27;t belong to the invoice, because an invoice can have many products. And it doesn&#x27;t belong to the product, because a product is on many invoices. It belongs to the combination of the two, so it needs its own table.</aside>
+</section>
+<section id="s22" data-kind="micro">
+<p class="chip">Microteach 3.5</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">SQL for <span class="hl">accountants</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#video-3-5" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-22.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">3.5</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Next up is microteach 3.5: SQL for accountants. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s23" data-kind="table">
+<p class="chip">At a glance</p>
+<h2 class="rise">SQL <span class="hl">clauses</span></h2>
+<div class="row"><div class="paper tb rise d1" style="flex:1"><table class="ledger mid">
+<tr><th>Clause</th><th>What it does</th><th>Example</th></tr>
+<tr><td class=lab>SELECT</td><td>Picks the columns</td><td class=code>SELECT customer, amount</td></tr>
+<tr><td class=lab>FROM</td><td>Names the tables</td><td class=code>FROM sales</td></tr>
+<tr><td class=lab>WHERE</td><td>Filters the rows</td><td class=code>WHERE amount &gt; 10000</td></tr>
+<tr><td class=lab>GROUP BY</td><td>Totals by category</td><td class=code>GROUP BY customer</td></tr>
+<tr><td class=lab>JOIN</td><td>Links tables on a key</td><td class=code>JOIN customers ON ...</td></tr>
+<tr><td class=lab>ORDER BY</td><td>Sorts the results</td><td class=code>ORDER BY amount DESC</td></tr>
+</table></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>SQL is how you ask a database a question, and these six clauses will take you a long way. SELECT picks the columns you want to see. FROM names the table. WHERE filters the rows, for example amounts over ten thousand. GROUP BY gives you totals by category, such as by customer. JOIN links tables using a key. And ORDER BY sorts the results. DESC means descending, so the largest comes first. Try reading one out loud. Select customer and amount, from sales, where the amount is more than ten thousand, ordered by amount, largest first. It&#x27;s almost English. You don&#x27;t have to be a programmer to use this. You just have to know what you want to ask.</aside>
+</section>
+<section id="s24" data-kind="cards">
+<p class="chip">Key ideas</p>
+<h2 class="rise">Audit <span class="hl">queries</span></h2>
+<div class="cards four">
+<div class="oc rise d0"><p class="n">1</p><div><p class="hd">Duplicates</p><p class="tx">Invoices with the same vendor, number and amount</p></div></div>
+<div class="oc rise d1"><p class="n">2</p><div><p class="hd">Over limit</p><p class="tx">Payments above the approval threshold</p></div></div>
+<div class="oc rise d2"><p class="n">3</p><div><p class="hd">Odd timing</p><p class="tx">Entries posted on weekends</p></div></div>
+<div class="oc rise d3"><p class="n">4</p><div><p class="hd">Conflicts</p><p class="tx">Vendors sharing an address with employees</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>For an auditor, SQL is a superpower, because you can test every transaction instead of a sample. Here are four queries worth knowing. Duplicates: invoices with the same vendor, the same number and the same amount. Over limit: payments above the approval threshold. Odd timing: journal entries posted at weekends. And conflicts: vendors who share an address with an employee. That last one means joining two tables that normally have nothing to do with each other, vendors and employees, which is exactly why nobody notices the match by accident. None of these proves that something is wrong. They tell you where to look.</aside>
+</section>
+<section id="s25" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">5</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Write the <span class="hl">query</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">Write a query that lists every vendor paid more than $50,000 in total during 2026, largest first.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now it&#x27;s your turn. Write a query that lists every vendor paid more than $50,000 in total during 2026, largest first.
+
+Pause the video now and give yourself about five minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Here&#x27;s mine. Select vendor and the sum of amount. From payments. Where the year is 2026. Group by vendor. Having a sum of amount greater than fifty thousand. Order by the total, descending. The tricky part is HAVING. WHERE filters individual rows before they&#x27;re added up, while HAVING filters the totals afterward. The question asks about vendors paid more than fifty thousand in total, so you need HAVING. If you put fifty thousand in the WHERE clause, you&#x27;d only find single payments that big, and you&#x27;d miss a vendor who was paid ten thousand every month.</aside>
+</section>
+<section id="s26" data-kind="micro">
+<p class="chip">Microteach 3.6</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Data warehouses and <span class="hl">analytics</span></h2>
+<p class="next rise d1">Pause the lecture and watch it</p>
+<ol class="how rise d2">
+<li>Scan the code, or open the link below.</li>
+<li>Watch the video, then come back and press play.</li>
+<li>Pause at the quick check and answer it before the reveal.</li>
+</ol>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#video-3-6" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-26.png" alt="QR code linking to the microteach video"><p class="meta">SCAN TO WATCH</p><p class="amt">3.6</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time for the next video: microteach 3.6, Data warehouses and analytics. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I&#x27;ll take the idea further.</aside>
+</section>
+<section id="s27" data-kind="versus">
+<p class="chip">Side by side</p>
+<h2 class="rise">OLTP versus <span class="hl">OLAP</span></h2>
+<div class="row" style="align-items:center"><div style="display:flex;gap:56px;flex:1;align-items:stretch"><div class="pan paper rise d1"><p class="ph">Transaction processing (OLTP)</p><p class="li">Runs the business</p><p class="li">Many small, fast transactions</p><p class="li">Current data</p><p class="li">The ERP itself</p></div>
+<div class="pan dk rise d2"><p class="ph">Analytical processing (OLAP)</p><p class="li">Analyzes the business</p><p class="li">Few large queries</p><p class="li">Years of history</p><p class="li">The data warehouse</p></div></div></div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Companies use databases for two very different jobs. Online transaction processing runs the business. It handles many small, fast transactions, using current data. That&#x27;s the ERP system itself. Online analytical processing analyzes the business. It handles a few large queries, over years of history. That&#x27;s the data warehouse. Why not use one system for both? Because a query that adds up ten years of sales could slow down the system that&#x27;s trying to take orders right now. It&#x27;s the difference between a checkout and a library. You wouldn&#x27;t want someone doing their research in the checkout line.</aside>
+</section>
+<section id="s28" data-kind="flow">
+<p class="chip">Step by step</p>
+<h2 class="rise">From ERP to <span class="hl">dashboard</span></h2>
+<div class="moves fl">
+<div class="move rise d0"><p class="n">1</p><p class="hd">Extract</p><p class="txt">Pull data from the ERP and other systems</p></div>
+<p class="arr">→</p>
+<div class="move rise d1"><p class="n">2</p><p class="hd">Transform</p><p class="txt">Clean, standardize and combine</p></div>
+<p class="arr">→</p>
+<div class="move rise d2"><p class="n">3</p><p class="hd">Load</p><p class="txt">Into the warehouse or data lake</p></div>
+<p class="arr">→</p>
+<div class="move rise d3"><p class="n">4</p><p class="hd">Analyze</p><p class="txt">BI tools and dashboards</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>So how does data get from the ERP to a dashboard? In four steps. Extract: pull the data out of the ERP and other systems. Transform: clean it, standardize it and combine it, so that &quot;Minnesota&quot; and &quot;MN&quot; become the same thing. Load: put it into the warehouse. Then analyze it, with business intelligence tools and dashboards. The first three together are called ETL. The control risk is in the middle. If the transformation is wrong, every chart built on it is wrong, and the chart will still look perfect. So whenever you&#x27;re shown a dashboard, it&#x27;s fair to ask whether its total agrees with the general ledger.</aside>
+</section>
+<section id="s29" class=gold data-kind="activity">
+<div class="act">
+<div class="act-l"><p class="mega rise">4</p><p class="mega-lbl rise d1">MINUTES</p><p class="stamp rise d2">ON YOUR OWN</p></div>
+<div class="act-r">
+<p class="chip">Activity</p>
+<h2 class="rise">Warehouse or <span class="hl">ERP?</span></h2>
+<div class="paper prompt rise d1" style="font-size:42px">For each question, decide whether to ask the ERP or the data warehouse: today&#x27;s open orders; ten-year sales trend by region; a customer&#x27;s current balance; margin by product over five years.</div>
+<p class="pause rise d2">PAUSE AND TRY IT</p>
+<p class="share rise d3">Pause the video and write your answer down. Then press play to check it against mine.</p>
+</div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Time to try it yourself. For each question, decide whether to ask the ERP or the data warehouse: today&#x27;s open orders; ten-year sales trend by region; a customer&#x27;s current balance; margin by product over five years.
+
+Pause the video now and give yourself about four minutes. When you&#x27;re ready, press play and I&#x27;ll go through the answer.
+
+[Short pause]
+
+Welcome back. Today&#x27;s open orders and a customer&#x27;s current balance should come from the ERP, because you need them right now, and they&#x27;re small lookups. The ten-year sales trend by region and the five-year margin by product should come from the warehouse, because they need history and large totals. A quick rule: if the question is about now, use the ERP. If it&#x27;s about a trend, use the warehouse.</aside>
+</section>
+<section id="s30" data-kind="case">
+<p class="chip">Case study</p>
+<h2 class="rise">Northstar <span class="hl">Fitness</span></h2>
+<div class="case">
+<div class="paper rise d1"><h3>The situation</h3><p style="font-size:37px">Northstar Fitness runs 20 gyms. Each gym keeps members in a spreadsheet with columns for member name, address, plan, monthly fee and up to 12 payment dates. When a member moves gym, a new row is created. Head office wants to know how many members are behind on payments, and its last report double-counted 600 people.</p></div>
+<div class="qs2"><p class="h">Your turn</p>
+<div class="pt rise d1" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">1</p><p class="t" style="font-size:38px">Which anomalies does this design cause?</p></div>
+<div class="pt rise d2" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">2</p><p class="t" style="font-size:38px">Design normalized tables, with their keys.</p></div>
+<div class="pt rise d3" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">3</p><p class="t" style="font-size:38px">Write the SQL to list members behind on payments.</p></div>
+<div class="pt rise d4" style="padding:14px 0"><p class="n" style="font-size:56px;width:44px">4</p><p class="t" style="font-size:38px">What controls would stop double-counting?</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Now for this lecture&#x27;s case study: Northstar Fitness. Here&#x27;s the situation. Northstar Fitness runs 20 gyms. Each gym keeps members in a spreadsheet with columns for member name, address, plan, monthly fee and up to 12 payment dates. When a member moves gym, a new row is created. Head office wants to know how many members are behind on payments, and its last report double-counted 600 people.
+
+There are four questions on screen. First: Which anomalies does this design cause? Second: Design normalized tables, with their keys. Third: Write the SQL to list members behind on payments. Fourth: What controls would stop double-counting?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I&#x27;ll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: this design causes update anomalies, because a member&#x27;s address can be on several rows. It has insert and delete anomalies too, and repeating columns for the twelve payment dates. Question 2: I&#x27;d use five tables. Members, with a member ID. Gyms, with a gym ID. Plans, with the monthly fee. Memberships, linking a member to a gym and a plan. And payments, each linked to a membership. Question 3: your query should compare what each membership owes with what&#x27;s been paid, and list those where the payments are less. Don&#x27;t worry if your SQL isn&#x27;t perfect, as long as you joined memberships to payments and grouped by member. Question 4: double-counting stops when each person has one unique member ID, and moving gym changes the gym on their membership instead of creating a new person. That&#x27;s where the extra 600 people came from: people who moved, counted twice.</aside>
+</section>
+<section id="s31" class=gold data-kind="exam">
+<p class="chip">Exam practice</p>
+<h2>Try it <span class="hl">under exam conditions</span></h2>
+<div class="qs">
+<div class="quiz rise d1"><p class="qn">Q1</p><p class="ask w" style="font-size:42px">Explain the update, insert and delete anomalies, using an example from the revenue cycle.</p><p class="mk">6 marks</p></div>
+<div class="quiz rise d2"><p class="qn">Q2</p><p class="ask w" style="font-size:42px">Distinguish a primary key from a foreign key, and explain referential integrity.</p><p class="mk">5 marks</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s finish the teaching with two exam-style questions. Question 1, for 6 marks: Explain the update, insert and delete anomalies, using an example from the revenue cycle.
+
+Question 2, for 5 marks: Distinguish a primary key from a foreign key, and explain referential integrity.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I&#x27;ll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, take the three anomalies in turn, each with a revenue cycle example. Update: a customer&#x27;s address has to be changed on every sale row. Insert: you can&#x27;t add a new customer until they&#x27;ve made a purchase. Delete: removing a customer&#x27;s only sale removes the customer too. That&#x27;s two marks each, one for the explanation and one for the example. For Question 2, a primary key uniquely identifies each row in its own table. A foreign key is another table&#x27;s primary key, used to link the two. And referential integrity means every foreign key must match a record that exists, so you can&#x27;t have an invoice for a customer who isn&#x27;t there. Adding a quick example, like the customer number on an invoice, makes the answer much clearer.</aside>
+</section>
+<section id="s32" data-kind="take">
+<p class="chip">Wrap-up</p>
+<h2 class="rise">Key <span class="hl">takeaways</span></h2>
+<div class="ogrid">
+<div class="oc rise d0"><p class="n">1</p><p class="t">Databases store each fact once, for everyone</p></div>
+<div class="oc rise d1"><p class="n">2</p><p class="t">Primary keys identify rows; foreign keys link tables</p></div>
+<div class="oc rise d2"><p class="n">3</p><p class="t">REA models resources, events, agents and give-get pairs</p></div>
+<div class="oc rise d3"><p class="n">4</p><p class="t">Normalization removes update, insert and delete anomalies</p></div>
+<div class="oc rise d4"><p class="n">5</p><p class="t">SQL lets accountants and auditors ask the data directly</p></div>
+<div class="oc rise d5"><p class="n">6</p><p class="t">Record in the ERP; analyze in the warehouse</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>Let&#x27;s pull it all together. Here are six ideas to take away from this lecture.
+
+One: Databases store each fact once, for everyone. Two: Primary keys identify rows; foreign keys link tables. Three: REA models resources, events, agents and give-get pairs. Four: Normalization removes update, insert and delete anomalies. Five: SQL lets accountants and auditors ask the data directly. Six: Record in the ERP; analyze in the warehouse.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.</aside>
+</section>
+<section id="s33" data-kind="next">
+<p class="chip">Before next time</p>
+<div class="mt">
+<div class="mt-l">
+<h2 class="rise">Lecture 3 <span class="hl">exercises</span></h2>
+<ol class="how rise d2">
+<li>Scan the code to open the exercise set on the course website.</li>
+<li>Rewatch any microteach the exercises send you back to.</li>
+</ol>
+<p class="next rise d2">Next lecture: ERP fundamentals</p>
+<a class="url" href="https://andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#practice" target="_blank" rel="noopener">andrewprimmer.com/teaching/accounting-information-systems/lecture-03.html#practice</a>
+</div>
+<div class="receipt qr tr drop d2"><img src="qr/L03-33.png" alt="QR code linking to the exercises"><p class="meta">SCAN FOR THE EXERCISES</p><p class="what">7 interactive questions</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · LECTURE 3</p><p class="brand">Accounting Information Systems</p></div>
+<aside>That&#x27;s the end of Lecture 3. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 3 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it&#x27;s Lecture 4: ERP fundamentals. I&#x27;ll see you then.</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; to move &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

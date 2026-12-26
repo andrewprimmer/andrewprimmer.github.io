@@ -1,0 +1,195 @@
+# ACCT 360 Lecture 5: recording script.
+# One block per slide. The course is asynchronous: students watch alone and pause for each
+# microteach and activity. [Short pause] marks where to leave a beat after asking them to pause.
+# Edit freely, then rebuild: python build_lecture_decks.py .. and python build_lecture_pptx.py ..
+
+== Slide 1 · Lecture 5: The ERP landscape in US companies ==
+Hi everyone, and welcome to Lecture 5 of ACCT 360, Accounting Information Systems. I'm Andrew Primmer, and today's topic is the ERP landscape in US companies.
+
+If you read job ads for accountants, you'll see the same names again and again: SAP, Oracle, NetSuite, Dynamics, Workday. They can look like a wall of brand names. By the end of today, you'll know what each one is, what kind of company uses it, and how companies decide between them.
+
+As usual, there are six short microteach videos to watch along the way, and a few activities to try, so have a pen and paper ready.
+
+== Slide 2 · By the end of this lecture you can ==
+By the end of this lecture, you'll be able to do six things. One: describe SAP S/4HANA and its classic modules. Two: compare Oracle Fusion Cloud ERP with Oracle NetSuite. Three: explain the Microsoft Dynamics 365 ERP products. Four: describe Workday's people-first approach. Five: identify common mid-market and small-business systems. Six: explain how companies select an ERP.
+
+Each one matches one of the six microteach videos. So if one of them feels shaky later on, you'll know exactly which video to go back to.
+
+== Slide 3 · Session plan: two hours ==
+Here's the plan. It's the same pattern as always: for each topic, watch the microteach, listen while I take it further, then try the activity.
+
+The six topics are: 5.1, SAP S/4HANA; 5.2, Oracle Fusion Cloud ERP and Oracle NetSuite; 5.3, Microsoft Dynamics 365; 5.4, Workday; 5.5, Mid-market and small-business systems; 5.6, How companies choose an ERP.
+
+There's a break after topic 5.3. At the end there's a case study, two exam-style questions, and a summary. If you do every activity, the whole lecture takes about two hours, so there's no need to do it all in one sitting.
+
+== Slide 4 · Warm-up ==
+Before we start, here's something to get you thinking. If you could learn just one ERP system before graduating, which would it be, and why?
+
+Pause the video now and give yourself two minutes. Write your answer down. There's no wrong answer here. Then press play.
+
+[Short pause]
+
+Welcome back. There's no single right answer, but there is a sensible way to think about it. SAP and Oracle show up a lot in jobs at very large companies. NetSuite and Dynamics are common at mid-sized firms. So the best system for you depends on where you'd like to work. And here's some good news. Once you know one ERP well, the second is much easier, because the underlying cycles are the same.
+
+== Slide 5 · Microteach 5.1: SAP S/4HANA ==
+Now it's time for microteach 5.1, SAP S/4HANA. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 6 · SAP at a glance ==
+SAP was founded in Germany in 1972 by five former IBM engineers. Its typical customers are large, complex, global companies, the kind with factories in several countries and dozens of legal entities. Its current suite is called S/4HANA. The HANA part is an in-memory database, which means it works on data held in memory rather than on disk, so reports that used to run overnight can run in seconds. And the modern interface is called Fiori, which works in a browser or on a phone. You'll still see the older screens in many companies, though. If someone gives you a transaction code to type in, that's classic SAP.
+
+== Slide 7 · Classic SAP modules ==
+SAP people talk in two-letter codes, so it's worth learning these. FI is financial accounting, the general ledger. CO is controlling, which is management accounting. SD is sales and distribution, the revenue cycle. MM is materials management, the expenditure cycle. PP is production planning. And HCM is human capital management. You'll often see FI and CO written together as FICO, because they're so closely linked. One more thing to know. SAP's older system is called ECC, and mainstream maintenance for it ends in 2027. So a lot of companies are moving to S/4HANA right now, and that means work for accountants who understand both.
+
+== Slide 8 · Activity: Read an SAP job ad ==
+Your turn. An ad asks for 'SAP FI/CO with S/4HANA migration experience'. Explain in plain English what the employer wants.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. In plain English, the employer wants someone who knows SAP's financial accounting and controlling modules, and who has helped a company move from the older ECC system to S/4HANA. So they're probably in the middle of that move, or about to start. That tells you something useful for an interview. You could ask how far along the project is, how they're cleaning their data, and who's testing the reports. You'd sound like someone who understands what they're going through.
+
+== Slide 9 · Microteach 5.2: Oracle Fusion Cloud ERP and Oracle NetSuite ==
+Next up is microteach 5.2: Oracle Fusion Cloud ERP and Oracle NetSuite. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 10 · Oracle's two ERPs ==
+Oracle has two different ERP systems, and people often mix them up. Oracle Fusion Cloud ERP is for large enterprises. It's software as a service, updated every quarter, with strong financials and planning, plus procurement, projects and risk management. NetSuite is for small and mid-sized companies, especially those growing fast. It was one of the first cloud ERPs, and it puts ERP, customer management and e-commerce together in one system. Oracle bought NetSuite in 2016. So if somebody says "we use Oracle", your next question should be "which one?", because the two are very different to work with.
+
+== Slide 11 · A growth path ==
+Companies tend to move through stages. A startup runs on spreadsheets and QuickBooks. As it grows, it opens subsidiaries, holds inventory in more than one place, and starts to feel the limits. In the mid-market, it moves to something like NetSuite or Dynamics. And if it becomes large and complex, it may move again, to Fusion or SAP. Not every company goes all the way, and that's fine. The signs that it's time to move are practical ones: the month-end close keeps getting longer, people keep key numbers in private spreadsheets, and consolidating the subsidiaries takes days. The system hasn't broken. The company has outgrown it.
+
+== Slide 12 · Activity: Which Oracle? ==
+Now it's your turn. Recommend Fusion or NetSuite for: a 40-person software startup with three subsidiaries; a global bank. Explain why.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. For the startup, NetSuite. It's quicker to put in, it's priced for smaller firms, and it handles several subsidiaries, which is exactly what QuickBooks struggles with. For the global bank, Fusion, because it needs scale, strong financials, and the risk and planning tools. If you based your answer only on size, take it one step further. The three subsidiaries are the real clue in the startup's case. Forty people is small. Forty people across three legal entities is a consolidation problem.
+
+== Slide 13 · Microteach 5.3: Microsoft Dynamics 365 ==
+Time for the next video: microteach 5.3, Microsoft Dynamics 365. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 14 · Microsoft Dynamics 365 ==
+Microsoft Dynamics 365 is really a family of products. Finance and Supply Chain Management are for larger and international companies. Business Central is for small and mid-sized businesses. The big attraction is that they work closely with Microsoft 365, so people can use Excel, Outlook and Teams, which they already know. And then there's the Power Platform: Power BI for reports, Power Automate for workflows, and Copilot for AI help. For a finance team that lives in Excel, that's appealing. Just remember, as with Oracle, that "Dynamics" isn't precise enough. Always ask which product.
+
+== Slide 15 · Sold through partners ==
+There's something different about how Dynamics is sold. Most customers buy it and put it in through a Microsoft partner, not from Microsoft directly. The partner configures the system, moves the data, and provides training and support. So choosing the right partner matters as much as choosing the right product. A good partner who knows your industry can rescue an average fit. A poor one can ruin a good fit. This matters to you for another reason. Those partners hire accounting graduates, because they need people who can talk to a finance team in its own language. If you like both accounting and technology, that's a career worth knowing about.
+
+== Slide 16 · Activity: Make the case ==
+Time to try it yourself. A 150-person firm already uses Microsoft 365 for everything. Give two reasons for and one against choosing Business Central.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. In favor: staff already know the interface, and it works with the Excel, Outlook and Teams they use every day, so there's less training. And Power BI gives them good reporting at a reasonable cost. Against: they may need add-ons from a partner for anything specific to their industry, or they may outgrow it if they expand fast. Notice that "we already use Microsoft" is a real advantage, but it isn't a requirement. If the system can't do what the business needs, familiar buttons won't help.
+
+== Slide 17 · Break ==
+This is a good place to take a break. Pause the video, stretch your legs, and give yourself ten minutes.
+
+[Short pause]
+
+Welcome back. In the second half, we'll cover Workday; mid-market and small-business systems; and how companies choose an ERP.
+
+== Slide 18 · Microteach 5.4: Workday ==
+Now it's time for microteach 5.4, Workday. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 19 · Workday ==
+Workday was founded in 2005, and it's been cloud-only from its first day, so there's no older version to look after. It started with people: HR, recruiting, payroll and talent. Then it added financials: accounting, procurement and expenses. Its main selling point is one data model, with people and money in the same place. Why does that matter? Because in many organizations, people are the biggest cost. If you hire someone, the salary flows into the budget and the forecast without anybody typing it into a second system. SAP started with the factory. Workday started with the people.
+
+== Slide 20 · Where Workday fits ==
+Workday fits best where people are the main cost, and that's services firms, higher education, healthcare and the public sector. Headcount and budgets have to line up, and there are large numbers of staff who can look after their own details, book leave and see their pay through self-service. Everybody gets the same updates, twice a year. It's a weaker fit where the heart of the business is making and moving things. A manufacturer with complex production and warehouses will usually look elsewhere. So the question to ask isn't "is Workday good?". It's "what is this organization mostly made of, people or products?"
+
+== Slide 21 · Activity: People-first ERP ==
+Your turn. Why might a university choose Workday over SAP? Give three reasons.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Three reasons. First, a university's biggest cost is its people, and that's where Workday is strongest. Second, thousands of staff can use self-service for leave, pay and personal details, which takes work away from HR. Third, a university has no factory, so it doesn't need the manufacturing depth that SAP is known for. You could also mention regular cloud updates, and the fact that many other universities already use it, so there are people to learn from. Reasons that connect to the organization always beat a list of features.
+
+== Slide 22 · Microteach 5.5: Mid-market and small-business systems ==
+Next up is microteach 5.5: Mid-market and small-business systems. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 23 · Smaller-company systems ==
+Most businesses aren't giant corporations, so these names matter too. QuickBooks Online and Xero suit small businesses. They're accounting software rather than ERP, and a lot of accountants and advisers use them with clients every day. Sage Intacct is strong on cloud financials, and it's popular with services firms and nonprofits. Acumatica is a flexible cloud ERP for the mid-market. Epicor suits manufacturing and distribution. And Infor CloudSuite is built for specific industries. You don't have to memorize the table. What matters is the middle column. Each system is best for somebody, and the skill is matching it to the business in front of you.
+
+== Slide 24 · Accounting software versus ERP ==
+So what's the difference between accounting software and ERP? Accounting software records transactions and produces reports. It has a general ledger, receivables and payables, with payroll often added on. It's cheap and quick to set up, but it does little for operations. ERP connects every business process: inventory, production, HR and customers, all in one database. It costs more, and it takes longer. Neither one is better. A two-person firm with an ERP is wasting money. A two-thousand-person firm on accounting software is wasting something more expensive, its people's time. The test is how many departments need to share the same data.
+
+== Slide 25 · Activity: Right-size it ==
+Now it's your turn. Choose a suitable system for each: a two-person design agency; a 300-person food manufacturer; a national nonprofit with grants.
+
+Pause the video now and give yourself about four minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. For the design agency, QuickBooks Online or Xero. Two people don't need an ERP. For the food manufacturer, something like Epicor, Infor, Dynamics or NetSuite. The deciding need here is lot tracking. If there's a food safety problem, they have to know which batch went to which customer. For the nonprofit, Sage Intacct, because it handles fund accounting, keeping each grant's money separate. In all three, you find one need the business can't live without, and you start from there.
+
+== Slide 26 · Microteach 5.6: How companies choose an ERP ==
+Time for the next video: microteach 5.6, How companies choose an ERP. Pause this lecture and watch it now. Scan the QR code with your phone, or click the link on the slide.
+
+When the video reaches its quick check, pause it and answer the question before you watch the reveal. Then come back here, press play, and I'll take the idea further.
+
+== Slide 27 · Selecting an ERP ==
+Choosing an ERP is a process, and it runs in this order. Start with requirements: what must the business be able to do? Then a request for proposal, or RFP, inviting vendors to show how they'd meet them. Then demonstrations, and these should follow a script you write, using your own processes. If you let the vendor choose, you'll see their best features rather than your hardest problems. Then fit-gap analysis: what fits, and what doesn't? Then total cost of ownership, over five to ten years. And finally, select, negotiate and decide. The most common mistake is to start with the demo, fall in love with a screen, and write the requirements afterward to match.
+
+== Slide 28 · Total cost of ownership ==
+The price of the software is only part of the cost. Total cost of ownership also includes implementation, meaning the partner's fees, which are often more than the software itself. Then data, cleaning it and moving it. People, training them and covering their normal jobs while they work on the project. Running costs, like support, hosting and upgrades. And change, redesigning the way work gets done. The one companies forget is backfill. Your best people will be on the project, so someone else has to do their jobs. If you're ever shown a comparison of ERP prices, look for what's missing before you look at the total.
+
+== Slide 29 · Activity: Score the vendors ==
+Time to try it yourself. Build a simple scorecard for choosing an ERP. List five criteria and give each a weight that adds to 100%.
+
+Pause the video now and give yourself about five minutes. When you're ready, press play and I'll go through the answer.
+
+[Short pause]
+
+Welcome back. Here's an example. Functional fit, 30 percent. Total cost, 25. The vendor's long-term stability, 15. Ease of use, 15. And the implementation partner, 15. That adds to a hundred. Your weights can be different, but they should reflect what matters to that company. And set them before you see any demonstrations. If you choose the weights afterward, it's very easy to adjust them, perhaps without noticing, until your favorite wins.
+
+== Slide 30 · Case study: Granite Peak Outdoors ==
+Now for this lecture's case study: Granite Peak Outdoors. Here's the situation. Granite Peak Outdoors sells hiking gear online and through 25 stores, with revenue of $180 million. It runs QuickBooks, a separate inventory system and spreadsheets. It plans to open in Canada next year. The CFO has shortlisted SAP S/4HANA, Oracle NetSuite and Microsoft Dynamics 365 Finance and Supply Chain, with a budget of $1.5 million.
+
+There are four questions on screen. First: What are Granite Peak's key requirements? Second: How does each shortlisted system fit? Third: Which would you recommend, and why? Fourth: What would you check before signing?
+
+Pause the video now and work through them. Give yourself about ten minutes, and write your answers down. Then press play, and I'll go through mine.
+
+[Short pause]
+
+Welcome back. Question 1: the key requirements are retail and online sales in one place, inventory visible across twenty-five stores, Canadian dollars and a second legal entity, and a budget of one and a half million dollars. Question 2: SAP S/4HANA could do all of it, but it's likely to be too expensive and too complex for this company. NetSuite is strong on e-commerce and multiple subsidiaries. Dynamics is strong too, especially if they already rely on Microsoft. Question 3: I'd lean toward NetSuite, because online sales and a new country are exactly what it's built for. Dynamics is defensible, if you gave reasons. Question 4: before signing, talk to similar customers, check the total cost over at least five years, meet the partner's actual team, read the SOC reports, and agree on a plan for moving the data. Remember that one and a half million has to cover all of that, not just the software.
+
+== Slide 31 · Exam practice ==
+Let's finish the teaching with two exam-style questions. Question 1, for 5 marks: Compare Oracle Fusion Cloud ERP with Oracle NetSuite, including the type of company each suits.
+
+Question 2, for 6 marks: Explain fit-gap analysis and total cost of ownership in ERP selection.
+
+Pause the video and answer both as if you were in an exam: no notes, and about fifteen minutes. Then press play, and I'll show you what a good answer looks like.
+
+[Short pause]
+
+Welcome back. For Question 1, compare them point by point. Fusion suits large enterprises, with quarterly updates and strong financials and planning. NetSuite suits small and mid-sized companies growing quickly, combining ERP, customer management and e-commerce, and it's faster to implement. The question asks for the type of company, so say it clearly. For Question 2, fit-gap analysis compares the company's processes with the system's standard features. Each gap has to be closed, by configuring the system, customizing it, or changing the process. Total cost of ownership is everything the system costs over its life: software, implementation, data, training, support and upgrades. Finish with why it matters. The cheapest license isn't always the cheapest system.
+
+== Slide 32 · Key takeaways ==
+Let's pull it all together. Here are six ideas to take away from this lecture.
+
+One: SAP S/4HANA leads in large, complex companies. Two: Oracle offers Fusion for enterprises and NetSuite for growth. Three: Dynamics 365 suits Microsoft-centric firms of all sizes. Four: Workday is the people-first cloud ERP. Five: Smaller firms use QuickBooks, Xero or mid-market ERPs. Six: Choose on requirements, fit-gap and total cost.
+
+If any of these still feels shaky, the microteach video on that topic is the best place to go back to.
+
+== Slide 33 · Before next time ==
+That's the end of Lecture 5. Thanks for working through it with me.
+
+Before you move on, work through the Lecture 5 exercise set on the course website. Scan the code, or use the link on screen. If an exercise sends you back to a microteach, rewatch it.
+
+Next time, it's Lecture 6: Revenue cycle: order to cash. I'll see you then.
