@@ -10,7 +10,7 @@
 ## Microteach videos
 
 - `render.py`: turns a scene file into a 1080×1920 MP4 and a poster image.
-- `scripts/L01.json`: scenes and narration. Only videos that have been re-voiced are here so far (1.1 to 1.5).
+- `scripts/L01.json`: scenes and narration. Only videos that have been re-voiced are here so far (1.1 to 1.6).
 - `voice/<id>/01.flac`, `02.flac` …: the instructor's recording, one clip per narration passage in scene order. A quick check's answer is its own passage. Mono, 24 kHz.
 
 The other videos still use the original synthetic voice.
