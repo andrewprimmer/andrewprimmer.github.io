@@ -506,6 +506,170 @@
      "reveal": "Expenditure. Procure to pay."
     }
    ]
+  },
+  {
+   "id": "1.5",
+   "title": "Who relies on the AIS?",
+   "lecture": "Lecture 1 · Intro to AIS",
+   "scenes": [
+    {
+     "type": "title",
+     "say": "One accounting system, a dozen audiences, and every one of them wants something different."
+    },
+    {
+     "type": "list",
+     "heading": "Internal users",
+     "items": [
+      "Executives → KPIs, strategy",
+      "Managers → budgets, variances",
+      "Operations → orders, stock, schedules",
+      "Internal audit → control evidence"
+     ],
+     "on": 1,
+     "say": "Inside the company, executives want KPIs and strategy reports."
+    },
+    {
+     "type": "list",
+     "heading": "Internal users",
+     "items": [
+      "Executives → KPIs, strategy",
+      "Managers → budgets, variances",
+      "Operations → orders, stock, schedules",
+      "Internal audit → control evidence"
+     ],
+     "on": 2,
+     "say": "Managers want budgets and variance analysis."
+    },
+    {
+     "type": "list",
+     "heading": "Internal users",
+     "items": [
+      "Executives → KPIs, strategy",
+      "Managers → budgets, variances",
+      "Operations → orders, stock, schedules",
+      "Internal audit → control evidence"
+     ],
+     "on": 3,
+     "say": "Operations staff need real-time orders, stock levels and schedules."
+    },
+    {
+     "type": "list",
+     "heading": "Internal users",
+     "items": [
+      "Executives → KPIs, strategy",
+      "Managers → budgets, variances",
+      "Operations → orders, stock, schedules",
+      "Internal audit → control evidence"
+     ],
+     "on": 4,
+     "say": "Internal auditors want evidence that controls work."
+    },
+    {
+     "type": "list",
+     "heading": "External users",
+     "items": [
+      "Investors → financial statements",
+      "Lenders → covenants, cash flow",
+      "SEC & IRS → filings, tax returns",
+      "External auditors → evidence",
+      "Customers & suppliers → invoices, orders"
+     ],
+     "on": 1,
+     "say": "Outside, investors and analysts read the financial statements."
+    },
+    {
+     "type": "list",
+     "heading": "External users",
+     "items": [
+      "Investors → financial statements",
+      "Lenders → covenants, cash flow",
+      "SEC & IRS → filings, tax returns",
+      "External auditors → evidence",
+      "Customers & suppliers → invoices, orders"
+     ],
+     "on": 2,
+     "say": "Lenders check debt covenants and cash flow."
+    },
+    {
+     "type": "list",
+     "heading": "External users",
+     "items": [
+      "Investors → financial statements",
+      "Lenders → covenants, cash flow",
+      "SEC & IRS → filings, tax returns",
+      "External auditors → evidence",
+      "Customers & suppliers → invoices, orders"
+     ],
+     "on": 3,
+     "say": "Regulators like the SEC and the IRS need filings and tax returns."
+    },
+    {
+     "type": "list",
+     "heading": "External users",
+     "items": [
+      "Investors → financial statements",
+      "Lenders → covenants, cash flow",
+      "SEC & IRS → filings, tax returns",
+      "External auditors → evidence",
+      "Customers & suppliers → invoices, orders"
+     ],
+     "on": 4,
+     "say": "External auditors need evidence."
+    },
+    {
+     "type": "list",
+     "heading": "External users",
+     "items": [
+      "Investors → financial statements",
+      "Lenders → covenants, cash flow",
+      "SEC & IRS → filings, tax returns",
+      "External auditors → evidence",
+      "Customers & suppliers → invoices, orders"
+     ],
+     "on": 5,
+     "say": "And customers and suppliers need invoices and orders."
+    },
+    {
+     "type": "key",
+     "big": "One database, many views",
+     "size": 120,
+     "sub": [
+      "Store each transaction once.",
+      "Present it many ways."
+     ],
+     "say": "The trick is that they all draw on the same underlying data. A modern AIS stores each transaction once, then presents it in different views for different users."
+    },
+    {
+     "type": "flow",
+     "heading": "One sale shows up in…",
+     "items": [
+      "Sales manager's dashboard",
+      "Customer's invoice",
+      "Sales tax return",
+      "Revenue line in the 10-K"
+     ],
+     "say": "Take a single sale. It appears on a sales manager's dashboard, on the customer's invoice, in the sales tax return, and eventually inside revenue on the 10-K."
+    },
+    {
+     "type": "recap",
+     "big": "Who needs it?\nWhen?\nIn what form?",
+     "size": 110,
+     "say": "So designing an AIS starts with three questions: who needs this information, when do they need it, and in what form?"
+    },
+    {
+     "type": "quiz",
+     "q": "Who cares most about debt covenant compliance?",
+     "opts": [
+      "Customers",
+      "Lenders",
+      "Warehouse staff",
+      "Marketing team"
+     ],
+     "answer": 1,
+     "say": "Quick check. Who cares most about debt covenant compliance? Pause and pick.",
+     "reveal": "Lenders. Breaking a covenant can let them call in the loan."
+    }
+   ]
   }
  ]
 }
