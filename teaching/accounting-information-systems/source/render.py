@@ -152,15 +152,19 @@ def draw_scene(vid, sc, reveal, state, d, im):
         gap = 24 if t == "list" else 54
         fs = 44 if n <= 6 else 40
         for i, it in enumerate(items):
-            if i >= reveal: break
+            if i >= reveal and "on" not in sc: break
             box = (66, y, W - 66, y + hgt)
+            if "on" in sc and i >= sc["on"]:  # a slot that has not been named yet
+                rr(d, box, (18, 32, 52)); d.ellipse((96, y + hgt / 2 - 26, 148, y + hgt / 2 + 26), fill=(38, 52, 76))
+                d.text((122, y + hgt / 2), str(i + 1), font=F(32, "Bold"), fill=SOFT, anchor="mm")
+                y += hgt + gap; continue
             if t == "flow":
                 rr(d, box, CARD, outline=TEAL, width=4)
                 d.text((W / 2, y + hgt / 2), it, font=F(fs, "SemiBold"), fill=WHITE, anchor="mm")
                 if i < n - 1:
                     cx = W / 2; d.polygon([(cx - 18, y + hgt + 14), (cx + 18, y + hgt + 14), (cx, y + hgt + 40)], fill=GOLD)
             else:
-                rr(d, box, CARD)
+                rr(d, box, CARD, outline=GOLD if sc.get("on") == i + 1 else None, width=4)
                 lab = sc.get("labels", "num")
                 if lab != "none":
                     ch = str(i + 1) if lab == "num" else "ABCDEFGH"[i]
@@ -275,6 +279,7 @@ def draw_scene(vid, sc, reveal, state, d, im):
 
 def n_reveal(sc):
     t = sc["type"]
+    if "on" in sc: return 0  # fixed slots: the scene itself says how many are filled
     if t in ("list", "flow"): return len(sc["items"])
     if t in ("journal", "table", "compare"): return len(sc["rows"])
     if t == "taccount": return max(len(a.get("entries", [])) for a in sc["accounts"])
