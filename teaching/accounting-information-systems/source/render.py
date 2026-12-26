@@ -180,6 +180,22 @@ def draw_scene(vid, sc, reveal, state, d, im):
                     yy = y + hgt / 2 - len(lines) * f2.size * 0.6
                     for ln in lines: d.text((x0, yy), ln, font=f2, fill=WHITE); yy += f2.size * 1.15
             y += hgt + gap
+    elif t == "hub":  # four boxes feeding a center bar; `on` says how many are named so far (5 = the center)
+        on = sc["on"]; bw, bh = 414, 184; xs, ys = (66, 600), (462, 960); my, mh = 726, 154
+        for i, (name, sub) in enumerate(sc["items"]):
+            x, y0 = xs[i % 2], ys[i // 2]; cx = x + bw / 2; shown = i < on
+            rr(d, (x, y0, x + bw, y0 + bh), CARD if shown else (18, 32, 52), outline=(GOLD if on == i + 1 else TEAL) if shown else None, width=4)
+            if shown:
+                d.text((cx, y0 + 62), name, font=F(48, "SemiBold"), fill=WHITE, anchor="mm")
+                d.text((cx, y0 + 126), sub, font=F(36, "Medium"), fill=SOFT, anchor="mm")
+            c = GOLD if shown else DIM; top = i < 2
+            y1, y2 = (y0 + bh + 10, my - 8) if top else (y0 - 10, my + mh + 8); k = 1 if top else -1
+            d.line((cx, y1, cx, y2 - 20 * k), fill=c, width=8)
+            d.polygon([(cx - 18, y2 - 24 * k), (cx + 18, y2 - 24 * k), (cx, y2)], fill=c)
+        lit = on > len(sc["items"])
+        rr(d, (66, my, W - 66, my + mh), GOLD if lit else (18, 32, 52), outline=GOLD, width=4)
+        d.text((W / 2, my + mh / 2), sc["center"], font=F(50, "SemiBold"), fill=NAVY if lit else SOFT, anchor="mm")
+        d.text((W / 2, 1210), sc["note"], font=F(38, "Medium"), fill=SOFT, anchor="mm")
     elif t in ("key", "define", "recap"):
         tag = {"key": "KEY IDEA", "define": "DEFINITION", "recap": "RECAP"}[t]
         tag = sc.get("tag", tag)
