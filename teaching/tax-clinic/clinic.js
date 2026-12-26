@@ -314,7 +314,12 @@ function formHTML() {
   return h;
 }
 
+// lets a course page keep a practice record (see accounting-capstone)
+function tell(n, d) { try { document.dispatchEvent(new CustomEvent('clinic:' + n, { detail: d })); } catch (e) {} }
+var loads = 0, session = Date.now().toString(36);
 function load(c) {
+  var same = state.c === c; if (!same) loads++;
+  tell('load', { id: c.id, same: same });
   state.c = c; state.o = compute(c);
   $('#intake').innerHTML = intakeHTML(c);
   $('#form').innerHTML = formHTML();
@@ -342,6 +347,7 @@ function check() {
   $('#result').innerHTML = '<p class="score"><strong>' + right + ' of ' + total + '</strong> correct.' +
     (right === total ? ' Clean return: this one is ready for quality review.' : ' Lines marked ✗ need another look; the worked solution walks through each one.') + '</p>';
   try { var k = 'clinic2026-' + state.c.id; if (state.c.id !== 'random' && right === total) localStorage.setItem(k, '1'); markDone(); } catch (e) {}
+  tell('check', { id: state.c.id, key: session + '-' + loads, name: state.c.name, right: right, total: total });
 }
 
 function row(label, val, note) { return '<tr><td>' + label + (note ? '<span class="why">' + note + '</span>' : '') + '</td><td class="n">' + val + '</td></tr>'; }
@@ -415,7 +421,7 @@ function init() {
   $('#btn-check').onclick = check;
   $('#btn-sol').onclick = function () {
     var s = $('#solution');
-    if (s.hidden) { s.innerHTML = solution(); s.hidden = false; this.textContent = 'Hide worked solution'; }
+    if (s.hidden) { tell('solution', { id: state.c.id }); s.innerHTML = solution(); s.hidden = false; this.textContent = 'Hide worked solution'; }
     else { s.hidden = true; this.textContent = 'Show worked solution'; }
   };
   $('#btn-clear').onclick = function () { load(state.c.id === 'random' ? state.c : state.c); };
