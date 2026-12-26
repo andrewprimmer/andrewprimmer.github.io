@@ -7,6 +7,7 @@ H = os.path.dirname(os.path.abspath(__file__)); O = os.path.dirname(H); sys.path
 from cases import CASES
 from weeks import WEEKS
 from exam import AREAS, Q
+from build_decks import DECKS, DAYS, slug, build as build_deck
 
 SUB = [('index.html', 'Course'), ('tax-clinic.html', 'Tax clinic'), ('research.html', 'Research'), ('cases.html', 'Cases'), ('portfolio.html', 'Portfolio'), ('exam.html', 'Senior exam'), ('rubrics.html', 'Rubrics'), ('syllabus.html', 'Syllabus')]
 
@@ -69,6 +70,8 @@ def page(fn, title, h1, lede, body, desc, wide=False, head='', scripts='', sub=N
     open(os.path.join(O, fn), 'w', encoding='utf8', newline='\n').write(s)
 
 def sec(h, b, id=''): return f'<section class="page-section"{f" id={chr(34)}{id}{chr(34)} style={chr(34)}scroll-margin-top:16px{chr(34)}" if id else ""}><h2 class="section-heading">{h}</h2>{b}</section>\n'
+def deck_list(ds):
+    return '<ol class="lesson-index">' + ''.join(f'<li><a href="class-slides/{slug(d["w"], d["c"])}"><span class="li-num">W{d["w"]}</span><span><span class="li-title">{d["title"]}</span><span class="li-case">{DAYS[d["c"]][0]}. {d["sub"]}</span></span><span class="li-done">Slides</span></a></li>' for d in ds) + '</ol>'
 def ol(xs): return '<ol class="steps">' + ''.join(f'<li>{x}</li>' for x in xs) + '</ol>'
 def ul(xs): return '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
 def table(head, rows, last=False, cls=''):
@@ -96,6 +99,7 @@ page('index.html', 'ACCT 445 Accounting Capstone', 'ACCT 445 Accounting Capstone
  + sec('What you will do', table(['Component', 'Points'], WT, True))
  + sec('Interactive tools', ul(['<a href="tax-clinic.html#practice">Practice tax returns</a>, with a printable record', '<a href="tax-clinic.html#journal">Clinic journal</a>', '<a href="research.html#proposal">Research proposal</a> and <a href="research.html#bibliography">annotated bibliography</a>', '<a href="cases.html">Case workspaces</a> for five original cases', '<a href="portfolio.html">Portfolio builder</a>, which tracks the program objectives you have covered', f'<a href="exam.html">Senior exam practice</a>, with {len(Q)} questions in {len(AREAS)} areas']) + PRIV)
  + sec('Weekly modules', '<p>Work is due on the Monday after each week. Your instructor will post the dates for your semester, including breaks.</p>' + wk, 'weeks')
+ + sec('Class slides', '<p>One slide deck for each class. Use the arrow keys or click to move, N for notes and F for full screen.</p>' + deck_list(DECKS), 'class-slides')
  + '<section class="page-section"><p style="color:var(--muted);font-size:.95rem">The five components follow the ACCT 445 course at Southwest Minnesota State University. The cases, weekly notes and tools were written for this site, and the companies and people in them are fictional. Corrections welcome at <a href="mailto:a.primmer@aston.ac.uk">a.primmer@aston.ac.uk</a>.</p></section>',
  'An accounting capstone course in 15 weekly modules: a VITA tax clinic with interactive practice returns, five original cases, a research project, a learning portfolio and senior exam practice.')
 
@@ -105,6 +109,7 @@ for i, (t, s, learn, todo, disc, due) in enumerate(WEEKS, 1):
     nxt = f'<a href="week-{i+1:02d}.html">Week {i+1} &rarr;</a>' if i < 15 else '<span></span>'
     page(f'week-{i:02d}.html', f'Week {i}: {t} &middot; ACCT 445', t, f'Week {i}. {s}',
       f'<section class="page-section">{learn}</section>'
+      + sec('Class slides', '<p>Use the arrow keys or click to move, N for notes and F for full screen.</p>' + deck_list([d for d in DECKS if d['w'] == i]), 'slides')
       + sec('This week', f'<ul class="check" data-week="{i}">' + ''.join(f'<li><label><input type="checkbox"><span>{x}</span></label></li>' for x in todo) + '</ul>')
       + sec('Discuss', f'<p>{disc}</p><p>Post by Thursday and reply to two classmates by Sunday. If you attend live, we will start here.</p>')
       + f'<div class="due"><p><b>Due Monday</b></p>{ul(due)}</div>'
@@ -204,3 +209,8 @@ page('syllabus.html', 'Syllabus &middot; ACCT 445', 'Syllabus', 'ACCT 445 Accoun
 
 open(os.path.join(O, 'exam-bank.js'), 'w', encoding='utf8', newline='\n').write('/* Built by source/build.py. First option is the answer; the page shuffles them. */\nwindow.CAP_EXAM=' + json.dumps({'areas': AREAS, 'q': [dict(a=a, q=q, o=o, w=w) for a, q, o, w in Q]}, ensure_ascii=False) + ';\n')
 print('built', len([f for f in os.listdir(O) if f.endswith('.html')]), 'pages')
+
+# ------------------------------------------------------------ class slide decks
+os.makedirs(os.path.join(O, 'class-slides'), exist_ok=True)
+for i, d in enumerate(DECKS): build_deck(i, d)
+print(len(DECKS), 'slide decks')
