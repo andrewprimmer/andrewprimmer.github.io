@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Work-Through 2B: Read it, find the gap &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Work-Through 2B: Read it, find the gap. Read a document flowchart, find where shipments go unbilled, and work out what it cost. A slide-by-slide worked example for ACCT 360 Accounting Information Systems, Lecture 2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* Added for 1B and 1C */
+.stamp.wide { width: 270px; font-size: 28px; padding: 4px 12px; }
+.slips.three { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.slips.three .receipt { padding: 26px 30px 30px; gap: 8px; }
+.slips.three .who { font-weight: 900; font-size: 44px; line-height: 1.05; margin: 0; color: var(--brown); }
+.slips.three .what { font-size: 30px; }
+.strips.roomy { gap: 44px; flex: 1; justify-content: center; }
+.strips.roomy .receipt { padding: 24px 28px; }
+.side.plain { background: rgba(58,24,7,0.10); border: 5px solid var(--brown); }
+.side.plain .lbl { color: var(--brown); }
+.side.plain .big { color: var(--brown); }
+.side .sm { font-size: 30px; line-height: 1.35; margin: 0; }
+.move .n.acr { font-size: 130px; }
+.move .n.let { font-size: 200px; }
+.foot-note { font-size: 28px; line-height: 1.35; margin: 0; color: var(--soft); border-left: 6px solid var(--gold); padding-left: 22px; }
+section.gold .foot-note { color: var(--ink); border-left-color: var(--brown); }
+.trio { display: flex; gap: 36px; align-items: stretch; }
+.trio .box { flex: 1; background: var(--brown); padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; }
+.trio .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.trio .v { font-weight: 900; font-size: 120px; line-height: 0.95; color: var(--cream); margin: 0; }
+.trio .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.eq { display: flex; align-items: baseline; gap: 32px; }
+.eq .big { font-weight: 900; font-size: 140px; line-height: 0.9; color: var(--brown); margin: 0; }
+.eq .t { font-size: 34px; line-height: 1.3; color: var(--ink); margin: 0; width: 900px; }
+.ledger.wide td { font-size: 26px; vertical-align: top; padding: 10px 18px; }
+.ledger.wide td:first-child { font-weight: 900; color: var(--brown); }
+.strip .receipt .meta.wide-meta { width: 200px; }
+.ledger.wide td { font-size: 30px; padding: 18px 20px; }
+.ledger.wide th { font-size: 26px; padding: 14px 20px; }
+.side .sm { font-size: 36px; line-height: 1.35; }
+
+/* Added for Week 2 */
+.chain { display: flex; align-items: center; gap: 22px; flex: 1; }
+.chain .lk { flex: 1; background: var(--brown); padding: 30px 30px 34px; display: flex; flex-direction: column; gap: 10px; }
+.chain .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin: 0; }
+.chain .v { font-weight: 900; font-size: 76px; line-height: 0.95; color: var(--cream); margin: 0; }
+.chain .s { font-size: 26px; line-height: 1.3; color: var(--soft); margin: 0; }
+.arw { width: 40px; height: 12px; background: var(--brown); flex: none; position: relative; margin-right: 14px; }
+.arw::after { content: ""; position: absolute; right: -18px; top: -14px; border-left: 22px solid var(--brown); border-top: 20px solid transparent; border-bottom: 20px solid transparent; }
+.rl.head { border-bottom: none; padding-top: 12px; }
+.rl.head p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); }
+.report.tight .paper { padding: 24px 36px; }
+.report.tight .rl { padding: 3px 0; }
+.report.tight .rl p { font-size: 26px; }
+.report.tight .rl.tot { margin-top: 2px; padding-top: 6px; }
+.report.tight .rl.tot p { font-size: 28px; }
+.report .side-note { flex: 0.8; display: flex; flex-direction: column; gap: 22px; justify-content: center; }
+.side-note .body b { color: var(--gold); }
+.op { font-weight: 900; font-size: 110px; line-height: 1; color: var(--brown); margin: 0; align-self: center; }
+.ledger td.note { color: #6F5E52; font-style: italic; font-size: 24px; }
+.stamp.wide.xl { width: 330px; }
+.recap { width: 1664px; }
+.report.big { flex: 1; align-items: center; }
+.report.big .paper { padding: 40px 52px; gap: 6px; }
+.report.big h3 { font-size: 34px; margin-bottom: 16px; }
+.report.big .rl { padding: 12px 0; }
+.report.big .rl p { font-size: 36px; }
+.report.big .rl.tot p { font-size: 42px; }
+.report.big .side-note .body { font-size: 36px; }
+.chain .lk { padding: 40px 32px 46px; gap: 14px; }
+
+/* Added for Week 3 */
+.ledger .c { text-align: center; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger td.cr { padding-left: 70px; }
+.ledger tr.gap td { border-bottom: 4px solid #CDBE95; }
+.ledger.tall td { font-size: 30px; padding: 12px 18px; }
+.ledger.compact td { font-size: 26px; padding: 5px 18px; }
+.taccts { display: flex; gap: 48px; flex: 1; align-items: center; }
+.tacct { flex: 1; background: var(--paper); padding: 28px 36px 32px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.tacct h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); text-align: center; margin: 0 0 10px; }
+.tacct .cols { display: flex; border-top: 5px solid var(--brown); }
+.tacct .col { flex: 1; padding: 10px 20px 0; display: flex; flex-direction: column; gap: 6px; }
+.tacct .col + .col { border-left: 5px solid var(--brown); }
+.tacct .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; color: var(--rust); margin: 0; }
+.tacct .row { display: flex; justify-content: space-between; font-size: 32px; margin: 0; color: var(--ink); }
+.tacct .row.bal { border-top: 3px solid var(--brown); padding-top: 6px; font-weight: 900; color: var(--brown); }
+.tacct .row .n { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.tacct .row .w { color: #6F5E52; font-size: 26px; align-self: center; }
+.dea { display: flex; gap: 60px; flex: 1; align-items: center; }
+.dea .half { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.dea .big { font-weight: 900; font-size: 220px; line-height: 0.85; letter-spacing: 0.04em; color: var(--brown); margin: 0; }
+.dea .lab { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); margin: 0; }
+.dea .lst { font-size: 34px; line-height: 1.4; color: var(--ink); margin: 0; }
+.ledger.compact td { font-size: 26px; padding: 3px 18px; }
+.ledger.compact th { padding: 6px 18px; }
+.ledger.compact .tot td { font-size: 28px; padding-top: 6px; }
+
+/* Added for Week 4 */
+.grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; align-content: center; }
+.grid4 .cell { background: var(--brown); padding: 30px 40px 34px; display: flex; flex-direction: column; gap: 8px; }
+.grid4 .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.grid4 .t { font-weight: 900; font-size: 56px; line-height: 1; color: var(--cream); margin: 0; }
+.grid4 .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.tbpair { display: flex; gap: 40px; align-items: flex-start; flex: 1; }
+.tbpair .paper { flex: 1; }
+.ledger.mid td { font-size: 28px; padding: 8px 18px; }
+.ledger.mid th { font-size: 24px; padding: 8px 18px; }
+.grid4 { grid-auto-rows: 1fr; align-content: stretch; margin-top: 12px; }
+.grid4 .cell { padding: 40px 48px; justify-content: center; gap: 14px; }
+.grid4 .k { font-size: 26px; }
+.grid4 .t { font-size: 72px; }
+.grid4 .s { font-size: 34px; }
+.ledger.xl td { font-size: 34px; padding: 30px 24px; }
+.ledger.xl th { font-size: 26px; padding: 16px 24px; }
+.report.big.snug .paper { padding: 28px 48px; }
+.report.big.snug h3 { margin-bottom: 6px; }
+.report.big.snug .rl { padding: 6px 0; }
+.report.big.snug .rl p { font-size: 32px; }
+.report.big.snug .rl.tot p { font-size: 38px; }
+
+/* Added for Week 5 */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: 1fr; gap: 20px; flex: 1; margin-top: 8px; }
+.steps .st { background: var(--brown); padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
+.steps .st .n { font-weight: 900; font-size: 64px; line-height: 0.9; color: var(--gold); margin: 0; }
+.steps .st .t { font-weight: 900; font-size: 30px; line-height: 1.1; color: var(--cream); margin: 0; }
+.steps .st .s { font-size: 24px; line-height: 1.3; color: var(--soft); margin: 0; }
+.steps .st.wk { background: var(--deep); outline: 3px solid var(--gold); }
+.ledger.ws td { font-size: 24px; padding: 8px 10px; }
+.ledger.ws th { font-size: 24px; padding: 8px 10px; text-align: right; }
+.ledger.ws th.grp { text-align: center; border-left: 3px solid #CDBE95; }
+.ledger.ws td.gl { border-left: 3px solid #CDBE95; }
+.ledger.ws td.hi { background: #F3E7C2; font-weight: 700; }
+.steps .st .t { font-size: 34px; }
+.steps .st .s { font-size: 26px; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+/* Added for ACCT 360 */
+.wt-sub{font-size:40px;font-family:'Roboto Slab',Georgia,serif;font-weight:700;color:#D9C48A}
+.wt-line{font-size:34px;margin-top:6px} .wt-line b{color:#D9C48A} section.gold .wt-line b{color:var(--brown)}
+.receipt .amt{overflow-wrap:break-word}
+.ledger td b{color:var(--rust);font-weight:900} .ledger .tot td{color:var(--brown)}
+.ledger .rv{display:inline-block;color:var(--teal);font-weight:700}
+.wt-pair .paper h3{font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:30px;color:var(--brown);margin:0 0 12px;text-transform:uppercase;letter-spacing:.04em}
+.wt-pair{flex:none}
+.wt-six{grid-template-columns:repeat(3,1fr)} .wt-six .t{font-size:50px} .wt-six .s{font-size:29px} .wt-six .cell{padding:30px 34px}
+.wt-grid .cell{padding:26px 40px} .wt-grid .t{font-size:56px} .wt-grid .s{font-size:32px} .wt-six.wt-grid .t{font-size:46px} .wt-six.wt-grid .s{font-size:29px}
+.wt-trio{flex:1;align-items:center} .wt-trio .s{font-size:32px} .wt-trio .box{padding:44px 44px 50px;gap:16px;align-self:stretch;justify-content:center}
+.wt-sort{flex:1;justify-content:center;gap:24px} .wt-sort .receipt{width:760px;padding:18px 24px;align-items:center} .wt-sort .stamp.wide{color:var(--gold-hi);border-color:var(--gold-hi);width:290px;font-size:27px} .wt-sort .why{font-size:29px}
+.wt-code{font:700 34px/1.5 Consolas,'Courier New',monospace;margin:0;color:var(--ink);white-space:pre} .wt-code b{color:var(--rust)}
+.wt-memo{display:flex;flex-direction:column;gap:14px;padding:36px 52px} .wt-memo p{font-size:32px;line-height:1.4;margin:0;color:var(--ink)} .wt-memo p.hd{font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:28px;color:var(--rust)} .wt-memo b{color:var(--rust)}
+.wt-dia{padding:28px 40px} .wt-dia svg{display:block;max-width:100%}
+.fragment.nz,.wt-line.fragment{transform:none}
+.chain .s{font-size:29px}
+
+.ledger.wtfit td{font-size:var(--rf);padding:var(--rp) 18px;line-height:1.3} .ledger.wtfit td.cr{padding-left:70px} .ledger.wtfit .tot td{font-size:calc(var(--rf) + 2px)}
+.wt-sort .stamp.wide{white-space:nowrap;width:310px} .wt-snug{gap:16px} .wt-snug .receipt{padding:10px 24px} .wt-snug .why{font-size:28px}
+.vs,.wt-trio,.wt-grid{margin-top:12px!important} .vs .side{justify-content:center;gap:24px} .chain{min-width:0} .chain .lk{align-self:stretch;margin:70px 0;justify-content:center} .chain .lk{min-width:0;padding-left:26px;padding-right:22px}
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="./#lecture-2">&larr; Work-throughs</a>
+  <span class="wt-title">2B &middot; Read it, find the gap</span>
+  <span class="wt-count" aria-live="polite">1 / 8</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="s1-cover">
+<p class="chip rise">ACCT 360 · Lecture 2 · Work-Through 2B</p>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="width:1060px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h1 class="rise d1">Find the <span class="hl">gap</span></h1>
+<p class="body rise d2 wt-sub">Reading a document flowchart.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:flex-end">
+<div class="receipt tl drop d2" style="width:470px"><p class="meta">SHIPPED</p><p class="amt">20 orders</p></div>
+<div class="receipt tr drop d3" style="width:470px;margin-right:60px"><p class="meta">INVOICED</p><p class="amt">18 orders</p></div>
+</div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[0:00] Welcome back. This is work-through 2B.
+
+Last week Kestrel shipped 20 orders and sent 18 invoices. Two customers got their goods and never got a bill. Nobody stole anything. The process has a gap in it.
+
+Today we read a document flowchart, find the gap, and work out what it cost. This goes with microteaches 2.2, 2.3 and 2.5.</aside>
+</section>
+<section id="s2-plan">
+<p class="chip">The game plan</p>
+<h2>Symbols, story, <span class="hl">gap</span></h2>
+<div class="moves">
+<div class="move rise d0"><p class="n">1</p><p class="verb">Symbols</p><p class="txt">Know the shapes.</p><p class="ref">Microteach 2.2</p></div>
+<div class="move rise d1"><p class="n">2</p><p class="verb">Story</p><p class="txt">Follow each document.</p><p class="ref">Microteach 2.3</p></div>
+<div class="move rise d2"><p class="n">3</p><p class="verb">Gap</p><p class="txt">Where could it go wrong?</p><p class="ref">Microteaches 2.3, 2.5</p></div>
+</div>
+<p class="pause rise d3">SEE “PAUSE + TRY”? STOP THE VIDEO AND HAVE A GO</p>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">SMSU</p></div>
+<aside>[0:30] Three moves.
+
+First, the symbols. A flowchart uses a standard set of shapes, so anybody can read it.
+
+Second, the story. We follow each document from the place it's born to the place it ends up.
+
+Third, the gap. We look for the point where something could get lost, and then we fix it.</aside>
+</section>
+<section id="s3-diagram">
+<p class="chip">Step 1 · Symbols</p>
+<h2>Name the <span class="hl">shape</span></h2>
+<p class="pause">PAUSE + TRY IT</p>
+<div class="paper rise wt-dia"><svg viewBox="0 0 1584 380" width="1584" height="380" role="img" aria-label="Five flowchart shapes: document, manual operation, computer process, decision and paper file." font-family="Titillium Web, Arial, sans-serif"><defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A4A12"/></marker></defs>
+<path d="M40.0 45.0H260.0V163.0C205.0 141.0,150 169.0,122.5 177.0S50.0 181.0,40.0 167.0Z" fill="#fff" stroke="#3A1807" stroke-width="4"/><text x="150" y="102" font-size="26" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle"></text><path d="M370.0 45.0H590.0L560.0 175.0H400.0Z" fill="#F3E7C2" stroke="#3A1807" stroke-width="4"/><text x="480" y="110" font-size="26" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle"></text><rect x="690.0" y="45.0" width="220" height="130" rx="34" fill="#3A1807" stroke="#3A1807" stroke-width="4"/><text x="800" y="110" font-size="26" font-weight="700" fill="#F6EFDF" text-anchor="middle" dominant-baseline="middle"></text><path d="M1110 35.0L1210.0 110L1110 185.0L1010.0 110Z" fill="#BCAA71" stroke="#3A1807" stroke-width="4"/><text x="1110" y="110" font-size="26" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle"></text><path d="M1320.0 40.0H1520.0L1420 180.0Z" fill="#F3E7C2" stroke="#3A1807" stroke-width="4"/><text x="1420" y="85" font-size="26" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle"></text><text x="150" y="215" font-size="34" font-weight="900" fill="#9A4A12" text-anchor="middle" dominant-baseline="middle">1</text><text x="480" y="215" font-size="34" font-weight="900" fill="#9A4A12" text-anchor="middle" dominant-baseline="middle">2</text><text x="800" y="215" font-size="34" font-weight="900" fill="#9A4A12" text-anchor="middle" dominant-baseline="middle">3</text><text x="1110" y="215" font-size="34" font-weight="900" fill="#9A4A12" text-anchor="middle" dominant-baseline="middle">4</text><text x="1420" y="215" font-size="34" font-weight="900" fill="#9A4A12" text-anchor="middle" dominant-baseline="middle">5</text><g class="fragment nz"><text x="150" y="275" font-size="28" font-weight="900" fill="#2F5C5B" text-anchor="middle" dominant-baseline="middle">Document</text><text x="150" y="335" font-size="23" font-weight="900" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">order, invoice</text></g><g class="fragment nz"><text x="480" y="275" font-size="28" font-weight="900" fill="#2F5C5B" text-anchor="middle" dominant-baseline="middle">Manual operation</text><text x="480" y="335" font-size="23" font-weight="900" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">done by hand</text></g><g class="fragment nz"><text x="800" y="275" font-size="28" font-weight="900" fill="#2F5C5B" text-anchor="middle" dominant-baseline="middle">Computer process</text><text x="800" y="335" font-size="23" font-weight="900" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">done by the system</text></g><g class="fragment nz"><text x="1110" y="275" font-size="28" font-weight="900" fill="#2F5C5B" text-anchor="middle" dominant-baseline="middle">Decision</text><text x="1110" y="335" font-size="23" font-weight="900" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">yes or no</text></g><g class="fragment nz"><text x="1420" y="275" font-size="28" font-weight="900" fill="#2F5C5B" text-anchor="middle" dominant-baseline="middle">Paper file</text><text x="1420" y="321" font-size="23" font-weight="900" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">stored by number,</text><text x="1420" y="349" font-size="23" font-weight="900" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">date or name</text></g>
+</svg></div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">SMSU</p></div>
+<aside>[0:55] Step one. Here are five shapes. Pause, and name each one.
+
+[Pause, then click to reveal each answer.]
+
+One, the page with a wavy bottom edge, is a document. An order, an invoice, a packing slip.
+
+Two, the shape that's wider at the top, is a manual operation. A person does it by hand.
+
+Three, the computer process. Textbooks draw it as a plain rectangle. I've rounded the corners here so it stands out.
+
+Four, the diamond, is a decision. Yes or no.
+
+Five, the triangle pointing down, is a paper file, where documents are stored.
+
+The one to watch is number two. Every time you see a manual operation, ask what happens on the day that person is busy, or away.</aside>
+</section>
+<section id="s4-diagram">
+<p class="chip">Step 2 · Story</p>
+<h2>Follow the <span class="hl">packing slip</span></h2>
+<p class="pause">PAUSE + TRY IT</p>
+<div class="paper rise wt-dia"><svg viewBox="0 0 1584 470" width="1584" height="470" role="img" aria-label="Flowchart with three lanes. Sales enters the order. The warehouse picks, packs and fills in a packing slip, files it, and walks copies to billing on Friday. Billing prepares the invoice." font-family="Titillium Web, Arial, sans-serif"><defs><marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A4A12"/></marker></defs>
+<rect x="2" y="2" width="1580" height="150" fill="none" stroke="#CDBE95" stroke-width="3"/><rect x="2" y="2" width="150" height="150" fill="#EFE4C6"/><text x="77" y="77" font-size="24" font-weight="900" fill="#3A1807" text-anchor="middle" dominant-baseline="middle">Sales</text><rect x="2" y="152" width="1580" height="170" fill="none" stroke="#CDBE95" stroke-width="3"/><rect x="2" y="152" width="150" height="170" fill="#EFE4C6"/><text x="77" y="237" font-size="24" font-weight="900" fill="#3A1807" text-anchor="middle" dominant-baseline="middle">Warehouse</text><rect x="2" y="322" width="1580" height="146" fill="none" stroke="#CDBE95" stroke-width="3"/><rect x="2" y="322" width="150" height="146" fill="#EFE4C6"/><text x="77" y="395" font-size="24" font-weight="900" fill="#3A1807" text-anchor="middle" dominant-baseline="middle">Billing</text><path d="M195.0 28.0H365.0V112.0C322.5 90.0,280 118.0,258.75 126.0S205.0 130.0,195.0 116.0Z" fill="#fff" stroke="#3A1807" stroke-width="4"/><text x="280" y="54" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">Sales</text><text x="280" y="82" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">order</text><rect x="440.0" y="30.0" width="200" height="92" rx="34" fill="#3A1807" stroke="#3A1807" stroke-width="4"/><text x="540" y="62" font-size="24" font-weight="700" fill="#F6EFDF" text-anchor="middle" dominant-baseline="middle">Enter</text><text x="540" y="90" font-size="24" font-weight="700" fill="#F6EFDF" text-anchor="middle" dominant-baseline="middle">order</text><path d="M367 70L438 70" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/><path d="M440.0 190.0H640.0L610.0 286.0H470.0Z" fill="#F3E7C2" stroke="#3A1807" stroke-width="4"/><text x="540" y="224" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">Pick and</text><text x="540" y="252" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">pack</text><path d="M540 124L540 186" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/><path d="M720.0 188.0H900.0V276.0C855.0 254.0,810 282.0,787.5 290.0S730.0 294.0,720.0 280.0Z" fill="#fff" stroke="#3A1807" stroke-width="4"/><text x="810" y="216" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">Packing</text><text x="810" y="244" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">slip</text><path d="M628 238L716 238" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/><path d="M1000.0 188.0H1180.0L1090 288.0Z" fill="#F3E7C2" stroke="#3A1807" stroke-width="4"/><text x="1090" y="220" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">File</text><path d="M902 238L1010 238" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/><path d="M680.0 350.0H940.0L910.0 442.0H710.0Z" fill="#F3E7C2" stroke="#3A1807" stroke-width="4"/><text x="810" y="382" font-size="23" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">Copies walked</text><text x="810" y="410" font-size="23" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">over on Friday</text><path d="M810 294L810 346" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/><rect x="1060.0" y="350.0" width="180" height="92" rx="34" fill="#3A1807" stroke="#3A1807" stroke-width="4"/><text x="1150" y="382" font-size="24" font-weight="700" fill="#F6EFDF" text-anchor="middle" dominant-baseline="middle">Prepare</text><text x="1150" y="410" font-size="24" font-weight="700" fill="#F6EFDF" text-anchor="middle" dominant-baseline="middle">invoice</text><path d="M928 396L1056 396" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/><path d="M1345.0 348.0H1515.0V432.0C1472.5 410.0,1430 438.0,1408.75 446.0S1355.0 450.0,1345.0 436.0Z" fill="#fff" stroke="#3A1807" stroke-width="4"/><text x="1430" y="388" font-size="24" font-weight="700" fill="#2A211D" text-anchor="middle" dominant-baseline="middle">Invoice</text><path d="M1242 396L1341 396" fill="none" stroke="#9A4A12" stroke-width="5" marker-end="url(#ah3)"/>
+</svg></div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">SMSU</p></div>
+<aside>[1:50] Step two. Here's the process. Three lanes, one for each department. Read it with me.
+
+Sales receives an order and enters it in the system. The warehouse picks and packs the goods by hand, and fills in a packing slip. The slip gets filed in the warehouse. Then on Friday afternoon, somebody gathers up copies of the week's slips and walks them over to billing. Billing uses those copies to prepare the invoices.
+
+Pause here and ask yourself one question at every step. What if this didn't happen? Where would that go unnoticed?
+
+[Pause.]
+
+It's the Friday walk. If a slip is stuck to another one, or left in a truck, or handed in after somebody's gone home, billing never finds out. And billing can't miss a slip it's never heard of.</aside>
+</section>
+<section id="s5-table">
+<p class="chip">Step 3 · Gap</p>
+<h2>What did the gap <span class="hl">cost</span>?</h2>
+<p class="pause">PAUSE + TRY IT</p>
+<div class="paper rise">
+<table class="ledger wtfit" style="--rf:31px;--rp:9px">
+<tr><th>Packing slip</th><th>What we find</th><th class="r">Value</th></tr>
+<tr><td>812 to 831</td><td>20 slips used last week</td><td class="r"></td></tr>
+<tr><td>18 of them</td><td>Matched to an invoice</td><td class="r"></td></tr>
+<tr><td>817</td><td>No invoice: 4 Aero Road Bikes at $1,149</td><td class="r"><span class="fragment rv">$4,596</span></td></tr>
+<tr><td>826</td><td>No invoice: 20 Summit Helmets at $59</td><td class="r"><span class="fragment rv">$1,180</span></td></tr>
+<tr class="tot"><td>Shipped, never billed</td><td></td><td class="r"><span class="fragment rv">$5,776</span></td></tr>
+</table>
+</div>
+<p class="body wt-line fragment">We only found it because the slips were <b>prenumbered</b>.</p>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">SMSU</p></div>
+<aside>[2:50] Step three. The slips are numbered, so we can count them. Last week used numbers 812 to 831. That's 20 slips. Be careful with that: 831 minus 812 is 19, but you have to count both ends.
+
+18 of them have an invoice. Two don't: numbers 817 and 826. Work out what they're worth. Pause and try.
+
+[Pause, then click to reveal each answer.]
+
+Slip 817 was 4 road bikes at $1,149, which is $4,596. Slip 826 was 20 helmets at $59, which is $1,180.
+
+Together, $5,776 of goods went out of the door and nobody asked for the money. And that's one week.
+
+Notice we only found it because the slips were numbered. Prenumbered documents, and somebody checking the sequence, are one of the oldest controls there is.</aside>
+</section>
+<section id="s6-grid" class="gold">
+<p class="chip">Step 3 · Gap</p>
+<h2>Four ways to <span class="hl">close the gap</span></h2>
+<div class="grid4 wt-grid">
+<div class="cell"><p class="k">FIX 1</p><p class="t">Check the sequence</p><p class="s">Billing looks for missing slip numbers every day, not every week.</p></div>
+<div class="cell"><p class="k">FIX 2</p><p class="t">Let the shipment bill itself</p><p class="s">The warehouse scans the order out, and the system creates the invoice.</p></div>
+<div class="cell"><p class="k">FIX 3</p><p class="t">Use a turnaround document</p><p class="s">Print the packing slip from the order with a barcode, so it comes back ready to scan.</p></div>
+<div class="cell"><p class="k">FIX 4</p><p class="t">Report the exceptions</p><p class="s">A daily list of anything shipped but not billed.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">SMSU</p></div>
+<aside>[4:05] So how do we close it? Here are four options.
+
+Fix one is cheap: billing checks the number sequence every day.
+
+Fix two is better. When the warehouse scans an order out, the system creates the invoice by itself. There's no Friday walk to forget.
+
+Fix three helps fix two. Print the packing slip from the sales order with a barcode on it. That's a turnaround document: it's produced by the system, it goes out, and it comes back in as input. Nobody has to key anything in twice.
+
+And fix four is the safety net. A daily report of everything that's been shipped but not billed. On a good day it's empty.
+
+If I could only have two, I'd take two and four: stop it happening, and find out quickly if it happens anyway.</aside>
+</section>
+<section id="s7-check" class="gold">
+<p class="chip">Your turn</p>
+<h2>Three quick ones. <span class="hl">Pause + try.</span></h2>
+<div class="qs">
+<div class="quiz"><p class="qn">1</p><p class="ask">Slips 101 to 125 were used. How many invoices should there be?</p><p class="ans fragment">25. Count both ends.</p></div>
+<div class="quiz"><p class="qn">2</p><p class="ask">Your electricity bill has a payment stub that you tear off and send back. What kind of document is the stub?</p><p class="ans fragment">A turnaround document.</p></div>
+<div class="quiz"><p class="qn">3</p><p class="ask">Which is safer: the driver phones billing, or the scanner creates the invoice?</p><p class="ans fragment">The scanner. Nobody has to remember.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">SMSU</p></div>
+<aside>[5:00] Your turn. Pause and try all three.
+
+[Pause, then click to reveal each answer.]
+
+Question one. 101 to 125 is 25 slips, so 25 invoices.
+
+Question two. The stub is a turnaround document. The company printed it, you send it back, and they read it straight into their system.
+
+Question three. The scanner. Any control that depends on somebody remembering will fail on a busy day.
+
+If you missed one, rewatch microteach 2.5.</aside>
+</section>
+<section id="s8-recap">
+<p class="chip">That’s 2B</p>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div class="recap">
+<p class="w rise d0">Follow the paper.</p>
+<p class="w g rise d1">Ask “what if?”</p>
+<p class="w rise d2">Number everything.</p>
+</div>
+<p class="next rise d3">Next · 2C · Who approves this?</p>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 2B</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[5:40] That's 2B.
+
+Follow each document, ask what happens if this step doesn't, and number your documents so that you can see when one goes missing.
+
+Next time, we model a decision. When does a purchase need the controller's approval, and can somebody get around it? We'll draw it in BPMN.
+
+See you then.
+
+[Recording note: hold this slide for 20 seconds of silence at the end. YouTube end-screen elements go in the empty right-hand side.]</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; or click to step &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',next);
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

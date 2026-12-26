@@ -33,7 +33,7 @@
         { text: "As Marcus Lee (Credit), review the exposure and decide: release or reject the order.", hint: "Open the order. Look at the overdue balance on the Credit tab before you decide.", user: "marcus",
           check: function () { return sosFor("C-1002", "BK-200", 10).some(function (o) { return o.releasedBy || o.status === "rejected"; }); } }
       ],
-      debrief: "The ERP compared credit exposure (open receivables plus open orders plus this order) with the limit and blocked the order. Dana couldn't release it: approving credit and selling are separate duties. With $11,400 more than 30 days overdue, most credit managers would reject or hold the order until River City pays (microteach 6.2)." },
+      debrief: "The ERP compared credit exposure (open receivables plus open orders plus this order) with the limit and blocked the order. Dana couldn't release it: approving credit and selling are separate duties. With $11,400 already overdue, most credit managers would reject or hold the order until River City pays (microteach 6.2)." },
 
     { id: "m3", num: 3, title: "Procure to pay", lecture: "Lecture 7", time: "12 min",
       brief: "Stock of the Volt E-Bike is low. Buy 20 from Apex Frame Works and pay for them, passing every approval along the way.",

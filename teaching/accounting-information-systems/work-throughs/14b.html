@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCT 360 Work-Through 14B: Check the AI’s work &middot; Andrew Primmer</title>
+<meta name="description" content="ACCT 360 Work-Through 14B: Check the AI’s work. Take a report written by generative AI and check every claim in it against the ledger. A slide-by-slide worked example for ACCT 360 Accounting Information Systems, Lecture 14.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;0,900;1,400&family=Roboto+Slab:wght@700&display=swap">
+<style>
+:root {
+  --brown: #3A1807;
+  --deep: #2A1105;
+  --gold: #BCAA71;
+  --gold-hi: #D9C48A;
+  --paper: #FFFDF6;
+  --ink: #2A211D;
+  --cream: #F6EFDF;
+  --soft: #D8CBB1;
+  --teal: #2F5C5B;
+  --rust: #9A4A12;
+}
+
+section {
+  padding: 112px 128px 150px;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'Titillium Web', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+section.gold { background: var(--gold); color: var(--ink); }
+
+/* Headlines */
+h1 {
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0;
+}
+h2 {
+  font-weight: 900;
+  font-size: 88px;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--cream);
+  margin: 0;
+}
+section.gold h2 { color: var(--brown); }
+.hl { color: var(--gold); }
+section.gold .hl { color: var(--paper); background: var(--brown); padding: 0 18px; }
+
+/* Step chip */
+.chip {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--brown);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+section.gold .chip { background: var(--brown); color: var(--gold); }
+
+.pause {
+  align-self: flex-start;
+  background: var(--cream);
+  color: var(--brown);
+  border: 4px solid var(--gold);
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  padding: 10px 26px;
+  margin: 0;
+}
+
+.body { font-size: 32px; line-height: 1.4; margin: 0; color: var(--cream); }
+section.gold .body { color: var(--ink); }
+
+/* Footer band */
+.footer {
+  position: absolute;
+  left: 128px;
+  bottom: 60px;
+  width: 1664px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p { font-size: 24px; margin: 0; color: var(--soft); letter-spacing: 0.06em; }
+.footer .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; color: var(--gold); }
+section.gold .footer p { color: var(--brown); }
+section.gold .footer .brand { color: var(--brown); }
+
+/* Receipts */
+.receipt {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 26px 30px 30px;
+  border-bottom: 6px dashed var(--soft);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipt .meta {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin: 0;
+}
+.receipt .what { font-size: 28px; line-height: 1.25; margin: 0; color: var(--ink); }
+.receipt .amt { font-weight: 900; font-size: 56px; line-height: 1; margin: 0; color: var(--brown); }
+.tl { transform: rotate(-2.2deg); }
+.tr { transform: rotate(1.8deg); }
+.tn { transform: rotate(-0.6deg); }
+
+/* Shoebox grid */
+.slips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 28px; }
+.slips .receipt { padding: 18px 22px 20px; gap: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+.slips .what { font-size: 26px; }
+
+/* Sort strips with stamps */
+.strips { display: flex; flex-direction: column; gap: 20px; }
+.strip { display: flex; align-items: center; gap: 36px; }
+.strip .receipt { width: 720px; flex: none; flex-direction: row; align-items: baseline; gap: 18px; padding: 14px 24px; border-bottom-width: 4px; box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+.strip .receipt .meta { width: 40px; flex: none; }
+.strip .receipt .what { font-size: 30px; }
+.call { flex: 1; display: flex; align-items: center; gap: 26px; }
+.stamp {
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  padding: 2px 16px;
+  border: 5px solid;
+  margin: 0;
+  width: 96px;
+  text-align: center;
+  flex: none;
+  transform: rotate(-7deg);
+}
+.stamp.in { color: #9FD1C4; border-color: #9FD1C4; }
+.stamp.out { color: #F0A46A; border-color: #F0A46A; }
+.call .why { font-size: 30px; line-height: 1.3; margin: 0; color: var(--cream); }
+
+.fragment { opacity: 0; transform: scale(1.25); transition: opacity 0.25s ease-out, transform 0.25s ease-out; }
+.fragment.visible { opacity: 1; transform: scale(1); }
+
+/* Three big moves */
+.moves { display: flex; gap: 48px; flex: 1; align-items: center; }
+.move { flex: 1; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid var(--gold); padding-top: 22px; }
+.move .n { font-weight: 900; font-size: 220px; line-height: 0.85; color: var(--gold); margin: 0; }
+.move .verb { font-weight: 900; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--cream); margin: 0; }
+.move .txt { font-size: 34px; line-height: 1.35; color: var(--soft); margin: 0; }
+.move .ref { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; color: var(--gold); margin: 0; }
+
+/* Questions */
+.qbig { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-evenly; }
+.qrow { display: flex; align-items: baseline; gap: 40px; border-bottom: 3px solid rgba(188,170,113,0.45); padding: 18px 0; }
+.qrow .n { font-weight: 900; font-size: 88px; line-height: 1; color: var(--gold); margin: 0; width: 70px; flex: none; }
+.qrow .q { font-weight: 900; font-size: 80px; line-height: 1.05; color: var(--cream); margin: 0; width: 820px; flex: none; }
+.qrow .a { font-size: 32px; line-height: 1.35; color: var(--soft); margin: 0; }
+.qrow .a b { color: var(--gold); }
+
+/* Big number */
+.mega { font-weight: 900; font-size: 260px; line-height: 0.85; letter-spacing: -0.03em; color: var(--brown); margin: 0; }
+.mega-lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0; }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-60px) rotate(-8deg); } }
+.rise { animation: rise 0.5s ease-out both; }
+.drop { animation: drop 0.55s cubic-bezier(.2,.9,.3,1.2) both; }
+.d1 { animation-delay: 0.12s; }
+.d2 { animation-delay: 0.24s; }
+.d3 { animation-delay: 0.36s; }
+.d4 { animation-delay: 0.48s; }
+.d5 { animation-delay: 0.6s; }
+
+/* Paper panels: ledger, report */
+.paper { background: var(--paper); color: var(--ink); padding: 30px 40px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.ledger { width: 100%; border-collapse: collapse; }
+.ledger th { background: var(--brown); color: var(--gold); font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 18px; }
+.ledger td { font-size: 27px; padding: 7px 18px; border-bottom: 2px dashed #DDD2BC; color: var(--ink); }
+.ledger .r { text-align: right; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger .pos { color: var(--teal); }
+.ledger .neg { color: var(--rust); }
+.ledger .tot td { border-bottom: none; border-top: 4px solid var(--brown); font-weight: 900; font-size: 30px; padding-top: 10px; }
+.kind { font-weight: 700; }
+
+.vs { display: flex; gap: 56px; flex: 1; align-items: stretch; }
+.side { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 36px 44px; }
+.side.wrong { background: rgba(58,24,7,0.12); border: 5px dashed var(--brown); }
+.side.right { background: var(--brown); color: var(--cream); }
+.side .lbl { font-weight: 900; font-size: 34px; letter-spacing: 0.12em; margin: 0; }
+.side.wrong .lbl { color: var(--rust); }
+.side.right .lbl { color: var(--gold); }
+.side .ln { display: flex; justify-content: space-between; font-size: 32px; margin: 0; border-bottom: 2px solid rgba(58,24,7,0.25); padding: 4px 0; }
+.side.right .ln { border-bottom-color: rgba(188,170,113,0.4); }
+.side .big { font-weight: 900; font-size: 150px; line-height: 0.9; margin: 10px 0 0; }
+.side.wrong .big { color: var(--rust); text-decoration: line-through; text-decoration-thickness: 10px; }
+.side.right .big { color: var(--gold); }
+.side .cap { font-size: 28px; line-height: 1.35; margin: 0; }
+
+.tags { display: flex; gap: 44px; flex: 1; align-items: center; }
+.tag3 { flex: 1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.tag3 .receipt { width: 100%; padding: 30px 34px; }
+.tag3 .amt { font-size: 110px; }
+.tag3 .what { font-size: 30px; }
+.tag3 .stamp { font-size: 30px; width: auto; }
+.tag3.dim .receipt { opacity: 0.55; }
+.tag3.dim .amt { text-decoration: line-through; text-decoration-thickness: 8px; }
+
+.report { display: flex; gap: 48px; }
+.report .paper { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.report h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--brown); margin: 0 0 10px; letter-spacing: 0.04em; text-transform: uppercase; }
+.rl { display: flex; justify-content: space-between; border-bottom: 2px dashed #DDD2BC; padding: 6px 0; }
+.rl p { font-size: 28px; margin: 0; color: var(--ink); }
+.rl .v { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.rl.ind p:first-child { padding-left: 30px; }
+.rl.tot { border-bottom: none; border-top: 4px solid var(--brown); margin-top: 6px; padding-top: 10px; }
+.rl.tot p { font-weight: 900; font-size: 34px; color: var(--brown); }
+.rl.note p { color: #6F5E52; font-style: italic; }
+
+.qs { display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: center; }
+.quiz { background: var(--paper); padding: 22px 32px; display: flex; gap: 28px; align-items: center; box-shadow: 0 10px 24px rgba(58,24,7,0.25); }
+.quiz .qn { font-weight: 900; font-size: 64px; line-height: 1; color: var(--gold); margin: 0; width: 60px; flex: none; }
+.quiz .ask { font-size: 30px; line-height: 1.3; margin: 0; color: var(--ink); width: 880px; flex: none; }
+.quiz .ans { flex: 1; font-size: 28px; line-height: 1.3; margin: 0; color: var(--paper); background: var(--teal); padding: 12px 18px; font-weight: 700; }
+
+.recap { display: flex; flex-direction: column; gap: 4px; width: 1000px; }
+.recap .w { font-weight: 900; font-size: 140px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; margin: 0; color: var(--cream); }
+.recap .w.g { color: var(--gold); }
+.next { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
+
+/* Added for 1B and 1C */
+.stamp.wide { width: 270px; font-size: 28px; padding: 4px 12px; }
+.slips.three { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.slips.three .receipt { padding: 26px 30px 30px; gap: 8px; }
+.slips.three .who { font-weight: 900; font-size: 44px; line-height: 1.05; margin: 0; color: var(--brown); }
+.slips.three .what { font-size: 30px; }
+.strips.roomy { gap: 44px; flex: 1; justify-content: center; }
+.strips.roomy .receipt { padding: 24px 28px; }
+.side.plain { background: rgba(58,24,7,0.10); border: 5px solid var(--brown); }
+.side.plain .lbl { color: var(--brown); }
+.side.plain .big { color: var(--brown); }
+.side .sm { font-size: 30px; line-height: 1.35; margin: 0; }
+.move .n.acr { font-size: 130px; }
+.move .n.let { font-size: 200px; }
+.foot-note { font-size: 28px; line-height: 1.35; margin: 0; color: var(--soft); border-left: 6px solid var(--gold); padding-left: 22px; }
+section.gold .foot-note { color: var(--ink); border-left-color: var(--brown); }
+.trio { display: flex; gap: 36px; align-items: stretch; }
+.trio .box { flex: 1; background: var(--brown); padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; }
+.trio .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.trio .v { font-weight: 900; font-size: 120px; line-height: 0.95; color: var(--cream); margin: 0; }
+.trio .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.eq { display: flex; align-items: baseline; gap: 32px; }
+.eq .big { font-weight: 900; font-size: 140px; line-height: 0.9; color: var(--brown); margin: 0; }
+.eq .t { font-size: 34px; line-height: 1.3; color: var(--ink); margin: 0; width: 900px; }
+.ledger.wide td { font-size: 26px; vertical-align: top; padding: 10px 18px; }
+.ledger.wide td:first-child { font-weight: 900; color: var(--brown); }
+.strip .receipt .meta.wide-meta { width: 200px; }
+.ledger.wide td { font-size: 30px; padding: 18px 20px; }
+.ledger.wide th { font-size: 26px; padding: 14px 20px; }
+.side .sm { font-size: 36px; line-height: 1.35; }
+
+/* Added for Week 2 */
+.chain { display: flex; align-items: center; gap: 22px; flex: 1; }
+.chain .lk { flex: 1; background: var(--brown); padding: 30px 30px 34px; display: flex; flex-direction: column; gap: 10px; }
+.chain .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin: 0; }
+.chain .v { font-weight: 900; font-size: 76px; line-height: 0.95; color: var(--cream); margin: 0; }
+.chain .s { font-size: 26px; line-height: 1.3; color: var(--soft); margin: 0; }
+.arw { width: 40px; height: 12px; background: var(--brown); flex: none; position: relative; margin-right: 14px; }
+.arw::after { content: ""; position: absolute; right: -18px; top: -14px; border-left: 22px solid var(--brown); border-top: 20px solid transparent; border-bottom: 20px solid transparent; }
+.rl.head { border-bottom: none; padding-top: 12px; }
+.rl.head p { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); }
+.report.tight .paper { padding: 24px 36px; }
+.report.tight .rl { padding: 3px 0; }
+.report.tight .rl p { font-size: 26px; }
+.report.tight .rl.tot { margin-top: 2px; padding-top: 6px; }
+.report.tight .rl.tot p { font-size: 28px; }
+.report .side-note { flex: 0.8; display: flex; flex-direction: column; gap: 22px; justify-content: center; }
+.side-note .body b { color: var(--gold); }
+.op { font-weight: 900; font-size: 110px; line-height: 1; color: var(--brown); margin: 0; align-self: center; }
+.ledger td.note { color: #6F5E52; font-style: italic; font-size: 24px; }
+.stamp.wide.xl { width: 330px; }
+.recap { width: 1664px; }
+.report.big { flex: 1; align-items: center; }
+.report.big .paper { padding: 40px 52px; gap: 6px; }
+.report.big h3 { font-size: 34px; margin-bottom: 16px; }
+.report.big .rl { padding: 12px 0; }
+.report.big .rl p { font-size: 36px; }
+.report.big .rl.tot p { font-size: 42px; }
+.report.big .side-note .body { font-size: 36px; }
+.chain .lk { padding: 40px 32px 46px; gap: 14px; }
+
+/* Added for Week 3 */
+.ledger .c { text-align: center; font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.ledger td.cr { padding-left: 70px; }
+.ledger tr.gap td { border-bottom: 4px solid #CDBE95; }
+.ledger.tall td { font-size: 30px; padding: 12px 18px; }
+.ledger.compact td { font-size: 26px; padding: 5px 18px; }
+.taccts { display: flex; gap: 48px; flex: 1; align-items: center; }
+.tacct { flex: 1; background: var(--paper); padding: 28px 36px 32px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.tacct h3 { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); text-align: center; margin: 0 0 10px; }
+.tacct .cols { display: flex; border-top: 5px solid var(--brown); }
+.tacct .col { flex: 1; padding: 10px 20px 0; display: flex; flex-direction: column; gap: 6px; }
+.tacct .col + .col { border-left: 5px solid var(--brown); }
+.tacct .lbl { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; color: var(--rust); margin: 0; }
+.tacct .row { display: flex; justify-content: space-between; font-size: 32px; margin: 0; color: var(--ink); }
+.tacct .row.bal { border-top: 3px solid var(--brown); padding-top: 6px; font-weight: 900; color: var(--brown); }
+.tacct .row .n { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; }
+.tacct .row .w { color: #6F5E52; font-size: 26px; align-self: center; }
+.dea { display: flex; gap: 60px; flex: 1; align-items: center; }
+.dea .half { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.dea .big { font-weight: 900; font-size: 220px; line-height: 0.85; letter-spacing: 0.04em; color: var(--brown); margin: 0; }
+.dea .lab { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 34px; color: var(--brown); margin: 0; }
+.dea .lst { font-size: 34px; line-height: 1.4; color: var(--ink); margin: 0; }
+.ledger.compact td { font-size: 26px; padding: 3px 18px; }
+.ledger.compact th { padding: 6px 18px; }
+.ledger.compact .tot td { font-size: 28px; padding-top: 6px; }
+
+/* Added for Week 4 */
+.grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; align-content: center; }
+.grid4 .cell { background: var(--brown); padding: 30px 40px 34px; display: flex; flex-direction: column; gap: 8px; }
+.grid4 .k { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.1em; color: var(--gold); margin: 0; }
+.grid4 .t { font-weight: 900; font-size: 56px; line-height: 1; color: var(--cream); margin: 0; }
+.grid4 .s { font-size: 28px; line-height: 1.35; color: var(--soft); margin: 0; }
+.tbpair { display: flex; gap: 40px; align-items: flex-start; flex: 1; }
+.tbpair .paper { flex: 1; }
+.ledger.mid td { font-size: 28px; padding: 8px 18px; }
+.ledger.mid th { font-size: 24px; padding: 8px 18px; }
+.grid4 { grid-auto-rows: 1fr; align-content: stretch; margin-top: 12px; }
+.grid4 .cell { padding: 40px 48px; justify-content: center; gap: 14px; }
+.grid4 .k { font-size: 26px; }
+.grid4 .t { font-size: 72px; }
+.grid4 .s { font-size: 34px; }
+.ledger.xl td { font-size: 34px; padding: 30px 24px; }
+.ledger.xl th { font-size: 26px; padding: 16px 24px; }
+.report.big.snug .paper { padding: 28px 48px; }
+.report.big.snug h3 { margin-bottom: 6px; }
+.report.big.snug .rl { padding: 6px 0; }
+.report.big.snug .rl p { font-size: 32px; }
+.report.big.snug .rl.tot p { font-size: 38px; }
+
+/* Added for Week 5 */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: 1fr; gap: 20px; flex: 1; margin-top: 8px; }
+.steps .st { background: var(--brown); padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
+.steps .st .n { font-weight: 900; font-size: 64px; line-height: 0.9; color: var(--gold); margin: 0; }
+.steps .st .t { font-weight: 900; font-size: 30px; line-height: 1.1; color: var(--cream); margin: 0; }
+.steps .st .s { font-size: 24px; line-height: 1.3; color: var(--soft); margin: 0; }
+.steps .st.wk { background: var(--deep); outline: 3px solid var(--gold); }
+.ledger.ws td { font-size: 24px; padding: 8px 10px; }
+.ledger.ws th { font-size: 24px; padding: 8px 10px; text-align: right; }
+.ledger.ws th.grp { text-align: center; border-left: 3px solid #CDBE95; }
+.ledger.ws td.gl { border-left: 3px solid #CDBE95; }
+.ledger.ws td.hi { background: #F3E7C2; font-weight: 700; }
+.steps .st .t { font-size: 34px; }
+.steps .st .s { font-size: 26px; }
+
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B0C04;overflow:hidden}
+.wt-bar{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;
+  background:#2A1105;color:#F6EFDF;font:16px/1.2 'Titillium Web',Arial,sans-serif;z-index:5;border-bottom:2px solid #BCAA71}
+.wt-bar a{color:#D9C48A;text-decoration:none;white-space:nowrap}
+.wt-bar a:hover,.wt-bar a:focus{text-decoration:underline}
+.wt-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.wt-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wt-bar button{font:inherit;background:#3A1807;color:#F6EFDF;border:1px solid #BCAA71;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wt-bar button:hover,.wt-bar button:focus-visible{background:#BCAA71;color:#2A211D}
+.wt-bar button[aria-pressed=true]{background:#BCAA71;color:#2A211D}
+.wt-stage{position:fixed;top:52px;left:0;right:0;bottom:0;overflow:hidden;cursor:pointer}
+body.wt-notes .wt-stage{bottom:34vh}
+.wt-canvas{position:absolute;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.5)}
+.wt-canvas>section{position:absolute;inset:0}
+.wt-canvas>section:not(.wt-current){display:none!important}
+.wt-notes-panel{display:none;position:fixed;left:0;right:0;bottom:0;height:34vh;overflow:auto;padding:16px 24px;
+  background:#FFFDF6;color:#2A211D;font:18px/1.55 'Titillium Web',Arial,sans-serif;white-space:pre-line;border-top:3px solid #BCAA71}
+body.wt-notes .wt-notes-panel{display:block}
+.wt-help{position:fixed;right:16px;bottom:10px;color:#BCAA71;font:14px 'Titillium Web',Arial,sans-serif;z-index:4;pointer-events:none}
+body.wt-notes .wt-help{display:none}
+@media (max-width:700px){.wt-help{display:none}.wt-bar{gap:8px;font-size:14px}.wt-bar button{padding:5px 8px}}
+
+
+/* Added for ACCT 360 */
+.wt-sub{font-size:40px;font-family:'Roboto Slab',Georgia,serif;font-weight:700;color:#D9C48A}
+.wt-line{font-size:34px;margin-top:6px} .wt-line b{color:#D9C48A} section.gold .wt-line b{color:var(--brown)}
+.receipt .amt{overflow-wrap:break-word}
+.ledger td b{color:var(--rust);font-weight:900} .ledger .tot td{color:var(--brown)}
+.ledger .rv{display:inline-block;color:var(--teal);font-weight:700}
+.wt-pair .paper h3{font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:30px;color:var(--brown);margin:0 0 12px;text-transform:uppercase;letter-spacing:.04em}
+.wt-pair{flex:none}
+.wt-six{grid-template-columns:repeat(3,1fr)} .wt-six .t{font-size:50px} .wt-six .s{font-size:29px} .wt-six .cell{padding:30px 34px}
+.wt-grid .cell{padding:26px 40px} .wt-grid .t{font-size:56px} .wt-grid .s{font-size:32px} .wt-six.wt-grid .t{font-size:46px} .wt-six.wt-grid .s{font-size:29px}
+.wt-trio{flex:1;align-items:center} .wt-trio .s{font-size:32px} .wt-trio .box{padding:44px 44px 50px;gap:16px;align-self:stretch;justify-content:center}
+.wt-sort{flex:1;justify-content:center;gap:24px} .wt-sort .receipt{width:760px;padding:18px 24px;align-items:center} .wt-sort .stamp.wide{color:var(--gold-hi);border-color:var(--gold-hi);width:290px;font-size:27px} .wt-sort .why{font-size:29px}
+.wt-code{font:700 34px/1.5 Consolas,'Courier New',monospace;margin:0;color:var(--ink);white-space:pre} .wt-code b{color:var(--rust)}
+.wt-memo{display:flex;flex-direction:column;gap:14px;padding:36px 52px} .wt-memo p{font-size:32px;line-height:1.4;margin:0;color:var(--ink)} .wt-memo p.hd{font-family:'Roboto Slab',Georgia,serif;font-weight:700;font-size:28px;color:var(--rust)} .wt-memo b{color:var(--rust)}
+.wt-dia{padding:28px 40px} .wt-dia svg{display:block;max-width:100%}
+.fragment.nz,.wt-line.fragment{transform:none}
+.chain .s{font-size:29px}
+
+.ledger.wtfit td{font-size:var(--rf);padding:var(--rp) 18px;line-height:1.3} .ledger.wtfit td.cr{padding-left:70px} .ledger.wtfit .tot td{font-size:calc(var(--rf) + 2px)}
+.wt-sort .stamp.wide{white-space:nowrap;width:310px} .wt-snug{gap:16px} .wt-snug .receipt{padding:10px 24px} .wt-snug .why{font-size:28px}
+.vs,.wt-trio,.wt-grid{margin-top:12px!important} .vs .side{justify-content:center;gap:24px} .chain{min-width:0} .chain .lk{align-self:stretch;margin:70px 0;justify-content:center} .chain .lk{min-width:0;padding-left:26px;padding-right:22px}
+</style>
+</head>
+<body>
+<div class="wt-bar" role="navigation" aria-label="Deck">
+  <a href="./#lecture-14">&larr; Work-throughs</a>
+  <span class="wt-title">14B &middot; Check the AI’s work</span>
+  <span class="wt-count" aria-live="polite">1 / 9</span>
+  <button type="button" id="wt-prev" aria-label="Previous">&#8249;</button>
+  <button type="button" id="wt-next" aria-label="Next">&#8250;</button>
+  <button type="button" id="wt-notes" aria-pressed="false">Notes</button>
+</div>
+<main class="wt-stage" aria-label="Slides">
+<div class="wt-canvas">
+<section id="s1-cover">
+<p class="chip rise">ACCT 360 · Lecture 14 · Work-Through 14B</p>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="width:1060px;flex:none;display:flex;flex-direction:column;gap:30px">
+<h1 class="rise d1">Check the <span class="hl">AI’s work</span></h1>
+<p class="body rise d2 wt-sub">It reads well. Is it true?</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;align-items:flex-end">
+<div class="receipt tl drop d2" style="width:470px"><p class="meta">CLAIMS</p><p class="amt">6</p></div>
+<div class="receipt tr drop d3" style="width:470px;margin-right:60px"><p class="meta">TRUE</p><p class="amt">3</p></div>
+</div>
+</div>
+<div class="footer"><p>ANDREW PRIMMER · NORTH STAR MUTUAL SCHOOL OF BUSINESS</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[0:00] Welcome back. This is work-through 14B.
+
+Alex is short of time, and has asked an AI assistant to write the monthly note to Kestrel's owner. It took eight seconds. It's clear, it's confident, and it's got numbers in it.
+
+It makes six claims. Three of them are true. Today we find out which, and we'll build a habit that you can use for the rest of your career. This goes with microteaches 14.2 and 14.3.</aside>
+</section>
+<section id="s2-plan">
+<p class="chip">The game plan</p>
+<h2>Split, trace, <span class="hl">sign</span></h2>
+<div class="moves">
+<div class="move rise d0"><p class="n">1</p><p class="verb">Split</p><p class="txt">Turn the prose into claims.</p><p class="ref">Microteach 14.3</p></div>
+<div class="move rise d1"><p class="n">2</p><p class="verb">Trace</p><p class="txt">Check each one to a source.</p><p class="ref">Microteach 14.3</p></div>
+<div class="move rise d2"><p class="n">3</p><p class="verb">Sign</p><p class="txt">It’s your name on it.</p><p class="ref">Microteach 14.3</p></div>
+</div>
+<p class="pause rise d3">SEE “PAUSE + TRY”? STOP THE VIDEO AND HAVE A GO</p>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[0:35] Three moves.
+
+First, split. Smooth writing hides things. So we break it into separate claims.
+
+Second, trace. We check every claim against something that we trust.
+
+Third, sign. Whoever's name is at the bottom is responsible for it. That's never the AI.</aside>
+</section>
+<section id="s3-sort">
+<p class="chip">Before you type anything</p>
+<h2>Can I <span class="hl">paste this</span> in?</h2>
+<p class="pause">PAUSE + TRY IT</p>
+<div class="strips wt-sort">
+<div class="strip"><div class="receipt"><p class="meta">1</p><p class="what">“Explain what GR/IR means, in plain English”</p></div><div class="call fragment"><p class="stamp wide">FINE</p><p class="why">No company data in it.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">2</p><p class="what">The full customer list, into a free public tool</p></div><div class="call fragment"><p class="stamp wide">NEVER</p><p class="why">You’ve just given it to somebody else.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">3</p><p class="what">Sales totals, into a tool the company has approved</p></div><div class="call fragment"><p class="stamp wide">FINE</p><p class="why">That’s what the contract’s for.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">4</p><p class="what">An employee’s pay and medical leave</p></div><div class="call fragment"><p class="stamp wide">NEVER</p><p class="why">Private. You don’t need a chatbot for that.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[0:55] Before we look at what came out, think about what went in. For each of these, is it all right to paste it into an AI tool? Pause and decide.
+
+[Pause, then click to reveal each answer.]
+
+Asking what GR/IR means is fine. There's nothing confidential in it.
+
+The full customer list, into a free public tool: never. You don't know where it goes or how long it's kept.
+
+Sales totals, into a tool that the company has approved and has a contract with: fine.
+
+Somebody's pay and medical leave: never.
+
+If you'd be uncomfortable reading it out on a bus, don't paste it into a tool that your company hasn't approved.</aside>
+</section>
+<section id="s4-memo">
+<p class="chip">Step 1 · Split</p>
+<h2>The draft. <span class="hl">It sounds great.</span></h2>
+<div class="paper rise wt-memo">
+<p class=hd>NOVEMBER AT A GLANCE (drafted by AI)</p>
+<p>Sales reached <b>$96,400</b> in November, up <b>9.5%</b> on October. Growth was led by Duluth, where sales jumped <b>40%</b> to $28,000. Accessories did well too, making up <b>15%</b> of all sales.</p>
+<p>The company earned a profit of <b>$23,200</b>. The increase was driven by <b>strong early holiday demand</b> across the region.</p>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[1:45] Step one. Here's the draft. Let me read it.
+
+"Sales reached $96,400 in November, up 9.5 percent on October. Growth was led by Duluth, where sales jumped 40 percent to $28,000. Accessories did well too, making up 15 percent of all sales. The company earned a profit of $23,200. The increase was driven by strong early holiday demand across the region."
+
+It sounds as if the writer knew what they were talking about, doesn't it?
+
+I've marked six claims in bold. Your job is to write each one down as its own line. Once they're separate, they're much harder to hide behind.</aside>
+</section>
+<section id="s5-table">
+<p class="chip">Step 2 · Trace</p>
+<h2>What the <span class="hl">ledger</span> says</h2>
+<p class="pause">PAUSE + TRY IT</p>
+<div class="paper rise">
+<table class="ledger wtfit" style="--rf:36px;--rp:16px">
+<tr><th>From the closed books</th><th class="r">October</th><th class="r">November</th><th class="r">Change</th></tr>
+<tr><td>Total sales</td><td class="r">$88,000</td><td class="r">$96,400</td><td class="r"><span class="fragment rv">+ 9.5%</span></td></tr>
+<tr><td>Duluth sales</td><td class="r">$22,400</td><td class="r">$28,000</td><td class="r"><span class="fragment rv">+ 25%</span></td></tr>
+<tr><td>Accessories</td><td class="r">$13,100</td><td class="r">$14,900</td><td class="r"><span class="fragment rv">15.5% of November’s sales</span></td></tr>
+<tr><td>Profit after the close</td><td class="r">$17,900</td><td class="r">$19,210</td><td class="r"><span class="fragment rv">+ 7.3%</span></td></tr>
+</table>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[2:35] Step two, trace. Don't ask the AI whether it's right. It'll say yes. Go to the ledger. Here are the closed books. Work out the last column. Pause and try.
+
+[Pause, then click to reveal each answer.]
+
+Total sales went up $8,400 on $88,000. That's 9.5 percent.
+
+Duluth went from $22,400 to $28,000, up $5,600. That's 25 percent. It isn't 40.
+
+Accessories are $14,900 out of $96,400, which is 15.5 percent.
+
+And profit after the close is $19,210. If $23,200 sounds familiar, it should. That's the number from work-through 10C, before the closing entries. The AI was given the wrong report, and it had no way of knowing.</aside>
+</section>
+<section id="s6-sort">
+<p class="chip">Step 2 · Trace</p>
+<h2>True, false, or <span class="hl">can’t tell?</span></h2>
+<p class="pause">PAUSE + TRY IT</p>
+<div class="strips wt-sort wt-snug">
+<div class="strip"><div class="receipt"><p class="meta">1</p><p class="what">Sales were $96,400</p></div><div class="call fragment"><p class="stamp wide">TRUE</p><p class="why">It agrees with the ledger.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">2</p><p class="what">Up 9.5% on October</p></div><div class="call fragment"><p class="stamp wide">TRUE</p><p class="why">$8,400 ÷ $88,000.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">3</p><p class="what">Duluth jumped 40%</p></div><div class="call fragment"><p class="stamp wide">FALSE</p><p class="why">It was 25%.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">4</p><p class="what">Accessories were 15% of sales</p></div><div class="call fragment"><p class="stamp wide">TRUE</p><p class="why">15.5%. I’d write “about 15%”.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">5</p><p class="what">Profit was $23,200</p></div><div class="call fragment"><p class="stamp wide">FALSE</p><p class="why">Before the close. It was $19,210.</p></div></div>
+<div class="strip"><div class="receipt"><p class="meta">6</p><p class="what">Driven by early holiday demand</p></div><div class="call fragment"><p class="stamp wide">CAN’T TELL</p><p class="why">Nothing in the data says why.</p></div></div>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[3:35] Now go through the six claims. True, false, or can't tell? Pause and mark them.
+
+[Pause, then click to reveal each answer.]
+
+Sales: true. Up 9.5 percent: true. Duluth, 40 percent: false. Accessories: true, near enough. Profit: false, because it's the wrong version.
+
+And the last one. "Driven by early holiday demand." Is it true? We can't tell. Nothing that the AI was given says why sales rose. It sounded like the kind of thing that a report says at that point, so it said it.
+
+That's the most dangerous sentence on the page. A wrong number can be checked. A made-up reason sounds like insight, and the owner might order $50,000 of stock because of it.</aside>
+</section>
+<section id="s7-memo">
+<p class="chip">Step 3 · Sign</p>
+<h2>The version you could <span class="hl">put your name to</span></h2>
+<div class="paper rise wt-memo">
+<p class=hd>NOVEMBER AT A GLANCE (drafted by AI, checked against the closed books by Alex, December 7)</p>
+<p>Sales were $96,400, up 9.5% on October. Duluth grew fastest: up <b>25%</b>, to $28,000. Accessories were about 15% of sales.</p>
+<p>Profit was <b>$19,210</b>, after closing entries of $3,990.</p>
+<p><b>We don’t yet know why sales rose.</b> Dana is asking the largest customers this week.</p>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[4:30] Step three. Here's the version that Alex could sign. The numbers are right. The profit's the right one. And look at the last line: "We don't yet know why sales rose. Dana is asking the largest customers this week."
+
+That's a better report than the first one, because the owner now knows what's known and what isn't.
+
+It also says at the top who drafted it, who checked it, and against what. If somebody asks in a year's time, there's a trail.
+
+Did the AI save time? Yes. Writing it from nothing might have taken an hour. Checking it took fifteen minutes. That's a good trade, as long as you do the fifteen minutes.</aside>
+</section>
+<section id="s8-check" class="gold">
+<p class="chip">Your turn</p>
+<h2>Three quick ones. <span class="hl">Pause + try.</span></h2>
+<div class="qs">
+<div class="quiz"><p class="qn">1</p><p class="ask">The AI quotes a paragraph of an accounting standard. How do you check it?</p><p class="ans fragment">Look it up in the Codification itself. AI tools can invent references.</p></div>
+<div class="quiz"><p class="qn">2</p><p class="ask">A model flags unusual invoices. Last year’s fraud was labeled “normal” in its training data. What happens?</p><p class="ans fragment">It learns that the fraud is normal, and stays quiet.</p></div>
+<div class="quiz"><p class="qn">3</p><p class="ask">Who’s responsible if the owner acts on a wrong number?</p><p class="ans fragment">Alex. The tool can’t be.</p></div>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">SMSU</p></div>
+<aside>[5:20] Your turn. Pause and try all three.
+
+[Pause, then click to reveal each answer.]
+
+Question one. Go to the source and read it. These tools can produce a reference that looks perfect and doesn't exist.
+
+Question two. It learns what you teach it. If the fraud's marked as normal, then fraud looks normal. That's why somebody has to check the training data, and check the model's results now and then.
+
+Question three. Alex. "The AI said so" isn't a defense, any more than "the calculator said so".
+
+If you missed one, rewatch microteach 14.3.</aside>
+</section>
+<section id="s9-recap">
+<p class="chip">That’s 14B</p>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div class="recap">
+<p class="w rise d0">Split the claims.</p>
+<p class="w g rise d1">Trace each one.</p>
+<p class="w rise d2">Then sign it.</p>
+</div>
+<p class="next rise d3">Next · 14C · Follow the trail</p>
+</div>
+<div class="footer"><p>ACCT 360 · WORK-THROUGH 14B</p><p class="brand">Southwest Minnesota State University</p></div>
+<aside>[6:05] That's 14B.
+
+Split it into claims, trace each one to a source, and only then put your name on it.
+
+There's one more to go. Back in lecture two, we drew Kestrel's process the way that people said it worked. Next time, we let the data draw it, and it turns out that they weren't telling us everything.
+
+See you then.
+
+[Recording note: hold this slide for 20 seconds of silence at the end. YouTube end-screen elements go in the empty right-hand side.]</aside>
+</section>
+</div>
+</main>
+<div class="wt-notes-panel" aria-live="polite"></div>
+<p class="wt-help">&larr; &rarr; or click to step &middot; N notes &middot; F full screen</p>
+<script>
+(function(){
+  var canvas=document.querySelector('.wt-canvas'), stage=document.querySelector('.wt-stage');
+  var slides=[].slice.call(canvas.querySelectorAll(':scope>section'));
+  var notes=slides.map(function(s){var a=s.querySelector(':scope>aside');var t=a?a.textContent.trim():'';if(a)a.remove();return t;});
+  var count=document.querySelector('.wt-count'), panel=document.querySelector('.wt-notes-panel');
+  var notesBtn=document.getElementById('wt-notes');
+  var cur=0;
+  function frags(s){
+    return [].slice.call(s.querySelectorAll('.fragment')).map(function(el,i){return {el:el,i:i,k:+(el.getAttribute('data-fragment-index')||0)};})
+      .sort(function(a,b){return a.k-b.k||a.i-b.i;}).map(function(o){return o.el;});
+  }
+  function fit(){
+    var w=stage.clientWidth,h=stage.clientHeight,s=Math.min(w/1920,h/1080);
+    canvas.style.transform='scale('+s+')';
+    canvas.style.left=((w-1920*s)/2)+'px'; canvas.style.top=((h-1080*s)/2)+'px';
+  }
+  function show(n,revealAll){
+    n=Math.max(0,Math.min(slides.length-1,n));
+    slides[cur].classList.remove('wt-current');
+    cur=n; var s=slides[cur];
+    frags(s).forEach(function(f){f.classList.toggle('visible',!!revealAll);});
+    s.classList.add('wt-current');
+    count.textContent=(cur+1)+' / '+slides.length;
+    panel.textContent=notes[cur]||'No notes for this slide.';
+    panel.scrollTop=0;
+    if(history.replaceState)history.replaceState(null,'','#'+(cur+1));
+  }
+  function next(){
+    var hidden=frags(slides[cur]).filter(function(f){return !f.classList.contains('visible');});
+    if(hidden.length){hidden[0].classList.add('visible');return;}
+    if(cur<slides.length-1)show(cur+1,false);
+  }
+  function prev(){
+    var shown=frags(slides[cur]).filter(function(f){return f.classList.contains('visible');});
+    if(shown.length){shown[shown.length-1].classList.remove('visible');return;}
+    if(cur>0)show(cur-1,true);
+  }
+  function toggleNotes(){
+    var on=document.body.classList.toggle('wt-notes');
+    notesBtn.setAttribute('aria-pressed',on?'true':'false'); fit();
+  }
+  document.getElementById('wt-prev').onclick=function(e){e.stopPropagation();prev();};
+  document.getElementById('wt-next').onclick=function(e){e.stopPropagation();next();};
+  notesBtn.onclick=function(e){e.stopPropagation();toggleNotes();};
+  stage.addEventListener('click',next);
+  document.addEventListener('keydown',function(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){show(0,false);} else if(k==='End'){show(slides.length-1,true);}
+    else if(k==='n'||k==='N'){toggleNotes();}
+    else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();}
+  });
+  var tx=null;
+  stage.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){e.preventDefault();if(dx<0)next();else prev();}});
+  window.addEventListener('resize',fit);
+  var start=parseInt((location.hash||'').slice(1),10);
+  slides[0].classList.add('wt-current');
+  show(isNaN(start)?0:start-1,false); fit();
+})();
+</script>
+</body>
+</html>

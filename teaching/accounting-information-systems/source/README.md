@@ -7,6 +7,12 @@
 - `python build_lecture_decks.py ..` writes `../lecture-slides/01.html` … `14.html`, in the same viewer and style as ACCT 211. Add lecture numbers to build only some of them.
 - `python build_lecture_pptx.py ..` writes the matching PowerPoints in `../slides/`.
 
+## Work-throughs
+
+- `work-throughs/lec01.py` … `lec14.py`: the slides and recording scripts, three decks for each lecture. In a table cell, `?` at the start means "reveal on a click".
+- `work-throughs/wt_kit.py`: the slide types and diagrams. It also works out the time stamps in the scripts from their length.
+- `cd work-throughs && python -X utf8 build.py` writes `../../work-throughs/*.html` and its index page, and refreshes the links on the lecture pages. The look and the viewer come from the ACCT 211 work-throughs.
+
 ## Microteach videos
 
 - `render.py`: turns a scene file into a 1080×1920 MP4 and a poster image.
