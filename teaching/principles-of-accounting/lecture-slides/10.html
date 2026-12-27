@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -584,8 +586,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>First-year insurance</p><p class="v fragment">Expense, not cost</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 10</p><p class="brand">SMSU</p></div>
 <aside>So what goes into the cost of an asset? The rule is: every cost necessary to buy it and get it ready for use. Let&#x27;s apply that to Redwood River&#x27;s truck. Work out each line before I reveal it. The purchase price is forty thousand. Minnesota sales tax at six point eight seven five percent is two thousand seven hundred fifty. Painting the company logo on the side costs two fifty. So the cost of the truck is forty-three thousand. The first year&#x27;s insurance is different. It&#x27;s a cost of running the truck, not of getting it ready, so it&#x27;s not part of the cost. It&#x27;s recorded as a prepaid expense.</aside>
@@ -662,8 +664,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Year 5  ·  book value</p><p class="v fragment">3,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 10</p><p class="brand">SMSU</p></div>
 <aside>The simplest depreciation method is straight-line. It charges the same amount every year. Take the cost, subtract the salvage value, which is what the asset should be worth at the end, and divide by the useful life. For the truck: forty-three thousand, minus three thousand of salvage, over five years, is eight thousand a year. Work out each year&#x27;s book value before I reveal it. After year one, thirty-five thousand. Then twenty-seven, nineteen, eleven, and finally three thousand. That&#x27;s the salvage value, and you never depreciate below it.</aside>
@@ -747,8 +749,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Year 3: 25,000 miles × 0.40</p><p class="v fragment">10,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 10</p><p class="brand">SMSU</p></div>
 <aside>Step one is to find the rate per unit. The truck&#x27;s depreciable cost is forty thousand, and it&#x27;s expected to be driven a hundred thousand miles. So that&#x27;s forty cents a mile. Step two: multiply by each year&#x27;s actual use. Work out each line before I reveal it. Thirty thousand miles in year one: twelve thousand dollars. Fifteen thousand miles in year two: six thousand. Twenty-five thousand in year three: ten thousand.</aside>
@@ -806,8 +808,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Ending book value</p><p class="v fragment">3,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 10</p><p class="brand">SMSU</p></div>
 <aside>The third method is double-declining balance, or DDB. It&#x27;s an accelerated method, which means it charges more depreciation early on. The rate is double the straight-line rate. For a five-year life, straight-line is twenty percent a year, so DDB is forty percent. And it&#x27;s applied to the book value at the start of each year, ignoring salvage until the end. Work through it with me. Year one: forty-three thousand times forty percent, seventeen thousand two hundred. Year two: forty percent of the remaining twenty-five thousand eight hundred, ten thousand three twenty. Year three: six thousand one ninety-two. Year four: about thirty-seven fifteen. And in year five, you take only enough, twenty-five seventy-three, to bring book value down to the three-thousand-dollar salvage value.</aside>
@@ -886,8 +888,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>÷ 4 more years (was 3)</p><p class="v fragment">6,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 10</p><p class="brand">SMSU</p></div>
 <aside>Estimates also change. Say that after two full years of straight-line, Dana now expects the truck to last four more years, not three, with the same salvage value. Work through it with me. Book value after two years is forty-three thousand minus sixteen thousand: twenty-seven thousand. Less the salvage value of three thousand, leaves twenty-four thousand still to depreciate. Spread over the four remaining years: six thousand a year from now on. We don&#x27;t go back and change the past years. A change in estimate only affects the future.</aside>

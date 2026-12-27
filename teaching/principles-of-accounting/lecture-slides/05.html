@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -520,8 +522,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Net income</p><p class="v fragment">2,792</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 5</p><p class="brand">SMSU</p></div>
 <aside>Once we have an adjusted trial balance, preparing the statements is mostly a matter of picking out the right accounts. For the income statement, take every revenue and every expense. Work through it with me. Service revenue is fifty-one hundred. Less wages of fifteen hundred, supplies of four fifty, insurance of two hundred, depreciation of one thirty-three, and interest of twenty-five. That leaves net income of two thousand seven hundred ninety-two.</aside>
@@ -538,8 +540,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Larson, Capital, June 30</p><p class="v fragment">21,792</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 5</p><p class="brand">SMSU</p></div>
 <aside>Next, the statement of owner&#x27;s equity. Dana&#x27;s capital on June first was zero. She invested twenty thousand. Add net income of two thousand seven hundred ninety-two, from the statement we just did. Less one thousand withdrawn. Ending capital is twenty-one thousand seven hundred ninety-two. That figure goes to the balance sheet.</aside>

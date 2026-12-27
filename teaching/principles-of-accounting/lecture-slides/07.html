@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -517,8 +519,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Available: 400 bags</p><p class="v fragment">4,500</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 7</p><p class="brand">SMSU</p></div>
 <aside>Here&#x27;s Redwood River&#x27;s feed in January. Add each line with me before I reveal it. One hundred bags on hand at the start, at ten dollars each: one thousand dollars. Two hundred more bought on the tenth at eleven dollars: twenty-two hundred. And one hundred more on the twentieth at thirteen: thirteen hundred. That&#x27;s four hundred bags available for sale, costing forty-five hundred dollars. During January, Redwood River sells two hundred fifty bags. The question is: what did those two hundred fifty bags cost?</aside>
@@ -596,8 +598,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Ending: 50 @ $11 + 100 @ $13</p><p class="v fragment">1,850</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 7</p><p class="brand">SMSU</p></div>
 <aside>FIFO, first in, first out, assumes the oldest units are sold first. Work along with me. For Redwood River&#x27;s two hundred fifty bags, FIFO takes all one hundred of the ten-dollar bags first: one thousand dollars. Then one hundred fifty of the eleven-dollar bags: sixteen fifty. So cost of goods sold is twenty-six fifty. What&#x27;s left, the ending inventory, is the newest bags: fifty at eleven and one hundred at thirteen. That&#x27;s eighteen fifty. Check it: twenty-six fifty plus eighteen fifty is forty-five hundred.</aside>
@@ -653,8 +655,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Ending: 50 @ $11 + 100 @ $10</p><p class="v fragment">1,550</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 7</p><p class="brand">SMSU</p></div>
 <aside>LIFO, last in, first out, assumes the newest units are sold first. Work through it with me. Take the one hundred bags at thirteen dollars first: thirteen hundred. Then one hundred fifty at eleven: sixteen fifty. Cost of goods sold is twenty-nine fifty. Ending inventory keeps the oldest costs: fifty at eleven and one hundred at ten, fifteen fifty. Notice that when prices are rising, LIFO gives a higher cost of goods sold, and so a lower profit.</aside>
@@ -669,8 +671,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Ending: 150 × 11.25</p><p class="v fragment">1,687.50</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 7</p><p class="brand">SMSU</p></div>
 <aside>Weighted average divides total cost by total units. Forty-five hundred dollars over four hundred bags is eleven dollars twenty-five a bag. Cost of goods sold is two hundred fifty bags times eleven twenty-five: two thousand eight hundred twelve dollars and fifty cents. Ending inventory is one hundred fifty times eleven twenty-five: sixteen eighty-seven fifty. The average method lands between FIFO and LIFO.</aside>
@@ -787,8 +789,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Write-down</p><p class="v fragment">250</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 7</p><p class="brand">SMSU</p></div>
 <aside>Sometimes inventory loses value before it&#x27;s sold. Some of Redwood River&#x27;s feed got damp in storage. Work through it with me. It cost eighteen fifty under FIFO. But it can now only be sold for sixteen hundred, net of the costs of selling it. That&#x27;s its net realizable value. Inventory is reported at the lower of cost and net realizable value. So there&#x27;s a two-hundred-fifty-dollar write-down.</aside>

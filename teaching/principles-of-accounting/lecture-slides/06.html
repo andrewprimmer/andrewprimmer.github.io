@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -528,8 +530,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Gross profit</p><p class="v fragment">23,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 6</p><p class="brand">SMSU</p></div>
 <aside>For a merchandiser, the first thing to know is gross profit. Calculate each line before I reveal it. If Redwood River sells fifty-eight thousand dollars of goods that cost it thirty-five thousand, gross profit is twenty-three thousand. Net sales minus cost of goods sold. Gross profit, sometimes called gross margin, is what&#x27;s left to pay all the other expenses, like rent and wages, before there&#x27;s any net income.</aside>
@@ -890,8 +892,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Net income</p><p class="v fragment">7,700</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 6</p><p class="brand">SMSU</p></div>
 <aside>A merchandiser&#x27;s income statement usually has several steps, with useful subtotals along the way. Here&#x27;s a year at Redwood River. Work out each subtotal before I reveal it. Net sales, fifty-eight thousand. Less cost of goods sold, thirty-five thousand. Gross profit, twenty-three thousand. Less operating expenses, fifteen thousand. Income from operations, eight thousand. That&#x27;s the profit from the business&#x27;s main activities. Less interest expense of three hundred, which is a non-operating item. Net income, seven thousand seven hundred.</aside>

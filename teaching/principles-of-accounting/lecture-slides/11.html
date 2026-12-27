@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -580,8 +582,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Loss on sale</p><p class="v fragment neg">(500)</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
 <aside>Now selling an asset. The first step is always to bring depreciation up to date, to the day of the sale. Redwood River sells some equipment. Work out each line before I reveal it. It cost eight thousand, with four thousand of accumulated depreciation, so its book value is four thousand. It sells for thirty-five hundred. That&#x27;s five hundred less than book value, so there&#x27;s a five-hundred-dollar loss on the sale.</aside>
@@ -657,8 +659,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Impairment loss</p><p class="v fragment">8,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
 <aside>Sometimes an asset loses value suddenly. A spring flood damages Redwood River&#x27;s grain dryer. Its carrying value, the book value, is twenty thousand. But the future cash it can generate won&#x27;t cover that any more. When that happens, the asset is impaired, and it&#x27;s written down to its fair value. Work through it with me. The fair value is now twelve thousand. So the impairment loss is twenty thousand minus twelve thousand: eight thousand.</aside>
@@ -878,8 +880,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Intangible assets, net</p><p class="v fragment">27,000</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 11</p><p class="brand">SMSU</p></div>
 <aside>Here&#x27;s how long-term assets appear on the balance sheet. Work through each line with me. Property, plant and equipment at cost, sixty-one thousand. Less accumulated depreciation of twenty-one thousand. Net PP and E, forty thousand. Natural resources are shown separately, net of depletion: four hundred forty thousand. And intangible assets, net of amortization: twenty-seven thousand.</aside>

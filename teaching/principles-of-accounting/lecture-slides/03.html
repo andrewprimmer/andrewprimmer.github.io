@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -517,8 +519,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>20,000 = 0 + 20,000</p><p class="v fragment">✓</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
 <aside>Here&#x27;s the accounting equation: assets equal liabilities plus equity. Let&#x27;s watch it work. Calculate each line before I reveal it. Dana Larson puts twenty thousand dollars into a new business bank account. Assets go up twenty thousand: that&#x27;s cash. Liabilities don&#x27;t change. Equity, Dana&#x27;s stake, goes up twenty thousand. So twenty thousand equals zero plus twenty thousand. Balanced.</aside>
@@ -534,8 +536,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>25,000 = 5,000 + 20,000</p><p class="v fragment">✓</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
 <aside>Next, she borrows five thousand dollars from the bank. Cash rises to twenty-five thousand. And now there&#x27;s a note payable, a liability, of five thousand. Equity is still twenty thousand, because borrowing doesn&#x27;t make Dana any richer. Twenty-five thousand equals five thousand plus twenty thousand. Still balanced. It always will be.</aside>
@@ -862,8 +864,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Totals</p><p class="v fragment">28,900 = 28,900</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 3</p><p class="brand">SMSU</p></div>
 <aside>At the end of the period we list every account and its balance in a trial balance. Debit balances in one column, credit balances in the other. Here&#x27;s Redwood River&#x27;s. Cash, receivables, equipment and wages expense are on the debit side. Notes payable, Dana&#x27;s capital and service revenue are on the credit side. Add up each column before I reveal the totals. Both come to twenty-eight thousand nine hundred. The trial balance balances.</aside>

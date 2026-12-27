@@ -327,6 +327,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -837,8 +839,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl tot"><p>Book value</p><p class="v fragment">7,867</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 4</p><p class="brand">SMSU</p></div>
 <aside>Accumulated depreciation is a contra asset. It sits underneath equipment on the balance sheet and reduces it, but it leaves the original cost untouched, so a reader can see both. Calculate each line with me. Equipment at cost, eight thousand. Less accumulated depreciation, one thirty-three. Book value, seven thousand eight hundred sixty-seven.</aside>
@@ -910,8 +912,8 @@ When the video reaches its quick check, pause it and answer the question before 
 <div class="rl"><p>Accumulated depreciation</p><p class="v fragment">new</p></div>
 </div></div>
 <div class="checks rise d2"><p class="h">Work it through</p>
-<p class="c" style="padding-left:0">Cover the right-hand column and calculate each line before revealing it.</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">Cover the right-hand column and calculate each line before revealing it.</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>
 <div class="footer"><p>ACCT 211 · LECTURE 4</p><p class="brand">SMSU</p></div>
 <aside>Here&#x27;s what the adjustments changed at Redwood River. Work through each line with me. Service revenue went up twelve hundred dollars: five hundred from the dairy contract and seven hundred from the unbilled repair. Expenses went up fourteen hundred and eight, from insurance, supplies, wages, interest and depreciation. On the balance sheet, prepaid insurance and supplies went down. Wages payable and interest payable appeared for the first time. And so did accumulated depreciation. Without these adjustments, every one of those statements would have been wrong.</aside>

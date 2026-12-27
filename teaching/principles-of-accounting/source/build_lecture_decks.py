@@ -86,6 +86,8 @@ h2.xs { font-size: 60px; }
 .checks .h { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; color: var(--gold); margin: 0; text-transform: uppercase; }
 .checks .c { font-size: 28px; line-height: 1.3; color: var(--cream); margin: 0; padding-left: 40px; position: relative; }
 .checks .c::before { content: '\2713'; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+.checks .c.plain { padding-left: 0; }
+.checks .c.plain::before { content: none; }
 .checks.blk .c::before { content: counter(blk); counter-increment: blk; }
 .checks.blk { counter-reset: blk; }
 .cap { font-family: 'Roboto Slab', Georgia, serif; font-weight: 700; font-size: 32px; color: var(--gold-hi); margin: 0; }
@@ -442,8 +444,8 @@ def build_slide(s, kind, L, idx, qrname):
 {h3}{chr(10).join(lines)}
 </div></div>
 <div class="checks rise d2"><p class="h">{e(card[0])}</p>
-<p class="c" style="padding-left:0">{e(' '.join(card[1:]))}</p>
-<p class="c" style="padding-left:0;color:var(--gold)">Click to reveal each figure.</p></div>
+<p class="c plain">{e(' '.join(card[1:]))}</p>
+<p class="c plain" style="color:var(--gold)">Click to reveal each figure.</p></div>
 </div>'''
     elif kind == 'key-card':
         tx = [l for sh, l in s.texts]
